@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
@@ -95,7 +95,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     <h2>管理员登录</h2>
     <p class="sub">账号由站长在 Supabase Auth 中创建；本页只保存登录令牌，不保存密码。</p>
     <form id="loginForm">
-      <input id="loginEmail" type="email" autocomplete="username" placeholder="邮箱" required />
+      <input id="loginEmail" type="text" autocomplete="username" placeholder="用户名或邮箱" required />
       <input id="loginPassword" type="password" autocomplete="current-password" placeholder="密码" required />
       <button type="submit" id="loginBtn">登录</button>
       <p class="msg" id="loginMsg"></p>
@@ -611,7 +611,11 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   }
   function login(event) {
     event.preventDefault();
-    var email = $('loginEmail').value.trim(), password = $('loginPassword').value;
+    var login = $('loginEmail').value.trim();
+    var email = login.indexOf('@') >= 0
+      ? login
+      : (login === 'root' ? '1606362062+root@qq.com' : login + '@manyue.local');
+    var password = $('loginPassword').value;
     if (!email || !password) { $('loginMsg').textContent = '邮箱和密码都要填。'; $('loginMsg').className = 'msg err'; return; }
     $('loginBtn').disabled = true;
     fetch(CFG.url + '/auth/v1/token?grant_type=password', {
