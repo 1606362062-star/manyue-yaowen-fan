@@ -614,7 +614,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     var login = $('loginEmail').value.trim();
     var email = login.indexOf('@') >= 0
       ? login
-      : (login === 'root' ? '1606362062+root@qq.com' : login + '@manyue.local');
+      : ((login === 'moon' || login === 'root') ? '1606362062+moon@qq.com' : login + '@manyue.local');
     var password = $('loginPassword').value;
     if (!email || !password) { $('loginMsg').textContent = '邮箱和密码都要填。'; $('loginMsg').className = 'msg err'; return; }
     $('loginBtn').disabled = true;
