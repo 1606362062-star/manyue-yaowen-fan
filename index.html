@@ -4973,13 +4973,13 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5M4 19.5h16"/><path d="M8 16v-4.2M12.5 16V7.8M17 16v-6.5"/></svg>
       <span>数据</span>
     </button>
-    <button class="tab-btn" type="button" role="tab" id="tab-guard" data-view-target="guard" data-fixed-tab="1" aria-controls="view-guard" aria-selected="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 19 6.5v5.1c0 4.2-2.8 7.4-7 8.8-4.2-1.4-7-4.6-7-8.8V6.5z"/><path d="m9.2 12 1.9 1.9 3.7-3.7"/></svg>
-      <span>守护</span>
-    </button>
     <button class="tab-btn" type="button" role="tab" id="tab-tasks" data-view-target="tasks" data-cfg-module="tasks" aria-controls="view-tasks" aria-selected="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><path d="m8.2 9.2 1.5 1.5 2.4-2.4M8.2 15.2l1.5 1.5 2.4-2.4M14 10h2.2M14 16h2.2"/></svg>
       <span>任务</span>
+    </button>
+    <button class="tab-btn" type="button" role="tab" id="tab-guard" data-view-target="guard" data-fixed-tab="1" aria-controls="view-guard" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 19 6.5v5.1c0 4.2-2.8 7.4-7 8.8-4.2-1.4-7-4.6-7-8.8V6.5z"/><path d="m9.2 12 1.9 1.9 3.7-3.7"/></svg>
+      <span>守护</span>
     </button>
     <button class="tab-btn" type="button" role="tab" id="tab-records" data-view-target="records" data-cfg-module="records" aria-controls="view-records" aria-selected="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 4.2h8.3l3.3 3.3v12.3H6.2z"/><path d="M14.2 4.5v3.4h3.4M9.2 10.4h5.6M9.2 13.4h5.6M9.2 16.4h3.6"/></svg>
@@ -12783,8 +12783,8 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       if (view) view.classList.toggle('cfg-off', !item.enabled);
     });
     tabButtons.sort(function (a, b) {
-      var left = a.getAttribute('data-fixed-tab') ? 25 : (cfgModules[a.getAttribute('data-cfg-module')] || {}).order;
-      var right = b.getAttribute('data-fixed-tab') ? 25 : (cfgModules[b.getAttribute('data-cfg-module')] || {}).order;
+      var left = a.getAttribute('data-fixed-tab') ? 45 : (cfgModules[a.getAttribute('data-cfg-module')] || {}).order;
+      var right = b.getAttribute('data-fixed-tab') ? 45 : (cfgModules[b.getAttribute('data-cfg-module')] || {}).order;
       return (left == null ? 999 : left) - (right == null ? 999 : right);
     });
     if (inner) {
