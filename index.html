@@ -990,7 +990,13 @@
   /* ===== v7: five-page layout, fixed bottom tabs, inline calendar ===== */
   body { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
   .view[hidden] { display: none !important; }
-  .view { display: grid; gap: calc(22px * var(--site-space, 1)); min-width: 0; }
+.view { display: grid; gap: calc(22px * var(--site-space, 1)); min-width: 0; }
+#view-guard.view { gap: 0; }
+.guard-embed { width: 100%; min-width: 0; }
+.guard-frame { display: block; width: 100%; height: calc(100vh - 150px); min-height: 600px; border: 0; border-radius: 18px; background: #fff; }
+@media (max-width: 640px) {
+  .guard-frame { height: calc(100vh - 160px); min-height: 560px; }
+}
   .view > .section { min-width: 0; }
   .view > .section,
   .view > .calendar-section,
@@ -4941,7 +4947,13 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       </div>
     </section>
 
-  </main>
+<section class="view" id="view-guard" data-view="guard" role="tabpanel" aria-labelledby="tab-guard" hidden>
+  <div class="guard-embed">
+    <iframe id="guardFrame" class="guard-frame" src="https://cute-nasturtium-b9094b.netlify.app/" title="守护清单"></iframe>
+  </div>
+</section>
+
+</main>
 
   <footer>
     <p id="footerNote">满月陪耀文 · 个人记录站，与官方无关。</p>
@@ -4961,11 +4973,14 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5M4 19.5h16"/><path d="M8 16v-4.2M12.5 16V7.8M17 16v-6.5"/></svg>
       <span>数据</span>
     </button>
+    <button class="tab-btn" type="button" role="tab" id="tab-guard" data-view-target="guard" data-fixed-tab="1" aria-controls="view-guard" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 19 6.5v5.1c0 4.2-2.8 7.4-7 8.8-4.2-1.4-7-4.6-7-8.8V6.5z"/><path d="m9.2 12 1.9 1.9 3.7-3.7"/></svg>
+      <span>守护</span>
+    </button>
     <button class="tab-btn" type="button" role="tab" id="tab-tasks" data-view-target="tasks" data-cfg-module="tasks" aria-controls="view-tasks" aria-selected="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><path d="m8.2 9.2 1.5 1.5 2.4-2.4M8.2 15.2l1.5 1.5 2.4-2.4M14 10h2.2M14 16h2.2"/></svg>
       <span>任务</span>
     </button>
-</a>
     <button class="tab-btn" type="button" role="tab" id="tab-records" data-view-target="records" data-cfg-module="records" aria-controls="view-records" aria-selected="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 4.2h8.3l3.3 3.3v12.3H6.2z"/><path d="M14.2 4.5v3.4h3.4M9.2 10.4h5.6M9.2 13.4h5.6M9.2 16.4h3.6"/></svg>
       <span>我的</span>
@@ -5506,7 +5521,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
 
   /* ---------- Bottom tab views ---------- */
   var VIEW_KEY = 'manyue.view.v1';
-var TAB_NAMES = ['calendar', 'tasks', 'outbound', 'records'];
+var TAB_NAMES = ['calendar', 'outbound', 'guard', 'tasks', 'records'];
   var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tab-btn[data-view-target]'));
   var viewPanels = Array.prototype.slice.call(document.querySelectorAll('.view[data-view]'));
   var activeView = 'calendar';
@@ -12768,12 +12783,14 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       if (view) view.classList.toggle('cfg-off', !item.enabled);
     });
     tabButtons.sort(function (a, b) {
-      var left = cfgModules[a.getAttribute('data-cfg-module')];
-      var right = cfgModules[b.getAttribute('data-cfg-module')];
-      return (left ? left.order : 999) - (right ? right.order : 999);
+      var left = a.getAttribute('data-fixed-tab') ? 25 : (cfgModules[a.getAttribute('data-cfg-module')] || {}).order;
+      var right = b.getAttribute('data-fixed-tab') ? 25 : (cfgModules[b.getAttribute('data-cfg-module')] || {}).order;
+      return (left == null ? 999 : left) - (right == null ? 999 : right);
     });
     if (inner) {
-      var columns = Math.max(enabled, 1);
+      tabButtons.forEach(function (button) { inner.appendChild(button); });
+      var visibleTabs = tabButtons.filter(function (button) { return !button.classList.contains('cfg-off'); }).length;
+      var columns = Math.max(visibleTabs, 1);
       inner.style.gridTemplateColumns = 'repeat(' + columns + ', minmax(0, 1fr))';
       inner.style.maxWidth = Math.min(540, columns * 108 + 12) + 'px';
     }
