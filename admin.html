@@ -4501,7 +4501,7 @@
     var login = String($('email').value || '').trim();
     var email = login.indexOf('@') >= 0
       ? login
-      : (login === 'root' ? '1606362062+root@qq.com' : login + '@manyue.local');
+      : ((login === 'moon' || login === 'root') ? '1606362062+moon@qq.com' : login + '@manyue.local');
       var password = String($('password').value || '');
     if (!email || !password) { setMsg('loginMsg', 'err', '用户名/邮箱和密码都要填。'); return; }
       var btn = $('loginBtn');
