@@ -158,8 +158,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         <label>平台<select id="flatPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label>举报类型<select id="flatReportType" required><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
         <label class="span2">标题<input id="flatTitle" type="text" maxlength="160" required /></label>
-        <label>内容链接<input id="flatUrl" type="url" placeholder="https://" /></label>
-        <label>守护链接<input id="flatReportUrl" type="text" inputmode="url" placeholder="https:// 或 xhsdiscover://" /></label>
+        <label>内容链接（博文/用户主页）<input id="flatUrl" type="url" placeholder="https://" /></label>
+        <label>守护链接（自动生成，可手动改）<input id="flatReportUrl" type="text" inputmode="url" placeholder="填写内容链接后自动生成" /></label>
+        <div class="sub-note span2" id="flatLinkHint">填写内容链接后自动生成守护链接</div>
         <label class="span2">守护文案<textarea id="flatReportText" rows="4" placeholder="举报说明/话术"></textarea></label>
         <label>状态<select id="flatStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
         <div class="form-actions span2">
@@ -187,7 +188,8 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
-<script src="supabase-config.js"></script>
+  <script src="guard-links.js"></script>
+  <script src="supabase-config.js"></script>
 <script>
 (function () {
   'use strict';
@@ -203,7 +205,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   var state = {
     session: null, role: '', batches: [], items: [], logs: [],
     modules: [],
-    selectedBatchId: '', editingBatch: '', editingItem: '', adminTab: 'items',
+    selectedBatchId: '', editingBatch: '', editingItem: '', flatAutoLink: '', adminTab: 'items',
     itemPlatform: '', itemType: '', itemStatus: '', itemQuery: '',
     logPlatform: '', logStatus: '', logQuery: '', busy: false
   };
@@ -590,11 +592,36 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   }
   function resetFlatItemForm() {
     state.editingItem = '';
+    state.flatAutoLink = '';
     $('flatItemForm').reset();
     $('flatItemForm').hidden = true;
     $('flatReportType').value = 'note';
     $('flatStatus').value = 'pending';
     $('flatSave').textContent = '保存条目';
+    $('flatLinkHint').textContent = '填写内容链接后自动生成守护链接';
+  }
+  function autoFillFlatLink() {
+    var content = $('flatUrl').value.trim();
+    var current = $('flatReportUrl').value.trim();
+    var hint = $('flatLinkHint');
+    if (!content) {
+      if (!current) hint.textContent = '填写内容链接后自动生成守护链接';
+      return { url: '', message: '请先填写内容链接' };
+    }
+    var result = window.GuardLinks
+      ? window.GuardLinks.build($('flatPlatform').value, $('flatReportType').value, content)
+      : { url: '', message: '链接生成脚本未加载，请手动填写守护链接' };
+    var canAuto = !current || current === state.flatAutoLink;
+    if (result.url && canAuto) {
+      $('flatReportUrl').value = result.url;
+      state.flatAutoLink = result.url;
+      hint.textContent = (result.message || '已生成') + '；如不正确可手动修改';
+    } else if (!result.url) {
+      if (!current) hint.textContent = result.message || '未能自动生成，请手动填写守护链接';
+    } else if (!canAuto) {
+      hint.textContent = '当前为手动填写的守护链接；清空后会重新尝试自动生成';
+    }
+    return result;
   }
   function openFlatItemForm(item) {
     resetFlatItemForm();
@@ -610,6 +637,12 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       $('flatReportText').value = item.report_text || '';
       $('flatStatus').value = ['done', 'removed'].indexOf(item.status) >= 0 ? item.status : 'pending';
       $('flatSave').textContent = '保存修改';
+      if (item.report_url) {
+        state.flatAutoLink = '';
+        $('flatLinkHint').textContent = '当前使用手动/已有守护链接；可手动修改';
+      } else {
+        autoFillFlatLink();
+      }
     }
     $('flatItemForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
     $('flatTitle').focus();
@@ -639,6 +672,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   function saveFlatItem(event) {
     event.preventDefault();
     if (!$('flatTitle').value.trim()) { msg('条目标题不能为空。', 'err'); return; }
+    autoFillFlatLink();
     var body;
     try { body = flatItemBody(); } catch (e) { msg(e.message, 'err'); return; }
     var id = state.editingItem;
@@ -746,6 +780,12 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   $('flatNewItemBtn').addEventListener('click', function () { openFlatItemForm(null); });
   $('flatItemCancel').addEventListener('click', resetFlatItemForm);
   $('flatItemForm').addEventListener('submit', saveFlatItem);
+  $('flatUrl').addEventListener('input', autoFillFlatLink);
+  $('flatPlatform').addEventListener('change', autoFillFlatLink);
+  $('flatReportType').addEventListener('change', autoFillFlatLink);
+  $('flatReportUrl').addEventListener('input', function () {
+    if ($('flatReportUrl').value.trim() !== state.flatAutoLink) state.flatAutoLink = '';
+  });
   $('bulkForm').addEventListener('submit', bulkAdd);
   $('itemsClose').addEventListener('click', function () { state.selectedBatchId = ''; resetItemForm(); renderAll(); });
   [['adminItemPlatformFilter', 'itemPlatform'], ['adminItemTypeFilter', 'itemType'], ['adminItemStatusFilter', 'itemStatus']].forEach(function (pair) {
