@@ -103,7 +103,7 @@
       var x;
       x = u.match(/(?:xiaohongshu|rednote)\.com\/user\/profile\/([A-Za-z0-9]+)/i) ||
         u.match(/(?:xiaohongshu|rednote)\.com\/user\/([A-Za-z0-9]+)/i);
-      if (x) return { url: 'xhsdiscover://user/' + enc(x[1]), kind: 'content', category: 'account', message: '已生成小红书主页 App 链接；主页没有公开直达举报页' };
+      if (x) return { url: 'xhsdiscover://report?type=user&id=' + enc(x[1]) + '&source=profile', kind: 'report', category: 'account', message: '已生成小红书账号举报 scheme' };
       x = u.match(/(?:xiaohongshu|rednote)\.com\/(?:explore|discovery\/item)\/([0-9a-f]{24})/i) ||
         u.match(/[?&]note_id=([0-9a-f]{24})/i);
       if (x) return { url: 'xhsdiscover://report?type=note&id=' + enc(x[1]), kind: 'report', category: 'note', message: '已生成小红书笔记举报 scheme' };
