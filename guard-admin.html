@@ -89,6 +89,39 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
 .toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
 </style>
 <link rel="stylesheet" href="guard-theme.css" />
+<style>
+  .filter-field.filter-search { order: -1; grid-column: 1 / -1; color: #3f4246; font-weight: 600; }
+  .filter-field.filter-search input {
+    height: 46px;
+    padding: 0 14px 0 40px;
+    border: 1.5px solid #c4cedb;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 16px rgba(45,70,110,.08);
+    font-size: 13px;
+  }
+  .filter-field.filter-search input:focus {
+    border-color: #3b4a61;
+    box-shadow: 0 0 0 3px rgba(59,74,97,.10);
+  }
+  .filter-field.filter-search input::placeholder { color: #8792a3; }
+  .search-control { position: relative; display: block; }
+  .search-control svg {
+    position: absolute; left: 14px; top: 50%; z-index: 1;
+    width: 17px; height: 17px; transform: translateY(-50%);
+    fill: none; stroke: #69778b; stroke-width: 1.9; stroke-linecap: round; pointer-events: none;
+  }
+  .row-actions button.primary {
+    border-color: #202c41 !important;
+    background: #202c41 !important;
+    color: #fff !important;
+  }
+  .row-actions button.danger {
+    border-color: #f0c8d6 !important;
+    background: #fff2f7 !important;
+    color: #b43d68 !important;
+  }
+</style>
 </head>
 <body>
 <div class="shell">
@@ -171,7 +204,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">举报类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
         <label class="filter-field">状态<select id="adminItemStatusFilter"><option value="">全部状态</option><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
-        <label class="filter-field filter-search">搜索<input id="adminItemSearch" type="search" placeholder="标题、文案或链接" autocomplete="off" /></label>
+        <label class="filter-field filter-search">搜索条目<span class="search-control"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.7 15.7 4.1 4.1"/></svg><input id="adminItemSearch" type="search" placeholder="标题、文案或链接" autocomplete="off" /></span></label>
       </div>
       <div class="list" id="adminItemManagerList"></div>
     </section>
@@ -180,7 +213,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       <div class="filter-bar">
       <label class="filter-field">平台<select id="adminLogPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">结果<select id="adminLogStatusFilter"><option value="">全部结果</option><option value="pending">恢复待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
-        <label class="filter-field filter-search">搜索<input id="adminLogSearch" type="search" placeholder="条目标题或批次" autocomplete="off" /></label>
+        <label class="filter-field filter-search">搜索记录<span class="search-control"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.7 15.7 4.1 4.1"/></svg><input id="adminLogSearch" type="search" placeholder="条目标题或批次" autocomplete="off" /></span></label>
       </div>
       <div class="list" id="adminLogList"></div>
     </section>
@@ -431,7 +464,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         '<div class="item-title">' + esc(it.title) + '<span class="item-status ' + esc(it.status) + '">' + esc(STATUS_LABEL[it.status] || '待处理') + '</span></div>' +
         '<div class="item-links">' + (links.length ? links.join(' · ') : '未填链接') +
         (it.report_text ? ' · 单独守护文案' : ' · 使用批次默认文案') + '</div>' +
-        '<div class="row-actions"><button type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
+        '<div class="row-actions"><button class="primary" type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
         '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
     }).join('') : '<p class="empty">这个批次还没有条目。</p>';
   }
@@ -480,7 +513,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         '<div class="item-title">' + esc(it.title) + '<span class="item-status ' + esc(it.status || 'pending') + '">' + esc(STATUS_LABEL[it.status] || '待处理') + '</span></div>' +
         '<div class="item-links">' + esc(platform) + ' · ' + esc(type) +
         (links.length ? ' · ' + links.join(' · ') : '') + '</div>' +
-        '<div class="row-actions"><button type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
+        '<div class="row-actions"><button class="primary" type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
         '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
     }).join('');
   }
