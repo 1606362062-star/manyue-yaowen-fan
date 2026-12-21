@@ -54,6 +54,15 @@ h1 { margin: 0; font-size: 23px; }
   .form-grid label.span2 { grid-column: 1 / -1; }
   .sub-note { color: #7a838f; font-size: 11px; line-height: 1.55; }
   .sub-note.span2, #flatLinkHint { grid-column: 1 / -1; margin-top: -2px; }
+  #flatPlatformHint {
+    color: #7a5a2d !important;
+    background: #fff8e8;
+    border: 1px solid #f0dfbf;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 11px;
+    line-height: 1.55;
+  }
 input[type="text"], input[type="url"], input[type="number"], select, textarea {
   width: 100%; padding: 9px 10px; border: 1px solid #d9e1ed; border-radius: 9px; background: #fff; color: var(--ink); outline: 0;
 }
@@ -246,6 +255,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       <form id="flatItemForm" class="form-grid">
         <label>平台<select id="flatPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label>举报类型<select id="flatReportType" required><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
+        <div class="sub-note span2" id="flatPlatformHint" hidden></div>
         <label class="span2">标题<input id="flatTitle" type="text" maxlength="160" required /></label>
         <label>内容链接（可直接粘贴分享文案）<input id="flatUrl" type="text" inputmode="url" placeholder="粘贴内容链接或完整分享文案" /></label>
         <label>守护链接（自动生成，可手动改）<input id="flatReportUrl" type="text" inputmode="url" placeholder="填写内容链接后自动生成" /></label>
@@ -674,6 +684,20 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     $('flatStatus').value = 'pending';
     $('flatSave').textContent = '保存条目';
     $('flatLinkHint').textContent = '填写内容链接后自动生成守护链接';
+    $('flatPlatformHint').hidden = true;
+    $('flatPlatformHint').textContent = '';
+  }
+  function updatePlatformHint() {
+    var platform = $('flatPlatform').value;
+    var hint = $('flatPlatformHint');
+    var message = '';
+    if (platform === 'b站') {
+      message = 'B站没有公开直达举报页：这里只能生成视频/空间跳转。保存后需在 B站 App 内打开内容，再点右上角「…」→「举报」。如已有可用举报链接，可手动修改守护链接。';
+    } else if (platform === '豆瓣') {
+      message = '豆瓣没有公开直达举报页：这里只能生成帖子/用户主页跳转。保存后需在豆瓣 App 内打开内容，再点右上角「…」→「投诉」。如已有可用举报链接，可手动修改守护链接。';
+    }
+    hint.textContent = message;
+    hint.hidden = !message;
   }
   function autoFillFlatLink() {
     var content = $('flatUrl').value.trim();
@@ -748,6 +772,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       state.editingItem = String(item.id);
       var b = batchById(item.batch_id);
       $('flatPlatform').value = item.platform || (b && b.platform) || '小红书';
+      updatePlatformHint();
       $('flatReportType').value = reportTypeOf(item);
       $('flatTitle').value = item.title || '';
       $('flatUrl').value = item.url || '';
@@ -915,6 +940,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     normalizeFlatContent();
   });
   $('flatPlatform').addEventListener('change', autoFillFlatLink);
+  $('flatPlatform').addEventListener('change', updatePlatformHint);
   $('flatReportType').addEventListener('change', autoFillFlatLink);
   $('flatReportUrl').addEventListener('input', function () {
     if ($('flatReportUrl').value.trim() !== state.flatAutoLink) state.flatAutoLink = '';
