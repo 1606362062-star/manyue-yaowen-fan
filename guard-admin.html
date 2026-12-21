@@ -1,0 +1,703 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>守护管理 · 满月陪耀文</title>
+<meta name="theme-color" content="#ececed" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fcfcfd'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23b9c0c8' stroke-width='2'/%3E%3Ccircle cx='26' cy='27' r='2.6' fill='%23d9dfe7'/%3E%3Ccircle cx='38' cy='36' r='2' fill='%23e2e7ee'/%3E%3C/svg%3E" />
+<style>
+:root {
+  --ink: #202c41; --muted: #77839a; --line: #e2e8f2;
+  --blue: #e8f4ff; --blue-ink: #245b92; --pink: #fff0f6; --pink-ink: #b43d68;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #f5f7fb; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.shell { max-width: 1080px; margin: 0 auto; padding: 18px 16px 60px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.topbar a { color: var(--muted); font-size: 13px; text-decoration: none; }
+.topbar .actions { display: flex; align-items: center; gap: 10px; }
+.topbar .actions button { border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 7px 11px; color: #52627d; font-size: 12px; }
+h1 { margin: 0; font-size: 23px; }
+.sub { color: var(--muted); font-size: 12px; margin-top: 5px; }
+.card { margin-top: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 0 5px 18px rgba(45,70,110,.04); }
+.card h2 { margin: 0; font-size: 17px; }
+.login { max-width: 430px; margin: 10vh auto 0; }
+.login input { width: 100%; margin-top: 9px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 11px; background: #fff; outline: 0; }
+.login button { width: 100%; margin-top: 13px; padding: 11px; border: 0; border-radius: 11px; background: #285d93; color: #fff; font-weight: 600; }
+.msg { margin: 10px 0 0; min-height: 18px; font-size: 12px; color: var(--muted); }
+.msg.err { color: #b43d68; }
+.msg.ok { color: #2f7754; }
+.layout { display: grid; grid-template-columns: minmax(300px, .85fr) minmax(0, 1.15fr); gap: 14px; align-items: start; }
+@media (max-width: 820px) { .layout { grid-template-columns: 1fr; } }
+.list { display: grid; gap: 9px; margin-top: 12px; }
+.batch-row { padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fbfdff; }
+.batch-row.is-selected { border-color: #b9d6f0; background: #f0f8ff; }
+.row-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.row-title { min-width: 0; font-size: 14px; font-weight: 700; line-height: 1.45; }
+.pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.pill { padding: 2px 8px; border-radius: 999px; background: #eef3fa; color: #526983; font-size: 10px; }
+.pill.pink { background: var(--pink); color: var(--pink-ink); }
+.pill.blue { background: var(--blue); color: var(--blue-ink); }
+.row-meta { margin-top: 7px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.row-actions button, .btn { border: 1px solid var(--line); border-radius: 9px; background: #fff; padding: 6px 10px; color: #465a76; font-size: 11px; }
+.row-actions button.primary, .btn.primary { border-color: #b8d6f0; background: #e9f5ff; color: #245b92; }
+.row-actions button.danger, .btn.danger { border-color: #f0c8d6; background: #fff2f7; color: #a73563; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.form-grid label { display: grid; gap: 5px; color: #5c6c83; font-size: 11px; }
+.form-grid label.span2 { grid-column: 1 / -1; }
+input[type="text"], input[type="url"], input[type="number"], select, textarea {
+  width: 100%; padding: 9px 10px; border: 1px solid #d9e1ed; border-radius: 9px; background: #fff; color: var(--ink); outline: 0;
+}
+textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.form-actions button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: #52627d; }
+.form-actions button.primary { border-color: #285d93; background: #285d93; color: #fff; font-weight: 600; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.section-head h2 { margin: 0; }
+.muted { color: var(--muted); font-size: 11px; }
+.item-row { padding: 11px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.item-row + .item-row { margin-top: 8px; }
+.item-title { font-size: 13px; font-weight: 600; line-height: 1.5; word-break: break-word; }
+.item-status { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--pink); color: var(--pink-ink); font-size: 10px; font-weight: 600; }
+.item-status.done { background: var(--blue); color: var(--blue-ink); }
+.item-status.removed { background: #efe8f7; color: #715092; }
+.item-links { margin-top: 5px; color: var(--muted); font-size: 10.5px; line-height: 1.6; word-break: break-all; }
+.item-links a { color: #2f689c; }
+.empty { margin: 10px 0 0; padding: 22px 12px; border: 1px dashed #d5deeb; border-radius: 12px; color: var(--muted); font-size: 12px; text-align: center; }
+.notice { margin: 0 0 12px; padding: 11px 13px; border: 1px solid #dbe7f4; border-radius: 11px; background: #f1f8ff; color: #45617f; font-size: 12px; line-height: 1.65; }
+.toast { position: fixed; left: 50%; bottom: 28px; z-index: 20; transform: translateX(-50%) translateY(12px); padding: 9px 15px; border-radius: 999px; background: rgba(25,38,61,.9); color: #fff; font-size: 12px; opacity: 0; pointer-events: none; transition: .18s ease; }
+.toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+<link rel="stylesheet" href="guard-theme.css" />
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="title-wrap">
+      <span class="moon-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.6 8.6 0 0 1 8.4 4 8.6 8.6 0 1 0 20 15.6Z"/></svg></span>
+      <div><h1>守护管理</h1><div class="sub">批次、笔记/用户主页、守护文案与处理状态</div></div>
+    </div>
+    <div class="actions">
+      <a id="mainAdminLink" href="admin.html">后台首页</a>
+      <button type="button" id="logoutBtn" hidden>退出登录</button>
+    </div>
+  </div>
+  <div class="msg" id="globalMsg" role="status"></div>
+
+  <section class="card login" id="loginCard">
+    <h2>管理员登录</h2>
+    <p class="sub">账号由站长在 Supabase Auth 中创建；本页只保存登录令牌，不保存密码。</p>
+    <form id="loginForm">
+      <input id="loginEmail" type="email" autocomplete="username" placeholder="邮箱" required />
+      <input id="loginPassword" type="password" autocomplete="current-password" placeholder="密码" required />
+      <button type="submit" id="loginBtn">登录</button>
+      <p class="msg" id="loginMsg"></p>
+    </form>
+  </section>
+
+  <div id="appPane" hidden>
+    <div class="notice">数据入口说明：先建批次（平台、笔记/用户主页），再往批次里添加条目。条目要填“守护链接”和“守护文案”，前台“复制并打开守护入口”才会跳转。</div>
+    <nav class="admin-tabs" id="adminTabs" aria-label="管理分区">
+      <button class="is-active" type="button" data-admin-tab="batches"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.8h7l3.2 3.2v13.2H7z"/><path d="M14 4v3.4h3.2M9.5 10.8h5M9.5 14.1h5"/></svg>批次管理</button>
+      <button type="button" data-admin-tab="items"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.8 20c.6-4.2 3.4-6.3 7.2-6.3s6.6 2.1 7.2 6.3"/></svg>条目管理</button>
+      <button type="button" data-admin-tab="logs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6v4.9l3.3 2"/></svg>处理记录</button>
+    </nav>
+    <div class="layout" id="adminBatchesPanel">
+      <section class="card">
+        <div class="section-head"><h2>批次</h2><button class="btn primary" type="button" id="newBatchBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建批次</button></div>
+        <form id="batchForm" class="form-grid" hidden>
+          <label>平台<select id="batchPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+          <label>类型<select id="batchType"><option value="note">笔记</option><option value="profile">用户主页</option></select></label>
+          <label class="span2">批次标题<input id="batchTitle" type="text" maxlength="120" required /></label>
+          <label>排序（小在前）<input id="batchSort" type="number" value="100" step="1" /></label>
+          <label>置顶<select id="batchPinned"><option value="0">不置顶</option><option value="1">置顶</option></select></label>
+          <label class="span2">默认守护文案<textarea id="batchReportText" rows="4" placeholder="批次内条目没单独填文案时，用这里的文案"></textarea></label>
+          <div class="form-actions span2">
+            <button class="primary" type="submit" id="batchSave">保存批次</button>
+            <button type="button" id="batchCancel">取消</button>
+          </div>
+        </form>
+        <div class="list" id="batchList"></div>
+      </section>
+
+      <section class="card" id="itemsPane" hidden>
+        <div class="section-head">
+          <div><h2 id="itemsBatchTitle" style="font-size:15px">批次</h2><div class="sub" id="itemsBatchMeta"></div></div>
+          <button class="btn" type="button" id="itemsClose">关闭</button>
+        </div>
+        <div class="notice" style="margin-top:12px">批量添加：每行一条，格式为 <b>标题 | 内容链接 | 守护链接</b>。只填一个链接也可以。守护文案默认用批次的默认文案，之后可逐条改。</div>
+        <form id="bulkForm" class="form-grid">
+          <label class="span2">批量条目<textarea id="bulkText" rows="5" placeholder="造谣笔记标题 | https://内容链接 | https://守护链接&#10;另一个标题 | https://内容链接 | https://守护链接"></textarea></label>
+          <div class="form-actions span2"><button class="primary" type="submit" id="bulkAddBtn">批量添加</button></div>
+        </form>
+        <div class="section-head" style="margin-top:18px"><h2 style="font-size:15px">单个条目</h2><button class="btn primary" type="button" id="newItemBtn">+ 添加条目</button></div>
+        <form id="itemForm" class="form-grid" hidden style="margin-top:10px">
+          <label class="span2">标题<input id="itemTitle" type="text" maxlength="160" required /></label>
+          <label>内容链接（笔记/主页）<input id="itemUrl" type="url" placeholder="https://" /></label>
+          <label>守护链接（“复制并打开守护入口”会用它）<input id="itemReportUrl" type="url" placeholder="https://守护入口" /></label>
+          <label class="span2">守护文案<textarea id="itemReportText" rows="4" placeholder="留空就用批次默认文案"></textarea></label>
+          <label>状态<select id="itemStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
+          <div class="form-actions span2">
+            <button class="primary" type="submit" id="itemSave">保存条目</button>
+            <button type="button" id="itemCancel">取消</button>
+          </div>
+        </form>
+        <div class="list" id="itemList" style="margin-top:12px"></div>
+      </section>
+    </div>
+    <section class="card" id="adminItemsPanel" hidden>
+      <div class="section-head"><div><h2>条目管理</h2><div class="sub">按平台、类型、状态筛选所有批次的条目</div></div></div>
+      <div class="filter-bar">
+        <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+        <label class="filter-field">类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="note">笔记</option><option value="profile">用户主页</option></select></label>
+        <label class="filter-field">状态<select id="adminItemStatusFilter"><option value="">全部状态</option><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
+        <label class="filter-field filter-search">搜索<input id="adminItemSearch" type="search" placeholder="标题、批次或链接" autocomplete="off" /></label>
+      </div>
+      <div class="list" id="adminItemManagerList"></div>
+    </section>
+    <section class="card" id="adminLogsPanel" hidden>
+      <div class="section-head"><div><h2>处理记录</h2><div class="sub">状态变化的处理日志，可按平台和结果筛选</div></div></div>
+      <div class="filter-bar">
+        <label class="filter-field">平台<select id="adminLogPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+        <label class="filter-field">结果<select id="adminLogStatusFilter"><option value="">全部结果</option><option value="pending">恢复待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
+        <label class="filter-field filter-search">搜索<input id="adminLogSearch" type="search" placeholder="条目标题或批次" autocomplete="off" /></label>
+      </div>
+      <div class="list" id="adminLogList"></div>
+    </section>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="supabase-config.js"></script>
+<script>
+(function () {
+  'use strict';
+  var CFG = {
+    url: String(window.SUPABASE_URL || '').trim().replace(/\/+$/, ''),
+    key: String(window.SUPABASE_ANON_KEY || '').trim()
+  };
+  var SESSION_KEY = 'manyue.anti.session.v1';
+  var TYPE_LABEL = { note: '笔记', profile: '用户主页' };
+  var STATUS_LABEL = { pending: '待处理', done: '已处理', removed: '已被咔掉' };
+  var ALL_MODULES = ['overview', 'tasks', 'anti', 'config', 'data', 'permissions'];
+  var state = {
+    session: null, role: '', batches: [], items: [], logs: [],
+    modules: [],
+    selectedBatchId: '', editingBatch: '', editingItem: '', adminTab: 'batches',
+    itemPlatform: '', itemType: '', itemStatus: '', itemQuery: '',
+    logPlatform: '', logStatus: '', logQuery: '', busy: false
+  };
+  function $(id) { return document.getElementById(id); }
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function fmtTime(value) {
+    if (!value) return '-';
+    var d = new Date(value); if (isNaN(d.getTime())) return '-';
+    var p = function (n) { return String(n).padStart(2, '0'); };
+    return p(d.getMonth() + 1) + '/' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function msg(text, kind) {
+    var el = $('globalMsg'); el.className = 'msg' + (kind ? ' ' + kind : ''); el.textContent = text || '';
+  }
+  var toastTimer = null;
+  function toast(text) {
+    var el = $('toast'); el.textContent = text; el.classList.add('is-show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('is-show'); }, 2200);
+  }
+  function authError(message, status) { var e = new Error(message); e.status = status || 401; return e; }
+  function readSession() {
+    try {
+      var raw = localStorage.getItem(SESSION_KEY); if (!raw) return null;
+      var s = JSON.parse(raw); return (s && s.access_token && s.expires_at) ? s : null;
+    } catch (e) { return null; }
+  }
+  function saveSession(session) {
+    state.session = session;
+    try { if (session) localStorage.setItem(SESSION_KEY, JSON.stringify(session)); else localStorage.removeItem(SESSION_KEY); } catch (e) {}
+  }
+  function refreshSession() {
+    var s = state.session;
+    if (!s || !s.refresh_token) return Promise.reject(authError('登录已过期，请重新登录。', 401));
+    return fetch(CFG.url + '/auth/v1/token?grant_type=refresh_token', {
+      method: 'POST', headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ refresh_token: s.refresh_token })
+    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) {
+      if (!r.ok || !d.access_token) throw authError('登录已过期，请重新登录。', 401);
+      saveSession({ access_token: d.access_token, refresh_token: d.refresh_token || s.refresh_token,
+        expires_at: Date.now() + ((Number(d.expires_in) || 3600) - 60) * 1000,
+        email: (d.user && d.user.email) || s.email || '', uid: (d.user && d.user.id) || s.uid || '' });
+      return state.session;
+    }); });
+  }
+  function ensureFresh() {
+    var s = state.session; if (!s) return Promise.reject(authError('未登录', 401));
+    if (Number(s.expires_at) - Date.now() > 60000) return Promise.resolve(s);
+    return refreshSession();
+  }
+  function api(path, opts) {
+    opts = opts || {};
+    return ensureFresh().then(function (s) {
+      var headers = { apikey: CFG.key };
+      if (opts.body !== undefined) headers['Content-Type'] = 'application/json';
+      if (opts.prefer) headers.Prefer = opts.prefer;
+      headers.Authorization = 'Bearer ' + s.access_token;
+      return fetch(CFG.url + path, {
+        method: opts.method || 'GET', headers: headers,
+        body: opts.body === undefined ? undefined : JSON.stringify(opts.body), cache: 'no-store'
+      }).then(function (res) {
+        if (res.status === 401 && s.refresh_token && !opts.retried) {
+          return refreshSession().then(function () {
+            var next = {}; for (var k in opts) if (Object.prototype.hasOwnProperty.call(opts, k)) next[k] = opts[k];
+            next.retried = true; return api(path, next);
+          });
+        }
+        return res.text().then(function (text) {
+          var data = null; try { data = text ? JSON.parse(text) : null; } catch (e) {}
+          if (!res.ok) { var e = new Error('HTTP ' + res.status); e.status = res.status; e.data = data; throw e; }
+          return data;
+        });
+      });
+    });
+  }
+  function verifyRole() {
+    if (!state.session.uid) {
+      return api('/auth/v1/user').then(function (u) {
+        var s = state.session; s.uid = u.id; s.email = u.email || s.email || ''; saveSession(s); return verifyRole();
+      });
+    }
+    var base = '/rest/v1/admin_users?select=role,modules&user_id=eq.' + encodeURIComponent(state.session.uid);
+    return api(base).catch(function (err) {
+      if (!err || err.status !== 400) throw err;
+      return api('/rest/v1/admin_users?select=role&user_id=eq.' + encodeURIComponent(state.session.uid))
+        .then(function (rows) {
+          return (rows || []).map(function (row) {
+            row.modules = row.role === 'admin' ? ALL_MODULES.slice() : [];
+            return row;
+          });
+        });
+    }).then(function (rows) {
+      var row = (rows && rows[0]) || {};
+      state.role = row.role || '';
+      state.modules = Array.isArray(row.modules) && row.modules.length
+        ? row.modules
+        : (state.role === 'admin' ? ALL_MODULES.slice() : []);
+    });
+  }
+  function hasAntiModule() {
+    return state.modules.indexOf('anti') >= 0;
+  }
+  function renderAuth() {
+    var logged = !!state.session;
+    $('loginCard').hidden = logged;
+    $('appPane').hidden = !(logged && hasAntiModule());
+    $('logoutBtn').hidden = !logged;
+    if ($('mainAdminLink')) $('mainAdminLink').hidden = state.role === 'antiblack' || !state.role;
+    if (!logged) msg('', '');
+    else if (!hasAntiModule()) msg(state.role ? '当前账号没有守护模块权限，请让主管理员在权限管理里分配守护模块。' : '当前账号不在 admin_users 里，无法管理守护。', 'err');
+  }
+  function loadData() {
+    msg('读取数据…');
+    return Promise.all([
+      api('/rest/v1/antiblack_batches?select=*&order=pinned.desc,sort_order.asc,created_at.desc'),
+      api('/rest/v1/antiblack_tasks?select=*&order=created_at.desc'),
+      api('/rest/v1/antiblack_logs?select=*&order=created_at.desc&limit=500').catch(function () { return []; })
+    ]).then(function (data) {
+      state.batches = (Array.isArray(data[0]) ? data[0] : []).filter(function (b) { return b.platform !== '微博'; });
+      var allowedBatchIds = {};
+      state.batches.forEach(function (b) { allowedBatchIds[String(b.id)] = true; });
+      state.items = (Array.isArray(data[1]) ? data[1] : []).filter(function (it) {
+        return it.platform !== '微博' && (!it.batch_id || allowedBatchIds[String(it.batch_id)]);
+      });
+      state.logs = (Array.isArray(data[2]) ? data[2] : []).filter(function (log) {
+        return log.platform !== '微博' && (!log.batch_id || allowedBatchIds[String(log.batch_id)]);
+      });
+      if (state.selectedBatchId) {
+        var exists = state.batches.some(function (b) { return String(b.id) === String(state.selectedBatchId); });
+        if (!exists) state.selectedBatchId = '';
+      }
+      renderAll(); msg('');
+    }).catch(function (err) {
+    if (err && err.status === 401) { saveSession(null); state.role = ''; state.modules = []; renderAuth(); msg('登录已过期，请重新登录。', 'err'); return; }
+      msg('读取失败：' + (err && err.message ? err.message : '请确认已执行守护迁移 SQL'), 'err');
+    });
+  }
+  function batchById(id) { return state.batches.filter(function (b) { return String(b.id) === String(id); })[0] || null; }
+  function itemsFor(id) { return state.items.filter(function (it) { return String(it.batch_id) === String(id); }); }
+  function countsFor(id) {
+    var c = { pending: 0, done: 0, removed: 0, total: 0 };
+    itemsFor(id).forEach(function (it) { c.total++; if (c[it.status] != null) c[it.status]++; });
+    return c;
+  }
+  function renderAll() {
+    renderAdminTabs();
+    if (state.adminTab === 'batches') {
+      renderBatches();
+      renderItems();
+    } else if (state.adminTab === 'items') {
+      renderItemManager();
+    } else if (state.adminTab === 'logs') {
+      renderLogManager();
+    }
+  }
+  function renderAdminTabs() {
+    var tabs = document.querySelectorAll('[data-admin-tab]');
+    Array.prototype.forEach.call(tabs, function (tab) {
+      var on = tab.getAttribute('data-admin-tab') === state.adminTab;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $('adminBatchesPanel').hidden = state.adminTab !== 'batches';
+    $('adminItemsPanel').hidden = state.adminTab !== 'items';
+    $('adminLogsPanel').hidden = state.adminTab !== 'logs';
+  }
+  function renderBatches() {
+    var wrap = $('batchList');
+    if (!state.batches.length) { wrap.innerHTML = '<p class="empty">还没有批次，点「新建批次」开始录入。</p>'; return; }
+    wrap.innerHTML = state.batches.map(function (b) {
+      var c = countsFor(b.id);
+      var pct = c.total ? Math.round((c.done + c.removed) / c.total * 100) : 0;
+      return '<article class="batch-row' + (String(b.id) === String(state.selectedBatchId) ? ' is-selected' : '') + '" data-batch-id="' + esc(b.id) + '">' +
+        '<div class="row-head"><div class="row-title">' + esc(b.title) + '</div>' +
+        '<div class="pills"><span class="pill blue">' + esc(b.platform || '未标平台') + '</span><span class="pill">' + esc(TYPE_LABEL[b.item_type] || b.item_type || '笔记') + '</span>' +
+        (b.pinned ? '<span class="pill pink">置顶</span>' : '') + '</div></div>' +
+        '<div class="row-meta">' + fmtTime(b.created_at) + ' · 待处理 ' + c.pending + ' · 已处理 ' + c.done + ' · 已被咔掉 ' + c.removed + ' · 共 ' + c.total + ' 条</div>' +
+        '<div class="progress"><span style="width:' + pct + '%"></span></div>' +
+        '<div class="row-actions"><button class="primary" type="button" data-manage-batch="' + esc(b.id) + '">管理条目</button>' +
+        '<button type="button" data-edit-batch="' + esc(b.id) + '">编辑批次</button>' +
+        '<button class="danger" type="button" data-delete-batch="' + esc(b.id) + '">删除批次</button></div></article>';
+    }).join('');
+  }
+  function renderItems() {
+    var b = batchById(state.selectedBatchId);
+    $('itemsPane').hidden = !b;
+    if (!b) return;
+    var c = countsFor(b.id);
+    $('itemsBatchTitle').textContent = b.title;
+    $('itemsBatchMeta').textContent = (b.platform || '') + ' · ' + (TYPE_LABEL[b.item_type] || '笔记') + ' · 待处理 ' + c.pending + ' · 已处理 ' + c.done + ' · 已被咔掉 ' + c.removed;
+    var list = itemsFor(b.id);
+    $('itemList').innerHTML = list.length ? list.map(function (it) {
+      var links = [];
+      if (it.url) links.push('<a href="' + esc(it.url) + '" target="_blank" rel="noopener">内容链接</a>');
+      if (it.report_url) links.push('<a href="' + esc(it.report_url) + '" target="_blank" rel="noopener">守护链接</a>');
+      return '<article class="item-row" data-item-id="' + esc(it.id) + '">' +
+        '<div class="item-title">' + esc(it.title) + '<span class="item-status ' + esc(it.status) + '">' + esc(STATUS_LABEL[it.status] || '待处理') + '</span></div>' +
+        '<div class="item-links">' + (links.length ? links.join(' · ') : '未填链接') +
+        (it.report_text ? ' · 单独守护文案' : ' · 使用批次默认文案') + '</div>' +
+        '<div class="row-actions"><button type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
+        '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
+    }).join('') : '<p class="empty">这个批次还没有条目。</p>';
+  }
+  function platformOfItem(it) {
+    var b = batchById(it.batch_id);
+    return (b && b.platform) || it.platform || '';
+  }
+  function typeOfItem(it) {
+    var b = batchById(it.batch_id);
+    return b ? b.item_type : 'note';
+  }
+  function renderItemManager() {
+    var q = state.itemQuery.trim().toLowerCase();
+    var rows = state.items.slice().sort(function (a, b) {
+      return (Date.parse(b.created_at || '') || 0) - (Date.parse(a.created_at || '') || 0);
+    }).filter(function (it) {
+      var b = batchById(it.batch_id);
+      if (state.itemPlatform && platformOfItem(it) !== state.itemPlatform) return false;
+      if (state.itemType && typeOfItem(it) !== state.itemType) return false;
+      if (state.itemStatus && (it.status || 'pending') !== state.itemStatus) return false;
+      if (q) {
+        var hay = [it.title, it.url, it.report_url, it.report_text, b && b.title]
+          .join(' ').toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    var wrap = $('adminItemManagerList');
+    if (!rows.length) {
+      wrap.innerHTML = '<p class="empty">' + (state.items.length ? '没有符合筛选条件的条目' : '还没有条目') + '</p>';
+      return;
+    }
+    wrap.innerHTML = rows.map(function (it) {
+      var b = batchById(it.batch_id);
+      var platform = platformOfItem(it);
+      var type = TYPE_LABEL[typeOfItem(it)] || '笔记';
+      var links = [];
+      if (it.url) links.push('<a href="' + esc(it.url) + '" target="_blank" rel="noopener">内容链接</a>');
+      if (it.report_url) links.push('<a href="' + esc(it.report_url) + '" target="_blank" rel="noopener">守护链接</a>');
+      return '<article class="item-row" data-item-id="' + esc(it.id) + '">' +
+        '<div class="item-title">' + esc(it.title) + '<span class="item-status ' + esc(it.status || 'pending') + '">' + esc(STATUS_LABEL[it.status] || '待处理') + '</span></div>' +
+        '<div class="item-links">' + esc(b ? b.title : '未归批次') + ' · ' + esc(platform) + ' · ' + esc(type) +
+        (links.length ? ' · ' + links.join(' · ') : '') + '</div>' +
+        '<div class="row-actions"><button type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
+        '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
+    }).join('');
+  }
+  function renderLogManager() {
+    var q = state.logQuery.trim().toLowerCase();
+    var rows = state.logs.slice().sort(function (a, b) {
+      return (Date.parse(b.created_at || '') || 0) - (Date.parse(a.created_at || '') || 0);
+    }).filter(function (log) {
+      var b = batchById(log.batch_id);
+      var it = state.items.filter(function (x) { return String(x.id) === String(log.item_id); })[0] || null;
+      var platform = log.platform || platformOfItem(it || {}) || (b && b.platform) || '';
+      if (state.logPlatform && platform !== state.logPlatform) return false;
+      if (state.logStatus && (log.to_status || '') !== state.logStatus) return false;
+      if (q) {
+        var hay = [it && it.title, b && b.title, log.from_status, log.to_status].join(' ').toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    var wrap = $('adminLogList');
+    if (!rows.length) {
+      wrap.innerHTML = '<p class="empty">' + (state.logs.length ? '没有符合筛选条件的处理记录' : '还没有处理记录') + '</p>';
+      return;
+    }
+    wrap.innerHTML = rows.map(function (log) {
+      var b = batchById(log.batch_id);
+      var it = state.items.filter(function (x) { return String(x.id) === String(log.item_id); })[0] || null;
+      var platform = log.platform || platformOfItem(it || {}) || (b && b.platform) || '';
+      var from = STATUS_LABEL[log.from_status] || log.from_status || '';
+      var to = STATUS_LABEL[log.to_status] || log.to_status || '状态变更';
+      return '<article class="item-row">' +
+        '<div class="item-title">' + esc(it ? it.title : '（条目已删除）') + '<span class="item-status ' + esc(log.to_status || '') + '">' + esc(to) + '</span></div>' +
+        '<div class="item-links">' + esc(b ? b.title : '（批次已删除）') + (platform ? ' · ' + esc(platform) : '') + ' · ' +
+        (from ? esc(from + ' → ' + to) : '') + ' · ' + fmtTime(log.created_at) + '</div></article>';
+    }).join('');
+  }
+  function resetBatchForm() {
+    state.editingBatch = '';
+    $('batchForm').reset(); $('batchSort').value = 100; $('batchPinned').value = '0';
+    $('batchForm').hidden = true; $('batchSave').textContent = '保存批次';
+  }
+  function openBatchForm(batch) {
+    resetBatchForm();
+    $('batchForm').hidden = false;
+    if (batch) {
+      state.editingBatch = String(batch.id);
+      $('batchPlatform').value = batch.platform || '';
+      $('batchType').value = batch.item_type === 'profile' ? 'profile' : 'note';
+      $('batchTitle').value = batch.title || '';
+      $('batchSort').value = batch.sort_order != null ? batch.sort_order : 100;
+      $('batchPinned').value = batch.pinned ? '1' : '0';
+      $('batchReportText').value = batch.default_report_text || '';
+      $('batchSave').textContent = '保存修改';
+    }
+    $('batchTitle').focus();
+  }
+  function saveBatch(event) {
+    event.preventDefault();
+    var title = $('batchTitle').value.trim();
+    if (!title) { msg('批次标题不能为空。', 'err'); return; }
+    var body = {
+      platform: $('batchPlatform').value.trim() || '小红书',
+      title: title,
+      item_type: $('batchType').value === 'profile' ? 'profile' : 'note',
+      pinned: $('batchPinned').value === '1',
+      sort_order: Number($('batchSort').value) || 100,
+      default_report_text: $('batchReportText').value.trim() || null,
+      updated_at: new Date().toISOString()
+    };
+    var id = state.editingBatch;
+    $('batchSave').disabled = true;
+    api('/rest/v1/antiblack_batches' + (id ? '?id=eq.' + encodeURIComponent(id) : ''), {
+      method: id ? 'PATCH' : 'POST', body: body, prefer: 'return=representation'
+    }).then(function (rows) {
+      var b = rows && rows[0];
+      if (!id && b && b.id) state.selectedBatchId = b.id;
+      resetBatchForm();
+      toast(id ? '批次已更新' : '批次已创建');
+      return loadData();
+    }).catch(function (err) { msg('保存失败：' + (err.message || '请稍后再试'), 'err'); })
+      .then(function () { $('batchSave').disabled = false; });
+  }
+  function deleteBatch(id) {
+    var b = batchById(id); if (!b) return;
+    if (!window.confirm('确定删除批次「' + b.title + '」？批次内所有条目会一起删除。')) return;
+    api('/rest/v1/antiblack_batches?id=eq.' + encodeURIComponent(id), { method: 'DELETE' })
+      .then(function () { if (String(state.selectedBatchId) === String(id)) state.selectedBatchId = ''; toast('批次已删除'); return loadData(); })
+      .catch(function (err) { msg('删除失败：' + (err.message || ''), 'err'); });
+  }
+  function startManage(id) {
+    state.selectedBatchId = String(id);
+    state.adminTab = 'batches';
+    resetItemForm();
+    renderAll();
+    $('itemsPane').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function resetItemForm() {
+    state.editingItem = '';
+    $('itemForm').reset(); $('itemForm').hidden = true;
+    $('itemStatus').value = 'pending'; $('itemSave').textContent = '保存条目';
+  }
+  function openItemForm(item) {
+    if (!state.selectedBatchId) return;
+    resetItemForm(); $('itemForm').hidden = false;
+    if (item) {
+      state.editingItem = String(item.id);
+      $('itemTitle').value = item.title || '';
+      $('itemUrl').value = item.url || '';
+      $('itemReportUrl').value = item.report_url || '';
+      $('itemReportText').value = item.report_text || '';
+      $('itemStatus').value = ['done', 'removed'].indexOf(item.status) >= 0 ? item.status : 'pending';
+      $('itemSave').textContent = '保存修改';
+    }
+    $('itemTitle').focus();
+  }
+  function itemBody() {
+    var b = batchById(state.selectedBatchId);
+    var url = $('itemUrl').value.trim();
+    var reportUrl = $('itemReportUrl').value.trim();
+    if (url && !/^https?:\/\//i.test(url)) throw new Error('内容链接要以 http:// 或 https:// 开头。');
+    if (reportUrl && !/^https?:\/\//i.test(reportUrl)) throw new Error('守护链接要以 http:// 或 https:// 开头。');
+    return {
+      batch_id: state.selectedBatchId, platform: b ? b.platform : null,
+      title: $('itemTitle').value.trim(), url: url || null, report_url: reportUrl || null,
+      report_text: $('itemReportText').value.trim() || null, status: $('itemStatus').value,
+      updated_at: new Date().toISOString()
+    };
+  }
+  function saveItem(event) {
+    event.preventDefault();
+    var title = $('itemTitle').value.trim();
+    if (!title) { msg('条目标题不能为空。', 'err'); return; }
+    var body;
+    try { body = itemBody(); } catch (e) { msg(e.message, 'err'); return; }
+    var id = state.editingItem;
+    $('itemSave').disabled = true;
+    api('/rest/v1/antiblack_tasks' + (id ? '?id=eq.' + encodeURIComponent(id) : ''), {
+      method: id ? 'PATCH' : 'POST', body: body, prefer: 'return=representation'
+    }).then(function () {
+      resetItemForm(); toast(id ? '条目已更新' : '条目已添加'); return loadData();
+    }).catch(function (err) { msg('保存失败：' + (err.message || ''), 'err'); })
+      .then(function () { $('itemSave').disabled = false; });
+  }
+  function deleteItem(id) {
+    if (!window.confirm('确定删除这个条目？')) return;
+    api('/rest/v1/antiblack_tasks?id=eq.' + encodeURIComponent(id), { method: 'DELETE' })
+      .then(function () { toast('条目已删除'); return loadData(); })
+      .catch(function (err) { msg('删除失败：' + (err.message || ''), 'err'); });
+  }
+  function bulkAdd(event) {
+    event.preventDefault();
+    var b = batchById(state.selectedBatchId); if (!b) return;
+    var lines = $('bulkText').value.split(/\r?\n/).map(function (x) { return x.trim(); }).filter(Boolean);
+    if (!lines.length) { msg('请先粘贴至少一条条目。', 'err'); return; }
+    var rows = [];
+    lines.forEach(function (line) {
+      var parts = line.replace(/｜/g, '|').split('|').map(function (x) { return x.trim(); });
+      var title = '', url = '', reportUrl = '';
+      if (parts.length >= 3) { title = parts[0]; url = parts[1]; reportUrl = parts[2]; }
+      else if (parts.length === 2) { title = parts[0]; url = parts[1]; }
+      else { url = parts[0]; }
+      if (!url || !/^https?:\/\//i.test(url)) return;
+      if (reportUrl && !/^https?:\/\//i.test(reportUrl)) return;
+      rows.push({ batch_id: state.selectedBatchId, platform: b.platform, title: title || '未命名条目', url: url, report_url: reportUrl || null, report_text: null, status: 'pending' });
+    });
+    if (!rows.length) { msg('没有解析到有效链接，格式：标题 | 内容链接 | 守护链接', 'err'); return; }
+    $('bulkAddBtn').disabled = true;
+    api('/rest/v1/antiblack_tasks', { method: 'POST', body: rows, prefer: 'return=minimal' })
+      .then(function () { $('bulkText').value = ''; toast('已添加 ' + rows.length + ' 条'); return loadData(); })
+      .catch(function (err) { msg('批量添加失败：' + (err.message || ''), 'err'); })
+      .then(function () { $('bulkAddBtn').disabled = false; });
+  }
+  function login(event) {
+    event.preventDefault();
+    var email = $('loginEmail').value.trim(), password = $('loginPassword').value;
+    if (!email || !password) { $('loginMsg').textContent = '邮箱和密码都要填。'; $('loginMsg').className = 'msg err'; return; }
+    $('loginBtn').disabled = true;
+    fetch(CFG.url + '/auth/v1/token?grant_type=password', {
+      method: 'POST', headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, password: password })
+    }).then(function (res) { return res.json().catch(function () { return {}; }).then(function (data) {
+      if (!res.ok || !data.access_token) throw new Error('邮箱或密码不正确，或账号未开通。');
+      saveSession({ access_token: data.access_token, refresh_token: data.refresh_token || '',
+        expires_at: Date.now() + ((Number(data.expires_in) || 3600) - 60) * 1000,
+        email: (data.user && data.user.email) || email, uid: (data.user && data.user.id) || '' });
+      return verifyRole();
+    }); }).then(function () {
+      renderAuth();
+      if (hasAntiModule()) {
+        $('loginPassword').value = '';
+        $('loginMsg').textContent = ''; $('loginMsg').className = 'msg';
+        return loadData();
+      }
+      $('loginMsg').textContent = '登录成功，但账号没有守护模块权限。'; $('loginMsg').className = 'msg err';
+    }).catch(function (err) { $('loginMsg').textContent = err && err.message ? err.message : '登录失败。'; $('loginMsg').className = 'msg err'; })
+      .then(function () { $('loginBtn').disabled = false; });
+  }
+  function logout() {
+    saveSession(null); state.role = ''; state.batches = []; state.items = []; state.logs = []; state.selectedBatchId = '';
+    state.modules = [];
+    state.adminTab = 'batches';
+    renderAuth(); msg('');
+  }
+
+  $('loginForm').addEventListener('submit', login);
+  $('logoutBtn').addEventListener('click', logout);
+  $('newBatchBtn').addEventListener('click', function () { openBatchForm(null); });
+  $('batchCancel').addEventListener('click', resetBatchForm);
+  $('batchForm').addEventListener('submit', saveBatch);
+  $('newItemBtn').addEventListener('click', function () { openItemForm(null); });
+  $('itemCancel').addEventListener('click', resetItemForm);
+  $('itemForm').addEventListener('submit', saveItem);
+  $('bulkForm').addEventListener('submit', bulkAdd);
+  $('itemsClose').addEventListener('click', function () { state.selectedBatchId = ''; resetItemForm(); renderAll(); });
+  [['adminItemPlatformFilter', 'itemPlatform'], ['adminItemTypeFilter', 'itemType'], ['adminItemStatusFilter', 'itemStatus']].forEach(function (pair) {
+    $(pair[0]).addEventListener('change', function () { state[pair[1]] = this.value; renderItemManager(); });
+  });
+  $('adminItemSearch').addEventListener('input', function () { state.itemQuery = this.value; renderItemManager(); });
+  [['adminLogPlatformFilter', 'logPlatform'], ['adminLogStatusFilter', 'logStatus']].forEach(function (pair) {
+    $(pair[0]).addEventListener('change', function () { state[pair[1]] = this.value; renderLogManager(); });
+  });
+  $('adminLogSearch').addEventListener('input', function () { state.logQuery = this.value; renderLogManager(); });
+
+  document.addEventListener('click', function (event) {
+    var target = event.target;
+    var tab = target.closest('[data-admin-tab]');
+    if (tab) { state.adminTab = tab.getAttribute('data-admin-tab') || 'batches'; renderAll(); return; }
+    var manage = target.closest('[data-manage-batch]');
+    if (manage) { startManage(manage.getAttribute('data-manage-batch')); return; }
+    var edit = target.closest('[data-edit-batch]');
+    if (edit) { openBatchForm(batchById(edit.getAttribute('data-edit-batch'))); return; }
+    var del = target.closest('[data-delete-batch]');
+    if (del) { deleteBatch(del.getAttribute('data-delete-batch')); return; }
+    var editItem = target.closest('[data-edit-item]');
+    if (editItem) {
+      var it = state.items.filter(function (x) { return String(x.id) === String(editItem.getAttribute('data-edit-item')); })[0];
+      if (it) {
+        var itBatch = batchById(it.batch_id);
+        if (itBatch) {
+          state.selectedBatchId = String(itBatch.id);
+          state.adminTab = 'batches';
+          renderAll();
+          openItemForm(it);
+        }
+      }
+      return;
+    }
+    var delItem = target.closest('[data-delete-item]');
+    if (delItem) { deleteItem(delItem.getAttribute('data-delete-item')); return; }
+  });
+
+  state.session = readSession();
+  if (!state.session) { renderAuth(); return; }
+  verifyRole().then(function () {
+    renderAuth();
+    if (hasAntiModule()) return loadData();
+  }).catch(function (err) {
+    if (err && err.status === 401) { saveSession(null); state.role = ''; renderAuth(); return; }
+    msg('读取账号信息失败：' + (err && err.message ? err.message : ''), 'err');
+  });
+})();
+</script>
+</body>
+</html>
