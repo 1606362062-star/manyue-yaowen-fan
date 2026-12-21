@@ -25,19 +25,27 @@
       /service\.account\.weibo\.com\/reportspamobile/i.test(url) ||
       /^xhsdiscover:\/\/report/i.test(url);
   }
+  function extractUrl(value) {
+    var s = trim(value);
+    if (!s) return '';
+    var m = s.match(/https?:\/\/[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]+/i);
+    if (m) return m[0].replace(/[),.;!?，。；、）】]+$/g, '');
+    if (/^(xhsdiscover|sinaweibo|bilibili|bili|douban):/i.test(s)) return s;
+    return '';
+  }
 
   function build(platform, category, contentUrl) {
     var p = platformKey(platform);
     var c = trim(category) || 'note';
-    var u = trim(contentUrl);
+    var u = extractUrl(contentUrl);
 
-    if (!u) return { url: '', kind: 'none', message: '请先填写内容链接' };
+    if (!u) return { url: '', kind: 'none', message: '未识别到 http(s) 链接，请粘贴内容链接或完整分享文案' };
     if (isReportUrl(u)) return { url: u, kind: 'report', message: '内容链接已经是官方举报链接' };
 
     if (p === '抖音') {
       var m;
       if (/v\.douyin\.com/i.test(u)) {
-        return { url: u, kind: 'content', message: '抖音短链无法识别 ID，已保留原链接，可手动补举报链接' };
+        return { url: '', kind: 'none', message: '抖音短链无法直接解析，请先打开短链获取完整视频/图文链接，或手动填写守护链接' };
       }
       if (c === 'account') {
         m = u.match(/douyin\.com\/user\/([A-Za-z0-9_-]+)/i);
@@ -128,5 +136,5 @@
     return { url: '', kind: 'none', message: '当前平台暂不支持自动生成，请手动填写守护链接' };
   }
 
-  window.GuardLinks = { build: build };
+  window.GuardLinks = { build: build, extractUrl: extractUrl };
 })();
