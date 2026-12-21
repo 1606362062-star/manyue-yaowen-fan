@@ -374,7 +374,6 @@
     <div class="grow">
       <div class="email" id="whoEmail">—</div>
       <div class="sub" id="whoRole">正在校验权限…</div>
-      <a class="ghost" id="antiAdminLink" href="guard-admin.html" hidden style="display:inline-block;margin-top:6px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-size:11.5px">进入守护管理</a>
     </div>
     <button type="button" class="ghost" id="logoutBtn">退出登录</button>
   </section>
@@ -626,13 +625,13 @@
     <section class="tab-panel" id="tab-permissions" role="tabpanel" aria-label="权限管理" hidden>
       <article class="card">
         <div class="panel-head"><h2>账号与模块权限</h2><span class="tag">主管理员</span></div>
-        <p class="panel-note">创建独立的守护管理员账号，或调整已有账号可使用的管理模块。守护管理员账号只能进入守护管理页，不能读写其他管理模块。</p>
+        <p class="panel-note">创建管理员账号，或调整已有账号可使用的管理模块。角色和模块都可以后续修改。</p>
         <div class="perm-create">
           <h3>新建管理员账号</h3>
           <form id="permCreateForm" class="form-grid">
             <label>邮箱<input id="permEmail" type="email" autocomplete="off" required /></label>
             <label>初始密码<input id="permPassword" type="password" minlength="6" autocomplete="new-password" required /></label>
-            <label>角色<select id="permRole"><option value="antiblack">守护管理员</option><option value="admin">主管理员</option></select></label>
+            <label>角色<select id="permRole"><option value="antiblack">受限管理员</option><option value="admin">主管理员</option></select></label>
             <label>备注<input id="permNote" type="text" maxlength="120" placeholder="可选" /></label>
             <div class="span2">
               <div class="sub-note">可分配模块</div>
@@ -679,7 +678,7 @@
     permissions: '权限管理'
   };
   var ALL_ADMIN_MODULES = ['overview', 'tasks', 'anti', 'config', 'data', 'permissions'];
-  var ADMIN_ROLE_LABELS = { admin: '主管理员', antiblack: '守护管理员', editor: '编辑' };
+  var ADMIN_ROLE_LABELS = { admin: '主管理员', antiblack: '受限管理员', editor: '编辑' };
   var TASK_GROUPS = { ssbx: '声生不息', ys2: '宇宙闪烁请注意2', routine: '常规任务（临时）' };
   var TASK_TYPES = { '': '普通任务', ssbx_ep: '声生不息·评论和弹幕量', ys2_ep: '宇宙闪烁请注意2·弹幕和评论量' };
   /* 按期目标：与首页共用 goal_targets 表；source 对应下面指标里的期数来源 */
@@ -839,8 +838,7 @@
     { name: '我的', sel: '#view-records', mode: '底部 tab 切换' },
     { name: '站内热度看板', sel: '#xhBoard', mode: '数据驱动（默认 hidden）' },
     { name: '上星收视', sel: '#ssRatingTable', mode: '静态隐藏' },
-    { name: '任务管理入口', sel: '#goalAdminBtn', mode: '首页保留入口' },
-    { name: '守护管理员通道', sel: '#antiAdminBtn', mode: '首页保留入口' }
+    { name: '任务管理入口', sel: '#goalAdminBtn', mode: '首页保留入口' }
   ];
 
   function esc(value) {
@@ -1095,9 +1093,10 @@
       shell.hidden = false;
       applyModuleTabs();
     } else if (state.role === 'antiblack') {
-      $('whoRole').textContent = '角色：守护管理员（只能进入守护管理页）';
+      $('whoRole').textContent = '';
       shell.hidden = true;
-      $('antiAdminLink').hidden = false;
+      location.replace('guard-admin.html');
+      return;
     } else if (state.role) {
       $('whoRole').textContent = '角色：' + (ADMIN_ROLE_LABELS[state.role] || state.role) + '（只有主管理员能读管理数据）';
       shell.hidden = true;
@@ -1105,7 +1104,6 @@
       $('whoRole').textContent = '角色：未授权（账号未加入 admin_users）';
       shell.hidden = true;
     }
-    if (state.role !== 'antiblack') $('antiAdminLink').hidden = true;
   }
 
   function handleAuthFailure() {
@@ -4531,9 +4529,7 @@
             if (isAdmin()) {
               setNotice('ok', '登录成功。');
               setTab(tabFromHash() || 'overview');
-            } else if (state.role === 'antiblack') {
-              setNotice('warn', '该账号是守护管理员，请进入守护管理页面。');
-            } else {
+            } else if (state.role !== 'antiblack') {
               setNotice('warn', '登录成功，但该账号不在 admin_users 里，无法读取管理数据（403）。');
             }
           });
@@ -4832,9 +4828,7 @@
       if (isAdmin()) {
         setNotice('', '');
         setTab(tabFromHash() || 'overview');
-      } else if (state.role === 'antiblack') {
-        setNotice('warn', '该账号是守护管理员，请进入守护管理页面。');
-      } else {
+      } else if (state.role !== 'antiblack') {
         setNotice('warn', '该账号不在 admin_users 里，无法读取管理数据（403）。');
       }
     }).catch(function (err) {
