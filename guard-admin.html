@@ -207,7 +207,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   var state = {
     session: null, role: '', batches: [], items: [], logs: [],
     modules: [],
-    selectedBatchId: '', editingBatch: '', editingItem: '', flatAutoLink: '', adminTab: 'items',
+    selectedBatchId: '', editingBatch: '', editingItem: '', flatAutoLink: '', flatResolveSeq: 0, flatResolving: false, adminTab: 'items',
     itemPlatform: '', itemType: '', itemStatus: '', itemQuery: '',
     logPlatform: '', logStatus: '', logQuery: '', busy: false
   };
@@ -595,6 +595,8 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   function resetFlatItemForm() {
     state.editingItem = '';
     state.flatAutoLink = '';
+    state.flatResolveSeq += 1;
+    state.flatResolving = false;
     $('flatItemForm').reset();
     $('flatItemForm').hidden = true;
     $('flatFilterBar').hidden = false;
@@ -607,6 +609,8 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     var content = $('flatUrl').value.trim();
     var current = $('flatReportUrl').value.trim();
     var hint = $('flatLinkHint');
+    var seq = ++state.flatResolveSeq;
+    state.flatResolving = false;
     if (!content) {
       $('flatReportUrl').value = '';
       state.flatAutoLink = '';
@@ -620,7 +624,36 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     if (result.url && canAuto) {
       $('flatReportUrl').value = result.url;
       state.flatAutoLink = result.url;
+      if (result.category) $('flatReportType').value = result.category;
       hint.textContent = (result.message || '已生成') + '；如不正确可手动修改';
+    } else if (!result.url && canAuto && window.GuardLinks && window.GuardLinks.isShortLink(content)) {
+      state.flatResolving = true;
+      if (current === state.flatAutoLink) {
+        $('flatReportUrl').value = '';
+        state.flatAutoLink = '';
+      }
+      hint.textContent = '正在解析短链…';
+      window.GuardLinks.resolveShortLink(content).then(function (resolved) {
+        if (seq !== state.flatResolveSeq) return;
+        state.flatResolving = false;
+        if (!resolved) {
+          hint.textContent = '短链解析失败，请手动打开短链获取完整链接，或手动填写守护链接';
+          return;
+        }
+        $('flatUrl').value = resolved;
+        var built = window.GuardLinks.build($('flatPlatform').value, $('flatReportType').value, resolved);
+        if (built.category) $('flatReportType').value = built.category;
+        var cur = $('flatReportUrl').value.trim();
+        if (built.url && (!cur || cur === state.flatAutoLink)) {
+          $('flatReportUrl').value = built.url;
+          state.flatAutoLink = built.url;
+          hint.textContent = (built.message || '已生成') + '；短链已解析，可手动修改';
+        } else if (built.url) {
+          hint.textContent = '短链已解析；当前使用手动填写的守护链接';
+        } else {
+          hint.textContent = built.message || '短链解析后仍无法识别，请手动填写守护链接';
+        }
+      });
     } else if (!result.url) {
       if (current === state.flatAutoLink) {
         $('flatReportUrl').value = '';
@@ -628,6 +661,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         current = '';
       }
       if (!current) hint.textContent = result.message || '未能自动生成，请手动填写守护链接';
+      else if (!canAuto) hint.textContent = '当前为手动填写的守护链接；内容链接未能自动生成';
     } else if (!canAuto) {
       hint.textContent = '当前为手动填写的守护链接；清空后会重新尝试自动生成';
     }
@@ -693,6 +727,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     if (!$('flatTitle').value.trim()) { msg('条目标题不能为空。', 'err'); return; }
     normalizeFlatContent();
     autoFillFlatLink();
+    if (state.flatResolving) { msg('短链正在解析，请稍等。', 'err'); return; }
     var body;
     try { body = flatItemBody(); } catch (e) { msg(e.message, 'err'); return; }
     var id = state.editingItem;
@@ -803,7 +838,6 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   $('flatUrl').addEventListener('input', autoFillFlatLink);
   $('flatUrl').addEventListener('change', function () {
     normalizeFlatContent();
-    autoFillFlatLink();
   });
   $('flatPlatform').addEventListener('change', autoFillFlatLink);
   $('flatReportType').addEventListener('change', autoFillFlatLink);
