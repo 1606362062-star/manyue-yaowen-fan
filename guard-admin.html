@@ -59,8 +59,19 @@ input[type="text"], input[type="url"], input[type="number"], select, textarea {
 }
 textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
 .form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.form-actions button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: #52627d; }
-.form-actions button.primary { border-color: #285d93; background: #285d93; color: #fff; font-weight: 600; }
+  .form-actions button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: #52627d; }
+  .form-actions button.primary { border-color: #285d93; background: #285d93; color: #fff; font-weight: 600; }
+  .modal { position: fixed; inset: 0; z-index: 30; display: flex; align-items: flex-end; justify-content: center; padding: 18px 0 0; background: rgba(23,36,61,.35); }
+  .modal-card { width: min(620px, 100%); max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; border: 0; border-radius: 22px 22px 0 0; background: #f7f9fd; box-shadow: 0 -10px 40px rgba(30,45,77,.14); }
+  .modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 18px 18px 12px; background: #fff; }
+  .modal-head h2 { margin: 0 0 4px; font-size: 18px; }
+  .modal-head .sub { color: var(--muted); font-size: 11px; }
+  .close-btn { flex: none; width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: #6f7f9d; font-size: 18px; line-height: 1; }
+  .modal-body { overflow: auto; padding: 16px 18px 24px; overscroll-behavior: contain; }
+  @media (min-width: 700px) {
+    .modal { align-items: center; padding: 18px; }
+    .modal-card { border-radius: 22px; }
+  }
 .section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .section-head h2 { margin: 0; }
 .muted { color: var(--muted); font-size: 11px; }
@@ -156,20 +167,6 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     </div>
     <section class="card" id="adminItemsPanel" hidden>
       <div class="section-head"><div><h2>条目管理</h2><div class="sub">直接新建条目，按平台、举报类型、状态筛选</div></div><button class="btn primary" type="button" id="flatNewItemBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建条目</button></div>
-      <form id="flatItemForm" class="form-grid" hidden style="margin-top:12px">
-        <label>平台<select id="flatPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
-        <label>举报类型<select id="flatReportType" required><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
-        <label class="span2">标题<input id="flatTitle" type="text" maxlength="160" required /></label>
-        <label>内容链接（可直接粘贴分享文案）<input id="flatUrl" type="text" inputmode="url" placeholder="粘贴内容链接或完整分享文案" /></label>
-        <label>守护链接（自动生成，可手动改）<input id="flatReportUrl" type="text" inputmode="url" placeholder="填写内容链接后自动生成" /></label>
-        <div class="sub-note span2" id="flatLinkHint">填写内容链接后自动生成守护链接</div>
-        <label class="span2">守护文案<textarea id="flatReportText" rows="4" placeholder="举报说明/话术"></textarea></label>
-        <label>状态<select id="flatStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
-        <div class="form-actions span2">
-          <button class="primary" type="submit" id="flatSave">保存条目</button>
-          <button type="button" id="flatItemCancel">取消</button>
-        </div>
-      </form>
       <div class="filter-bar" id="flatFilterBar">
       <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">举报类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
@@ -188,6 +185,30 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       <div class="list" id="adminLogList"></div>
     </section>
   </div>
+</div>
+<div class="modal" id="flatItemModal" hidden>
+  <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="flatItemTitle">
+    <div class="modal-head">
+      <div><h2 id="flatItemTitle">新建条目</h2><div class="sub" id="flatItemSub">填写内容链接后自动生成守护链接</div></div>
+      <button class="close-btn" type="button" id="flatItemClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body">
+      <form id="flatItemForm" class="form-grid">
+        <label>平台<select id="flatPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
+        <label>举报类型<select id="flatReportType" required><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
+        <label class="span2">标题<input id="flatTitle" type="text" maxlength="160" required /></label>
+        <label>内容链接（可直接粘贴分享文案）<input id="flatUrl" type="text" inputmode="url" placeholder="粘贴内容链接或完整分享文案" /></label>
+        <label>守护链接（自动生成，可手动改）<input id="flatReportUrl" type="text" inputmode="url" placeholder="填写内容链接后自动生成" /></label>
+        <div class="sub-note span2" id="flatLinkHint">填写内容链接后自动生成守护链接</div>
+        <label class="span2">守护文案<textarea id="flatReportText" rows="5" placeholder="举报说明/话术"></textarea></label>
+        <label>状态<select id="flatStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
+        <div class="form-actions span2">
+          <button class="primary" type="submit" id="flatSave">保存条目</button>
+          <button type="button" id="flatItemCancel">取消</button>
+        </div>
+      </form>
+    </div>
+  </section>
 </div>
 <div class="toast" id="toast" role="status"></div>
   <script src="guard-links.js"></script>
@@ -598,8 +619,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     state.flatResolveSeq += 1;
     state.flatResolving = false;
     $('flatItemForm').reset();
-    $('flatItemForm').hidden = true;
-    $('flatFilterBar').hidden = false;
+    $('flatItemModal').hidden = true;
     $('flatReportType').value = 'note';
     $('flatStatus').value = 'pending';
     $('flatSave').textContent = '保存条目';
@@ -669,8 +689,11 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   }
   function openFlatItemForm(item) {
     resetFlatItemForm();
-    $('flatItemForm').hidden = false;
-    $('flatFilterBar').hidden = true;
+    $('flatItemModal').hidden = false;
+    $('flatItemTitle').textContent = item ? '编辑条目' : '新建条目';
+    $('flatItemSub').textContent = item
+      ? '修改条目信息；守护链接会按内容链接自动更新，也可以手动改'
+      : '独立新建条目；填写内容链接后自动生成守护链接';
     if (item) {
       state.editingItem = String(item.id);
       var b = batchById(item.batch_id);
@@ -689,7 +712,8 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         autoFillFlatLink();
       }
     }
-    $('flatItemForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var flatBody = $('flatItemModal').querySelector('.modal-body');
+    if (flatBody) flatBody.scrollTop = 0;
     $('flatTitle').focus();
   }
   function normalizeFlatContent() {
@@ -834,6 +858,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   $('itemForm').addEventListener('submit', saveItem);
   $('flatNewItemBtn').addEventListener('click', function () { openFlatItemForm(null); });
   $('flatItemCancel').addEventListener('click', resetFlatItemForm);
+  $('flatItemClose').addEventListener('click', resetFlatItemForm);
   $('flatItemForm').addEventListener('submit', saveFlatItem);
   $('flatUrl').addEventListener('input', autoFillFlatLink);
   $('flatUrl').addEventListener('change', function () {
@@ -857,6 +882,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
 
   document.addEventListener('click', function (event) {
     var target = event.target;
+    if (target.id === 'flatItemModal') { resetFlatItemForm(); return; }
     var tab = target.closest('[data-admin-tab]');
     if (tab) { state.adminTab = tab.getAttribute('data-admin-tab') || 'items'; renderAll(); return; }
     var manage = target.closest('[data-manage-batch]');
@@ -875,6 +901,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     }
     var delItem = target.closest('[data-delete-item]');
     if (delItem) { deleteItem(delItem.getAttribute('data-delete-item')); return; }
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && !$('flatItemModal').hidden) resetFlatItemForm();
   });
 
   state.session = readSession();
