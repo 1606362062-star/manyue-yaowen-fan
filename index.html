@@ -44,6 +44,7 @@
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
+  html, body { max-width: 100%; overflow-x: clip; }
 
   button, input { font: inherit; }
   a { color: inherit; }
@@ -2311,6 +2312,7 @@
     filter: drop-shadow(0 10px 18px rgba(98, 101, 106, .25));
   }
   body.theme-b .hero-moon-img { position: absolute; inset: 6px; display: none; border-radius: 50%; overflow: hidden; background: #e9eaec; z-index: 1; }
+  body.theme-b .hero-moon-img { contain: paint; }
   body.theme-b .hero-moon-img img { position: absolute; left: -152%; top: -75%; width: 316%; height: auto; max-width: none; filter: saturate(.32) contrast(1.1) brightness(1.08); }
   body.theme-b .hero-moon-img::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(120% 120% at 38% 34%, rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 46%), linear-gradient(160deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 40%, rgba(40, 42, 46, .24) 100%); }
   body.theme-b .moon-wrap.has-photo .moon-svg { display: none; }
