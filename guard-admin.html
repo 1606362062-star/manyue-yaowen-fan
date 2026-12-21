@@ -170,7 +170,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
           <button type="button" id="flatItemCancel">取消</button>
         </div>
       </form>
-      <div class="filter-bar">
+      <div class="filter-bar" id="flatFilterBar">
       <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">举报类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
         <label class="filter-field">状态<select id="adminItemStatusFilter"><option value="">全部状态</option><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
@@ -597,6 +597,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     state.flatAutoLink = '';
     $('flatItemForm').reset();
     $('flatItemForm').hidden = true;
+    $('flatFilterBar').hidden = false;
     $('flatReportType').value = 'note';
     $('flatStatus').value = 'pending';
     $('flatSave').textContent = '保存条目';
@@ -607,12 +608,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     var current = $('flatReportUrl').value.trim();
     var hint = $('flatLinkHint');
     if (!content) {
-      if (current && current === state.flatAutoLink) {
-        $('flatReportUrl').value = '';
-        current = '';
-        state.flatAutoLink = '';
-      }
-      if (!current) hint.textContent = '填写内容链接后自动生成守护链接';
+      $('flatReportUrl').value = '';
+      state.flatAutoLink = '';
+      hint.textContent = '填写内容链接后自动生成守护链接';
       return { url: '', message: '请先填写内容链接' };
     }
     var result = window.GuardLinks
@@ -638,6 +636,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   function openFlatItemForm(item) {
     resetFlatItemForm();
     $('flatItemForm').hidden = false;
+    $('flatFilterBar').hidden = true;
     if (item) {
       state.editingItem = String(item.id);
       var b = batchById(item.batch_id);
