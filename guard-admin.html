@@ -82,7 +82,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   <div class="topbar">
     <div class="title-wrap">
       <span class="moon-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.6 8.6 0 0 1 8.4 4 8.6 8.6 0 1 0 20 15.6Z"/></svg></span>
-      <div><h1>守护管理</h1><div class="sub">批次、笔记/用户主页、守护文案与处理状态</div></div>
+      <div><h1>守护管理</h1><div class="sub">条目录入、举报类型与处理状态</div></div>
     </div>
     <div class="actions">
       <a id="mainAdminLink" href="admin.html">后台首页</a>
@@ -103,13 +103,12 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   </section>
 
   <div id="appPane" hidden>
-    <div class="notice">数据入口说明：先建批次（平台、笔记/用户主页），再往批次里添加条目。条目要填“守护链接”和“守护文案”，前台“复制并打开守护入口”才会跳转。</div>
+    <div class="notice">数据入口说明：直接新建条目，选择平台和举报类型，填写守护链接与守护文案。前台条目不显示批次。</div>
     <nav class="admin-tabs" id="adminTabs" aria-label="管理分区">
-      <button class="is-active" type="button" data-admin-tab="batches"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.8h7l3.2 3.2v13.2H7z"/><path d="M14 4v3.4h3.2M9.5 10.8h5M9.5 14.1h5"/></svg>批次管理</button>
-      <button type="button" data-admin-tab="items"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.8 20c.6-4.2 3.4-6.3 7.2-6.3s6.6 2.1 7.2 6.3"/></svg>条目管理</button>
+      <button class="is-active" type="button" data-admin-tab="items"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.8 20c.6-4.2 3.4-6.3 7.2-6.3s6.6 2.1 7.2 6.3"/></svg>条目管理</button>
       <button type="button" data-admin-tab="logs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6v4.9l3.3 2"/></svg>处理记录</button>
     </nav>
-    <div class="layout" id="adminBatchesPanel">
+    <div class="layout" id="adminBatchesPanel" hidden>
       <section class="card">
         <div class="section-head"><h2>批次</h2><button class="btn primary" type="button" id="newBatchBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建批次</button></div>
         <form id="batchForm" class="form-grid" hidden>
@@ -141,7 +140,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         <form id="itemForm" class="form-grid" hidden style="margin-top:10px">
           <label class="span2">标题<input id="itemTitle" type="text" maxlength="160" required /></label>
           <label>内容链接（笔记/主页）<input id="itemUrl" type="url" placeholder="https://" /></label>
-          <label>守护链接（“复制并打开守护入口”会用它）<input id="itemReportUrl" type="url" placeholder="https://守护入口" /></label>
+          <label>守护链接（“复制并打开守护入口”会用它）<input id="itemReportUrl" type="text" inputmode="url" placeholder="https://守护入口" /></label>
           <label class="span2">守护文案<textarea id="itemReportText" rows="4" placeholder="留空就用批次默认文案"></textarea></label>
           <label>举报类型<select id="itemReportType"><option value="">未分类</option><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
           <label>状态<select id="itemStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
@@ -154,12 +153,25 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       </section>
     </div>
     <section class="card" id="adminItemsPanel" hidden>
-      <div class="section-head"><div><h2>条目管理</h2><div class="sub">按平台、类型、状态筛选所有批次的条目</div></div></div>
+      <div class="section-head"><div><h2>条目管理</h2><div class="sub">直接新建条目，按平台、举报类型、状态筛选</div></div><button class="btn primary" type="button" id="flatNewItemBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建条目</button></div>
+      <form id="flatItemForm" class="form-grid" hidden style="margin-top:12px">
+        <label>平台<select id="flatPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
+        <label>举报类型<select id="flatReportType" required><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
+        <label class="span2">标题<input id="flatTitle" type="text" maxlength="160" required /></label>
+        <label>内容链接<input id="flatUrl" type="url" placeholder="https://" /></label>
+        <label>守护链接<input id="flatReportUrl" type="text" inputmode="url" placeholder="https:// 或 xhsdiscover://" /></label>
+        <label class="span2">守护文案<textarea id="flatReportText" rows="4" placeholder="举报说明/话术"></textarea></label>
+        <label>状态<select id="flatStatus"><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
+        <div class="form-actions span2">
+          <button class="primary" type="submit" id="flatSave">保存条目</button>
+          <button type="button" id="flatItemCancel">取消</button>
+        </div>
+      </form>
       <div class="filter-bar">
       <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
-        <label class="filter-field">类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="note">笔记</option><option value="profile">用户主页</option></select></label>
+        <label class="filter-field">举报类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="account">账号举报</option><option value="note">笔记举报</option></select></label>
         <label class="filter-field">状态<select id="adminItemStatusFilter"><option value="">全部状态</option><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
-        <label class="filter-field filter-search">搜索<input id="adminItemSearch" type="search" placeholder="标题、批次或链接" autocomplete="off" /></label>
+        <label class="filter-field filter-search">搜索<input id="adminItemSearch" type="search" placeholder="标题、文案或链接" autocomplete="off" /></label>
       </div>
       <div class="list" id="adminItemManagerList"></div>
     </section>
@@ -185,12 +197,13 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   };
   var SESSION_KEY = 'manyue.anti.session.v1';
   var TYPE_LABEL = { note: '笔记', profile: '用户主页' };
+  var REPORT_TYPE_LABEL = { account: '账号举报', note: '笔记举报' };
   var STATUS_LABEL = { pending: '待处理', done: '已处理', removed: '已被咔掉' };
   var ALL_MODULES = ['overview', 'tasks', 'anti', 'config', 'data', 'permissions'];
   var state = {
     session: null, role: '', batches: [], items: [], logs: [],
     modules: [],
-    selectedBatchId: '', editingBatch: '', editingItem: '', adminTab: 'batches',
+    selectedBatchId: '', editingBatch: '', editingItem: '', adminTab: 'items',
     itemPlatform: '', itemType: '', itemStatus: '', itemQuery: '',
     logPlatform: '', logStatus: '', logQuery: '', busy: false
   };
@@ -356,7 +369,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       tab.classList.toggle('is-active', on);
       tab.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-    $('adminBatchesPanel').hidden = state.adminTab !== 'batches';
+    $('adminBatchesPanel').hidden = true;
     $('adminItemsPanel').hidden = state.adminTab !== 'items';
     $('adminLogsPanel').hidden = state.adminTab !== 'logs';
   }
@@ -405,6 +418,11 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     var b = batchById(it.batch_id);
     return b ? b.item_type : 'note';
   }
+  function reportTypeOf(it) {
+    if (REPORT_TYPE_LABEL[it.report_type]) return it.report_type;
+    var b = batchById(it.batch_id);
+    return b && b.item_type === 'profile' ? 'account' : 'note';
+  }
   function renderItemManager() {
     var q = state.itemQuery.trim().toLowerCase();
     var rows = state.items.slice().sort(function (a, b) {
@@ -412,10 +430,10 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     }).filter(function (it) {
       var b = batchById(it.batch_id);
       if (state.itemPlatform && platformOfItem(it) !== state.itemPlatform) return false;
-      if (state.itemType && typeOfItem(it) !== state.itemType) return false;
+      if (state.itemType && reportTypeOf(it) !== state.itemType) return false;
       if (state.itemStatus && (it.status || 'pending') !== state.itemStatus) return false;
       if (q) {
-        var hay = [it.title, it.url, it.report_url, it.report_text, b && b.title]
+        var hay = [it.title, it.url, it.report_url, it.report_text]
           .join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
@@ -429,13 +447,13 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     wrap.innerHTML = rows.map(function (it) {
       var b = batchById(it.batch_id);
       var platform = platformOfItem(it);
-      var type = TYPE_LABEL[typeOfItem(it)] || '笔记';
+      var type = REPORT_TYPE_LABEL[reportTypeOf(it)] || '笔记举报';
       var links = [];
       if (it.url) links.push('<a href="' + esc(it.url) + '" target="_blank" rel="noopener">内容链接</a>');
       if (it.report_url) links.push('<a href="' + esc(it.report_url) + '" target="_blank" rel="noopener">守护链接</a>');
       return '<article class="item-row" data-item-id="' + esc(it.id) + '">' +
         '<div class="item-title">' + esc(it.title) + '<span class="item-status ' + esc(it.status || 'pending') + '">' + esc(STATUS_LABEL[it.status] || '待处理') + '</span></div>' +
-        '<div class="item-links">' + esc(b ? b.title : '未归批次') + ' · ' + esc(platform) + ' · ' + esc(type) +
+        '<div class="item-links">' + esc(platform) + ' · ' + esc(type) +
         (links.length ? ' · ' + links.join(' · ') : '') + '</div>' +
         '<div class="row-actions"><button type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
         '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
@@ -529,7 +547,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   }
   function startManage(id) {
     state.selectedBatchId = String(id);
-    state.adminTab = 'batches';
+    state.adminTab = 'items';
     resetItemForm();
     renderAll();
     $('itemsPane').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -559,7 +577,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     var url = $('itemUrl').value.trim();
     var reportUrl = $('itemReportUrl').value.trim();
     if (url && !/^https?:\/\//i.test(url)) throw new Error('内容链接要以 http:// 或 https:// 开头。');
-    if (reportUrl && !/^https?:\/\//i.test(reportUrl)) throw new Error('守护链接要以 http:// 或 https:// 开头。');
+    if (reportUrl && !/^https?:\/\//i.test(reportUrl) && !/^(xhsdiscover|sinaweibo|bilibili|bili|douban):/i.test(reportUrl)) {
+      throw new Error('守护链接要以 http://、https:// 或平台 App scheme 开头。');
+    }
     return {
       batch_id: state.selectedBatchId, platform: b ? b.platform : null,
       title: $('itemTitle').value.trim(), url: url || null, report_url: reportUrl || null,
@@ -567,6 +587,73 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       report_text: $('itemReportText').value.trim() || null, status: $('itemStatus').value,
       updated_at: new Date().toISOString()
     };
+  }
+  function resetFlatItemForm() {
+    state.editingItem = '';
+    $('flatItemForm').reset();
+    $('flatItemForm').hidden = true;
+    $('flatReportType').value = 'note';
+    $('flatStatus').value = 'pending';
+    $('flatSave').textContent = '保存条目';
+  }
+  function openFlatItemForm(item) {
+    resetFlatItemForm();
+    $('flatItemForm').hidden = false;
+    if (item) {
+      state.editingItem = String(item.id);
+      var b = batchById(item.batch_id);
+      $('flatPlatform').value = item.platform || (b && b.platform) || '小红书';
+      $('flatReportType').value = reportTypeOf(item);
+      $('flatTitle').value = item.title || '';
+      $('flatUrl').value = item.url || '';
+      $('flatReportUrl').value = item.report_url || '';
+      $('flatReportText').value = item.report_text || '';
+      $('flatStatus').value = ['done', 'removed'].indexOf(item.status) >= 0 ? item.status : 'pending';
+      $('flatSave').textContent = '保存修改';
+    }
+    $('flatItemForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    $('flatTitle').focus();
+  }
+  function flatItemBody() {
+    var url = $('flatUrl').value.trim();
+    var reportUrl = $('flatReportUrl').value.trim();
+    if (url && !/^https?:\/\//i.test(url)) throw new Error('内容链接要以 http:// 或 https:// 开头。');
+    if (reportUrl && !/^https?:\/\//i.test(reportUrl) && !/^(xhsdiscover|sinaweibo|bilibili|bili|douban):/i.test(reportUrl)) {
+      throw new Error('守护链接要以 http://、https:// 或平台 App scheme 开头。');
+    }
+    var existing = state.editingItem
+      ? state.items.filter(function (x) { return String(x.id) === String(state.editingItem); })[0]
+      : null;
+    return {
+      batch_id: existing ? existing.batch_id : null,
+      platform: $('flatPlatform').value,
+      title: $('flatTitle').value.trim(),
+      url: url || null,
+      report_url: reportUrl || null,
+      report_type: $('flatReportType').value || 'note',
+      report_text: $('flatReportText').value.trim() || null,
+      status: $('flatStatus').value,
+      updated_at: new Date().toISOString()
+    };
+  }
+  function saveFlatItem(event) {
+    event.preventDefault();
+    if (!$('flatTitle').value.trim()) { msg('条目标题不能为空。', 'err'); return; }
+    var body;
+    try { body = flatItemBody(); } catch (e) { msg(e.message, 'err'); return; }
+    var id = state.editingItem;
+    $('flatSave').disabled = true;
+    api('/rest/v1/antiblack_tasks' + (id ? '?id=eq.' + encodeURIComponent(id) : ''), {
+      method: id ? 'PATCH' : 'POST', body: body, prefer: 'return=representation'
+    }).then(function () {
+      resetFlatItemForm();
+      toast(id ? '条目已更新' : '条目已添加');
+      return loadData();
+    }).catch(function (err) {
+      msg('保存失败：' + (err && err.message ? err.message : '请稍后再试'), 'err');
+    }).then(function () {
+      $('flatSave').disabled = false;
+    });
   }
   function saveItem(event) {
     event.preventDefault();
@@ -644,7 +731,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   function logout() {
     saveSession(null); state.role = ''; state.batches = []; state.items = []; state.logs = []; state.selectedBatchId = '';
     state.modules = [];
-    state.adminTab = 'batches';
+    state.adminTab = 'items';
     renderAuth(); msg('');
   }
 
@@ -656,6 +743,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   $('newItemBtn').addEventListener('click', function () { openItemForm(null); });
   $('itemCancel').addEventListener('click', resetItemForm);
   $('itemForm').addEventListener('submit', saveItem);
+  $('flatNewItemBtn').addEventListener('click', function () { openFlatItemForm(null); });
+  $('flatItemCancel').addEventListener('click', resetFlatItemForm);
+  $('flatItemForm').addEventListener('submit', saveFlatItem);
   $('bulkForm').addEventListener('submit', bulkAdd);
   $('itemsClose').addEventListener('click', function () { state.selectedBatchId = ''; resetItemForm(); renderAll(); });
   [['adminItemPlatformFilter', 'itemPlatform'], ['adminItemTypeFilter', 'itemType'], ['adminItemStatusFilter', 'itemStatus']].forEach(function (pair) {
@@ -670,7 +760,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
   document.addEventListener('click', function (event) {
     var target = event.target;
     var tab = target.closest('[data-admin-tab]');
-    if (tab) { state.adminTab = tab.getAttribute('data-admin-tab') || 'batches'; renderAll(); return; }
+    if (tab) { state.adminTab = tab.getAttribute('data-admin-tab') || 'items'; renderAll(); return; }
     var manage = target.closest('[data-manage-batch]');
     if (manage) { startManage(manage.getAttribute('data-manage-batch')); return; }
     var edit = target.closest('[data-edit-batch]');
@@ -681,13 +771,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     if (editItem) {
       var it = state.items.filter(function (x) { return String(x.id) === String(editItem.getAttribute('data-edit-item')); })[0];
       if (it) {
-        var itBatch = batchById(it.batch_id);
-        if (itBatch) {
-          state.selectedBatchId = String(itBatch.id);
-          state.adminTab = 'batches';
-          renderAll();
-          openItemForm(it);
-        }
+        openFlatItemForm(it);
       }
       return;
     }
