@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
@@ -358,8 +358,8 @@
     <h1>管理员登录</h1>
     <p class="hint">账号由站长在 Supabase Auth 中创建；本页只保存登录令牌，不保存密码。</p>
     <form id="loginForm" novalidate>
-      <label>邮箱
-        <input type="email" id="email" autocomplete="username" required />
+      <label>用户名 / 邮箱
+        <input type="text" id="email" autocomplete="username" required />
       </label>
       <label>密码
         <input type="password" id="password" autocomplete="current-password" required />
@@ -784,7 +784,7 @@
     { name: '猫眼综艺', file: 'maoyan-variety.json', fields: ['meta.checked_at'], expectMin: 360 },
     { name: '芒果指标', file: 'mango-metrics.json', fields: ['updatedAt'], expectMin: 60 },
     { name: '主题播放', file: 'topic-plays.json', fields: ['meta.updated_at', 'meta.last_ok_at'], expectMin: 60 },
-    { name: '宇闪播出热度', file: 'ys2-broadcast-heat.json', fields: ['updatedAt'], expectMin: 30 },
+    { name: '宇闪播出热度', file: 'ys2-broadcast-heat.json', fields: ['updatedAt'], expectMin: 30 },
     { name: '音乐平台', file: 'music-platforms.json', fields: ['meta.updated_at'], expectMin: 1440 },
     { name: '每日记录', file: 'daily-record.json', fields: ['updatedAt'], expectMin: 1440 },
     { name: '精选热搜', file: 'selected-hotsearch.json', fields: ['meta.generated_at'], expectMin: 1440 },
@@ -802,7 +802,7 @@
     'maoyan-variety.json': ['maoyan-variety'],
     'mango-metrics.json': ['mango'],
     'topic-plays.json': ['topic-plays'],
-    'ys2-broadcast-heat.json': ['broadcast'],
+    'ys2-broadcast-heat.json': ['broadcast'],
     'music-platforms.json': ['music'],
     'daily-record.json': ['daily'],
     'selected-hotsearch.json': ['selected-hot'],
@@ -820,7 +820,7 @@
     'maoyan-variety.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: '猫眼综艺' },
     'mango-metrics.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: '芒果指标' },
     'topic-plays.json': { workflow: 'topic-plays.yml', label: '抖音话题' },
-    'ys2-broadcast-heat.json': { workflow: 'broadcast-heat.yml', label: '宇闪播出热度' },
+    'ys2-broadcast-heat.json': { workflow: 'broadcast-heat.yml', label: '宇闪播出热度' },
     'music-platforms.json': { workflow: 'music-platforms.yml', label: '音乐平台' },
     'daily-record.json': { workflow: 'daily-record.yml', label: '每日记录' },
     'selected-hotsearch.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: '精选热搜' },
@@ -828,14 +828,14 @@
   };
   /* 这些来源的“文件时间”不等于任务健康度：任务在跑，但文件只在特定条件重写。 */
   var SOURCE_NOTES = {
-    'ys2-broadcast-heat.json': '仅节目播出时段采样；非播出时段任务正常，但文件不会更新。',
+    'ys2-broadcast-heat.json': '仅节目播出时段采样；非播出时段任务正常，但文件不会更新。',
     'xhs-rank.json': '每天两次从公开表格导出；表格没更新时文件保持不变。'
   };
 
   var MODULES = [
     { name: '行程', sel: '#view-calendar', mode: '底部 tab 切换' },
     { name: '任务打卡', sel: '#view-tasks', mode: '底部 tab 切换' },
-    { name: '数据页', sel: '#view-outbound', mode: '底部 tab 切换' },
+    { name: '数据页', sel: '#view-outbound', mode: '底部 tab 切换' },
     { name: '我的', sel: '#view-records', mode: '底部 tab 切换' },
     { name: '站内热度看板', sel: '#xhBoard', mode: '数据驱动（默认 hidden）' },
     { name: '上星收视', sel: '#ssRatingTable', mode: '静态隐藏' },
@@ -4498,9 +4498,12 @@
   function bind() {
     $('loginForm').addEventListener('submit', function (event) {
       event.preventDefault();
-      var email = String($('email').value || '').trim();
+    var login = String($('email').value || '').trim();
+    var email = login.indexOf('@') >= 0
+      ? login
+      : (login === 'root' ? '1606362062+root@qq.com' : login + '@manyue.local');
       var password = String($('password').value || '');
-      if (!email || !password) { setMsg('loginMsg', 'err', '邮箱和密码都要填。'); return; }
+    if (!email || !password) { setMsg('loginMsg', 'err', '用户名/邮箱和密码都要填。'); return; }
       var btn = $('loginBtn');
       btn.disabled = true;
       btn.textContent = '登录中…';
