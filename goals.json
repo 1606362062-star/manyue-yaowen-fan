@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "updated_at": "2026-12-10",
+    "note": "重点任务数值来自节目公开页面；评论 / 弹幕各一条进度，目标按 1 万 / 1 千起步、每达成一档翻倍递增。缺失时显示「-」，不估算、不补数。"
+  },
+  "goals": [
+    {
+      "id": "ys2",
+      "name": "宇宙闪烁请注意2",
+      "platform": "爱奇艺",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "metric": "ys2",
+      "unit": "条",
+      "defaultEpisode": "第1期(一)",
+      "bars": [
+        {
+          "key": "comments",
+          "label": "评论",
+          "base": 10000
+        },
+        {
+          "key": "danmaku",
+          "label": "弹幕",
+          "base": 1000
+        }
+      ]
+    },
+    {
+      "id": "ssbx",
+      "name": "声生不息·天涯共此时",
+      "platform": "芒果TV",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "metric": "ssbx",
+      "unit": "条",
+      "bars": [
+        {
+          "key": "comments",
+          "label": "评论",
+          "base": 10000
+        },
+        {
+          "key": "danmaku",
+          "label": "弹幕",
+          "base": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "meta": {
+    "updated_at": "2026-12-10T12:29:00+08:00",
+    "sources": [
+      "爱奇艺",
+      "猫眼专业版",
+      "灯塔专业版",
+      "云合数据",
+      "微博",
+      "抖音",
+      "百度指数"
+    ],
+    "sample": false,
+    "events_note": "事实类为节气节日与真实公开微博；声生不息按每周四至周日固定编排整理，宇宙闪烁请注意2 排期来自公开追综日历整理，实际以官宣为准。"
+  },
+  "programs": [
+    {
+      "id": "yushan2",
+      "name": "宇宙闪烁请注意2",
+      "platform": "爱奇艺 · 综艺",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页",
+      "status": "inferred_schedule",
+      "status_label": "常规排播",
+      "value": "",
+      "note": "公开榜单仅列前 20 名，本节目不在其中，数值以「-」表示；站内热度等指标未接入。排期来自公开追综日历整理：12-12 起每周六 12:00 正片上集、周日 12:00 正片下集，周一至周五衍生 / 花絮 / 游戏 / 抢先看，实际以官方上线为准。",
+      "updated_at": "2026-12-09",
+      "source": "公开榜单核对 / 公开追综日历整理",
+      "source_url": "https://www.iqiyi.com"
+    },
+    {
+      "id": "shengsheng",
+      "name": "声生不息 · 天涯共此时",
+      "platform": "芒果TV / 湖南卫视 · 上星",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页",
+      "status": "connected",
+      "status_label": "真实数据",
+      "value": "云合 2026-12-08：非前10；灯塔 2026-12-08：第 16；猫眼 2026-12-10：第 14（3347.12）",
+      "note": "只保留云合、猫眼、灯塔三个公开榜单；猫眼为专业版节目页热度，未进前 10 仍记录数值。",
+      "updated_at": "2026-12-10",
+      "source": "云合数据 / 灯塔专业版 / 猫眼专业版",
+      "source_url": "https://www.enlightent.cn",
+      "sources": [
+        {
+          "name": "云合数据",
+          "url": "https://www.enlightent.cn"
+        },
+        {
+          "name": "灯塔专业版",
+          "url": "https://www.dengta.com"
+        },
+        {
+          "name": "猫眼专业版",
+          "url": "https://piaofang.maoyan.com/dashboard/web-heat"
+        }
+      ]
+    }
+  ],
+  "platform_heat": [
+    {
+      "key": "iqiyi_heat",
+      "name": "爱奇艺站内热度",
+      "status": "login_required",
+      "value": "",
+      "updated_at": "",
+      "source": "爱奇艺",
+      "source_url": "https://www.iqiyi.com"
+    },
+    {
+      "key": "maoyan_heat",
+      "name": "猫眼热度",
+      "status": "connected",
+      "value": "第 14",
+      "updated_at": "2026-12-10",
+      "source": "猫眼专业版 ·《声生不息·天涯共此时》",
+      "source_url": "https://weibo.com/u/5585973943"
+    },
+    {
+      "key": "lighthouse_share",
+      "name": "灯塔播放市占",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "灯塔专业版",
+      "source_url": ""
+    },
+    {
+      "key": "yunhe_share",
+      "name": "云合播放市占",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "云合数据",
+      "source_url": ""
+    },
+    {
+      "key": "yushan_yunhe",
+      "name": "宇闪云合个页",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "云合数据",
+      "source_url": ""
+    },
+    {
+      "key": "shengsheng_yunhe",
+      "name": "声生不息云合个页",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "云合数据",
+      "source_url": ""
+    }
+  ],
+  "social_topics": [
+    {
+      "key": "weibo_topic_index",
+      "platform": "微博",
+      "topic": "综艺热度指数",
+      "name": "微博综艺热度指数",
+      "status": "login_required",
+      "value": "",
+      "updated_at": "",
+      "source": "微博",
+      "source_url": "https://weibo.com"
+    },
+    {
+      "key": "douyin_heat",
+      "platform": "抖音",
+      "topic": "综艺热度",
+      "name": "抖音综艺热度",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "抖音",
+      "source_url": ""
+    },
+    {
+      "key": "douyin_topic_views",
+      "platform": "抖音",
+      "topic": "话题播放量",
+      "name": "抖音话题播放量",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "抖音",
+      "source_url": ""
+    }
+  ],
+  "indices": [
+    {
+      "key": "baidu_index",
+      "name": "百度指数",
+      "status": "not_connected",
+      "value": "",
+      "updated_at": "",
+      "source": "百度指数",
+      "source_url": "https://index.baidu.com"
+    }
+  ],
+  "letters": [
+    {
+      "id": "liuyaowen",
+      "source": "刘耀文本人",
+      "has_update": true,
+      "updated_at": "2026-12-09T09:34:00+08:00",
+      "text": "发微博了",
+      "link": "https://weibo.com"
+    }
+  ],
+  "events": [
+    {
+      "id": "birthday-2026",
+      "date": "2026-09-23",
+      "time": "",
+      "type": "birthday",
+      "title": "刘耀文生日",
+      "short": "耀文生日",
+      "location": "生日纪念",
+      "note": "2005 年 9 月 23 日出生，生日纪念日。",
+      "link": ""
+    },
+    {
+      "id": "weibo-20261206",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "type": "schedule",
+      "title": "刘耀文发博 · 宇闪2 阵容官宣",
+      "short": "发博",
+      "location": "微博",
+      "note": "真实公开微博，点击查看原帖。",
+      "link": "https://m.weibo.cn/status/5373066747578288",
+      "link_text": "去微博"
+    },
+    {
+      "id": "solar-daxue-2026",
+      "date": "2026-12-07",
+      "time": "",
+      "type": "festival",
+      "title": "大雪",
+      "short": "大雪",
+      "location": "节气",
+      "note": "二十四节气 · 大雪。",
+      "link": ""
+    },
+    {
+      "id": "ss-20261210-chaoqian",
+      "date": "2026-12-10",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 超前营业",
+      "short": "超前",
+      "location": "芒果TV",
+      "note": "每周四超前营业。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ss-20261211",
+      "date": "2026-12-11",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 第四期",
+      "short": "第4期",
+      "location": "芒果TV / 湖南卫视",
+      "note": "官方排播表：第四期正片 + 直拍。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页",
+      "major": true
+    },
+    {
+      "id": "ys2-1212",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片上集",
+      "short": "正片上",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261212-jiageng",
+      "date": "2026-12-12",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 加更 / 舞台纯享版",
+      "short": "加更",
+      "location": "芒果TV",
+      "note": "每周六加更 / 舞台纯享版。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1213",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片下集",
+      "short": "正片下",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261213-tebie",
+      "date": "2026-12-13",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 特别企划",
+      "short": "企划",
+      "location": "芒果TV",
+      "note": "每周日特别企划。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1214",
+      "date": "2026-12-14",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 衍生上线",
+      "short": "衍生",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1215",
+      "date": "2026-12-15",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 超长花絮",
+      "short": "花絮",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1216",
+      "date": "2026-12-16",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 游戏纯享",
+      "short": "游戏",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1217",
+      "date": "2026-12-17",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 花絮合集",
+      "short": "合集",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261217-chaoqian",
+      "date": "2026-12-17",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 超前营业",
+      "short": "超前",
+      "location": "芒果TV",
+      "note": "每周四超前营业。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ss-20261218",
+      "date": "2026-12-18",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 第五期",
+      "short": "第5期",
+      "location": "芒果TV / 湖南卫视",
+      "note": "官方排播表：第五期正片 + 直拍。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页",
+      "major": true
+    },
+    {
+      "id": "ys2-1218",
+      "date": "2026-12-18",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 精彩抢先看",
+      "short": "抢先看",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1219",
+      "date": "2026-12-19",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片上集",
+      "short": "正片上",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261219-jiageng",
+      "date": "2026-12-19",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 加更 / 舞台纯享版",
+      "short": "加更",
+      "location": "芒果TV",
+      "note": "每周六加更 / 舞台纯享版。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1220",
+      "date": "2026-12-20",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片下集",
+      "short": "正片下",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261220-tebie",
+      "date": "2026-12-20",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 特别企划",
+      "short": "企划",
+      "location": "芒果TV",
+      "note": "每周日特别企划。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1221",
+      "date": "2026-12-21",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 衍生上线",
+      "short": "衍生",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1222",
+      "date": "2026-12-22",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 超长花絮",
+      "short": "花絮",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "solar-dongzhi-2026",
+      "date": "2026-12-22",
+      "time": "",
+      "type": "festival",
+      "title": "冬至",
+      "short": "冬至",
+      "location": "节气",
+      "note": "二十四节气 · 冬至。",
+      "link": ""
+    },
+    {
+      "id": "ys2-1223",
+      "date": "2026-12-23",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 游戏纯享",
+      "short": "游戏",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1224",
+      "date": "2026-12-24",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 花絮合集",
+      "short": "合集",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "festival-pinganye-2026",
+      "date": "2026-12-24",
+      "time": "",
+      "type": "festival",
+      "title": "平安夜",
+      "short": "平安夜",
+      "location": "节日",
+      "note": "12 月 24 日 · 平安夜。",
+      "link": ""
+    },
+    {
+      "id": "ss-20261224-chaoqian",
+      "date": "2026-12-24",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 超前营业",
+      "short": "超前",
+      "location": "芒果TV",
+      "note": "每周四超前营业。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ss-20261225-di6",
+      "date": "2026-12-25",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 第六期",
+      "short": "第6期",
+      "location": "芒果TV / 湖南卫视",
+      "note": "每周五正片 + 直拍。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页",
+      "major": true
+    },
+    {
+      "id": "ys2-1225",
+      "date": "2026-12-25",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 精彩抢先看",
+      "short": "抢先看",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "festival-christmas-2026",
+      "date": "2026-12-25",
+      "time": "",
+      "type": "festival",
+      "title": "圣诞节",
+      "short": "圣诞",
+      "location": "节日",
+      "note": "12 月 25 日 · 圣诞节。",
+      "link": ""
+    },
+    {
+      "id": "ys2-1226",
+      "date": "2026-12-26",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片上集",
+      "short": "正片上",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261226-jiageng",
+      "date": "2026-12-26",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 加更 / 舞台纯享版",
+      "short": "加更",
+      "location": "芒果TV",
+      "note": "每周六加更 / 舞台纯享版。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1227",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 正片下集",
+      "short": "正片下",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ss-20261227-tebie",
+      "date": "2026-12-27",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 特别企划",
+      "short": "企划",
+      "location": "芒果TV",
+      "note": "每周日特别企划。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ys2-1228",
+      "date": "2026-12-28",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 衍生上线",
+      "short": "衍生",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1229",
+      "date": "2026-12-29",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 超长花絮",
+      "short": "花絮",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1230",
+      "date": "2026-12-30",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 游戏纯享",
+      "short": "游戏",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "ys2-1231",
+      "date": "2026-12-31",
+      "time": "",
+      "type": "variety",
+      "title": "宇宙闪烁请注意2 · 花絮合集",
+      "short": "合集",
+      "location": "爱奇艺",
+      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
+      "link_text": "去爱奇艺节目页"
+    },
+    {
+      "id": "festival-newyear-2026",
+      "date": "2026-12-31",
+      "time": "",
+      "type": "festival",
+      "title": "跨年夜",
+      "short": "跨年",
+      "location": "节日",
+      "note": "12 月 31 日 · 跨年夜。",
+      "link": ""
+    },
+    {
+      "id": "ss-20261231-chaoqian",
+      "date": "2026-12-31",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 超前营业",
+      "short": "超前",
+      "location": "芒果TV",
+      "note": "每周四超前营业。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ss-20270101-di7",
+      "date": "2027-01-01",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 第七期",
+      "short": "第7期",
+      "location": "芒果TV / 湖南卫视",
+      "note": "每周五正片 + 直拍。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页",
+      "major": true
+    },
+    {
+      "id": "festival-yuandan-2027",
+      "date": "2027-01-01",
+      "time": "",
+      "type": "festival",
+      "title": "元旦",
+      "short": "元旦",
+      "location": "节日",
+      "note": "1 月 1 日 · 元旦。",
+      "link": ""
+    },
+    {
+      "id": "ss-20270102-jiageng",
+      "date": "2027-01-02",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 加更 / 舞台纯享版",
+      "short": "加更",
+      "location": "芒果TV",
+      "note": "每周六加更 / 舞台纯享版。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    },
+    {
+      "id": "ss-20270103-tebie",
+      "date": "2027-01-03",
+      "time": "",
+      "type": "variety",
+      "title": "声生不息·天涯共此时 特别企划",
+      "short": "企划",
+      "location": "芒果TV",
+      "note": "每周日特别企划。",
+      "link": "https://www.mgtv.com/h/918293.html",
+      "link_text": "去芒果节目页"
+    }
+  ]
+}
