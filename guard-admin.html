@@ -113,7 +113,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       <section class="card">
         <div class="section-head"><h2>批次</h2><button class="btn primary" type="button" id="newBatchBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建批次</button></div>
         <form id="batchForm" class="form-grid" hidden>
-          <label>平台<select id="batchPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+      <label>平台<select id="batchPlatform" required><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
           <label>类型<select id="batchType"><option value="note">笔记</option><option value="profile">用户主页</option></select></label>
           <label class="span2">批次标题<input id="batchTitle" type="text" maxlength="120" required /></label>
           <label>排序（小在前）<input id="batchSort" type="number" value="100" step="1" /></label>
@@ -155,7 +155,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     <section class="card" id="adminItemsPanel" hidden>
       <div class="section-head"><div><h2>条目管理</h2><div class="sub">按平台、类型、状态筛选所有批次的条目</div></div></div>
       <div class="filter-bar">
-        <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+      <label class="filter-field">平台<select id="adminItemPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">类型<select id="adminItemTypeFilter"><option value="">全部类型</option><option value="note">笔记</option><option value="profile">用户主页</option></select></label>
         <label class="filter-field">状态<select id="adminItemStatusFilter"><option value="">全部状态</option><option value="pending">待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
         <label class="filter-field filter-search">搜索<input id="adminItemSearch" type="search" placeholder="标题、批次或链接" autocomplete="off" /></label>
@@ -165,7 +165,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     <section class="card" id="adminLogsPanel" hidden>
       <div class="section-head"><div><h2>处理记录</h2><div class="sub">状态变化的处理日志，可按平台和结果筛选</div></div></div>
       <div class="filter-bar">
-        <label class="filter-field">平台<select id="adminLogPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option></select></label>
+      <label class="filter-field">平台<select id="adminLogPlatformFilter"><option value="">全部平台</option><option value="小红书">小红书</option><option value="抖音">抖音</option><option value="豆瓣">豆瓣</option><option value="微博">微博</option><option value="b站">b站</option></select></label>
         <label class="filter-field">结果<select id="adminLogStatusFilter"><option value="">全部结果</option><option value="pending">恢复待处理</option><option value="done">已处理</option><option value="removed">已被咔掉</option></select></label>
         <label class="filter-field filter-search">搜索<input id="adminLogSearch" type="search" placeholder="条目标题或批次" autocomplete="off" /></label>
       </div>
@@ -311,15 +311,15 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       api('/rest/v1/antiblack_tasks?select=*&order=created_at.desc'),
       api('/rest/v1/antiblack_logs?select=*&order=created_at.desc&limit=500').catch(function () { return []; })
     ]).then(function (data) {
-      state.batches = (Array.isArray(data[0]) ? data[0] : []).filter(function (b) { return b.platform !== '微博'; });
+    state.batches = (Array.isArray(data[0]) ? data[0] : []);
       var allowedBatchIds = {};
       state.batches.forEach(function (b) { allowedBatchIds[String(b.id)] = true; });
-      state.items = (Array.isArray(data[1]) ? data[1] : []).filter(function (it) {
-        return it.platform !== '微博' && (!it.batch_id || allowedBatchIds[String(it.batch_id)]);
-      });
-      state.logs = (Array.isArray(data[2]) ? data[2] : []).filter(function (log) {
-        return log.platform !== '微博' && (!log.batch_id || allowedBatchIds[String(log.batch_id)]);
-      });
+    state.items = (Array.isArray(data[1]) ? data[1] : []).filter(function (it) {
+      return !it.batch_id || allowedBatchIds[String(it.batch_id)];
+    });
+    state.logs = (Array.isArray(data[2]) ? data[2] : []).filter(function (log) {
+      return !log.batch_id || allowedBatchIds[String(log.batch_id)];
+    });
       if (state.selectedBatchId) {
         var exists = state.batches.some(function (b) { return String(b.id) === String(state.selectedBatchId); });
         if (!exists) state.selectedBatchId = '';
