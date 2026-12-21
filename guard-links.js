@@ -133,18 +133,27 @@
 
     if (p === '豆瓣') {
       var d;
-      d = u.match(/douban\.com\/people\/([^/?#]+)/i);
+      var dd = u;
+      var dispatch = u.match(/douban\.com\/doubanapp\/dispatch[^#]*?[?&]uri=([^&#]+)/i);
+      if (dispatch) {
+        try {
+          var dispatchPath = decodeURIComponent(dispatch[1]);
+          if (dispatchPath.charAt(0) === '/') dispatchPath = dispatchPath.slice(1);
+          if (dispatchPath) dd = 'https://www.douban.com/' + dispatchPath;
+        } catch (e) {}
+      }
+      d = dd.match(/douban\.com\/people\/([^/?#]+)/i);
       if (d) return { url: 'douban://douban.com/people/' + enc(d[1]), kind: 'content', category: 'account', message: '已生成豆瓣主页 App 链接；豆瓣没有公开直达举报页' };
-      d = u.match(/douban\.com\/group\/topic\/(\d+)/i);
+      d = dd.match(/douban\.com\/group\/topic\/(\d+)/i);
       if (d) return { url: 'douban://douban.com/group/topic/' + d[1], kind: 'content', category: 'note', message: '已生成豆瓣帖子 App 链接；豆瓣没有公开直达举报页' };
-      d = u.match(/douban\.com\/status\/(\d+)/i);
+      d = dd.match(/douban\.com\/status\/(\d+)/i);
       if (d) return { url: 'douban://douban.com/status/' + d[1], kind: 'content', category: 'note', message: '已生成豆瓣广播 App 链接；豆瓣没有公开直达举报页' };
-      d = u.match(/douban\.com\/note\/(\d+)/i);
+      d = dd.match(/douban\.com\/note\/(\d+)/i);
       if (d) return { url: 'douban://douban.com/note/' + d[1], kind: 'content', category: 'note', message: '已生成豆瓣日记 App 链接；豆瓣没有公开直达举报页' };
-      d = u.match(/douban\.com\/review\/(\d+)/i);
+      d = dd.match(/douban\.com\/review\/(\d+)/i);
       if (d) return { url: 'douban://douban.com/review/' + d[1], kind: 'content', category: 'note', message: '已生成豆瓣影评 App 链接；豆瓣没有公开直达举报页' };
-      if (/douban\.com\//i.test(u)) {
-        return { url: u, kind: 'content', message: '已使用豆瓣官方页面链接；豆瓣没有公开直达举报页' };
+      if (/douban\.com\//i.test(dd)) {
+        return { url: dd, kind: 'content', message: '已使用豆瓣官方页面链接；豆瓣没有公开直达举报页' };
       }
       return { url: '', kind: 'none', message: '未识别出豆瓣内容 ID，请手动填写守护链接' };
     }
