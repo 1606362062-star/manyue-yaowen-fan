@@ -4853,13 +4853,6 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
           </article>
         </div>
 
-        <article class="card records-card">
-          <h3>最近记录</h3>
-          <ul class="record-history" id="recordHistory">
-            <li><span class="rh-label">暂无记录</span><span class="rh-value">勾选或打卡后会出现在这里</span></li>
-          </ul>
-        </article>
-
 <div class="section-head section-head-sm">
 <div>
 <h3>工具箱</h3>
@@ -7573,6 +7566,10 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     if (!entry || entry === 1 || entry === true) return '';
     return String(entry.d || '');
   }
+  /* 后台把重置日期设成 1970-01-01，表示「不重置」，也就是一次性任务。 */
+  function goalTaskOnce(resetStart, resetEnd) {
+    return String(resetStart || '') === '1970-01-01' || String(resetEnd || '') === '1970-01-01';
+  }
   function goalTaskChecked(entry, resetStart, resetEnd) {
     if (!entry) return false;
     var day = goalTaskEntryDay(entry);
@@ -7769,6 +7766,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         checkinTotal++;
         if (checked) done++;
       }
+      /* 一次性任务做完就收起来，不再占位置；进度数字照常计入。 */
+      if (checkin && checked && goalTaskOnce(task.resetStart, task.resetEnd)) return '';
       var actions = '';
       var jumpUrl = String(task.jump || '');
       if (/^https?:\/\//i.test(jumpUrl)) {
@@ -7811,11 +7810,11 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         (noteText ? '<div class="goal-task-note" hidden><p>' + esc(noteText) + '</p></div>' : '') +
         (steps.length ? '<div class="goal-task-steps" hidden><ol>' + steps.map(function (step) { return '<li>' + esc(step) + '</li>'; }).join('') + '</ol></div>' : '') +
         '</li>';
-    }).join('');
+    }).filter(Boolean).join('');
     var count = checkinTotal ? '<span class="goal-tasks-count">' + done + ' / ' + checkinTotal + '</span>' : '';
-    var list = tasks.length
-      ? '<ul class="goal-task-list">' + items + '</ul>'
-      : '<p class="goal-task-empty">任务还在整理，先看看最新内容。</p>';
+    var list = !tasks.length
+      ? '<p class="goal-task-empty">任务还在整理，先看看最新内容。</p>'
+      : (items ? '<ul class="goal-task-list">' + items + '</ul>' : '<p class="goal-task-empty">这里的任务都完成啦。</p>');
     return '<section class="goal-tasks" aria-label="需要完成的任务">' +
       '<div class="goal-tasks-head"><h5>需要完成的任务</h5>' + count + '</div>' +
       list +
@@ -8524,6 +8523,10 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       item.remove();
     });
     var rows = goalDbForGoal('routine').filter(function (row) { return String(row.title || '').trim(); });
+    var routineDone = loadRoutineChecks();
+    rows = rows.filter(function (row) {
+      return !(goalTaskOnce(row.reset_start, row.reset_end) && routineDone['db:' + String(row.id || '')]);
+    });
     if (rows.length) {
       list.insertAdjacentHTML('beforeend', rows.map(function (row) {
         var url = /^https?:\/\//i.test(String(row.url || '')) ? String(row.url) : '';
@@ -8852,10 +8855,12 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       value: readCount + ' / ' + letterItems.length,
       strong: readCount > 0
     });
-    historyEl.innerHTML = rows.map(function (row) {
-      return '<li><span class="rh-label">' + row.label + '</span><span class="rh-value' +
-        (row.strong ? ' is-strong' : '') + '">' + row.value + '</span></li>';
-    }).join('');
+    if (historyEl) {
+      historyEl.innerHTML = rows.map(function (row) {
+        return '<li><span class="rh-label">' + row.label + '</span><span class="rh-value' +
+          (row.strong ? ' is-strong' : '') + '">' + row.value + '</span></li>';
+      }).join('');
+    }
   }
 
 
