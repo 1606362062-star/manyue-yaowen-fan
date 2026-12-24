@@ -2233,7 +2233,7 @@
       if (guard(err)) return;
       var text = err && !err.status && err.message ? err.message : errorText(err);
       if (/column .* does not exist|PGRST204/i.test(text)) {
-        text = '有任务字段还没建好，请先执行 supabase/migrations 里最新的任务相关 SQL。';
+        text = '有任务数据还没建好，请先执行 migrations 里最新的任务相关脚本。';
       }
       setMsg('taskMsg', 'err', text);
     }).then(function () {
