@@ -4128,7 +4128,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
 
   .xh-table-wrap { max-height: 292px; overflow: auto; padding: 1px; border-radius: 10px; background: rgba(255, 255, 255, .66); -webkit-overflow-scrolling: touch; }
   .xh-table { width: 100%; border-collapse: collapse; font-size: 11px; line-height: 1.5; font-variant-numeric: tabular-nums; }
-  .xh-table th { position: sticky; top: 0; z-index: 1; padding: 6px 8px; border: 1px solid rgba(198, 200, 204, .62); background: #f3f4f6; color: #6f7277; font-weight: 500; text-align: right; white-space: nowrap; }
+  .xh-table th { position: sticky; top: 0; z-index: 1; padding: 6px 6px; border: 1px solid rgba(198, 200, 204, .62); background: #f3f4f6; color: #6f7277; font-size: 10px; font-weight: 500; text-align: right; white-space: nowrap; }
   .xh-table th:first-child, .xh-table td:first-child { text-align: left; }
   .xh-table td { padding: 5px 8px; border: 1px solid rgba(198, 200, 204, .62); color: #3c3f43; text-align: right; white-space: nowrap; }
   .xh-table td.is-up { color: #4d6b52; }
@@ -6291,6 +6291,24 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   function goalCardParts(ep) {
     var label = ep && ep.label ? String(ep.label).trim() : '';
     var title = ep && ep.title ? String(ep.title).trim() : label;
+    /* 标题通常写成「第5期：xxx」「第1期(三) xxx」：期数标签单独放一行，
+       后半句的每期节目标题照常展示，不要只剩一个「第5期」。 */
+    function splitLabelPrefix() {
+      if (!label || !title || title === label) return null;
+      if (title.replace(/\s+/g, '').slice(0, label.replace(/\s+/g, '').length) !== label.replace(/\s+/g, '')) return null;
+      var rest = title.slice(label.length);
+      var head = rest.match(/^[^\s：:，,。·、\/\\-]+/);
+      var kicker = label;
+      if (head && head[0]) { kicker = label + head[0]; rest = rest.slice(head[0].length); }
+      var topic = rest.replace(/^[\s：:，,。·、\/\\-]+/, '').trim();
+      if (!topic || topic === kicker) return null;
+      return { kicker: kicker, topic: topic };
+    }
+    var byLabel = splitLabelPrefix();
+    if (byLabel) {
+      if (metricGroup(ep) === 'pure') byLabel.kicker = '';
+      return byLabel;
+    }
     if (!goalTitleHasFocus(ep)) return { kicker: '', topic: label || title };
     var kicker = '';
     var topic = title;
@@ -7093,13 +7111,14 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       var weekSame = xhNearestByMinute(weekPts, p.m, 15);
       var weekSameDeltaText = xhDeltaText(weekSame ? p.v - weekSame.v : null);
       return '<tr><td>' + esc(heatClock(p.t)) + '</td><td>' + xhNum(p.v) + '</td>' +
-        '<td class="' + adjText.cls + '">' + adjText.text + '</td>' +
-        (xhState.compare ? '<td class="' + (weekSame ? '' : 'is-empty') + '">' + (weekSame ? xhNum(weekSame.v) : '—') + '</td>' +
-          '<td class="' + sameText.cls + '">' + sameText.text + '</td><td class="' + weekSameDeltaText.cls + '">' + weekSameDeltaText.text + '</td>' : '') +
+        (xhState.compare
+          ? '<td class="' + (weekSame ? '' : 'is-empty') + '">' + (weekSame ? xhNum(weekSame.v) : '—') + '</td>' +
+            '<td class="' + sameText.cls + '">' + sameText.text + '</td><td class="' + weekSameDeltaText.cls + '">' + weekSameDeltaText.text + '</td>'
+          : '<td class="' + adjText.cls + '">' + adjText.text + '</td>') +
         '</tr>';
     }).join('');
     if (!rows) {
-      rows = '<tr><td colspan="' + (xhState.compare ? 6 : 3) + '" class="xh-empty-cell">该日暂无采样。</td></tr>';
+      rows = '<tr><td colspan="' + (xhState.compare ? 5 : 3) + '" class="xh-empty-cell">该日暂无采样。</td></tr>';
     }
 
     board.hidden = false;
@@ -7132,10 +7151,12 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       '<section class="card xh-card xh-detail">' +
         '<div class="xh-card-head"><div><h4>每日明细</h4><p class="xh-card-sub">' + esc(xhDayFull(selected)) + ' · ' + selPts.length + ' 个半小时点</p></div>' +
           '<button type="button" class="xh-compare' + (xhState.compare ? ' is-on' : '') + '" id="xhCompareBtn" aria-pressed="' + (xhState.compare ? 'true' : 'false') + '">' + (xhState.compare ? '隐藏同期对比' : '显示同期对比') + '</button></div>' +
-        '<div class="xh-table-wrap"><table class="xh-table"><thead><tr><th>时间</th><th>热度值</th><th>相邻时刻变化</th>' +
-          (xhState.compare ? '<th>上周同一天</th><th>较前一日</th><th>较上周同期变化</th>' : '') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        '<p class="xh-note">按时间倒序展示；每 30 分钟取最接近整点/半点的真实采样。「相邻时刻变化」为与上一个半小时采样之差（可跨日），无更早采样显示「—」。' +
-          (xhState.compare ? '「上周同一天」为上周同日 ±15 分钟内最近采样值；「较前一日」「较上周同期变化」为与前一日/上周同一天 ±15 分钟内最近采样之差，无匹配显示「—」。' : '') + '</p>' +
+        '<div class="xh-table-wrap"><table class="xh-table"><thead><tr><th>时间</th><th>热度值</th>' +
+          (xhState.compare ? '<th>上周同期</th><th>较前一日</th><th>较上周</th>' : '<th>相邻时刻变化</th>') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        '<p class="xh-note">按时间倒序展示；每 30 分钟取最接近整点/半点的真实采样。' +
+          (xhState.compare
+            ? '「上周同期」为上周同日 ±15 分钟内最近采样值；「较前一日」「较上周」为与前一日 / 上周同一天 ±15 分钟内最近采样之差，无匹配显示「—」。'
+            : '「相邻时刻变化」为与上一个半小时采样之差（可跨日），无更早采样显示「—」。开启同期对比后只看对比列。') + '</p>' +
       '</section>';
 
     var dateInput = document.getElementById('xhDateInput');
