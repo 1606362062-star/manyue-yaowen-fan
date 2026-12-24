@@ -4125,6 +4125,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
   .xh-empty { margin: 4px 0 2px; padding: 15px 10px; border: 1px dashed rgba(198, 200, 204, .8); border-radius: 10px; background: rgba(255, 255, 255, .4); color: #9a9da2; font-size: 10px; line-height: 1.7; text-align: center; }
   .xh-note { margin: 5px 0 0; color: #9a9da2; font-size: 8.5px; line-height: 1.6; }
   .xh-note b { color: #6f7277; font-weight: 500; }
+  .xh-note.xh-gap { color: #8a6a3f; }
 
   .xh-table-wrap { max-height: 292px; overflow: auto; padding: 1px; border-radius: 10px; background: rgba(255, 255, 255, .66); -webkit-overflow-scrolling: touch; }
   .xh-table { width: 100%; border-collapse: collapse; font-size: 11px; line-height: 1.5; font-variant-numeric: tabular-nums; }
@@ -6789,6 +6790,37 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var d = new Date(start + 8 * 3600 * 1000);
     return d.getUTCFullYear() + '-' + heatPad(d.getUTCMonth() + 1) + '-' + heatPad(d.getUTCDate()) + ' 周' + xhWeekday(key);
   }
+  /* 采集中断：相邻两条真实采样之间空了 6 小时以上就算一次中断。阈值必须高于 3 小时——
+     7 天以上的历史会被压成每 3 小时一个点，那是正常降采样，不是断采。
+     只做如实标注，曲线照旧断开，不插值、不补数。 */
+  var XH_OUTAGE_GAP_MS = 6 * 3600 * 1000;
+  function xhOutages(all) {
+    var out = [];
+    (all || []).forEach(function (p, i) {
+      if (!i) return;
+      var prev = all[i - 1];
+      if (p.t - prev.t >= XH_OUTAGE_GAP_MS) {
+        out.push({ from: prev.t, to: p.t, hours: Math.round((p.t - prev.t) / 3600000) });
+      }
+    });
+    return out;
+  }
+  function xhOutageAt(outages, start, end, minOverlapMs) {
+    var need = minOverlapMs || 0;
+    var hit = null;
+    (outages || []).forEach(function (o) {
+      if (hit) return;
+      var overlap = Math.min(o.to, end) - Math.max(o.from, start);
+      if (overlap >= need) hit = o;
+    });
+    return hit;
+  }
+  function xhOutageText(o) {
+    if (!o) return '';
+    var a = xhDayShort(xhDayKey(o.from));
+    var b = xhDayShort(xhDayKey(o.to));
+    return (a === b ? a : a + ' 至 ' + b) + ' 采集中断，数据缺失';
+  }
   function xhParsePoints(metric) {
     var list = metric && Array.isArray(metric.heatHistory) ? metric.heatHistory : [];
     var out = [];
@@ -7070,6 +7102,11 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var selPts = xhDayPoints(all, selected);
     var prevPts = xhDayPoints(all, xhDayAdd(selected, -1));
     var weekPts = xhDayPoints(all, xhDayAdd(selected, -7));
+    /* 所选这一天（含前一天对比用的窗口）是否落在采集中断里，用于如实标注缺口。 */
+    var outages = xhOutages(all);
+    var dayStart = xhDayStart(selected);
+    var selOutage = xhOutageAt(outages, dayStart, dayStart + 86400000, 3 * 3600 * 1000);
+    var outageText = xhOutageText(selOutage);
     var delta = xhDeltaText(stats.delta);
     var weekDelta = xhDeltaText(stats.weekDelta);
     var currentText = stats.current === null ? '—' : xhNum(stats.current);
@@ -7078,7 +7115,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       ? (selected === today
           ? (stale ? '数据延迟 · ' + heatClock(stats.latest.t) : '更新于 ' + heatClock(stats.latest.t, true))
           : '所选日截至 ' + heatClock(stats.latest.t, true))
-      : '所选日暂无采样';
+      : (selOutage ? '采集中断 · ' + xhDayShort(xhDayKey(selOutage.from)) + '-' + xhDayShort(xhDayKey(selOutage.to)) : '所选日暂无采样');
     var datePick =
       '<div class="xh-datebar">' +
         '<label class="xh-datepick" aria-label="选择查看日期">' +
@@ -7095,8 +7132,12 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var trendChart = (selPts.length || prevPts.length || weekPts.length)
       ? xhChart(trendSeries, { grid: xhState.grid, aria: '宇宙闪烁请注意2 所选日、前一天与上周同一天日内热度曲线' })
       : '';
-    var trendEmpty = trendChart ? '' : '<p class="xh-empty">所选日、前一天与上周同一天均无采样点。</p>';
+    var trendEmpty = trendChart ? '' : '<p class="xh-empty">' + (selOutage ? esc(outageText) : '所选日、前一天与上周同一天均无采样点。') + '</p>';
     var insuff = selPts.length === 1 ? '<p class="xh-note">所选日目前只有 1 个采样点，暂不足以成线。</p>' : '';
+    /* 缺口标注：只在图中确实存在中断时说一句，曲线照旧断开，不做估算补数。 */
+    var gapNote = selOutage
+      ? '<p class="xh-note xh-gap">' + esc(outageText) + '（' + selOutage.hours + ' 小时无采样，曲线在此断开，未估算补数）</p>'
+      : '';
 
     var detailPts = selPts.slice().sort(function (a, b) { return b.t - a.t; });
     var priorByT = {};
@@ -7122,7 +7163,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         '</tr>';
     }).join('');
     if (!rows) {
-      rows = '<tr><td colspan="' + (xhState.compare ? 5 : 3) + '" class="xh-empty-cell">该日暂无采样。</td></tr>';
+      rows = '<tr><td colspan="' + (xhState.compare ? 5 : 3) + '" class="xh-empty-cell">' +
+        (selOutage ? esc(outageText) : '该日暂无采样。') + '</td></tr>';
     }
 
     board.hidden = false;
@@ -7150,6 +7192,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         xhSeriesLegend(trendSeries) +
         (trendChart ? '<div class="xh-chart">' + trendChart + '<div class="xh-tip" role="status" hidden></div></div>' : trendEmpty) +
         insuff +
+        gapNote +
         '<p class="xh-note">断点处不连线；热度每 30 分钟取最接近整点/半点的真实采样，缺采处如实断开。</p>' +
       '</section>' +
       '<section class="card xh-card xh-detail">' +
