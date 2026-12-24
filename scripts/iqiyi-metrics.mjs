@@ -300,10 +300,12 @@ function collectEpisodes(data) {
   if (deep.length) warn('分集接口结构有变，已用兜底解析拿到 ' + deep.length + ' 行');
   return deep;
 }
-/* 分集接口需要一个正片 id 当种子。搜索接口的 autoPlayVideo 偶尔给的是节目页链接
-   （里面没有 v_xxx.html），只认它就整批拿不到期数，页面会突然变成「这组还没有上线内容」。
-   所以把种子扩到：搜索的 autoPlayVideo → 节目页 HTML 里的 tvId → 页面里的 v_xxx.html，
-   按顺序试，谁先拿回分集就用谁。 */
+/* 分集接口需要一个正片 id 当种子。搜索接口的 autoPlayVideo 现在只有
+   playUrl = "qips://tvid=1216584782745200;albumid=..."（没有 pageUrl、也没有 v_xxx.html），
+   旧代码只认 /v_([a-z0-9]+)\.html/，于是种子为空、分集整批拿不到，页面就变成「这组还没有上线内容」。
+   现在按顺序收集多种子：autoPlayVideo 的 tvid / v_ 链接 → 节目页 HTML 的 tvId、tvid → 页面里的 v_xxx.html。
+   注意 entity_id 就等于 tvid 本身（对已经是 tvid 的数字不能再做 xor，否则接口报 invalid entity_id）；
+   只有页面 URL 里的 base36 vid 才需要 videoIdToEntity 换算。 */
 function seedEntities(album, html) {
   const out = [];
   const add = (value) => {
@@ -312,15 +314,17 @@ function seedEntities(album, html) {
   };
   const auto = (album && album.autoPlayVideo) || {};
   const autoText = [auto.pageUrl, auto.playUrl, auto.play_url].map((v) => String(v || '')).join(' ');
-  const autoVid = autoText.match(/v_([a-z0-9]{6,})\.html/i);
-  if (autoVid) add(videoIdToEntity(autoVid[1]));
   const autoTvid = autoText.match(/tvid=(\d+)/);
   if (autoTvid) add(autoTvid[1]);
+  const autoVid = autoText.match(/v_([a-z0-9]{6,})\.html/i);
+  if (autoVid) add(videoIdToEntity(autoVid[1]));
   if (html) {
-    const pageTvId = html.match(/\btvId\s*[:=]\s*["']?(\d{10,})/i);
+    const pageTvId = html.match(/\btvId\s*[:=]\s*\\?["']?(\d{10,})/i);
     if (pageTvId) add(pageTvId[1]);
+    const pageTvids = Array.from(new Set(Array.from(html.matchAll(/tvid[=":\\' ]+(\d{10,})/gi)).map((m) => m[1])));
+    for (const tvid of pageTvids.slice(0, 2)) add(tvid);
     const vids = Array.from(new Set(Array.from(html.matchAll(/v_([a-z0-9]{8,})\.html/g)).map((m) => m[1])));
-    for (const vid of vids.slice(0, 6)) add(videoIdToEntity(vid));
+    for (const vid of vids.slice(0, 4)) add(videoIdToEntity(vid));
   }
   return out;
 }
@@ -333,11 +337,16 @@ async function resolveBaseRows(album) {
     log('节目页 HTML 没拿到，只用搜索接口的种子：' + e.message);
   }
   const seeds = seedEntities(album, html).slice(0, 5);
+  if (!seeds.length) {
+    warn('[iqiyi] 分集：搜索接口和节目页里都没找到可用的正片 id');
+    return [];
+  }
   for (const seed of seeds) {
     try {
       const rows = collectEpisodes(await baseInfo(seed));
       if (rows.length) {
-        log('分集种子 ' + seed + ' 拿到 ' + rows.length + ' 行');
+        const periods = rows.filter((r) => r.contentType === 1 && /第\s*\d+\s*期|抢鲜|抢先看/.test(String(r.title))).length;
+        warn('[iqiyi] 分集：种子 ' + seed + ' → ' + rows.length + ' 行，其中期数 ' + periods + ' 条');
         return rows;
       }
       log('分集种子 ' + seed + ' 返回空分集，换下一个');
@@ -345,6 +354,7 @@ async function resolveBaseRows(album) {
       log('分集种子 ' + seed + ' 失败：' + e.message);
     }
   }
+  warn('[iqiyi] 分集：' + seeds.length + ' 个种子都没拿回分集，本期保留上一轮的期数');
   return [];
 }
 
