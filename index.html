@@ -3352,26 +3352,26 @@
     body.theme-b .goal-browser-tabs.is-many { gap: 3px; }
     body.theme-b .goal-browser-tabs.is-many .goal-browser-tab { padding-left: 5px; padding-right: 5px; font-size: 10.5px; }
   }
-  body.theme-b .goal-browser-kicker { display: block; margin-bottom: 3px; color: #b9bec5; font-size: 10.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  body.theme-b .goal-browser-title { display: block; font-size: 13px; line-height: 1.45; color: #f4f5f7; }
+  body.theme-b .goal-browser-kicker { display: block; margin-bottom: 3px; color: rgba(240, 243, 247, .9); font-size: 10.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.theme-b .goal-browser-title { display: block; font-size: 13px; line-height: 1.45; color: #ffffff; }
   body.theme-b .goal-browser-rail { min-width: 0; display: flex; gap: 8px; margin-top: 9px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   body.theme-b .goal-browser-rail::-webkit-scrollbar { display: none; }
   body.theme-b .goal-browser-item { position: relative; flex: 0 0 calc(50% - 4px); min-width: 0; max-width: 100%; scroll-snap-align: start; }
   body.theme-b .goal-browser-rail.is-single .goal-browser-item { flex-basis: 100%; }
   body.theme-b .goal-browser-card {
     position: relative; display: block; width: 100%; max-width: 100%; min-width: 0; min-height: 54px;
-    padding: 10px 12px; border: 1px solid rgba(255, 255, 255, .08); border-radius: 12px;
-    background: linear-gradient(155deg, #494d54 0%, #34373c 52%, #232528 100%);
-    color: #f2f3f5; text-align: left; font-family: inherit; cursor: pointer; overflow: hidden;
-    box-shadow: 0 2px 9px rgba(23, 25, 28, .2);
+    padding: 10px 12px; border: 1px solid rgba(255, 255, 255, .18); border-radius: 12px;
+    background: linear-gradient(155deg, #6b7179 0%, #5b6067 52%, #494d53 100%);
+    color: #ffffff; text-align: left; font-family: inherit; cursor: pointer; overflow: hidden;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 2px 9px rgba(23, 25, 28, .16);
     transition: border-color .16s ease, box-shadow .16s ease;
   }
   body.theme-b .goal-browser-item.has-jump .goal-browser-card { padding-right: 32px; }
   body.theme-b .goal-browser-kicker { position: relative; z-index: 1; }
   body.theme-b .goal-browser-title { position: relative; z-index: 1; }
-  body.theme-b .goal-browser-time { position: relative; z-index: 1; display: block; margin-top: 4px; color: rgba(244, 245, 247, .56); font-size: 9.5px; line-height: 1.4; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.theme-b .goal-browser-time { position: relative; z-index: 1; display: block; margin-top: 4px; color: rgba(255, 255, 255, .82); font-size: 9.5px; line-height: 1.4; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   body.theme-b .goal-browser-item.has-jump .goal-browser-time { margin-right: -20px; }
-  body.theme-b .goal-browser-jump { position: absolute; top: 7px; right: 7px; z-index: 2; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(255, 255, 255, .14); color: #eef0f3; font-size: 10px; line-height: 1; text-decoration: none; }
+  body.theme-b .goal-browser-jump { position: absolute; top: 7px; right: 7px; z-index: 2; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(255, 255, 255, .22); color: #ffffff; font-size: 10px; line-height: 1; text-decoration: none; }
   body.theme-b .goal-browser-jump:hover,
   body.theme-b .goal-browser-jump:focus-visible { background: #f2f3f5; color: #26282c; }
   body.theme-b .goal-browser-card:hover { border-color: rgba(255, 255, 255, .26); }
@@ -6265,13 +6265,16 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     return '<label class="goal-episode"><span>' + esc(label) + '</span>' +
       '<select data-goal-episode="' + esc(goal.metric) + '">' + options + '</select></label>';
   }
-  /* 内容浏览：分组由节目配置，物料单独放；默认爱奇艺六组 */
-  var GOAL_BROWSER_GROUPS = ['main', 'pure', 'unreleased', 'extra', 'press', 'promo'];
+  /* 内容浏览：分组由节目配置，物料单独放；默认爱奇艺五组（宣传片不单独成组，见下） */
+  var GOAL_BROWSER_GROUPS = ['main', 'pure', 'unreleased', 'extra', 'press'];
+  var GOAL_BROWSER_HIDDEN = { promo: true };
   function metricBrowserGroups(metric) {
     var custom = metric && Array.isArray(metric.browserGroups) ? metric.browserGroups : null;
     var list = custom && custom.length ? custom : GOAL_BROWSER_GROUPS;
     var out = [];
     list.forEach(function (key) {
+      /* 宣传片不再做成胶囊；这类内容并入下方「物料」一行，避免彻底看不见。 */
+      if (GOAL_BROWSER_HIDDEN[key]) return;
       if (METRIC_GROUPS.indexOf(key) >= 0 && out.indexOf(key) < 0) out.push(key);
     });
     return out;
@@ -6458,7 +6461,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   }
   function goalMaterialHtml(metric, eps, watchUrl) {
     var focus = metric && metric.focus ? String(metric.focus) : '';
-    var items = (eps || []).filter(function (ep) { return metricGroup(ep) === 'material'; });
+    var items = (eps || []).filter(function (ep) { var g = metricGroup(ep); return g === 'material' || g === 'promo'; });
     if (!items.length) return '';
     var links = items.map(function (ep) {
       var label = ep.label || ep.title || '物料';
@@ -7113,7 +7116,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       return '<tr><td>' + esc(heatClock(p.t)) + '</td><td>' + xhNum(p.v) + '</td>' +
         (xhState.compare
           ? '<td class="' + (weekSame ? '' : 'is-empty') + '">' + (weekSame ? xhNum(weekSame.v) : '—') + '</td>' +
-            '<td class="' + sameText.cls + '">' + sameText.text + '</td><td class="' + weekSameDeltaText.cls + '">' + weekSameDeltaText.text + '</td>'
+            '<td class="' + weekSameDeltaText.cls + '">' + weekSameDeltaText.text + '</td>' +
+            '<td class="' + sameText.cls + '">' + sameText.text + '</td>'
           : '<td class="' + adjText.cls + '">' + adjText.text + '</td>') +
         '</tr>';
     }).join('');
@@ -7152,10 +7156,10 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         '<div class="xh-card-head"><div><h4>每日明细</h4><p class="xh-card-sub">' + esc(xhDayFull(selected)) + ' · ' + selPts.length + ' 个半小时点</p></div>' +
           '<button type="button" class="xh-compare' + (xhState.compare ? ' is-on' : '') + '" id="xhCompareBtn" aria-pressed="' + (xhState.compare ? 'true' : 'false') + '">' + (xhState.compare ? '隐藏同期对比' : '显示同期对比') + '</button></div>' +
         '<div class="xh-table-wrap"><table class="xh-table"><thead><tr><th>时间</th><th>热度值</th>' +
-          (xhState.compare ? '<th>上周同期</th><th>较前一日</th><th>较上周</th>' : '<th>相邻时刻变化</th>') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+          (xhState.compare ? '<th>上周同期</th><th>较上周</th><th>较前一日</th>' : '<th>相邻时刻变化</th>') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
         '<p class="xh-note">按时间倒序展示；每 30 分钟取最接近整点/半点的真实采样。' +
           (xhState.compare
-            ? '「上周同期」为上周同日 ±15 分钟内最近采样值；「较前一日」「较上周」为与前一日 / 上周同一天 ±15 分钟内最近采样之差，无匹配显示「—」。'
+            ? '「上周同期」为上周同日 ±15 分钟内最近采样值；「较上周」「较前一日」为与上周同一天 / 前一日 ±15 分钟内最近采样之差，无匹配显示「—」。'
             : '「相邻时刻变化」为与上一个半小时采样之差（可跨日），无更早采样显示「—」。开启同期对比后只看对比列。') + '</p>' +
       '</section>';
 
