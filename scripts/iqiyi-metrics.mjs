@@ -63,9 +63,11 @@ const sampledThisWindow = (iso, t = Date.now()) => {
 function log(...parts) {
   if (VERBOSE) console.log(...parts);
 }
-/* 只在「这轮拿到的东西比预期少」时说话，正常轮次不刷屏，CI 日志里也能一眼看到降级。 */
+/* 只在「这轮拿到的东西比预期少」或关键结论时说话，正常细节仍走 log()。
+   必须写 stdout：collect-sync.mjs 把子进程 stderr 单独 pipe 走了，只有失败时才摘要，
+   写 stderr 的话 CI 日志里根本看不到这行。 */
 function warn(...parts) {
-  console.warn(...parts);
+  console.log(...parts);
 }
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
