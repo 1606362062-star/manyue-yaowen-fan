@@ -63,6 +63,10 @@ const sampledThisWindow = (iso, t = Date.now()) => {
 function log(...parts) {
   if (VERBOSE) console.log(...parts);
 }
+/* 只在「这轮拿到的东西比预期少」时说话，正常轮次不刷屏，CI 日志里也能一眼看到降级。 */
+function warn(...parts) {
+  console.warn(...parts);
+}
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -124,6 +128,13 @@ async function get(url, { timeout = 20000, headers = {} } = {}) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+/* 节目页 HTML：分集接口的种子从这里面找。热度另有一次读取，避免复用几分钟前的旧页面。 */
+async function albumHtml() {
+  const res = await get(ALBUM_URL, { headers: { referer: 'https://www.iqiyi.com/' } });
+  if (!res.ok) throw new Error('album html HTTP ' + res.status);
+  return res.text();
 }
 
 /* ---------- 搜索：找到节目 ---------- */
@@ -228,6 +239,45 @@ async function baseInfo(entityId) {
   if (!res.ok) throw new Error('base_info HTTP ' + res.status);
   return res.json();
 }
+function episodeRow(ep) {
+  const tvid = ((String(ep.play_url || ep.playUrl || '') .match(/tvid=(\d+)/) || [])[1]) ||
+    (Number.isFinite(Number(ep.tvid)) && Number(ep.tvid) > 0 ? String(ep.tvid) : '');
+  if (!tvid) return null;
+  const title = ep.short_display_name || ep.shortDisplayName || ep.title || ep.name || '';
+  return {
+    tvid,
+    title: String(title || '').trim(),
+    subtitle: String(ep.subtitle || '').trim(),
+    order: Number(ep.album_order || ep.albumOrder) || 0,
+    contentType: Number(ep.content_type !== undefined ? ep.content_type : ep.contentType),
+    cover: mediaCover(ep)
+  };
+}
+/* 结构兜底：爱奇艺改分集接口的嵌套层数时，已知路径会解析出 0 行。
+   这里退化成「在 JSON 里找带 tvid 和标题的对象」，接口换层级也能继续出期数。 */
+function deepWalkEpisodeRows(data) {
+  const rows = [];
+  const seen = new Set();
+  const stack = [[data, 0]];
+  while (stack.length) {
+    const [node, depth] = stack.pop();
+    if (!node || typeof node !== 'object' || depth > 12) continue;
+    if (Array.isArray(node)) {
+      for (const item of node) stack.push([item, depth + 1]);
+      continue;
+    }
+    const row = episodeRow(node);
+    if (row && !seen.has(row.tvid)) {
+      seen.add(row.tvid);
+      rows.push(row);
+    }
+    for (const key of Object.keys(node)) {
+      const child = node[key];
+      if (child && typeof child === 'object') stack.push([child, depth + 1]);
+    }
+  }
+  return rows;
+}
 function collectEpisodes(data) {
   const rows = [];
   const tabs = (data && data.data && data.data.template && data.data.template.tabs) || [];
@@ -238,23 +288,66 @@ function collectEpisodes(data) {
       for (const group of groups) {
         for (const videoGroup of group.videos || []) {
           for (const ep of videoGroup.data || []) {
-            const tvid = ((ep.play_url || '').match(/tvid=(\d+)/) || [])[1];
-            if (!tvid) continue;
-            rows.push({
-              tvid,
-              title: ep.short_display_name || ep.title || '',
-              subtitle: ep.subtitle || '',
-              order: Number(ep.album_order) || 0,
-              contentType: Number(ep.content_type),
-              cover: mediaCover(ep)
-            });
+            const row = episodeRow(ep);
+            if (row) rows.push(row);
           }
         }
       }
     }
   }
-  return rows;
+  if (rows.length) return rows;
+  const deep = deepWalkEpisodeRows(data);
+  if (deep.length) warn('分集接口结构有变，已用兜底解析拿到 ' + deep.length + ' 行');
+  return deep;
 }
+/* 分集接口需要一个正片 id 当种子。搜索接口的 autoPlayVideo 偶尔给的是节目页链接
+   （里面没有 v_xxx.html），只认它就整批拿不到期数，页面会突然变成「这组还没有上线内容」。
+   所以把种子扩到：搜索的 autoPlayVideo → 节目页 HTML 里的 tvId → 页面里的 v_xxx.html，
+   按顺序试，谁先拿回分集就用谁。 */
+function seedEntities(album, html) {
+  const out = [];
+  const add = (value) => {
+    const s = String(value || '').trim();
+    if (/^\d{10,}$/.test(s) && out.indexOf(s) < 0) out.push(s);
+  };
+  const auto = (album && album.autoPlayVideo) || {};
+  const autoText = [auto.pageUrl, auto.playUrl, auto.play_url].map((v) => String(v || '')).join(' ');
+  const autoVid = autoText.match(/v_([a-z0-9]{6,})\.html/i);
+  if (autoVid) add(videoIdToEntity(autoVid[1]));
+  const autoTvid = autoText.match(/tvid=(\d+)/);
+  if (autoTvid) add(autoTvid[1]);
+  if (html) {
+    const pageTvId = html.match(/\btvId\s*[:=]\s*["']?(\d{10,})/i);
+    if (pageTvId) add(pageTvId[1]);
+    const vids = Array.from(new Set(Array.from(html.matchAll(/v_([a-z0-9]{8,})\.html/g)).map((m) => m[1])));
+    for (const vid of vids.slice(0, 6)) add(videoIdToEntity(vid));
+  }
+  return out;
+}
+
+async function resolveBaseRows(album) {
+  let html = '';
+  try {
+    html = await albumHtml();
+  } catch (e) {
+    log('节目页 HTML 没拿到，只用搜索接口的种子：' + e.message);
+  }
+  const seeds = seedEntities(album, html).slice(0, 5);
+  for (const seed of seeds) {
+    try {
+      const rows = collectEpisodes(await baseInfo(seed));
+      if (rows.length) {
+        log('分集种子 ' + seed + ' 拿到 ' + rows.length + ' 行');
+        return rows;
+      }
+      log('分集种子 ' + seed + ' 返回空分集，换下一个');
+    } catch (e) {
+      log('分集种子 ' + seed + ' 失败：' + e.message);
+    }
+  }
+  return [];
+}
+
 function mediaCover(it) {
   const src = String((it && (it.image_url || it.image || it.pic || it.cover || it.img || it.poster || '')) || '').trim();
   return /^https?:\/\//i.test(src) ? src : '';
@@ -625,9 +718,7 @@ function parseHeat(html) {
   return Number.isFinite(n) && n >= 0 ? Math.round(n * scale) : null;
 }
 async function fetchHeat() {
-  const res = await get(ALBUM_URL, { headers: { referer: 'https://www.iqiyi.com/' } });
-  if (!res.ok) throw new Error('heat HTTP ' + res.status);
-  const value = parseHeat(await res.text());
+  const value = parseHeat(await albumHtml());
   if (value === null) throw new Error('heat not found');
   return value;
 }
@@ -869,12 +960,7 @@ async function main() {
     const album = await findAlbum();
     let baseRows = [];
     try {
-      const auto = album.autoPlayVideo || {};
-      const vid = ((auto.pageUrl || '').match(/v_([a-z0-9]+)\.html/i) || [])[1] || '';
-      if (vid) {
-        const base = await baseInfo(videoIdToEntity(vid));
-        baseRows = collectEpisodes(base);
-      }
+      baseRows = await resolveBaseRows(album);
     } catch (e) {
       log('分集信息获取失败，使用公开物料：' + e.message);
     }
