@@ -63,7 +63,7 @@ async function main() {
   const file = {
     meta: {
       updated_at: new Date().toISOString(),
-      note: '由 Supabase 公开表自动同步的兜底副本；页面优先读 Supabase，读取失败时回退到本文件。'
+      note: '由后台数据自动同步的兜底副本；页面优先读后台，取不到时才用本文件。'
     },
     items
   };

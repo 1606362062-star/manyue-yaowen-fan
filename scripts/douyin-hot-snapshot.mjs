@@ -172,7 +172,7 @@ async function main() {
     total: hotBoard ? hotBoard.list.length : 0,
     matched: matches.length,
     previous_checked_at: old && old.meta ? old.meta.checked_at || null : null,
-    note: '名次变化按上一次公开快照计算；供页面按需使用，未命中不补数。'
+    note: '名次变化与上一次记录相比；未命中不显示变化。'
   };
 
   if (VERBOSE) {

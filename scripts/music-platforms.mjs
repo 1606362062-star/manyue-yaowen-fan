@@ -544,7 +544,7 @@ async function main() {
       updated_at: nowIso(),
       artist: '刘耀文',
       scope: '个人发行专辑 / 单曲 + 声生不息 Live / 合作曲：' + albumCount + ' 张专辑、' + songs.length + ' 首曲目（含伴奏）',
-      note: '数据来自各平台公开页面与接口，仅展示实际可获取的数值（QQ音乐 / 网易云为评论数，酷狗为滚动热度 ownercount，非收藏数）；平台未上架或取不到的字段显示为“—”。QQ音乐「巅峰制作人」是巅峰潮流榜的粉丝认证等级，公开网页不展示各等级人数，未纳入统计。',
+      note: 'QQ音乐、网易云为评论数，酷狗为热度值（非收藏数）；平台没有公开数据的显示“—”。QQ音乐「巅峰制作人」是巅峰潮流榜的粉丝认证等级，公开网页不展示各等级人数，未纳入统计。',
       counts: { albums: albumCount, songs: songs.length },
       platforms: PLATFORMS,
       totals

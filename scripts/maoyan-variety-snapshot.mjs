@@ -280,7 +280,7 @@ async function main() {
       board_date: boardDate,
       published_at: String(candidate.created_at || ''),
       top_count: top10.length,
-      note: '猫眼每天上午发布前一日综艺热度 TOP10；前三名有热度值，4–10 名只有名次；未进 TOP10 记 unlisted，页面显示「-」。'
+      note: '猫眼每天上午发布前一日综艺热度 TOP10；前三名有热度值，4–10 名只有名次；未进 TOP10 显示「-」。'
     },
     programs,
     top10

@@ -356,7 +356,7 @@
 
   <section class="card login" id="loginCard">
     <h1>管理员登录</h1>
-    <p class="hint">账号由站长在 Supabase Auth 中创建；本页只保存登录令牌，不保存密码。</p>
+    <p class="hint">账号由站长在后台创建；本页只保存登录令牌，不保存密码。</p>
     <form id="loginForm" novalidate>
       <label>用户名 / 邮箱
         <input type="text" id="email" autocomplete="username" required />
@@ -367,7 +367,7 @@
       <button type="submit" id="loginBtn">登录</button>
     </form>
     <p class="msg" id="loginMsg" role="status"></p>
-    <p class="hint small">忘记密码：在 Supabase Dashboard → Authentication → Users 里重置，或按运维手册处理。</p>
+    <p class="hint small">忘记密码：请在后台 Authentication → Users 里重置，或按运维手册处理。</p>
   </section>
 
   <section class="card identity" id="identityCard" hidden>
@@ -605,7 +605,7 @@
       <div data-data-pane="manual" hidden>
         <article class="card panel" id="panel-manual">
           <div class="panel-head"><h2>手动补录榜单</h2><span class="tag" id="manualTag">—</span></div>
-          <p class="panel-note">补录没有公开接口或需要修正的指标（云合 / 灯塔 / 猫眼热度、上星收视）。数据存到 Supabase，前台立即读取，不用改代码重新部署。</p>
+          <p class="panel-note">补录没有公开数据或需要修正的指标（云合 / 灯塔 / 猫眼热度、上星收视）。数据存到后台，前台立即读取，不用改代码重新部署。</p>
           <div id="manualBody"><p class="empty">登录后加载。</p></div>
         </article>
       </div>
@@ -640,7 +640,7 @@
             <div class="form-actions span2"><button type="submit" id="permCreateBtn">创建账号</button></div>
           </form>
           <p class="msg" id="permCreateMsg" role="status"></p>
-          <p class="sub-note">新账号使用 Supabase 邮箱登录；如果项目开启了邮箱确认，需要先点确认邮件再登录。</p>
+          <p class="sub-note">新账号使用邮箱登录；如果开启了邮箱确认，需要先点确认邮件再登录。</p>
         </div>
         <div class="panel-head" style="margin-top:20px">
           <h2>现有管理员账号</h2>
@@ -1742,7 +1742,7 @@
       if (guard(err)) return;
       var text = errorText(err);
       if (/PGRST205|Could not find the table/i.test(text)) {
-        text = '目标表还没建好，请先在 Supabase 执行 20261211130000_goal_targets.sql。';
+        text = '目标表还没建好，请先执行 migrations/20261211130000_goal_targets.sql。';
       }
       setMsg('episodeMsg', 'err', text);
     }).then(function () {
@@ -2846,7 +2846,7 @@
       if (!map.modules || !map.announcement) {
         state.configLoaded = true;
         $('configTag').textContent = '缺少配置行';
-        body.innerHTML = '<p class="empty blocked">site_config 缺少 modules / announcement 默认行，请先执行 20261214130000_site_config.sql。</p>';
+        body.innerHTML = '<p class="empty blocked">站点配置缺少默认行，请先执行 migrations/20261214130000_site_config.sql。</p>';
         return;
       }
       state.config = {
@@ -3244,7 +3244,7 @@
     if (publish) publish.disabled = state.mi.busy || !state.mi.dirty || !hasRow;
     if (preview) preview.disabled = state.mi.busy;
     if (discard) discard.disabled = state.mi.busy || !state.mi.dirty;
-    if (!hasRow && $('miBarMsg')) setMsg('miBarMsg', 'err', '缺少 module_items 配置，请先执行 20261214160000_module_items.sql。');
+    if (!hasRow && $('miBarMsg')) setMsg('miBarMsg', 'err', '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。');
     var dot = document.querySelector('[data-cfg-dot="content"]');
     if (dot) dot.hidden = !state.mi.dirty;
     var tabNote = document.querySelector('[data-cfg-tab="content"] .cfg-tab-note');
@@ -3610,15 +3610,15 @@
     var code = String(data.code || '');
     var detail = String(data.message || data.details || '');
     if (/column reference .*key.* is ambiguous/i.test(detail)) {
-      return '发布/回滚函数还是旧版本：请在 Supabase SQL Editor 重新执行 supabase/migrations/20261214160000_module_items.sql 后再试。';
+      return '发布/回滚函数还是旧版本：请重新执行 migrations/20261214160000_module_items.sql 后再试。';
     }
     if (code === '40001' || /已被其他标签页修改|conflict/i.test(detail)) {
       return '内容配置已被其他标签页更新，请刷新后重试；本次没有覆盖对方改动。';
     }
     if (code === '42501') return '当前账号没有发布权限。';
-    if (code === 'P0002') return '缺少 module_items 配置，请先执行 20261214160000_module_items.sql。';
+    if (code === 'P0002') return '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。';
     if (code === 'PGRST202' || /function .*publish_module_items/i.test(detail)) {
-      return '发布函数还没建好，请先执行 20261214160000_module_items.sql。';
+      return '发布功能还没建好，请先执行 migrations/20261214160000_module_items.sql。';
     }
     if (err && err.status >= 500) {
       return '发布失败（HTTP ' + err.status + '），配置没有写入，请稍后重试。';
@@ -3630,7 +3630,7 @@
     if (!isAdmin() || !state.mi.draft || state.mi.busy) return;
     var row = state.config && state.config.module_items;
     if (!row) {
-      setMsg('miBarMsg', 'err', '缺少 module_items 配置，请先执行 20261214160000_module_items.sql。');
+      setMsg('miBarMsg', 'err', '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。');
       return;
     }
     if (!state.mi.dirty) return;
@@ -3673,7 +3673,7 @@
       var data = err && err.data || {};
       var detail = String(data.message || data.details || '');
       if (data.code === 'PGRST202' || /function .*module_items_history/i.test(detail)) {
-        box.innerHTML = '<p class="empty blocked">发布历史还没建好，请先执行 20261214160000_module_items.sql。</p>';
+        box.innerHTML = '<p class="empty blocked">发布历史还没建好，请先执行 migrations/20261214160000_module_items.sql。</p>';
       } else {
         box.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
       }
@@ -3826,7 +3826,7 @@
       $('visitsTag').textContent = 'PV ' + totalPv;
       body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>日期</th><th class="num">PV</th><th class="num">UV≈</th></tr></thead>' +
         '<tbody>' + rowsHtml + '</tbody></table></div>' +
-        '<p class="sub-note">自建口径（Supabase）。第三方：Umami ' + (analyticsFilled('umami') ? '已配置' : '未配置') +
+        '<p class="sub-note">自建口径（后台统计）。第三方：Umami ' + (analyticsFilled('umami') ? '已配置' : '未配置') +
         ' · 百度统计 ' + (analyticsFilled('baidu') ? '已配置' : '未配置') + '；数值与自建必然有差异。</p>';
     }).catch(function (err) {
       $('visitsTag').textContent = '读取失败';
@@ -4177,7 +4177,7 @@
       $('sourcesTag').textContent = okCount + ' 正常' + (failCount ? ' / ' + failCount + ' 异常' : '') + ' / ' + results.length + ' 项';
       body.innerHTML = '<div class="table-wrap"><table class="src-table"><thead><tr><th>来源</th><th>最后成功（任务）</th><th class="num">任务距今</th><th class="num">期望</th><th>状态</th><th>操作</th></tr></thead><tbody>' +
         rows + '</tbody></table></div>' +
-        '<p class="sub-note">「最后成功」和状态取采集任务本身（collect-health.json），「数据」行才是文件里最后一条数据。任务正常但数据旧，通常是因为该来源只在特定时段/有新条目时才写文件；「立即执行」会写入 Supabase 队列，由后台同步任务在下次轮询时派发，通常 5~10 分钟。</p>';
+        '<p class="sub-note">「最后成功」和状态取采集任务本身（collect-health.json），「数据」行才是文件里最后一条数据。任务正常但数据旧，通常是因为该来源只在特定时段/有新条目时才写文件；「立即执行」会写入后台任务队列，由同步任务在下次轮询时派发，通常 5~10 分钟。</p>';
       renderTriggerState(pending, triggerState);
     }).catch(function (err) {
       $('sourcesTag').textContent = '读取失败';
@@ -4809,7 +4809,7 @@
 
   function boot() {
     if (!CFG.url || !CFG.key) {
-      setNotice('err', '缺少 Supabase 配置（supabase-config.js），管理页无法读取数据。');
+      setNotice('err', '后台连接还没配置（supabase-config.js），管理页无法读取数据。');
       return;
     }
     loadRecentTriggers();

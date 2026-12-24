@@ -5041,7 +5041,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
   </div>
 </div>
 
-<!-- 任务管理：复用守护管理员账号，数据写在 Supabase goal_tasks -->
+<!-- 任务管理：复用守护管理员账号，数据写在后台数据表 -->
 <div class="goal-admin" id="goalAdmin" hidden>
   <div class="goal-admin-panel" role="dialog" aria-modal="true" aria-labelledby="goalAdminTitle">
     <div class="goal-admin-head">
@@ -11655,7 +11655,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         detail = body.message || body.hint || body.details || '';
       } catch (e) {}
       if (/PGRST205|Could not find the table|relation .*goal_tasks.* does not exist/i.test(text)) {
-        throw new Error('任务表还没建好：请在 Supabase SQL Editor 执行 supabase/migrations/20261210130000_goal_tasks.sql，成功后刷新页面。');
+        throw new Error('任务表还没建好：请先完成后台数据表初始化，成功后刷新页面。');
       }
       if (/row-level security|permission denied|42501/i.test(text)) {
         throw new Error('当前账号没有写入权限，请确认已登录管理员账号。');
@@ -11665,7 +11665,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         throw new Error('登录已失效，请重新登录。');
       }
       if (response.status === 403) throw new Error('当前账号没有权限，请确认任务表的 RLS 已配置。');
-      if (response.status === 404) throw new Error('任务表还没建好，请先执行 supabase 里的迁移 SQL。');
+      if (response.status === 404) throw new Error('任务表还没建好，请先完成后台数据表初始化。');
       throw new Error(fallback + '（HTTP ' + response.status + '）' + (detail ? '：' + detail : ''));
     });
   }
@@ -11914,7 +11914,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (!antiConfigured() || !window.fetch) {
       goalDbRows = [];
       goalDbLoaded = true;
-      goalDbError = antiConfigured() ? '' : '未配置 Supabase，任务管理暂不可用。';
+      goalDbError = antiConfigured() ? '' : '后台数据源还没配置，任务管理暂不可用。';
       goalDbVisibleSig = '';
       goalRerenderDynamic();
       renderGoalTaskAdminList();
@@ -12073,7 +12073,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     }).catch(function (error) {
       var message = String(error && error.message || '保存失败，请稍后再试。');
       if (/goal_targets|Could not find the table|PGRST205|任务表还没建好|HTTP 404/.test(message)) {
-        message = '目标表还没建好：请先在 Supabase 执行 supabase/migrations/20261211130000_goal_targets.sql。';
+        message = '目标表还没建好：请先完成后台数据表初始化。';
       }
       say(message, 'err');
     }).then(function () {
@@ -12124,7 +12124,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     renderGoalTaskAdminTabs(goalDbRows);
     renderGoalEpisodeAdmin();
     if (!antiConfigured()) {
-      list.innerHTML = '<p class="goal-admin-empty">还没有配置 Supabase，暂时不能在线管理任务。</p>';
+      list.innerHTML = '<p class="goal-admin-empty">后台数据源还没配置，暂时不能在线管理任务。</p>';
       return;
     }
     if (!goalDbLoaded) {
@@ -12133,7 +12133,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     }
     if (goalDbError) {
       var sqlLink = /任务表还没建好|任务表不存在/.test(goalDbError)
-        ? '<br><a href="https://supabase.com/dashboard/project/qtwrxfssethvjyycxkqv/sql/new" target="_blank" rel="noopener">打开 Supabase SQL Editor</a>'
+        ? '<br><a href="https://supabase.com/dashboard/project/qtwrxfssethvjyycxkqv/sql/new" target="_blank" rel="noopener">打开后台数据控制台</a>'
         : '';
       list.innerHTML = '<p class="goal-admin-empty">' + esc(goalDbError) + sqlLink + '</p>';
       return;
@@ -12369,7 +12369,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       login.hidden = true;
       sessionBox.hidden = true;
       form.hidden = true;
-      if (who) who.textContent = '还没有配置 Supabase';
+      if (who) who.textContent = '后台数据源未配置';
       renderGoalTaskAdminList();
       return;
     }
@@ -12450,7 +12450,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (loginForm) {
       loginForm.addEventListener('submit', function (event) {
         event.preventDefault();
-        if (!antiConfigured()) { goalAdminStatus('还没有配置 Supabase。', 'err'); return; }
+        if (!antiConfigured()) { goalAdminStatus('后台数据源还没配置。', 'err'); return; }
         var email = String((goalAdminEl('goalAdminEmail') || {}).value || '').trim();
         var password = String((goalAdminEl('goalAdminPassword') || {}).value || '');
         if (!email || !password) { goalAdminStatus('邮箱和密码都要填。', 'err'); return; }
@@ -13818,7 +13818,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       noSession.notAdmin = true;
       return Promise.reject(noSession);
     }
-    if (!CFG.url || !CFG.key) return Promise.reject(new Error('缺少 Supabase 配置'));
+    if (!CFG.url || !CFG.key) return Promise.reject(new Error('后台数据源未配置'));
     return api('/rest/v1/site_config?select=key,value,updated_at&key=eq.weibo_comments_task', { token: session.access_token })
       .then(function (rows) {
         var row = rows && rows[0];

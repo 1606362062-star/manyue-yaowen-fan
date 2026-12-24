@@ -287,7 +287,7 @@ async function main() {
       method: method || 'desktop_ajax',
       status: 'ok',
       total: items.length,
-      note: '接口只给出「热度」字段，未单独给出阅读量与讨论量；页面不补数。'
+      note: '上升榜只提供热度值，没有阅读量与讨论量，相应位置留空。'
     },
     items
   };
@@ -313,7 +313,7 @@ async function main() {
         method: 'public_visitor_session',
         status: 'ok',
         total: entItems.length,
-        note: '文娱榜顺序即名次；热度来自接口 desc_extr。'
+        note: '文娱榜顺序即名次，热度为榜单附带的数值。'
       },
       items: entItems
     };

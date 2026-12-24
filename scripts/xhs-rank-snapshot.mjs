@@ -442,7 +442,7 @@ async function main() {
       sheet_updated_at: captured,
       status: 'ok',
       total: items.length,
-      note: '数据来自豆包公开只读表格（小红书综艺榜单追踪），经无头浏览器导出 xlsx 后解析；小红书站内接口需登录与签名，未直连。'
+      note: '小红书综艺榜单来自公开追踪表格；站内数据需登录，未直接获取。'
     },
     items
   };
