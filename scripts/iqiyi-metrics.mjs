@@ -163,16 +163,17 @@ async function findAlbum() {
   if (!res.ok) throw new Error('search HTTP ' + res.status);
   const data = await res.json();
   const templates = (data && data.data && data.data.templates) || [];
+  const albums = [];
   for (const tpl of templates) {
     const album = tpl && tpl.albumInfo;
-    if (!album) continue;
-    const qipuId = String(album.qipuId || '');
-    const title = String(album.title || '');
-    // 只认《宇宙闪烁请注意2》：优先用专辑 ID，标题兜底也必须带 2/第二季，避免抓到第一季。
-    const isTarget = qipuId === ALBUM_ID || /宇宙闪烁请注意.*(?:第\s*[2二]\s*季|[2²])/.test(title);
-    if (!isTarget) continue;
-    return album;
+    if (album) albums.push(album);
   }
+  /* 只认《宇宙闪烁请注意2》：先按专辑 ID 命中，命不中再按标题兜底（标题也必须带 2/第二季），
+     避免搜索结果里排在前面的花絮页、第一季被当成节目页，导致正片期数整批丢失。 */
+  const byId = albums.find((album) => String(album.qipuId || '') === ALBUM_ID);
+  if (byId) return byId;
+  const byTitle = albums.find((album) => /宇宙闪烁请注意.*(?:第\s*[2二]\s*季|[2²])/.test(String(album.title || '')));
+  if (byTitle) return byTitle;
   throw new Error('album not found in search');
 }
 
@@ -878,21 +879,34 @@ async function main() {
       log('分集信息获取失败，使用公开物料：' + e.message);
     }
     const candidates = buildCandidates(album, baseRows);
-    const hasEpisodes = candidates.some((c) => c.kind === 'episode');
-    ys2.status = hasEpisodes ? 'ok' : 'clips_only';
-    ys2.focus = hasEpisodes ? '' : FOCUS_NAME;
-    ys2.selectorLabel = '内容';
-    ys2.note = hasEpisodes
-      ? ''
-      : '数据取自宇宙闪烁请注意2节目页；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关公开内容';
-    if (!candidates.length) {
-      ys2.status = 'empty';
-      ys2.note = '暂无刘耀文相关公开物料；数值保持「-」。';
-    }
-    await primeBulkComments(candidates.map((c) => c.tvid));
-    for (const candidate of candidates) {
-      const item = await collectCandidate(candidate, prevYs2);
-      ys2.episodes.push(item);
+    const prevEpisodeList = prevYs2 && Array.isArray(prevYs2.episodes) ? prevYs2.episodes : [];
+    const prevHadEpisodes = prevEpisodeList.some((ep) => ep && ep.kind === 'episode');
+    if (!candidates.some((c) => c.kind === 'episode') && prevHadEpisodes) {
+      /* 分集接口偶尔整批拿不到（风控、专辑没带 autoPlayVideo）。
+         这种「只剩物料」的结果不能覆盖上一轮已经确认过的期数，否则页面会突然变成「这组还没有上线内容」。 */
+      log('本轮没拿到正片期数，沿用上一轮已确认的 ' + prevEpisodeList.length + ' 条，不清空');
+      ys2.episodes = prevEpisodeList;
+      ys2.status = prevYs2.status || 'ok';
+      ys2.focus = prevYs2.focus || '';
+      ys2.selectorLabel = prevYs2.selectorLabel || '内容';
+      ys2.note = prevYs2.note || '';
+    } else {
+      const hasEpisodes = candidates.some((c) => c.kind === 'episode');
+      ys2.status = hasEpisodes ? 'ok' : 'clips_only';
+      ys2.focus = hasEpisodes ? '' : FOCUS_NAME;
+      ys2.selectorLabel = '内容';
+      ys2.note = hasEpisodes
+        ? ''
+        : '数据取自宇宙闪烁请注意2节目页；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关公开内容';
+      if (!candidates.length) {
+        ys2.status = 'empty';
+        ys2.note = '暂无刘耀文相关公开物料；数值保持「-」。';
+      }
+      await primeBulkComments(candidates.map((c) => c.tvid));
+      for (const candidate of candidates) {
+        const item = await collectCandidate(candidate, prevYs2);
+        ys2.episodes.push(item);
+      }
     }
   } catch (e) {
     ys2.status = 'error';
