@@ -84,11 +84,6 @@
 
     if (p === '微博') {
       var w;
-      w = u.match(/weibo\.(?:com|cn)\/u\/(\d+)/i) ||
-        u.match(/m\.weibo\.cn\/u\/(\d+)/i) ||
-        u.match(/weibo\.(?:com|cn)\/profile\/(\d+)/i) ||
-        u.match(/weibo\.(?:com|cn)\/(\d{5,})(?:[/?#]|$)/i);
-      if (w) return { url: weiboReport(w[1], 3), kind: 'report', category: 'account', message: '已生成微博账号举报链接' };
       w = u.match(/weibo\.(?:com|cn)\/status\/([A-Za-z0-9]+)/i) ||
         u.match(/weibo\.(?:com|cn)\/detail\/([A-Za-z0-9]+)/i) ||
         u.match(/m\.weibo\.cn\/detail\/([A-Za-z0-9]+)/i) ||
@@ -96,6 +91,11 @@
         u.match(/weibo\.(?:com|cn)\/\d{3,}\/([A-Za-z0-9]{4,})/i) ||
         u.match(/weibo\.(?:com|cn)\/tv\/show\/\d+:([A-Za-z0-9]+)/i);
       if (w) return { url: weiboReport(w[1], 1), kind: 'report', category: 'note', message: '已生成微博内容举报链接' };
+      w = u.match(/weibo\.(?:com|cn)\/u\/(\d+)/i) ||
+        u.match(/m\.weibo\.cn\/u\/(\d+)/i) ||
+        u.match(/weibo\.(?:com|cn)\/profile\/(\d+)/i) ||
+        u.match(/weibo\.(?:com|cn)\/(\d{5,})(?:[/?#]|$)/i);
+      if (w) return { url: weiboReport(w[1], 3), kind: 'report', category: 'account', message: '已生成微博账号举报链接' };
       return { url: '', kind: 'none', message: '未识别出微博内容 ID，请手动填写守护链接' };
     }
 
