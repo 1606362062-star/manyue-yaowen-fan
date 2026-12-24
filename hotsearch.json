@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T04:15:34.676Z",
+    "checked_at": "2026-12-24T04:25:44.515Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-24T04:05:21.664Z",
+    "previous_checked_at": "2026-12-24T04:15:34.676Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "副省长主动投案降为副处再次被查",
-      "hot": 1097621,
+      "hot": 1096686,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798071441,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "上海交通委回应打车变慢",
-      "hot": 778752,
+      "hot": 774270,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798080019,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "我国最长海底隧道探路通道贯通瞬间",
-      "hot": 615267,
+      "hot": 622443,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798081640,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "美国网红香港插队被经理硬怼",
-      "hot": 597146,
+      "hot": 594955,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798082118,
@@ -58,29 +58,18 @@
     {
       "rank": 5,
       "word": "持械入唐",
-      "hot": 578077,
-      "label": "新",
+      "hot": 545966,
+      "label": "热",
       "category": "电影",
       "onboard_time": 1798080320,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%8C%81%E6%A2%B0%E5%85%A5%E5%94%90%23"
     },
     {
       "rank": 6,
-      "word": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
-      "hot": 537143,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798071199,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%90%90%E6%A7%BD%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%23"
-    },
-    {
-      "rank": 7,
       "word": "后会友期",
-      "hot": 524953,
+      "hot": 530352,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798082179,
@@ -89,42 +78,53 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
     },
     {
+      "rank": 7,
+      "word": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
+      "hot": 519051,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798071199,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%90%90%E6%A7%BD%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%23"
+    },
+    {
       "rank": 8,
       "word": "王晓白感谢白小纯宝贝疙瘩的破圈",
-      "hot": 466497,
+      "hot": 496647,
       "label": "新",
       "category": "时尚,电竞",
       "onboard_time": 1798084222,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%99%93%E7%99%BD%E6%84%9F%E8%B0%A2%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%AE%9D%E8%B4%9D%E7%96%99%E7%98%A9%E7%9A%84%E7%A0%B4%E5%9C%88%23"
     },
     {
       "rank": 9,
       "word": "刘强东父母现身京东食堂煮饺子",
-      "hot": 449476,
-      "label": "新",
+      "hot": 440216,
+      "label": "热",
       "category": "互联网",
       "onboard_time": 1798080440,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E7%8E%B0%E8%BA%AB%E4%BA%AC%E4%B8%9C%E9%A3%9F%E5%A0%82%E7%85%AE%E9%A5%BA%E5%AD%90%23"
     },
     {
       "rank": 10,
-      "word": "耐克官方回应詹姆斯",
-      "hot": 281529,
+      "word": "东宫 嫁金钗",
+      "hot": 418068,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798082841,
-      "rank_delta": 8,
+      "category": "剧集",
+      "onboard_time": 1798085479,
+      "rank_delta": 19,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%80%90%E5%85%8B%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A9%B9%E5%A7%86%E6%96%AF%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E5%AE%AB%20%E5%AB%81%E9%87%91%E9%92%97%23"
     },
     {
       "rank": 11,
       "word": "赵丽颖正高职称公示期满",
-      "hot": 281039,
+      "hot": 417486,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798071320,
@@ -135,51 +135,51 @@
     {
       "rank": 12,
       "word": "金靖说张凌赫到最后还在帮她想办法",
-      "hot": 279350,
+      "hot": 417117,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798076119,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%9D%96%E8%AF%B4%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%88%B0%E6%9C%80%E5%90%8E%E8%BF%98%E5%9C%A8%E5%B8%AE%E5%A5%B9%E6%83%B3%E5%8A%9E%E6%B3%95%23"
     },
     {
       "rank": 13,
       "word": "白小纯宝贝疙瘩梗破圈",
-      "hot": 278053,
+      "hot": 416881,
       "label": "新",
       "category": "作品衍生,电竞",
       "onboard_time": 1798082179,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%AE%9D%E8%B4%9D%E7%96%99%E7%98%A9%E6%A2%97%E7%A0%B4%E5%9C%88%23"
     },
     {
       "rank": 14,
       "word": "纯稚",
-      "hot": 276525,
+      "hot": 416536,
       "label": "新",
       "category": "电竞,艺人",
       "onboard_time": 1798083920,
-      "rank_delta": 12,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9A%23"
     },
     {
       "rank": 15,
-      "word": "新绛爆炸震坏2公里外卷闸门",
-      "hot": 273885,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798078819,
-      "rank_delta": 0,
+      "word": "哈利波特",
+      "hot": 414773,
+      "label": "新",
+      "category": "电影",
+      "onboard_time": 1798084820,
+      "rank_delta": 13,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E9%9C%87%E5%9D%8F2%E5%85%AC%E9%87%8C%E5%A4%96%E5%8D%B7%E9%97%B8%E9%97%A8%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%23"
     },
     {
       "rank": 16,
       "word": "赵丽颖破格申报",
-      "hot": 272850,
+      "hot": 399393,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798075159,
@@ -189,8 +189,63 @@
     },
     {
       "rank": 17,
+      "word": "华莱士新年喜加一桶",
+      "hot": 390198,
+      "label": "新",
+      "category": "美食",
+      "onboard_time": 1798085120,
+      "rank_delta": 17,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E8%8E%B1%E5%A3%AB%E6%96%B0%E5%B9%B4%E5%96%9C%E5%8A%A0%E4%B8%80%E6%A1%B6%23"
+    },
+    {
+      "rank": 18,
+      "word": "60岁以上拨打拼多多客服优先转人工",
+      "hot": 371475,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798085120,
+      "rank_delta": 15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2360%E5%B2%81%E4%BB%A5%E4%B8%8A%E6%8B%A8%E6%89%93%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%AE%A2%E6%9C%8D%E4%BC%98%E5%85%88%E8%BD%AC%E4%BA%BA%E5%B7%A5%23"
+    },
+    {
+      "rank": 19,
+      "word": "A股调整蓄力待涨",
+      "hot": 353116,
+      "label": "",
+      "category": "财经",
+      "onboard_time": 1798075219,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E8%B0%83%E6%95%B4%E8%93%84%E5%8A%9B%E5%BE%85%E6%B6%A8%23"
+    },
+    {
+      "rank": 20,
+      "word": "1600公里追讨190元榴莲之后",
+      "hot": 347039,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798085239,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%231600%E5%85%AC%E9%87%8C%E8%BF%BD%E8%AE%A8190%E5%85%83%E6%A6%B4%E8%8E%B2%E4%B9%8B%E5%90%8E%23"
+    },
+    {
+      "rank": 21,
+      "word": "耐克官方回应詹姆斯",
+      "hot": 338949,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798082841,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%80%90%E5%85%8B%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A9%B9%E5%A7%86%E6%96%AF%23"
+    },
+    {
+      "rank": 22,
       "word": "潘石屹夫妇在美国有多少家底",
-      "hot": 271294,
+      "hot": 334132,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798081220,
@@ -199,108 +254,97 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A4%AB%E5%A6%87%E5%9C%A8%E7%BE%8E%E5%9B%BD%E6%9C%89%E5%A4%9A%E5%B0%91%E5%AE%B6%E5%BA%95%23"
     },
     {
-      "rank": 18,
-      "word": "张泉灵听到儿子要学传媒头都大了",
-      "hot": 269484,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798080019,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%B3%89%E7%81%B5%E5%90%AC%E5%88%B0%E5%84%BF%E5%AD%90%E8%A6%81%E5%AD%A6%E4%BC%A0%E5%AA%92%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86%23"
-    },
-    {
-      "rank": 19,
-      "word": "B站跨晚第三波阵容",
-      "hot": 268613,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798082599,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%AC%AC%E4%B8%89%E6%B3%A2%E9%98%B5%E5%AE%B9%23"
-    },
-    {
-      "rank": 20,
-      "word": "A股调整蓄力待涨",
-      "hot": 267314,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798075219,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E8%B0%83%E6%95%B4%E8%93%84%E5%8A%9B%E5%BE%85%E6%B6%A8%23"
-    },
-    {
-      "rank": 21,
+      "rank": 23,
       "word": "婆婆用洗衣机烘酸菜拆洗要花400多",
-      "hot": 265416,
+      "hot": 321512,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798082599,
-      "rank_delta": 0,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A9%86%E5%A9%86%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%E6%8B%86%E6%B4%97%E8%A6%81%E8%8A%B1400%E5%A4%9A%23"
     },
     {
-      "rank": 22,
-      "word": "1600公里追讨190元榴莲之后",
-      "hot": 263728,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798085239,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%231600%E5%85%AC%E9%87%8C%E8%BF%BD%E8%AE%A8190%E5%85%83%E6%A6%B4%E8%8E%B2%E4%B9%8B%E5%90%8E%23"
-    },
-    {
-      "rank": 23,
-      "word": "怪不得爸妈觉得我们上班不累",
-      "hot": 263079,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798047436,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%80%AA%E4%B8%8D%E5%BE%97%E7%88%B8%E5%A6%88%E8%A7%89%E5%BE%97%E6%88%91%E4%BB%AC%E4%B8%8A%E7%8F%AD%E4%B8%8D%E7%B4%AF%23"
-    },
-    {
       "rank": 24,
-      "word": "詹姆斯澄清与耐克合作传闻",
-      "hot": 261986,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798081819,
-      "rank_delta": -14,
+      "word": "新绛爆炸震坏2公里外卷闸门",
+      "hot": 302409,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798078819,
+      "rank_delta": -9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E6%BE%84%E6%B8%85%E4%B8%8E%E8%80%90%E5%85%8B%E5%90%88%E4%BD%9C%E4%BC%A0%E9%97%BB%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E9%9C%87%E5%9D%8F2%E5%85%AC%E9%87%8C%E5%A4%96%E5%8D%B7%E9%97%B8%E9%97%A8%23"
     },
     {
       "rank": 25,
-      "word": "男网红胸肌手术被植入女性乳房假体",
-      "hot": 255326,
+      "word": "张泉灵听到儿子要学传媒头都大了",
+      "hot": 292181,
       "label": "",
-      "category": "海外新闻",
-      "onboard_time": 1798076840,
-      "rank_delta": 0,
+      "category": "艺人",
+      "onboard_time": 1798080019,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E7%BD%91%E7%BA%A2%E8%83%B8%E8%82%8C%E6%89%8B%E6%9C%AF%E8%A2%AB%E6%A4%8D%E5%85%A5%E5%A5%B3%E6%80%A7%E4%B9%B3%E6%88%BF%E5%81%87%E4%BD%93%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%B3%89%E7%81%B5%E5%90%AC%E5%88%B0%E5%84%BF%E5%AD%90%E8%A6%81%E5%AD%A6%E4%BC%A0%E5%AA%92%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86%23"
     },
     {
       "rank": 26,
       "word": "新绛化工厂爆炸过路车报废",
-      "hot": 241916,
+      "hot": 281078,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798081579,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%BF%87%E8%B7%AF%E8%BD%A6%E6%8A%A5%E5%BA%9F%23"
     },
     {
       "rank": 27,
+      "word": "怪不得爸妈觉得我们上班不累",
+      "hot": 256949,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798047436,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%80%AA%E4%B8%8D%E5%BE%97%E7%88%B8%E5%A6%88%E8%A7%89%E5%BE%97%E6%88%91%E4%BB%AC%E4%B8%8A%E7%8F%AD%E4%B8%8D%E7%B4%AF%23"
+    },
+    {
+      "rank": 28,
+      "word": "男网红胸肌手术被植入女性乳房假体",
+      "hot": 250396,
+      "label": "",
+      "category": "海外新闻",
+      "onboard_time": 1798076840,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E7%BD%91%E7%BA%A2%E8%83%B8%E8%82%8C%E6%89%8B%E6%9C%AF%E8%A2%AB%E6%A4%8D%E5%85%A5%E5%A5%B3%E6%80%A7%E4%B9%B3%E6%88%BF%E5%81%87%E4%BD%93%23"
+    },
+    {
+      "rank": 29,
+      "word": "B站跨晚第三波阵容",
+      "hot": 242365,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798082599,
+      "rank_delta": -10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%AC%AC%E4%B8%89%E6%B3%A2%E9%98%B5%E5%AE%B9%23"
+    },
+    {
+      "rank": 30,
+      "word": "行车记录仪录下山西化工厂爆炸瞬间",
+      "hot": 238106,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798081460,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A1%8C%E8%BD%A6%E8%AE%B0%E5%BD%95%E4%BB%AA%E5%BD%95%E4%B8%8B%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%9E%AC%E9%97%B4%23"
+    },
+    {
+      "rank": 31,
       "word": "长津湖",
-      "hot": 241634,
+      "hot": 238086,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798072581,
@@ -309,207 +353,174 @@
       "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%B4%A5%E6%B9%96%23"
     },
     {
-      "rank": 28,
-      "word": "哈利波特",
-      "hot": 235561,
-      "label": "新",
-      "category": "电影",
-      "onboard_time": 1798084820,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%23"
-    },
-    {
-      "rank": 29,
-      "word": "东宫 嫁金钗",
-      "hot": 231788,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798085479,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E5%AE%AB%20%E5%AB%81%E9%87%91%E9%92%97%23"
-    },
-    {
-      "rank": 30,
-      "word": "行车记录仪录下山西化工厂爆炸瞬间",
-      "hot": 221943,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798081460,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A1%8C%E8%BD%A6%E8%AE%B0%E5%BD%95%E4%BB%AA%E5%BD%95%E4%B8%8B%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%9E%AC%E9%97%B4%23"
-    },
-    {
-      "rank": 31,
-      "word": "东宫嫁金钗哪个更火",
-      "hot": 216943,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798080740,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E5%AE%AB%E5%AB%81%E9%87%91%E9%92%97%E5%93%AA%E4%B8%AA%E6%9B%B4%E7%81%AB%23"
-    },
-    {
       "rank": 32,
-      "word": "亏2000万妈妈说我给你盯店",
-      "hot": 214586,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798079179,
-      "rank_delta": -5,
+      "word": "詹姆斯澄清与耐克合作传闻",
+      "hot": 219860,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798081819,
+      "rank_delta": -8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8F2000%E4%B8%87%E5%A6%88%E5%A6%88%E8%AF%B4%E6%88%91%E7%BB%99%E4%BD%A0%E7%9B%AF%E5%BA%97%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E6%BE%84%E6%B8%85%E4%B8%8E%E8%80%90%E5%85%8B%E5%90%88%E4%BD%9C%E4%BC%A0%E9%97%BB%23"
     },
     {
       "rank": 33,
-      "word": "60岁以上拨打拼多多客服优先转人工",
-      "hot": 212806,
+      "word": "33后会友期文案",
+      "hot": 200561,
       "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798085120,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2360%E5%B2%81%E4%BB%A5%E4%B8%8A%E6%8B%A8%E6%89%93%E6%8B%BC%E5%A4%9A%E5%A4%9A%E5%AE%A2%E6%9C%8D%E4%BC%98%E5%85%88%E8%BD%AC%E4%BA%BA%E5%B7%A5%23"
+      "category": "综艺,电竞",
+      "onboard_time": 1798085420,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2333%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%96%87%E6%A1%88%23"
     },
     {
       "rank": 34,
-      "word": "华莱士新年喜加一桶",
-      "hot": 212685,
-      "label": "新",
-      "category": "美食",
-      "onboard_time": 1798085120,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E8%8E%B1%E5%A3%AB%E6%96%B0%E5%B9%B4%E5%96%9C%E5%8A%A0%E4%B8%80%E6%A1%B6%23"
-    },
-    {
-      "rank": 35,
       "word": "李冰冰拒化刻板亚洲脸自己上手",
-      "hot": 212612,
+      "hot": 199208,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798076422,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%86%B0%E5%86%B0%E6%8B%92%E5%8C%96%E5%88%BB%E6%9D%BF%E4%BA%9A%E6%B4%B2%E8%84%B8%E8%87%AA%E5%B7%B1%E4%B8%8A%E6%89%8B%23"
     },
     {
-      "rank": 36,
-      "word": "33后会友期文案",
-      "hot": 204658,
+      "rank": 35,
+      "word": "Model3和尚界Z7智驾实测",
+      "hot": 178888,
       "label": "新",
-      "category": "综艺,电竞",
-      "onboard_time": 1798085420,
+      "category": "汽车",
+      "onboard_time": 1798084520,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2333%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%96%87%E6%A1%88%23"
+      "url": "https://s.weibo.com/weibo?q=%23Model3%E5%92%8C%E5%B0%9A%E7%95%8CZ7%E6%99%BA%E9%A9%BE%E5%AE%9E%E6%B5%8B%23"
+    },
+    {
+      "rank": 36,
+      "word": "亏2000万妈妈说我给你盯店",
+      "hot": 175311,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798079179,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8F2000%E4%B8%87%E5%A6%88%E5%A6%88%E8%AF%B4%E6%88%91%E7%BB%99%E4%BD%A0%E7%9B%AF%E5%BA%97%23"
     },
     {
       "rank": 37,
-      "word": "海外媒体严苛测评中国车",
-      "hot": 199075,
+      "word": "华为nova17发布会正式定档",
+      "hot": 170702,
       "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798082420,
-      "rank_delta": -3,
+      "category": "数码",
+      "onboard_time": 1798084820,
+      "rank_delta": 8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%A4%96%E5%AA%92%E4%BD%93%E4%B8%A5%E8%8B%9B%E6%B5%8B%E8%AF%84%E4%B8%AD%E5%9B%BD%E8%BD%A6%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BAnova17%E5%8F%91%E5%B8%83%E4%BC%9A%E6%AD%A3%E5%BC%8F%E5%AE%9A%E6%A1%A3%23"
     },
     {
       "rank": 38,
-      "word": "张萌王子璇这样演白小纯知道吗",
-      "hot": 198267,
+      "word": "Oo33的鸽",
+      "hot": 169722,
       "label": "新",
-      "category": "作品衍生,电竞",
-      "onboard_time": 1798083800,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E7%8E%8B%E5%AD%90%E7%92%87%E8%BF%99%E6%A0%B7%E6%BC%94%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9F%A5%E9%81%93%E5%90%97%23"
+      "category": "电竞",
+      "onboard_time": 1798086020,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23Oo33%E7%9A%84%E9%B8%BD%23"
     },
     {
       "rank": 39,
-      "word": "沈阳保洁大叔广告接到手软",
-      "hot": 170338,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798067837,
-      "rank_delta": -11,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%B9%BF%E5%91%8A%E6%8E%A5%E5%88%B0%E6%89%8B%E8%BD%AF%23"
+      "word": "男子偷彩票刮一夜奖金太少主动投案",
+      "hot": 161427,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798086320,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%81%B7%E5%BD%A9%E7%A5%A8%E5%88%AE%E4%B8%80%E5%A4%9C%E5%A5%96%E9%87%91%E5%A4%AA%E5%B0%91%E4%B8%BB%E5%8A%A8%E6%8A%95%E6%A1%88%23"
     },
     {
       "rank": 40,
       "word": "鞠婧祎对自己有多狠",
-      "hot": 166795,
+      "hot": 159649,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798077019,
-      "rank_delta": -4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%AF%B9%E8%87%AA%E5%B7%B1%E6%9C%89%E5%A4%9A%E7%8B%A0%23"
     },
     {
       "rank": 41,
-      "word": "许飞一开口跟开净化似的",
-      "hot": 153048,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798085120,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%B8%80%E5%BC%80%E5%8F%A3%E8%B7%9F%E5%BC%80%E5%87%80%E5%8C%96%E4%BC%BC%E7%9A%84%23"
+      "word": "东宫嫁金钗哪个更火",
+      "hot": 155007,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798080740,
+      "rank_delta": -10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E5%AE%AB%E5%AB%81%E9%87%91%E9%92%97%E5%93%AA%E4%B8%AA%E6%9B%B4%E7%81%AB%23"
     },
     {
       "rank": 42,
-      "word": "王一楠说大事高鑫拿主意但没什么大事",
-      "hot": 150760,
-      "label": "新",
+      "word": "沈阳保洁大叔广告接到手软",
+      "hot": 147569,
+      "label": "",
       "category": "艺人",
-      "onboard_time": 1798084580,
-      "rank_delta": 0,
+      "onboard_time": 1798067837,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E6%A5%A0%E8%AF%B4%E5%A4%A7%E4%BA%8B%E9%AB%98%E9%91%AB%E6%8B%BF%E4%B8%BB%E6%84%8F%E4%BD%86%E6%B2%A1%E4%BB%80%E4%B9%88%E5%A4%A7%E4%BA%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%B9%BF%E5%91%8A%E6%8E%A5%E5%88%B0%E6%89%8B%E8%BD%AF%23"
     },
     {
       "rank": 43,
+      "word": "海外媒体严苛测评中国车",
+      "hot": 147233,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798082420,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%A4%96%E5%AA%92%E4%BD%93%E4%B8%A5%E8%8B%9B%E6%B5%8B%E8%AF%84%E4%B8%AD%E5%9B%BD%E8%BD%A6%23"
+    },
+    {
+      "rank": 44,
+      "word": "张萌王子璇这样演白小纯知道吗",
+      "hot": 147152,
+      "label": "新",
+      "category": "作品衍生,电竞",
+      "onboard_time": 1798083800,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E7%8E%8B%E5%AD%90%E7%92%87%E8%BF%99%E6%A0%B7%E6%BC%94%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9F%A5%E9%81%93%E5%90%97%23"
+    },
+    {
+      "rank": 45,
+      "word": "许飞一开口跟开净化似的",
+      "hot": 145587,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798085120,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%B8%80%E5%BC%80%E5%8F%A3%E8%B7%9F%E5%BC%80%E5%87%80%E5%8C%96%E4%BC%BC%E7%9A%84%23"
+    },
+    {
+      "rank": 46,
       "word": "正确走路的方法",
-      "hot": 150238,
+      "hot": 145585,
       "label": "新",
       "category": "运动健身",
       "onboard_time": 1798084099,
-      "rank_delta": 1,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A3%E7%A1%AE%E8%B5%B0%E8%B7%AF%E7%9A%84%E6%96%B9%E6%B3%95%23"
     },
     {
-      "rank": 44,
-      "word": "C罗率队打破50年魔咒夺冠",
-      "hot": 148219,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798055414,
-      "rank_delta": -12,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23C%E7%BD%97%E7%8E%87%E9%98%9F%E6%89%93%E7%A0%B450%E5%B9%B4%E9%AD%94%E5%92%92%E5%A4%BA%E5%86%A0%23"
-    },
-    {
-      "rank": 45,
-      "word": "华为nova17发布会正式定档",
-      "hot": 145287,
-      "label": "新",
-      "category": "数码",
-      "onboard_time": 1798084820,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BAnova17%E5%8F%91%E5%B8%83%E4%BC%9A%E6%AD%A3%E5%BC%8F%E5%AE%9A%E6%A1%A3%23"
-    },
-    {
-      "rank": 46,
+      "rank": 47,
       "word": "11年前农村结婚照因新娘太美走红",
-      "hot": 137575,
+      "hot": 144807,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798081160,
@@ -518,46 +529,35 @@
       "url": "https://s.weibo.com/weibo?q=%2311%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E5%9B%A0%E6%96%B0%E5%A8%98%E5%A4%AA%E7%BE%8E%E8%B5%B0%E7%BA%A2%23"
     },
     {
-      "rank": 47,
+      "rank": 48,
+      "word": "C罗率队打破50年魔咒夺冠",
+      "hot": 139706,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798055414,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23C%E7%BD%97%E7%8E%87%E9%98%9F%E6%89%93%E7%A0%B450%E5%B9%B4%E9%AD%94%E5%92%92%E5%A4%BA%E5%86%A0%23"
+    },
+    {
+      "rank": 49,
       "word": "新绛德鑫化工老板等3人被警方控制",
-      "hot": 131586,
+      "hot": 131007,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798081640,
-      "rank_delta": -8,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%BE%B7%E9%91%AB%E5%8C%96%E5%B7%A5%E8%80%81%E6%9D%BF%E7%AD%893%E4%BA%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6%23"
     },
     {
-      "rank": 48,
-      "word": "陶晶莹遭攻击国台办发声",
-      "hot": 128451,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798074560,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%99%B6%E6%99%B6%E8%8E%B9%E9%81%AD%E6%94%BB%E5%87%BB%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%8F%91%E5%A3%B0%23"
-    },
-    {
-      "rank": 49,
-      "word": "曝荷兰弟回归复联6",
-      "hot": 120582,
-      "label": "新",
-      "category": "电影",
-      "onboard_time": 1798084699,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%8D%B7%E5%85%B0%E5%BC%9F%E5%9B%9E%E5%BD%92%E5%A4%8D%E8%81%946%23"
-    },
-    {
       "rank": 50,
       "word": "京东注资后追觅再获6000万美元贷款",
-      "hot": 117707,
+      "hot": 130865,
       "label": "新",
       "category": "财经,互联网",
       "onboard_time": 1798081099,
-      "rank_delta": -7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E6%B3%A8%E8%B5%84%E5%90%8E%E8%BF%BD%E8%A7%85%E5%86%8D%E8%8E%B76000%E4%B8%87%E7%BE%8E%E5%85%83%E8%B4%B7%E6%AC%BE%23"
     }
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "副省长主动投案降为副处再次被查",
-      "hot": 1097621,
+      "hot": 1096686,
       "label": "热"
     },
     {
       "rank": 2,
       "word": "上海交通委回应打车变慢",
-      "hot": 778752,
+      "hot": 774270,
       "label": ""
     },
     {
       "rank": 3,
       "word": "我国最长海底隧道探路通道贯通瞬间",
-      "hot": 615267,
+      "hot": 622443,
       "label": "新"
     },
     {
       "rank": 4,
       "word": "美国网红香港插队被经理硬怼",
-      "hot": 597146,
+      "hot": 594955,
       "label": "新"
     },
     {
       "rank": 5,
       "word": "持械入唐",
-      "hot": 578077,
-      "label": "新"
+      "hot": 545966,
+      "label": "热"
     },
     {
       "rank": 6,
-      "word": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
-      "hot": 537143,
-      "label": ""
+      "word": "后会友期",
+      "hot": 530352,
+      "label": "新"
     },
     {
       "rank": 7,
-      "word": "后会友期",
-      "hot": 524953,
-      "label": "新"
+      "word": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
+      "hot": 519051,
+      "label": ""
     },
     {
       "rank": 8,
       "word": "王晓白感谢白小纯宝贝疙瘩的破圈",
-      "hot": 466497,
+      "hot": 496647,
       "label": "新"
     },
     {
       "rank": 9,
       "word": "刘强东父母现身京东食堂煮饺子",
-      "hot": 449476,
-      "label": "新"
+      "hot": 440216,
+      "label": "热"
     },
     {
       "rank": 10,
-      "word": "耐克官方回应詹姆斯",
-      "hot": 281529,
+      "word": "东宫 嫁金钗",
+      "hot": 418068,
       "label": "新"
     },
     {
       "rank": 11,
       "word": "赵丽颖正高职称公示期满",
-      "hot": 281039,
+      "hot": 417486,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "金靖说张凌赫到最后还在帮她想办法",
-      "hot": 279350,
+      "hot": 417117,
       "label": "热"
     },
     {
       "rank": 13,
       "word": "白小纯宝贝疙瘩梗破圈",
-      "hot": 278053,
+      "hot": 416881,
       "label": "新"
     },
     {
       "rank": 14,
       "word": "纯稚",
-      "hot": 276525,
+      "hot": 416536,
       "label": "新"
     },
     {
       "rank": 15,
-      "word": "新绛爆炸震坏2公里外卷闸门",
-      "hot": 273885,
-      "label": ""
+      "word": "哈利波特",
+      "hot": 414773,
+      "label": "新"
     },
     {
       "rank": 16,
       "word": "赵丽颖破格申报",
-      "hot": 272850,
+      "hot": 399393,
       "label": ""
     },
     {
       "rank": 17,
-      "word": "潘石屹夫妇在美国有多少家底",
-      "hot": 271294,
+      "word": "华莱士新年喜加一桶",
+      "hot": 390198,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "张泉灵听到儿子要学传媒头都大了",
-      "hot": 269484,
-      "label": ""
-    },
-    {
-      "rank": 19,
-      "word": "B站跨晚第三波阵容",
-      "hot": 268613,
+      "word": "60岁以上拨打拼多多客服优先转人工",
+      "hot": 371475,
       "label": "新"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "word": "A股调整蓄力待涨",
-      "hot": 267314,
+      "hot": 353116,
       "label": ""
     },
     {
+      "rank": 20,
+      "word": "1600公里追讨190元榴莲之后",
+      "hot": 347039,
+      "label": "新"
+    },
+    {
       "rank": 21,
-      "word": "婆婆用洗衣机烘酸菜拆洗要花400多",
-      "hot": 265416,
+      "word": "耐克官方回应詹姆斯",
+      "hot": 338949,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "1600公里追讨190元榴莲之后",
-      "hot": 263728,
+      "word": "潘石屹夫妇在美国有多少家底",
+      "hot": 334132,
       "label": "新"
     },
     {
       "rank": 23,
-      "word": "怪不得爸妈觉得我们上班不累",
-      "hot": 263079,
-      "label": ""
-    },
-    {
-      "rank": 24,
-      "word": "詹姆斯澄清与耐克合作传闻",
-      "hot": 261986,
+      "word": "婆婆用洗衣机烘酸菜拆洗要花400多",
+      "hot": 321512,
       "label": "新"
     },
     {
+      "rank": 24,
+      "word": "新绛爆炸震坏2公里外卷闸门",
+      "hot": 302409,
+      "label": ""
+    },
+    {
       "rank": 25,
-      "word": "男网红胸肌手术被植入女性乳房假体",
-      "hot": 255326,
+      "word": "张泉灵听到儿子要学传媒头都大了",
+      "hot": 292181,
       "label": ""
     },
     {
       "rank": 26,
       "word": "新绛化工厂爆炸过路车报废",
-      "hot": 241916,
+      "hot": 281078,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "长津湖",
-      "hot": 241634,
+      "word": "怪不得爸妈觉得我们上班不累",
+      "hot": 256949,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "哈利波特",
-      "hot": 235561,
-      "label": "新"
+      "word": "男网红胸肌手术被植入女性乳房假体",
+      "hot": 250396,
+      "label": ""
     },
     {
       "rank": 29,
-      "word": "东宫 嫁金钗",
-      "hot": 231788,
+      "word": "B站跨晚第三波阵容",
+      "hot": 242365,
       "label": "新"
     },
     {
       "rank": 30,
       "word": "行车记录仪录下山西化工厂爆炸瞬间",
-      "hot": 221943,
+      "hot": 238106,
       "label": "新"
     },
     {
       "rank": 31,
-      "word": "东宫嫁金钗哪个更火",
-      "hot": 216943,
-      "label": "新"
-    },
-    {
-      "rank": 32,
-      "word": "亏2000万妈妈说我给你盯店",
-      "hot": 214586,
+      "word": "长津湖",
+      "hot": 238086,
       "label": ""
     },
     {
+      "rank": 32,
+      "word": "詹姆斯澄清与耐克合作传闻",
+      "hot": 219860,
+      "label": "新"
+    },
+    {
       "rank": 33,
-      "word": "60岁以上拨打拼多多客服优先转人工",
-      "hot": 212806,
+      "word": "33后会友期文案",
+      "hot": 200561,
       "label": "新"
     },
     {
       "rank": 34,
-      "word": "华莱士新年喜加一桶",
-      "hot": 212685,
-      "label": "新"
-    },
-    {
-      "rank": 35,
       "word": "李冰冰拒化刻板亚洲脸自己上手",
-      "hot": 212612,
+      "hot": 199208,
       "label": ""
     },
     {
-      "rank": 36,
-      "word": "33后会友期文案",
-      "hot": 204658,
+      "rank": 35,
+      "word": "Model3和尚界Z7智驾实测",
+      "hot": 178888,
       "label": "新"
     },
     {
+      "rank": 36,
+      "word": "亏2000万妈妈说我给你盯店",
+      "hot": 175311,
+      "label": ""
+    },
+    {
       "rank": 37,
-      "word": "海外媒体严苛测评中国车",
-      "hot": 199075,
+      "word": "华为nova17发布会正式定档",
+      "hot": 170702,
       "label": "新"
     },
     {
       "rank": 38,
-      "word": "张萌王子璇这样演白小纯知道吗",
-      "hot": 198267,
+      "word": "Oo33的鸽",
+      "hot": 169722,
       "label": "新"
     },
     {
       "rank": 39,
-      "word": "沈阳保洁大叔广告接到手软",
-      "hot": 170338,
-      "label": ""
+      "word": "男子偷彩票刮一夜奖金太少主动投案",
+      "hot": 161427,
+      "label": "新"
     },
     {
       "rank": 40,
       "word": "鞠婧祎对自己有多狠",
-      "hot": 166795,
+      "hot": 159649,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "许飞一开口跟开净化似的",
-      "hot": 153048,
-      "label": "新"
+      "word": "东宫嫁金钗哪个更火",
+      "hot": 155007,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "王一楠说大事高鑫拿主意但没什么大事",
-      "hot": 150760,
-      "label": "新"
+      "word": "沈阳保洁大叔广告接到手软",
+      "hot": 147569,
+      "label": ""
     },
     {
       "rank": 43,
-      "word": "正确走路的方法",
-      "hot": 150238,
+      "word": "海外媒体严苛测评中国车",
+      "hot": 147233,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "C罗率队打破50年魔咒夺冠",
-      "hot": 148219,
-      "label": ""
+      "word": "张萌王子璇这样演白小纯知道吗",
+      "hot": 147152,
+      "label": "新"
     },
     {
       "rank": 45,
-      "word": "华为nova17发布会正式定档",
-      "hot": 145287,
+      "word": "许飞一开口跟开净化似的",
+      "hot": 145587,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "11年前农村结婚照因新娘太美走红",
-      "hot": 137575,
+      "word": "正确走路的方法",
+      "hot": 145585,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "新绛德鑫化工老板等3人被警方控制",
-      "hot": 131586,
+      "word": "11年前农村结婚照因新娘太美走红",
+      "hot": 144807,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "陶晶莹遭攻击国台办发声",
-      "hot": 128451,
+      "word": "C罗率队打破50年魔咒夺冠",
+      "hot": 139706,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "曝荷兰弟回归复联6",
-      "hot": 120582,
+      "word": "新绛德鑫化工老板等3人被警方控制",
+      "hot": 131007,
       "label": "新"
     },
     {
       "rank": 50,
       "word": "京东注资后追觅再获6000万美元贷款",
-      "hot": 117707,
+      "hot": 130865,
       "label": "新"
     }
   ]
