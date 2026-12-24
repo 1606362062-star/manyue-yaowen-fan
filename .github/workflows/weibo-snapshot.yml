@@ -1,0 +1,81 @@
+# 数据已由 sync-collect 接管，仅保留手动触发。
+name: Weibo snapshot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: legacy-weibo-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch public Weibo timelines
+        continue-on-error: true
+        run: node scripts/weibo-snapshot.mjs
+
+      - name: Check Douyin profile works count
+        continue-on-error: true
+        run: node scripts/douyin-profile.mjs
+
+      - name: Fetch public Douyin hot board
+        continue-on-error: true
+        run: node scripts/douyin-hot-snapshot.mjs
+
+      - name: Refresh iQiyi program metrics
+        continue-on-error: true
+        run: node scripts/iqiyi-metrics.mjs
+
+      - name: Refresh Mango TV program metrics
+        continue-on-error: true
+        run: node scripts/mango-metrics.mjs
+
+      - name: Refresh iQiyi variety ranking
+        continue-on-error: true
+        run: node scripts/iqiyi-rank.mjs
+
+      - name: Refresh Maoyan variety heat (headless Chrome)
+        continue-on-error: true
+        run: node scripts/maoyan-heat.mjs
+
+      - name: Merge third-party boards
+        continue-on-error: true
+        run: node scripts/third-party.mjs
+
+      - name: Commit snapshot if changed
+        run: |
+          if git diff --quiet -- weibo.json douyin-profile.json hotsearch.json rising-hot.json weibo-ent.json douyin-hot.json iqiyi-metrics.json mango-metrics.json iqiyi-rank.json maoyan-heat.json third-party.json; then
+            echo "No content change; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add weibo.json douyin-profile.json hotsearch.json rising-hot.json weibo-ent.json douyin-hot.json iqiyi-metrics.json mango-metrics.json iqiyi-rank.json maoyan-heat.json third-party.json
+          git commit -m "Update public snapshots [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch origin main
+            if ! git merge -X ours --no-edit origin/main; then
+              git merge --abort 2>/dev/null || true
+              sleep 5
+              continue
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

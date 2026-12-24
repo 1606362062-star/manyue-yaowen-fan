@@ -1,0 +1,52 @@
+# 数据已由 sync-collect 接管，仅保留手动触发。
+name: iQiyi heat
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: legacy-iqiyi-heat
+  cancel-in-progress: false
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sample iQiyi heat
+        run: node scripts/iqiyi-heat.mjs
+
+      - name: Commit heat point if changed
+        run: |
+          if git diff --quiet -- iqiyi-metrics.json; then
+            echo "No heat change; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add iqiyi-metrics.json
+          git commit -m "Update iQiyi heat point [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch origin main
+            if ! git merge -X ours --no-edit origin/main; then
+              git merge --abort 2>/dev/null || true
+              sleep 5
+              continue
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

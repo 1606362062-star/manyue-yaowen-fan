@@ -1,0 +1,52 @@
+# 数据已由 sync-collect 接管，仅保留手动触发。
+name: Broadcast heat
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: legacy-broadcast
+  cancel-in-progress: false
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sample iQiyi heat during broadcast
+        run: node scripts/broadcast-heat.mjs
+
+      - name: Commit table data if changed
+        run: |
+          if git diff --quiet -- ys2-broadcast-heat.json; then
+            echo "No content change; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ys2-broadcast-heat.json
+          git commit -m "Update broadcast heat table [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch origin main
+            if ! git merge -X ours --no-edit origin/main; then
+              git merge --abort 2>/dev/null || true
+              sleep 5
+              continue
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

@@ -1,0 +1,259 @@
+name: Sync collect
+
+# 统一采集入口：由 cron-keeper 每 5 分钟派发一次，内部按平台拆成 5 个并行任务。
+# 5 个 matrix 组只采集并上传 artifact；最后由 commit 作业统一提交一次，避免每组各推一次。
+# 每个任务内部再按自己的到期时间/十分钟窗口决定这次要不要真采。
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Run every source once (manual check)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: iqiyi
+            files: |
+              iqiyi-metrics.json
+              ys2-broadcast-heat.json
+              task-progress.json
+          - group: hot
+            files: |
+              hotsearch.json
+              rising-hot.json
+              selected-hotsearch.json
+          - group: mango
+            files: |
+              mango-metrics.json
+              maoyan-variety.json
+          - group: weibo
+            files: |
+              weibo.json
+              weibo-ent.json
+              douyin-hot.json
+              iqiyi-rank.json
+              maoyan-heat.json
+              third-party.json
+              antiblack.json
+              douyin-profile.json
+          - group: misc
+            files: |
+              topic-plays.json
+              music-platforms.json
+              daily-record.json
+              daily-record-ys2.csv
+              daily-record-ssbx.csv
+    # 同一组的上一次还没跑完时排队，避免同一文件并发写；不同组之间互不影响。
+    concurrency:
+      group: site-data-${{ matrix.group }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Collect ${{ matrix.group }}
+        id: collect
+        continue-on-error: true
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            node scripts/collect-sync.mjs --group=${{ matrix.group }} --force
+          else
+            node scripts/collect-sync.mjs --group=${{ matrix.group }}
+          fi
+
+      - name: Ensure source status exists
+        if: always()
+        run: |
+          mkdir -p .collect-status
+          if [ ! -f ".collect-status/${{ matrix.group }}.json" ]; then
+            node scripts/collect-status-fallback.mjs "${{ matrix.group }}"
+          fi
+
+      - name: Record changed files
+        if: always()
+        env:
+          GROUP_FILES: ${{ matrix.files }}
+        run: |
+          mkdir -p .collect-status
+          files=$(printf '%s' "$GROUP_FILES" | tr '\n' ' ')
+          {
+            git diff --name-only -- $files
+            git ls-files --others --exclude-standard -- $files
+          } | sort -u > ".collect-status/${{ matrix.group }}.changed"
+
+      - name: Upload group data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-data-${{ matrix.group }}
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            ${{ matrix.files }}
+            .collect-status/${{ matrix.group }}.json
+            .collect-status/${{ matrix.group }}.changed
+
+      - name: Mark collection failures
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
+
+  commit:
+    # 不依赖 sync 全部完成：最多等 4 分钟（小于 5 分钟派发节拍），到点提交已就绪的组。
+    # 未就绪的组不阻塞提交，其数据文件保持上一版，下一轮自然补齐。
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    # 不同轮次的 commit 作业串行，避免同时改 collect-health.json。
+    concurrency:
+      group: sync-collect-commit
+      cancel-in-progress: false
+    env:
+      WAIT_SECONDS: '240'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Wait for group artifacts
+        id: wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          start=$(date +%s)
+          deadline=$((start + WAIT_SECONDS))
+          groups="iqiyi hot mango weibo misc"
+          ready=""
+          missing="$groups"
+          while :; do
+            names=$(gh api "/repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?per_page=100" --jq '[.artifacts[].name]|join(" ")' 2>/dev/null || true)
+            ready=""
+            missing=""
+            for g in $groups; do
+              case " $names " in
+                *" sync-data-$g "*) ready="${ready:+$ready }$g" ;;
+                *) missing="${missing:+$missing }$g" ;;
+              esac
+            done
+            if [ -z "$missing" ]; then
+              echo "all groups ready after $(( $(date +%s) - start ))s"
+              break
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "WAIT_TIMEOUT after ${WAIT_SECONDS}s"
+              break
+            fi
+            sleep 10
+          done
+          echo "READY_GROUPS=$ready" >> "$GITHUB_ENV"
+          echo "SKIPPED_GROUPS=$missing" >> "$GITHUB_ENV"
+          {
+            echo "### sync-collect 本轮分组"
+            echo ""
+            echo "- 已就绪：${ready:-无}"
+            echo "- 超时跳过（未在 ${WAIT_SECONDS}s 内就绪）：${missing:-无}"
+            if [ -n "$missing" ]; then
+              echo ""
+              echo "跳过组的数据文件保持上一版内容，下一轮补齐。"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$missing" ]; then
+            echo "SKIPPED_TIMEOUT_GROUPS: $missing"
+          else
+            echo "SKIPPED_TIMEOUT_GROUPS: none"
+          fi
+
+      - name: Align to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Download group data
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: sync-data-*
+          path: artifacts
+          merge-multiple: true
+
+      - name: Apply changed files
+        run: |
+          set -euo pipefail
+          mkdir -p .collect-status
+          if [ -d artifacts/.collect-status ]; then
+            cp -a artifacts/.collect-status/. .collect-status/
+          fi
+          applied=0
+          if [ -d artifacts ]; then
+            while IFS= read -r f; do
+              [ -z "$f" ] && continue
+              case "$f" in
+                *..*|/*) echo "unsafe artifact path: $f"; exit 1 ;;
+              esac
+              if [ ! -f "artifacts/$f" ]; then
+                echo "missing artifact file: $f"
+                exit 1
+              fi
+              cp -a "artifacts/$f" "$f"
+              applied=$((applied + 1))
+            done < <(cat .collect-status/*.changed 2>/dev/null | sort -u)
+          fi
+          rm -rf artifacts
+          echo "APPLIED_FILES=$applied"
+          echo "APPLIED_FILES=$applied" >> "$GITHUB_ENV"
+
+      - name: Merge collect health
+        run: |
+          skipped=$(printf '%s' "${SKIPPED_GROUPS:-}" | tr ' ' ',')
+          node scripts/merge-collect-health.mjs --groups=iqiyi,hot,mango,weibo,misc --skipped="$skipped"
+
+      - name: Handle admin data trigger
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/process-data-trigger.mjs
+
+      - name: Commit and push once
+        run: |
+          rm -rf .collect-status
+          bash scripts/commit-data.sh . collect-health.json
+          sha=$(git rev-parse HEAD)
+          echo "COMMIT_SHA=$sha"
+          {
+            echo ""
+            echo "### 提交结果"
+            echo ""
+            echo "- commit：\`$sha\`"
+            echo "- 更新文件数：${APPLIED_FILES:-0}"
+            echo "- 超时跳过组：${SKIPPED_GROUPS:-无}"
+            echo "- collect-health.json 已随本轮更新"
+          } >> "$GITHUB_STEP_SUMMARY"
+          git show --stat --oneline HEAD
