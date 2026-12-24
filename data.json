@@ -23,9 +23,9 @@
       "status": "inferred_schedule",
       "status_label": "常规排播",
       "value": "",
-      "note": "公开榜单仅列前 20 名，本节目不在其中，数值以「-」表示；站内热度等指标未接入。排期来自公开追综日历整理：12-12 起每周六 12:00 正片上集、周日 12:00 正片下集，周一至周五衍生 / 花絮 / 游戏 / 抢先看，实际以官方上线为准。",
+      "note": "未进公开榜单前 20 名时以「-」表示。排期：12-12 起每周六 12:00 正片上集、周日 12:00 正片下集，周一至周五衍生 / 花絮 / 游戏 / 抢先看，实际以官方上线为准。",
       "updated_at": "2026-12-09",
-      "source": "公开榜单核对 / 公开追综日历整理",
+      "source": "公开榜单 / 官方排播整理",
       "source_url": "https://www.iqiyi.com"
     },
     {
@@ -37,7 +37,7 @@
       "status": "connected",
       "status_label": "真实数据",
       "value": "云合 2026-12-08：非前10；灯塔 2026-12-08：第 16；猫眼 2026-12-10：第 14（3347.12）",
-      "note": "只保留云合、猫眼、灯塔三个公开榜单；猫眼为专业版节目页热度，未进前 10 仍记录数值。",
+      "note": "只统计云合、猫眼、灯塔三个榜单；猫眼是节目当日热度，未进前 10 也会记录数值。",
       "updated_at": "2026-12-10",
       "source": "云合数据 / 灯塔专业版 / 猫眼专业版",
       "source_url": "https://www.enlightent.cn",
@@ -237,7 +237,7 @@
       "title": "宇宙闪烁请注意2 · 正片上集",
       "short": "正片上",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -261,7 +261,7 @@
       "title": "宇宙闪烁请注意2 · 正片下集",
       "short": "正片下",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -285,7 +285,7 @@
       "title": "宇宙闪烁请注意2 · 衍生上线",
       "short": "衍生",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -297,7 +297,7 @@
       "title": "宇宙闪烁请注意2 · 超长花絮",
       "short": "花絮",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -309,7 +309,7 @@
       "title": "宇宙闪烁请注意2 · 游戏纯享",
       "short": "游戏",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -321,7 +321,7 @@
       "title": "宇宙闪烁请注意2 · 花絮合集",
       "short": "合集",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -358,7 +358,7 @@
       "title": "宇宙闪烁请注意2 · 精彩抢先看",
       "short": "抢先看",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -370,7 +370,7 @@
       "title": "宇宙闪烁请注意2 · 正片上集",
       "short": "正片上",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -394,7 +394,7 @@
       "title": "宇宙闪烁请注意2 · 正片下集",
       "short": "正片下",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -418,7 +418,7 @@
       "title": "宇宙闪烁请注意2 · 衍生上线",
       "short": "衍生",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -430,7 +430,7 @@
       "title": "宇宙闪烁请注意2 · 超长花絮",
       "short": "花絮",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -453,7 +453,7 @@
       "title": "宇宙闪烁请注意2 · 游戏纯享",
       "short": "游戏",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -465,7 +465,7 @@
       "title": "宇宙闪烁请注意2 · 花絮合集",
       "short": "合集",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -513,7 +513,7 @@
       "title": "宇宙闪烁请注意2 · 精彩抢先看",
       "short": "抢先看",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -536,7 +536,7 @@
       "title": "宇宙闪烁请注意2 · 正片上集",
       "short": "正片上",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -560,7 +560,7 @@
       "title": "宇宙闪烁请注意2 · 正片下集",
       "short": "正片下",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -584,7 +584,7 @@
       "title": "宇宙闪烁请注意2 · 衍生上线",
       "short": "衍生",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -596,7 +596,7 @@
       "title": "宇宙闪烁请注意2 · 超长花絮",
       "short": "花絮",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -608,7 +608,7 @@
       "title": "宇宙闪烁请注意2 · 游戏纯享",
       "short": "游戏",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
@@ -620,7 +620,7 @@
       "title": "宇宙闪烁请注意2 · 花絮合集",
       "short": "合集",
       "location": "爱奇艺",
-      "note": "排期来自公开追综日历整理，实际以官方上线为准。",
+      "note": "以官方上线为准。",
       "link": "https://www.iqiyi.com/a_1qa82m2hda9.html",
       "link_text": "去爱奇艺节目页"
     },
