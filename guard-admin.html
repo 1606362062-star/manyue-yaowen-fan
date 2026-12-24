@@ -147,6 +147,11 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     background: #fff2f7 !important;
     color: #b43d68 !important;
   }
+  .row-actions button.caught {
+    border-color: #d8c8e6 !important;
+    background: #f4eefb !important;
+    color: #715092 !important;
+  }
 </style>
 </head>
 <body>
@@ -492,6 +497,9 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
         '<div class="item-links">' + (links.length ? links.join(' · ') : '未填链接') +
         (it.report_text ? ' · 单独守护文案' : ' · 使用批次默认文案') + '</div>' +
         '<div class="row-actions"><button class="primary" type="button" data-edit-item="' + esc(it.id) + '">编辑/改状态</button>' +
+        (it.status === 'removed'
+          ? '<button class="primary" type="button" data-mark-pending="' + esc(it.id) + '">恢复待处理</button>'
+          : '<button class="caught" type="button" data-mark-removed="' + esc(it.id) + '">标记已被咔掉</button>') +
         '<button class="danger" type="button" data-delete-item="' + esc(it.id) + '">删除</button></div></article>';
     }).join('') : '<p class="empty">这个批次还没有条目。</p>';
   }
@@ -869,6 +877,21 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
       .then(function () { toast('条目已删除'); return loadData(); })
       .catch(function (err) { msg('删除失败：' + (err.message || ''), 'err'); });
   }
+  function setItemStatus(id, status) {
+    var item = state.items.filter(function (x) { return String(x.id) === String(id); })[0];
+    if (!item) return;
+    if (item.status === status) return;
+    api('/rest/v1/antiblack_tasks?id=eq.' + encodeURIComponent(id), {
+      method: 'PATCH',
+      body: { status: status, updated_at: new Date().toISOString() },
+      prefer: 'return=minimal'
+    }).then(function () {
+      toast(status === 'removed' ? '已标记为已被咔掉' : '已恢复为待处理');
+      return loadData();
+    }).catch(function (err) {
+      msg('状态更新失败：' + (err && err.message ? err.message : '请稍后再试'), 'err');
+    });
+  }
   function bulkAdd(event) {
     event.preventDefault();
     var b = batchById(state.selectedBatchId); if (!b) return;
@@ -983,6 +1006,10 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.65; }
     }
     var delItem = target.closest('[data-delete-item]');
     if (delItem) { deleteItem(delItem.getAttribute('data-delete-item')); return; }
+    var markRemoved = target.closest('[data-mark-removed]');
+    if (markRemoved) { setItemStatus(markRemoved.getAttribute('data-mark-removed'), 'removed'); return; }
+    var markPending = target.closest('[data-mark-pending]');
+    if (markPending) { setItemStatus(markPending.getAttribute('data-mark-pending'), 'pending'); return; }
   });
   document.addEventListener('keydown', function (event) {
     if (event.key === 'Escape' && !$('flatItemModal').hidden) resetFlatItemForm();
