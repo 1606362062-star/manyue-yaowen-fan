@@ -111,7 +111,9 @@ const suiteDue = FORCE || ageMin('weibo.json', ['meta.checked_at']) > 25;
 const hotDue = FORCE || ageMin('hotsearch.json', ['meta.checked_at']) > 9;
 const profileDue = FORCE || ageMin('douyin-profile.json', ['meta.checked_at']) > 29;
 const topicDue = FORCE || ageMin('topic-plays.json', ['meta.last_ok_at', 'meta.updated_at']) > 50;
-const musicDue = FORCE || (hour >= 20 && ageMin('music-platforms.json', ['meta.updated_at']) > 23 * 60);
+/* 音源看评论数：按北京日期每天刷一次，早上 7 点后再跑，当天没跑成后续每轮自动补。 */
+const musicAt = stampOf('music-platforms.json', ['meta.updated_at']);
+const musicDue = FORCE || ((hour + 8) % 24 >= 7 && (!musicAt || bjDay(new Date(musicAt)) !== bjDay(now)));
 const dailyRecord = readJson('daily-record.json');
 const dailyDue = FORCE || (hour >= 16 && (!dailyRecord || dailyRecord.date !== bjDay(now)));
 const maoyanVarietyDue = FORCE || ageMin('maoyan-variety.json', ['meta.checked_at']) > 6 * 60;
