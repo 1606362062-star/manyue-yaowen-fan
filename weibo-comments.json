@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:09:15.759Z",
+  "updatedAt": "2026-12-24T02:18:05.729Z",
   "results": {
     "1797244609940-4gbbir": {
       "requestId": "1797244609940-4gbbir",
@@ -963,6 +963,47 @@
         }
       ],
       "error": null
+    },
+    "1798022487234-r1zfw3": {
+      "requestId": "1798022487234-r1zfw3",
+      "status": "ok",
+      "generatedAt": "2026-12-24T02:18:05.729Z",
+      "keywords": [
+        "聚众闹事"
+      ],
+      "post": {
+        "mid": "5379356979106209",
+        "bid": "Rxir7CcWl",
+        "url": "https://m.weibo.cn/detail/5379356979106209",
+        "text": "在微博 #和时代少年团一起跨越2026#  迎接2027吧！ #非正式跨年派对#",
+        "author": "时代少年团",
+        "authorId": "6620842908",
+        "createdAt": "2026-12-23T10:35:10.000Z",
+        "commentsCount": 5195
+      },
+      "coverage": "guest",
+      "loginRequired": true,
+      "fetched": 47,
+      "matched": 1,
+      "totalReported": 5195,
+      "truncated": true,
+      "note": "游客访问只能获取热门第一页和最新前几页评论；更多评论需要登录微博后翻页。",
+      "comments": [
+        {
+          "id": "5379359972002172",
+          "text": "什么时候解决聚众闹事的粉丝",
+          "author": "妙笔生椰拿铁_",
+          "authorId": "5475443723",
+          "likes": 895,
+          "picCount": 0,
+          "createdAt": "2026-12-23T10:47:04.000Z",
+          "isReply": false,
+          "rootId": "5379359972002172",
+          "link": "https://m.weibo.cn/detail/5379356979106209?cid=5379359972002172",
+          "appLink": "https://weibo.cn/sinaurl?goto=sinaweibo%3A%2F%2Fdetailbulletincomment%3Fis_show_bulletin%3D3%26comment_id%3D5379359972002172"
+        }
+      ],
+      "error": null
     }
   },
   "handled": [
@@ -974,6 +1015,7 @@
     "1797251713534-qbjeol",
     "1797315401242-vs89c5",
     "1797322105164-j9bpcq",
-    "1797322145220-d7d4fr"
+    "1797322145220-d7d4fr",
+    "1798022487234-r1zfw3"
   ]
 }
