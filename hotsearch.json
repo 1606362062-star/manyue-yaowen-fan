@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T10:25:23.702Z",
+    "checked_at": "2026-12-24T10:35:23.363Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-24T10:15:24.798Z",
+    "previous_checked_at": "2026-12-24T10:25:23.702Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "特斯拉销量44万小米38万",
-      "hot": 1213782,
+      "hot": 1374587,
       "label": "新",
       "category": "汽车",
       "onboard_time": 1798105041,
@@ -25,18 +25,18 @@
     {
       "rank": 2,
       "word": "青稚的信只有反思",
-      "hot": 860307,
+      "hot": 880208,
       "label": "",
       "category": "电竞,综艺",
       "onboard_time": 1798098980,
-      "rank_delta": 4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9A%84%E4%BF%A1%E5%8F%AA%E6%9C%89%E5%8F%8D%E6%80%9D%23"
     },
     {
       "rank": 3,
       "word": "何以中国长城脊梁",
-      "hot": 686669,
+      "hot": 695399,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798096701,
@@ -47,18 +47,18 @@
     {
       "rank": 4,
       "word": "学生之间AI的使用差距已经拉开了",
-      "hot": 574531,
+      "hot": 488360,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798102220,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E4%B9%8B%E9%97%B4AI%E7%9A%84%E4%BD%BF%E7%94%A8%E5%B7%AE%E8%B7%9D%E5%B7%B2%E7%BB%8F%E6%8B%89%E5%BC%80%E4%BA%86%23"
     },
     {
       "rank": 5,
       "word": "新加坡巴士司机被击毙",
-      "hot": 362073,
+      "hot": 347933,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798101020,
@@ -69,30 +69,41 @@
     {
       "rank": 6,
       "word": "厉娜被易立竞看穿了",
-      "hot": 361411,
+      "hot": 341020,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798098081,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%A2%AB%E6%98%93%E7%AB%8B%E7%AB%9E%E7%9C%8B%E7%A9%BF%E4%BA%86%23"
     },
     {
       "rank": 7,
       "word": "腾讯龙虾只活了9个月",
-      "hot": 360876,
+      "hot": 305918,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798105581,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23"
     },
     {
       "rank": 8,
-      "word": "LV回应考虑降价入驻天猫",
-      "hot": 359914,
+      "word": "27岁紫雅在家中被捅10刀身亡",
+      "hot": 304308,
       "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798107381,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2327%E5%B2%81%E7%B4%AB%E9%9B%85%E5%9C%A8%E5%AE%B6%E4%B8%AD%E8%A2%AB%E6%8D%8510%E5%88%80%E8%BA%AB%E4%BA%A1%23"
+    },
+    {
+      "rank": 9,
+      "word": "LV回应考虑降价入驻天猫",
+      "hot": 289157,
+      "label": "",
       "category": "时尚",
       "onboard_time": 1798103060,
       "rank_delta": -1,
@@ -100,75 +111,64 @@
       "url": "https://s.weibo.com/weibo?q=%23LV%E5%9B%9E%E5%BA%94%E8%80%83%E8%99%91%E9%99%8D%E4%BB%B7%E5%85%A5%E9%A9%BB%E5%A4%A9%E7%8C%AB%23"
     },
     {
-      "rank": 9,
-      "word": "27岁紫雅在家中被捅10刀身亡",
-      "hot": 359240,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798107381,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2327%E5%B2%81%E7%B4%AB%E9%9B%85%E5%9C%A8%E5%AE%B6%E4%B8%AD%E8%A2%AB%E6%8D%8510%E5%88%80%E8%BA%AB%E4%BA%A1%23"
-    },
-    {
       "rank": 10,
       "word": "东宫 嫁金钗",
-      "hot": 358717,
+      "hot": 288919,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798085479,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E5%AE%AB%20%E5%AB%81%E9%87%91%E9%92%97%23"
     },
     {
       "rank": 11,
-      "word": "爸爸刚还清贷款就突然走了",
-      "hot": 357844,
-      "label": "热",
-      "category": "情感",
-      "onboard_time": 1798100900,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%88%B8%E7%88%B8%E5%88%9A%E8%BF%98%E6%B8%85%E8%B4%B7%E6%AC%BE%E5%B0%B1%E7%AA%81%E7%84%B6%E8%B5%B0%E4%BA%86%23"
-    },
-    {
-      "rank": 12,
-      "word": "央视起底社保挂靠代缴",
-      "hot": 357525,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798107320,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23"
-    },
-    {
-      "rank": 13,
       "word": "胖颖飞刀向两位赵丽颖道歉",
-      "hot": 356813,
-      "label": "新",
+      "hot": 288218,
+      "label": "热",
       "category": "艺人",
       "onboard_time": 1798103001,
-      "rank_delta": -2,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%83%96%E9%A2%96%E9%A3%9E%E5%88%80%E5%90%91%E4%B8%A4%E4%BD%8D%E8%B5%B5%E4%B8%BD%E9%A2%96%E9%81%93%E6%AD%89%23"
     },
     {
+      "rank": 12,
+      "word": "央视起底社保挂靠代缴",
+      "hot": 287382,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798107320,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23"
+    },
+    {
+      "rank": 13,
+      "word": "爸爸刚还清贷款就突然走了",
+      "hot": 287089,
+      "label": "热",
+      "category": "情感",
+      "onboard_time": 1798100900,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%88%B8%E7%88%B8%E5%88%9A%E8%BF%98%E6%B8%85%E8%B4%B7%E6%AC%BE%E5%B0%B1%E7%AA%81%E7%84%B6%E8%B5%B0%E4%BA%86%23"
+    },
+    {
       "rank": 14,
       "word": "王俊凯小学同桌晒旧照",
-      "hot": 355557,
+      "hot": 286600,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798106362,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%B0%8F%E5%AD%A6%E5%90%8C%E6%A1%8C%E6%99%92%E6%97%A7%E7%85%A7%23"
     },
     {
       "rank": 15,
       "word": "黄霄雲把工作人员脑袋当蛋糕底座",
-      "hot": 355193,
+      "hot": 286090,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798101801,
@@ -178,118 +178,107 @@
     },
     {
       "rank": 16,
-      "word": "许飞卖掉了写给厉娜的歌",
-      "hot": 353944,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798093700,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8D%96%E6%8E%89%E4%BA%86%E5%86%99%E7%BB%99%E5%8E%89%E5%A8%9C%E7%9A%84%E6%AD%8C%23"
-    },
-    {
-      "rank": 17,
       "word": "高考状元被父母改志愿后失踪26年",
-      "hot": 353655,
-      "label": "新",
+      "hot": 285574,
+      "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798102521,
-      "rank_delta": -4,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%80%83%E7%8A%B6%E5%85%83%E8%A2%AB%E7%88%B6%E6%AF%8D%E6%94%B9%E5%BF%97%E6%84%BF%E5%90%8E%E5%A4%B1%E8%B8%AA26%E5%B9%B4%23"
     },
     {
+      "rank": 17,
+      "word": "许飞卖掉了写给厉娜的歌",
+      "hot": 284687,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798093700,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8D%96%E6%8E%89%E4%BA%86%E5%86%99%E7%BB%99%E5%8E%89%E5%A8%9C%E7%9A%84%E6%AD%8C%23"
+    },
+    {
       "rank": 18,
       "word": "失业的人为何挂靠代缴社保",
-      "hot": 352867,
-      "label": "新",
+      "hot": 284059,
+      "label": "",
       "category": "民生新闻",
       "onboard_time": 1798102940,
-      "rank_delta": 6,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%B1%E4%B8%9A%E7%9A%84%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%E7%A4%BE%E4%BF%9D%23"
     },
     {
       "rank": 19,
-      "word": "黄多多VOGUE动态大片",
-      "hot": 352414,
-      "label": "",
-      "category": "时尚,艺人",
-      "onboard_time": 1798101741,
-      "rank_delta": 14,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9AVOGUE%E5%8A%A8%E6%80%81%E5%A4%A7%E7%89%87%23"
-    },
-    {
-      "rank": 20,
-      "word": "诈骗7亿买豪宅女友母亲霸房被拘",
-      "hot": 350394,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798107320,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AF%88%E9%AA%977%E4%BA%BF%E4%B9%B0%E8%B1%AA%E5%AE%85%E5%A5%B3%E5%8F%8B%E6%AF%8D%E4%BA%B2%E9%9C%B8%E6%88%BF%E8%A2%AB%E6%8B%98%23"
-    },
-    {
-      "rank": 21,
-      "word": "王子璇自己哭成那样还在安慰许飞",
-      "hot": 343750,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798104498,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E5%B7%B1%E5%93%AD%E6%88%90%E9%82%A3%E6%A0%B7%E8%BF%98%E5%9C%A8%E5%AE%89%E6%85%B0%E8%AE%B8%E9%A3%9E%23"
-    },
-    {
-      "rank": 22,
       "word": "上海出租车新规通过到施行仅1个月",
-      "hot": 340502,
+      "hot": 283607,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798107500,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 3,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E6%96%B0%E8%A7%84%E9%80%9A%E8%BF%87%E5%88%B0%E6%96%BD%E8%A1%8C%E4%BB%851%E4%B8%AA%E6%9C%88%23"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "word": "海尔专卖店好邻居天天见",
-      "hot": 338142,
+      "hot": 282832,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798107259,
-      "rank_delta": 13,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%B0%94%E4%B8%93%E5%8D%96%E5%BA%97%E5%A5%BD%E9%82%BB%E5%B1%85%E5%A4%A9%E5%A4%A9%E8%A7%81%23"
     },
     {
-      "rank": 24,
+      "rank": 21,
+      "word": "诈骗7亿买豪宅女友母亲霸房被拘",
+      "hot": 282278,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798107320,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AF%88%E9%AA%977%E4%BA%BF%E4%B9%B0%E8%B1%AA%E5%AE%85%E5%A5%B3%E5%8F%8B%E6%AF%8D%E4%BA%B2%E9%9C%B8%E6%88%BF%E8%A2%AB%E6%8B%98%23"
+    },
+    {
+      "rank": 22,
+      "word": "王子璇自己哭成那样还在安慰许飞",
+      "hot": 281744,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798104498,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E5%B7%B1%E5%93%AD%E6%88%90%E9%82%A3%E6%A0%B7%E8%BF%98%E5%9C%A8%E5%AE%89%E6%85%B0%E8%AE%B8%E9%A3%9E%23"
+    },
+    {
+      "rank": 23,
       "word": "女子来例假半小时换一片查出肌瘤",
-      "hot": 329995,
+      "hot": 281123,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798105460,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9D%A5%E4%BE%8B%E5%81%87%E5%8D%8A%E5%B0%8F%E6%97%B6%E6%8D%A2%E4%B8%80%E7%89%87%E6%9F%A5%E5%87%BA%E8%82%8C%E7%98%A4%23"
     },
     {
-      "rank": 25,
-      "word": "赵丽颖家小宣宝致歉说明",
-      "hot": 329417,
+      "rank": 24,
+      "word": "黄多多VOGUE动态大片",
+      "hot": 280807,
       "label": "",
-      "category": "艺人",
-      "onboard_time": 1798092081,
-      "rank_delta": -8,
+      "category": "时尚,艺人",
+      "onboard_time": 1798101741,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%AE%B6%E5%B0%8F%E5%AE%A3%E5%AE%9D%E8%87%B4%E6%AD%89%E8%AF%B4%E6%98%8E%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9AVOGUE%E5%8A%A8%E6%80%81%E5%A4%A7%E7%89%87%23"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "word": "肖战谍报补拍",
-      "hot": 325131,
+      "hot": 280165,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798104741,
@@ -298,570 +287,581 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%B0%8D%E6%8A%A5%E8%A1%A5%E6%8B%8D%23"
     },
     {
-      "rank": 27,
-      "word": "85花唯一二级演员",
-      "hot": 321788,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798100959,
-      "rank_delta": -1,
+      "rank": 26,
+      "word": "孟加拉国采购20架歼10CE",
+      "hot": 279049,
+      "label": "新",
+      "category": "军事",
+      "onboard_time": 1798106300,
+      "rank_delta": 7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2385%E8%8A%B1%E5%94%AF%E4%B8%80%E4%BA%8C%E7%BA%A7%E6%BC%94%E5%91%98%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%87%87%E8%B4%AD20%E6%9E%B6%E6%AD%BC10CE%23"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "word": "用了二十年苹果突然打开新世界了",
-      "hot": 309983,
+      "hot": 278744,
       "label": "",
       "category": "数码",
       "onboard_time": 1798095440,
-      "rank_delta": 3,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%A8%E4%BA%86%E4%BA%8C%E5%8D%81%E5%B9%B4%E8%8B%B9%E6%9E%9C%E7%AA%81%E7%84%B6%E6%89%93%E5%BC%80%E6%96%B0%E4%B8%96%E7%95%8C%E4%BA%86%23"
     },
     {
+      "rank": 28,
+      "word": "赵丽颖家小宣宝致歉说明",
+      "hot": 278452,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798092081,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%AE%B6%E5%B0%8F%E5%AE%A3%E5%AE%9D%E8%87%B4%E6%AD%89%E8%AF%B4%E6%98%8E%23"
+    },
+    {
       "rank": 29,
       "word": "追觅再获巨额贷款",
-      "hot": 309869,
+      "hot": 278421,
       "label": "",
       "category": "财经,互联网",
       "onboard_time": 1798094301,
-      "rank_delta": -20,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E8%A7%85%E5%86%8D%E8%8E%B7%E5%B7%A8%E9%A2%9D%E8%B4%B7%E6%AC%BE%23"
     },
     {
       "rank": 30,
       "word": "冬天煮一壶甘蔗金桔水",
-      "hot": 309246,
-      "label": "新",
+      "hot": 276327,
+      "label": "",
       "category": "美食",
       "onboard_time": 1798102881,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%A4%A9%E7%85%AE%E4%B8%80%E5%A3%B6%E7%94%98%E8%94%97%E9%87%91%E6%A1%94%E6%B0%B4%23"
     },
     {
       "rank": 31,
-      "word": "IVESBS歌谣大战牛仔裤红毯",
-      "hot": 308956,
+      "word": "谁领到了冠军的红包",
+      "hot": 273808,
       "label": "新",
-      "category": "演出",
-      "onboard_time": 1798106600,
-      "rank_delta": -10,
+      "category": "体育",
+      "onboard_time": 1798107320,
+      "rank_delta": 8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23IVESBS%E6%AD%8C%E8%B0%A3%E5%A4%A7%E6%88%98%E7%89%9B%E4%BB%94%E8%A3%A4%E7%BA%A2%E6%AF%AF%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%81%E9%A2%86%E5%88%B0%E4%BA%86%E5%86%A0%E5%86%9B%E7%9A%84%E7%BA%A2%E5%8C%85%23"
     },
     {
       "rank": 32,
-      "word": "花海九尾组队微博发红包",
-      "hot": 308470,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798106120,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E6%B5%B7%E4%B9%9D%E5%B0%BE%E7%BB%84%E9%98%9F%E5%BE%AE%E5%8D%9A%E5%8F%91%E7%BA%A2%E5%8C%85%23"
-    },
-    {
-      "rank": 33,
-      "word": "孟加拉国采购20架歼10CE",
-      "hot": 308147,
-      "label": "新",
-      "category": "军事",
-      "onboard_time": 1798106300,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%87%87%E8%B4%AD20%E6%9E%B6%E6%AD%BC10CE%23"
-    },
-    {
-      "rank": 34,
-      "word": "黑尾酱疑似再婚了",
-      "hot": 308015,
-      "label": "",
-      "category": "网红",
-      "onboard_time": 1798093101,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E5%B0%BE%E9%85%B1%E7%96%91%E4%BC%BC%E5%86%8D%E5%A9%9A%E4%BA%86%23"
-    },
-    {
-      "rank": 35,
-      "word": "谷爱凌染回黑发",
-      "hot": 307313,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798094001,
-      "rank_delta": 6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E7%88%B1%E5%87%8C%E6%9F%93%E5%9B%9E%E9%BB%91%E5%8F%91%23"
-    },
-    {
-      "rank": 36,
-      "word": "Bin续约BLG两年",
-      "hot": 306348,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798102762,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23Bin%E7%BB%AD%E7%BA%A6BLG%E4%B8%A4%E5%B9%B4%23"
-    },
-    {
-      "rank": 37,
       "word": "肖战冻得打哆嗦",
-      "hot": 305788,
+      "hot": 272257,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798107259,
-      "rank_delta": 10,
+      "rank_delta": 5,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%86%BB%E5%BE%97%E6%89%93%E5%93%86%E5%97%A6%23"
     },
     {
-      "rank": 38,
-      "word": "SBS节目单",
-      "hot": 305476,
+      "rank": 33,
+      "word": "花海九尾组队微博发红包",
+      "hot": 271531,
       "label": "新",
-      "category": "演出",
-      "onboard_time": 1798103721,
-      "rank_delta": 5,
+      "category": "电竞",
+      "onboard_time": 1798106120,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23SBS%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E6%B5%B7%E4%B9%9D%E5%B0%BE%E7%BB%84%E9%98%9F%E5%BE%AE%E5%8D%9A%E5%8F%91%E7%BA%A2%E5%8C%85%23"
     },
     {
-      "rank": 39,
-      "word": "谁领到了冠军的红包",
-      "hot": 304760,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798107320,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%81%E9%A2%86%E5%88%B0%E4%BA%86%E5%86%A0%E5%86%9B%E7%9A%84%E7%BA%A2%E5%8C%85%23"
-    },
-    {
-      "rank": 40,
-      "word": "以为文王是文吉儿王子璇",
-      "hot": 303818,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798101560,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E4%B8%BA%E6%96%87%E7%8E%8B%E6%98%AF%E6%96%87%E5%90%89%E5%84%BF%E7%8E%8B%E5%AD%90%E7%92%87%23"
-    },
-    {
-      "rank": 41,
-      "word": "花坛藏尸案儿子直接拒绝赔偿谈判",
-      "hot": 303594,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798106480,
-      "rank_delta": -21,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E5%9D%9B%E8%97%8F%E5%B0%B8%E6%A1%88%E5%84%BF%E5%AD%90%E7%9B%B4%E6%8E%A5%E6%8B%92%E7%BB%9D%E8%B5%94%E5%81%BF%E8%B0%88%E5%88%A4%23"
-    },
-    {
-      "rank": 42,
-      "word": "天津一学校现刺鼻异味停课",
-      "hot": 302678,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798107679,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E6%B4%A5%E4%B8%80%E5%AD%A6%E6%A0%A1%E7%8E%B0%E5%88%BA%E9%BC%BB%E5%BC%82%E5%91%B3%E5%81%9C%E8%AF%BE%23"
-    },
-    {
-      "rank": 43,
-      "word": "天津警方介入幼儿园虐童事件",
-      "hot": 301900,
-      "label": "新",
-      "category": "辟谣/通报",
-      "onboard_time": 1798102580,
-      "rank_delta": -18,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E6%B4%A5%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A5%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%99%90%E7%AB%A5%E4%BA%8B%E4%BB%B6%23"
-    },
-    {
-      "rank": 44,
+      "rank": 34,
       "word": "沈腾说票房男一也就京嫂敢提",
-      "hot": 301591,
+      "hot": 269363,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798102101,
-      "rank_delta": 0,
+      "rank_delta": 10,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%AF%B4%E7%A5%A8%E6%88%BF%E7%94%B7%E4%B8%80%E4%B9%9F%E5%B0%B1%E4%BA%AC%E5%AB%82%E6%95%A2%E6%8F%90%23"
     },
     {
-      "rank": 45,
+      "rank": 35,
+      "word": "天津警方介入幼儿园虐童事件",
+      "hot": 268564,
+      "label": "",
+      "category": "辟谣/通报",
+      "onboard_time": 1798102580,
+      "rank_delta": 8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E6%B4%A5%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A5%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%99%90%E7%AB%A5%E4%BA%8B%E4%BB%B6%23"
+    },
+    {
+      "rank": 36,
+      "word": "85花唯一二级演员",
+      "hot": 267073,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798100959,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2385%E8%8A%B1%E5%94%AF%E4%B8%80%E4%BA%8C%E7%BA%A7%E6%BC%94%E5%91%98%23"
+    },
+    {
+      "rank": 37,
+      "word": "黑尾酱疑似再婚了",
+      "hot": 252782,
+      "label": "",
+      "category": "网红",
+      "onboard_time": 1798093101,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E5%B0%BE%E9%85%B1%E7%96%91%E4%BC%BC%E5%86%8D%E5%A9%9A%E4%BA%86%23"
+    },
+    {
+      "rank": 38,
+      "word": "谷爱凌染回黑发",
+      "hot": 222357,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798094001,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%B7%E7%88%B1%E5%87%8C%E6%9F%93%E5%9B%9E%E9%BB%91%E5%8F%91%23"
+    },
+    {
+      "rank": 39,
+      "word": "天津一学校现刺鼻异味停课",
+      "hot": 218200,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798107679,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E6%B4%A5%E4%B8%80%E5%AD%A6%E6%A0%A1%E7%8E%B0%E5%88%BA%E9%BC%BB%E5%BC%82%E5%91%B3%E5%81%9C%E8%AF%BE%23"
+    },
+    {
+      "rank": 40,
+      "word": "Bin续约BLG两年",
+      "hot": 217204,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798102762,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23Bin%E7%BB%AD%E7%BA%A6BLG%E4%B8%A4%E5%B9%B4%23"
+    },
+    {
+      "rank": 41,
+      "word": "以为文王是文吉儿王子璇",
+      "hot": 171189,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798101560,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E4%B8%BA%E6%96%87%E7%8E%8B%E6%98%AF%E6%96%87%E5%90%89%E5%84%BF%E7%8E%8B%E5%AD%90%E7%92%87%23"
+    },
+    {
+      "rank": 42,
       "word": "张凌赫故意说没想金靖",
-      "hot": 300584,
+      "hot": 158904,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798104140,
-      "rank_delta": 0,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%95%85%E6%84%8F%E8%AF%B4%E6%B2%A1%E6%83%B3%E9%87%91%E9%9D%96%23"
     },
     {
-      "rank": 46,
-      "word": "杜兰特回应詹姆斯声明",
-      "hot": 300317,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798092860,
-      "rank_delta": -28,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%9C%E5%85%B0%E7%89%B9%E5%9B%9E%E5%BA%94%E8%A9%B9%E5%A7%86%E6%96%AF%E5%A3%B0%E6%98%8E%23"
-    },
-    {
-      "rank": 47,
-      "word": "米其林酒店总厨用享界G9做圣诞餐",
-      "hot": 299816,
+      "rank": 43,
+      "word": "收养宫百万救援中心开通国内账号",
+      "hot": 157400,
       "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798105640,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E5%85%B6%E6%9E%97%E9%85%92%E5%BA%97%E6%80%BB%E5%8E%A8%E7%94%A8%E4%BA%AB%E7%95%8CG9%E5%81%9A%E5%9C%A3%E8%AF%9E%E9%A4%90%23"
+      "category": "民生新闻",
+      "onboard_time": 1798107500,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%94%B6%E5%85%BB%E5%AE%AB%E7%99%BE%E4%B8%87%E6%95%91%E6%8F%B4%E4%B8%AD%E5%BF%83%E5%BC%80%E9%80%9A%E5%9B%BD%E5%86%85%E8%B4%A6%E5%8F%B7%23"
     },
     {
-      "rank": 48,
-      "word": "杨幂 重名",
-      "hot": 298780,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798095920,
-      "rank_delta": -8,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E5%B9%82%20%E9%87%8D%E5%90%8D%23"
+      "rank": 44,
+      "word": "AI一天 人间一年",
+      "hot": 142408,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798108040,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23AI%E4%B8%80%E5%A4%A9%20%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4%23"
     },
     {
-      "rank": 49,
+      "rank": 45,
+      "word": "SBS节目单",
+      "hot": 142021,
+      "label": "新",
+      "category": "演出",
+      "onboard_time": 1798103721,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23SBS%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+    },
+    {
+      "rank": 46,
       "word": "L3落地后你在车上能干点啥",
-      "hot": 298117,
+      "hot": 133740,
       "label": "新",
       "category": "汽车",
       "onboard_time": 1798107440,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 3,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23L3%E8%90%BD%E5%9C%B0%E5%90%8E%E4%BD%A0%E5%9C%A8%E8%BD%A6%E4%B8%8A%E8%83%BD%E5%B9%B2%E7%82%B9%E5%95%A5%23"
     },
     {
-      "rank": 50,
+      "rank": 47,
+      "word": "朱令告别仪式哀乐选广陵散",
+      "hot": 132560,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798101920,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B1%E4%BB%A4%E5%91%8A%E5%88%AB%E4%BB%AA%E5%BC%8F%E5%93%80%E4%B9%90%E9%80%89%E5%B9%BF%E9%99%B5%E6%95%A3%23"
+    },
+    {
+      "rank": 48,
+      "word": "中国短剧把老外看破防了",
+      "hot": 132402,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798090221,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%9F%AD%E5%89%A7%E6%8A%8A%E8%80%81%E5%A4%96%E7%9C%8B%E7%A0%B4%E9%98%B2%E4%BA%86%23"
+    },
+    {
+      "rank": 49,
       "word": "油价25日起下调",
-      "hot": 297491,
+      "hot": 131193,
       "label": "",
       "category": "财经",
       "onboard_time": 1798097541,
-      "rank_delta": -20,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%B9%E4%BB%B725%E6%97%A5%E8%B5%B7%E4%B8%8B%E8%B0%83%23"
+    },
+    {
+      "rank": 50,
+      "word": "米其林酒店总厨用享界G9做圣诞餐",
+      "hot": 130102,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798105640,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E5%85%B6%E6%9E%97%E9%85%92%E5%BA%97%E6%80%BB%E5%8E%A8%E7%94%A8%E4%BA%AB%E7%95%8CG9%E5%81%9A%E5%9C%A3%E8%AF%9E%E9%A4%90%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "特斯拉销量44万小米38万",
-      "hot": 1213782,
+      "hot": 1374587,
       "label": "新"
     },
     {
       "rank": 2,
       "word": "青稚的信只有反思",
-      "hot": 860307,
+      "hot": 880208,
       "label": ""
     },
     {
       "rank": 3,
       "word": "何以中国长城脊梁",
-      "hot": 686669,
+      "hot": 695399,
       "label": ""
     },
     {
       "rank": 4,
       "word": "学生之间AI的使用差距已经拉开了",
-      "hot": 574531,
+      "hot": 488360,
       "label": ""
     },
     {
       "rank": 5,
       "word": "新加坡巴士司机被击毙",
-      "hot": 362073,
+      "hot": 347933,
       "label": ""
     },
     {
       "rank": 6,
       "word": "厉娜被易立竞看穿了",
-      "hot": 361411,
+      "hot": 341020,
       "label": "热"
     },
     {
       "rank": 7,
       "word": "腾讯龙虾只活了9个月",
-      "hot": 360876,
+      "hot": 305918,
       "label": "新"
     },
     {
       "rank": 8,
-      "word": "LV回应考虑降价入驻天猫",
-      "hot": 359914,
+      "word": "27岁紫雅在家中被捅10刀身亡",
+      "hot": 304308,
       "label": "新"
     },
     {
       "rank": 9,
-      "word": "27岁紫雅在家中被捅10刀身亡",
-      "hot": 359240,
-      "label": "新"
+      "word": "LV回应考虑降价入驻天猫",
+      "hot": 289157,
+      "label": ""
     },
     {
       "rank": 10,
       "word": "东宫 嫁金钗",
-      "hot": 358717,
+      "hot": 288919,
       "label": ""
     },
     {
       "rank": 11,
-      "word": "爸爸刚还清贷款就突然走了",
-      "hot": 357844,
+      "word": "胖颖飞刀向两位赵丽颖道歉",
+      "hot": 288218,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "央视起底社保挂靠代缴",
-      "hot": 357525,
+      "hot": 287382,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "胖颖飞刀向两位赵丽颖道歉",
-      "hot": 356813,
-      "label": "新"
+      "word": "爸爸刚还清贷款就突然走了",
+      "hot": 287089,
+      "label": "热"
     },
     {
       "rank": 14,
       "word": "王俊凯小学同桌晒旧照",
-      "hot": 355557,
+      "hot": 286600,
       "label": "新"
     },
     {
       "rank": 15,
       "word": "黄霄雲把工作人员脑袋当蛋糕底座",
-      "hot": 355193,
+      "hot": 286090,
       "label": "热"
     },
     {
       "rank": 16,
-      "word": "许飞卖掉了写给厉娜的歌",
-      "hot": 353944,
+      "word": "高考状元被父母改志愿后失踪26年",
+      "hot": 285574,
       "label": "热"
     },
     {
       "rank": 17,
-      "word": "高考状元被父母改志愿后失踪26年",
-      "hot": 353655,
-      "label": "新"
+      "word": "许飞卖掉了写给厉娜的歌",
+      "hot": 284687,
+      "label": "热"
     },
     {
       "rank": 18,
       "word": "失业的人为何挂靠代缴社保",
-      "hot": 352867,
-      "label": "新"
-    },
-    {
-      "rank": 19,
-      "word": "黄多多VOGUE动态大片",
-      "hot": 352414,
+      "hot": 284059,
       "label": ""
     },
     {
+      "rank": 19,
+      "word": "上海出租车新规通过到施行仅1个月",
+      "hot": 283607,
+      "label": "新"
+    },
+    {
       "rank": 20,
-      "word": "诈骗7亿买豪宅女友母亲霸房被拘",
-      "hot": 350394,
+      "word": "海尔专卖店好邻居天天见",
+      "hot": 282832,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "王子璇自己哭成那样还在安慰许飞",
-      "hot": 343750,
+      "word": "诈骗7亿买豪宅女友母亲霸房被拘",
+      "hot": 282278,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "上海出租车新规通过到施行仅1个月",
-      "hot": 340502,
+      "word": "王子璇自己哭成那样还在安慰许飞",
+      "hot": 281744,
       "label": "新"
     },
     {
       "rank": 23,
-      "word": "海尔专卖店好邻居天天见",
-      "hot": 338142,
+      "word": "女子来例假半小时换一片查出肌瘤",
+      "hot": 281123,
       "label": "新"
     },
     {
       "rank": 24,
-      "word": "女子来例假半小时换一片查出肌瘤",
-      "hot": 329995,
-      "label": "新"
-    },
-    {
-      "rank": 25,
-      "word": "赵丽颖家小宣宝致歉说明",
-      "hot": 329417,
+      "word": "黄多多VOGUE动态大片",
+      "hot": 280807,
       "label": ""
     },
     {
-      "rank": 26,
+      "rank": 25,
       "word": "肖战谍报补拍",
-      "hot": 325131,
+      "hot": 280165,
+      "label": "新"
+    },
+    {
+      "rank": 26,
+      "word": "孟加拉国采购20架歼10CE",
+      "hot": 279049,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "85花唯一二级演员",
-      "hot": 321788,
+      "word": "用了二十年苹果突然打开新世界了",
+      "hot": 278744,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "用了二十年苹果突然打开新世界了",
-      "hot": 309983,
+      "word": "赵丽颖家小宣宝致歉说明",
+      "hot": 278452,
       "label": ""
     },
     {
       "rank": 29,
       "word": "追觅再获巨额贷款",
-      "hot": 309869,
+      "hot": 278421,
       "label": ""
     },
     {
       "rank": 30,
       "word": "冬天煮一壶甘蔗金桔水",
-      "hot": 309246,
-      "label": "新"
+      "hot": 276327,
+      "label": ""
     },
     {
       "rank": 31,
-      "word": "IVESBS歌谣大战牛仔裤红毯",
-      "hot": 308956,
+      "word": "谁领到了冠军的红包",
+      "hot": 273808,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "花海九尾组队微博发红包",
-      "hot": 308470,
+      "word": "肖战冻得打哆嗦",
+      "hot": 272257,
       "label": "新"
     },
     {
       "rank": 33,
-      "word": "孟加拉国采购20架歼10CE",
-      "hot": 308147,
+      "word": "花海九尾组队微博发红包",
+      "hot": 271531,
       "label": "新"
     },
     {
       "rank": 34,
-      "word": "黑尾酱疑似再婚了",
-      "hot": 308015,
+      "word": "沈腾说票房男一也就京嫂敢提",
+      "hot": 269363,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "谷爱凌染回黑发",
-      "hot": 307313,
+      "word": "天津警方介入幼儿园虐童事件",
+      "hot": 268564,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "Bin续约BLG两年",
-      "hot": 306348,
-      "label": "新"
+      "word": "85花唯一二级演员",
+      "hot": 267073,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "肖战冻得打哆嗦",
-      "hot": 305788,
-      "label": "新"
+      "word": "黑尾酱疑似再婚了",
+      "hot": 252782,
+      "label": ""
     },
     {
       "rank": 38,
-      "word": "SBS节目单",
-      "hot": 305476,
-      "label": "新"
+      "word": "谷爱凌染回黑发",
+      "hot": 222357,
+      "label": ""
     },
     {
       "rank": 39,
-      "word": "谁领到了冠军的红包",
-      "hot": 304760,
+      "word": "天津一学校现刺鼻异味停课",
+      "hot": 218200,
       "label": "新"
     },
     {
       "rank": 40,
-      "word": "以为文王是文吉儿王子璇",
-      "hot": 303818,
+      "word": "Bin续约BLG两年",
+      "hot": 217204,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "花坛藏尸案儿子直接拒绝赔偿谈判",
-      "hot": 303594,
-      "label": "新"
+      "word": "以为文王是文吉儿王子璇",
+      "hot": 171189,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "天津一学校现刺鼻异味停课",
-      "hot": 302678,
+      "word": "张凌赫故意说没想金靖",
+      "hot": 158904,
       "label": "新"
     },
     {
       "rank": 43,
-      "word": "天津警方介入幼儿园虐童事件",
-      "hot": 301900,
+      "word": "收养宫百万救援中心开通国内账号",
+      "hot": 157400,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "沈腾说票房男一也就京嫂敢提",
-      "hot": 301591,
-      "label": ""
+      "word": "AI一天 人间一年",
+      "hot": 142408,
+      "label": "新"
     },
     {
       "rank": 45,
-      "word": "张凌赫故意说没想金靖",
-      "hot": 300584,
+      "word": "SBS节目单",
+      "hot": 142021,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "杜兰特回应詹姆斯声明",
-      "hot": 300317,
-      "label": ""
-    },
-    {
-      "rank": 47,
-      "word": "米其林酒店总厨用享界G9做圣诞餐",
-      "hot": 299816,
+      "word": "L3落地后你在车上能干点啥",
+      "hot": 133740,
       "label": "新"
     },
     {
+      "rank": 47,
+      "word": "朱令告别仪式哀乐选广陵散",
+      "hot": 132560,
+      "label": ""
+    },
+    {
       "rank": 48,
-      "word": "杨幂 重名",
-      "hot": 298780,
+      "word": "中国短剧把老外看破防了",
+      "hot": 132402,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "L3落地后你在车上能干点啥",
-      "hot": 298117,
-      "label": "新"
+      "word": "油价25日起下调",
+      "hot": 131193,
+      "label": ""
     },
     {
       "rank": 50,
-      "word": "油价25日起下调",
-      "hot": 297491,
-      "label": ""
+      "word": "米其林酒店总厨用享界G9做圣诞餐",
+      "hot": 130102,
+      "label": "新"
     }
   ]
 }
