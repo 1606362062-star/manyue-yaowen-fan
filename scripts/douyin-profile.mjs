@@ -109,7 +109,7 @@ async function main() {
       checked_at: checkedAt,
       checked_at_bj: bjStamp(),
       updated_at: nowIso(),
-      note: '公开作品列表需签名，无法自动读取；仅按主页作品数是否增加判断更新'
+      note: '作品列表需登录才能读取，暂按主页作品数判断是否更新'
     },
     profile: {
       nickname: String(info.nickname || ''),

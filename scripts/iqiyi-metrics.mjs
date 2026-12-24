@@ -942,7 +942,7 @@ function emptySsBx() {
     platform: '芒果TV',
     status: 'not_supported',
     selectorLabel: '期数',
-    note: '节目在芒果TV播出，爱奇艺弹幕/评论接口不适用；暂未接入。',
+    note: '节目在芒果TV播出，爱奇艺暂无弹幕与评论数据。',
     episodes: [],
     danmakuTotal: null,
     commentsTotal: null,
@@ -964,7 +964,7 @@ async function main() {
     status: 'pending',
     focus: FOCUS_NAME,
     selectorLabel: '内容',
-    note: '数据取自宇宙闪烁请注意2节目页；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关公开内容',
+    note: '《宇宙闪烁请注意2》爱奇艺站内热度；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关内容',
     episodes: []
   };
 
@@ -995,7 +995,7 @@ async function main() {
       ys2.selectorLabel = '内容';
       ys2.note = hasEpisodes
         ? ''
-        : '数据取自宇宙闪烁请注意2节目页；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关公开内容';
+        : '《宇宙闪烁请注意2》爱奇艺站内热度；正片未上线时，未播、番外、发布会、宣传片照常展示，物料只保留刘耀文相关内容';
       if (!candidates.length) {
         ys2.status = 'empty';
         ys2.note = '暂无刘耀文相关公开物料；数值保持「-」。';

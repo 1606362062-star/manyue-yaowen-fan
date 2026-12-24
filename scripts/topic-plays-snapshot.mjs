@@ -197,7 +197,7 @@ async function main() {
       last_ok_at: okCount ? now.t : ((file.meta && file.meta.last_ok_at) || null),
       last_status: errors.length ? (okCount ? 'partial' : 'error') : 'ok',
       last_error: errors.length ? errors.join(' | ').slice(0, 300) : null,
-      note: '话题数据快照：每小时采集一次抖音公开话题累计播放量（#刘耀文 / #宇宙闪烁请注意 / #宇宙闪烁请注意2）；某个话题失败时保留旧值并记录 last_error。'
+      note: '抖音公开话题累计播放量（#刘耀文 / #宇宙闪烁请注意 / #宇宙闪烁请注意2），每小时更新；某个话题取不到时保留上一次数值。'
     };
     const tmp = OUT + '.tmp';
     fs.writeFileSync(tmp, JSON.stringify(file, null, 2) + '\n');

@@ -32,7 +32,7 @@ const VERBOSE = args.has('--verbose') || DRY;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const SOURCE = '微博热搜';
 const SOURCE_URL = 'https://weibo.com/';
-const NOTE = '热度为官方热度值，非阅读量；接口未提供阅读量/讨论量。';
+const NOTE = '热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。';
 const MAX_ITEMS = 50;
 const APIS = [
   {
