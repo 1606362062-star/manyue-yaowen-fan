@@ -80,6 +80,11 @@ jobs:
             node scripts/collect-sync.mjs --group=${{ matrix.group }}
           fi
 
+      - name: Probe iQiyi sources
+        if: always() && matrix.group == 'iqiyi'
+        continue-on-error: true
+        run: node scripts/probe-iqiyi.mjs
+
       - name: Ensure source status exists
         if: always()
         run: |
