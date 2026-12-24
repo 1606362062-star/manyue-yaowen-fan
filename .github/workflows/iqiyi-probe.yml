@@ -1,0 +1,28 @@
+# 只读诊断：确认爱奇艺选集能从哪个公开入口拿到，不写任何数据文件。
+name: iQiyi probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: iqiyi-probe
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Probe iQiyi sources
+        run: node scripts/probe-iqiyi.mjs
