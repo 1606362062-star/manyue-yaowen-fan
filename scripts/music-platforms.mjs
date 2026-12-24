@@ -25,12 +25,15 @@ const log = (...p) => { if (VERBOSE) console.log('[music]', ...p); };
 const UA_MOBILE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148';
 const UA_DESKTOP = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36';
 
-/* 26 首曲目：个人发行 + 声生不息现场 / 合作曲；netease 为网易云歌曲 id，
+/* 曲目清单：个人发行 + 声生不息现场 / 合作曲；netease 为网易云歌曲 id，
    qqMid / kugouHash 用于平台未收录同名版本时精确定位。 */
 const CATALOG = [
+  { key: 'nishinixinnei', name: '你是我心内的一首歌 (Live)', album: '声生不息·天涯共此时 第5期', netease: 3674909518, qqMid: '004A5INP0zQYjZ', kugouHash: '4904e2e55c895f305487dcb56921946a', kind: 'live-collab', release: '2026-12-18', duration: 198 },
+  { key: 'qiasi', name: '恰似你的温柔 (Live)', album: '声生不息·天涯共此时 第5期', netease: 3674909515, qqMid: '003LlkZB22pM9I', kugouHash: 'fcadb73f383e014df1311afe53b1fbc6', kind: 'live-collab', release: '2026-12-18', duration: 269 },
   { key: 'kule', name: '哭了 (Live)', album: '声生不息·天涯共此时 第4期', netease: 3472060612, qqMid: '003QQD9I3pVeiP', kugouHash: '18aa2c2bf00e787a02dcc7d176c150bc', kind: 'live-collab', release: '2026-12-11', duration: 219 },
   { key: 'lovelovelove', name: 'Love Love Love (Live)', album: '声生不息·天涯共此时 第1期', netease: 3463596854, qqMid: '000Oj1uf1EMT9K', kugouHash: 'f24be7c68a9d571d9580310948614b55', kind: 'live', release: '2026-11-20', duration: 187 },
   { key: 'xianyu', name: '憨人+咸鱼 (Live)', album: '声生不息·天涯共此时 第1期', netease: 3463596829, qqMid: '000zo8Io1m7wkC', kugouHash: '74c148d896618d93feb78e79760362eb', kind: 'live-collab', release: '2026-11-20', duration: 245 },
+  { key: 'guangyin', name: '光阴的故事 (Live)', album: '声生不息·天涯共此时 第1期', netease: 3463598909, qqMid: '002oEHeZ3girON', kugouHash: '62407c25c34c9837e2857f2e2b32ec34', kind: 'live-collab', release: '2026-11-20', duration: 222 },
   { key: 'dontstop', name: "DON'T STOP", album: "DON'T STOP", netease: null, qqMid: '001oOfjE2W6hhF', kugouHash: '4341629ebefd818961cbc53926c463b0', kind: 'single', release: '2026-08-05', duration: 189 },
   { key: 'upit', name: 'UP IT', album: 'UP IT', netease: null, qqMid: '003envMt4H3x7x', kugouHash: 'ddee03fc551150d2d969b0b9099d86d0', kind: 'single', release: '2026-07-06', duration: 151 },
   { key: '2many', name: '2 MANY', album: '2 MANY', netease: 3370451047, kind: 'single' },
@@ -55,6 +58,10 @@ const CATALOG = [
   { key: 'xiangzheni', name: '想着你', album: '想着你', netease: 1868388113, kind: 'single' },
   { key: 'rangyirang', name: '让一让', album: '想着你', netease: 1868388114, kind: 'single' }
 ];
+
+/* 声生不息每期都会新增现场曲，靠人工补录总会漏；用网易云歌手页自动发现。 */
+const NETEASE_ARTIST = 31155501;
+const SSBX_ALBUM_RE = /声生不息/;
 
 const PLATFORMS = {
   qq: {
@@ -183,6 +190,44 @@ async function fetchNeteaseMeta() {
   return {};
 }
 
+/* 扫描歌手页，把声生不息系列里尚未收录的现场曲补进 CATALOG；
+   个人发行单曲/MV 仍人工维护，避免把翻唱集锦一类现场误当成正式音源。
+   QQ音乐、酷狗的同名版本沿用下面的搜索逻辑定位，不需要预先写死 mid/hash。 */
+async function discoverSsbxSongs() {
+  const added = [];
+  for (let offset = 0; offset < 400; offset += 100) {
+    let list = [];
+    try {
+      const d = await fetchJson('https://music.163.com/api/v1/artist/songs?id=' + NETEASE_ARTIST +
+        '&limit=100&offset=' + offset, {
+        headers: { 'Referer': 'https://music.163.com/', 'User-Agent': UA_MOBILE }
+      });
+      list = Array.isArray(d.songs) ? d.songs : [];
+    } catch (e) {
+      log('ssbx discover', offset, e.message);
+      break;
+    }
+    list.forEach((s) => {
+      const album = (s.album || {}).name || '';
+      if (!SSBX_ALBUM_RE.test(album)) return;
+      if (s.id == null || CATALOG.some((c) => c.netease === s.id)) return;
+      const artists = Array.isArray(s.artists) ? s.artists : [];
+      added.push({
+        key: 'ssbx' + s.id,
+        name: s.name,
+        album,
+        netease: s.id,
+        kind: artists.length > 1 ? 'live-collab' : 'live',
+        release: releaseDate(s.publishTime || (s.album || {}).publishTime),
+        duration: durationSeconds(s.duration)
+      });
+    });
+    if (list.length < 100) break;
+    await sleep(400);
+  }
+  return added;
+}
+
 async function fetchNeteaseComments(song) {
   if (song.netease == null) return null;
   const url = 'https://music.163.com/api/v1/resource/comments/R_SO_4_' + song.netease + '?limit=1&offset=0';
@@ -291,19 +336,21 @@ async function qqSmartbox(keyword) {
 }
 
 async function qqFindMid(song) {
-  const tryKeywords = [song.name + ' 刘耀文', song.name, baseName(song.name) + ' 刘耀文'];
+  const tryKeywords = [song.name + ' 刘耀文', song.name, baseName(song.name) + ' 刘耀文', baseName(song.name)];
   for (const kw of tryKeywords) {
     try {
       const list = await qqSmartbox(kw);
-      const hits = list.filter((x) => nameLike(x.name, song.name) && /刘耀文/.test(x.singer || ''));
-      if (!hits.length) continue;
-      if (hits.length === 1) return { mid: hits[0].mid, name: hits[0].name, singer: hits[0].singer };
-      /* 多个同名版本时，用详情接口比对专辑名 */
-      for (const hit of hits) {
+      /* smartbox 标题不带 (Live)，团体现场又只列前几位歌手，所以先按同名筛，再靠专辑名确认。 */
+      const named = list.filter((x) => nameLike(x.name, song.name) || norm(x.name) === norm(baseName(song.name)));
+      const bySinger = named.filter((x) => /刘耀文/.test(x.singer || ''));
+      const pool = bySinger.length ? bySinger : named;
+      if (!pool.length) continue;
+      for (const hit of pool.slice(0, 6)) {
         const album = await qqSongAlbum(hit.mid);
         if (album && norm(album) === norm(song.album)) return { mid: hit.mid, name: hit.name, singer: hit.singer };
       }
-      return { mid: hits[0].mid, name: hits[0].name, singer: hits[0].singer };
+      /* 本人只有一个同名版本时直接采用；多版本又对不上专辑名就返回 null，页面显示 “—” 而不是猜一个。 */
+      if (bySinger.length === 1) return { mid: bySinger[0].mid, name: bySinger[0].name, singer: bySinger[0].singer };
     } catch (e) {
       log('qq smartbox error', song.name, e.message);
     }
@@ -417,6 +464,11 @@ async function qqComments(env, mid) {
 
 /* ---------- 主流程 ---------- */
 async function main() {
+  const discovered = await discoverSsbxSongs();
+  if (discovered.length) {
+    discovered.forEach((song) => CATALOG.push(song));
+    log('ssbx added', discovered.map((s) => s.name + ' ' + s.release).join(' / '));
+  }
   const metaMap = await fetchNeteaseMeta();
   log('netease meta', Object.keys(metaMap).length);
 
@@ -525,6 +577,9 @@ async function main() {
     }
   });
   log('qq comments ok', qqOk);
+
+  /* 新歌（含自动发现的）按发行日期从新到旧展示；日期相同的保持原有顺序。 */
+  songs.sort((a, b) => String(b.release || '').localeCompare(String(a.release || '')));
 
   const totals = {};
   Object.keys(PLATFORMS).forEach((key) => {
