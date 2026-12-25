@@ -24,9 +24,9 @@ on:
         default: '100'
         type: string
       scan:
-        description: '最多扫描评论数（上限 8000）'
+        description: '最多扫描评论数（上限 20000）'
         required: false
-        default: '2500'
+        default: '8000'
         type: string
 
 permissions:
@@ -39,7 +39,7 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
