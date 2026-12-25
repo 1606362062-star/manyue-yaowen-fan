@@ -6,13 +6,16 @@
  *   WB_REQUEST_ID  请求 id（结果按它归档）
  *   WB_URL         微博链接（也接受纯 mid/bid，或包含链接的分享文案）
  *   WB_KEYWORDS    关键词（空格 / 逗号 / 顿号分隔；留空表示不过滤）
- *   WB_MAX         最多返回多少条（默认 100，上限 200）
+ *   WB_MAX         最多返回多少条（默认 100，上限 500）
+ *   WB_SCAN        最多扫多少条评论（默认 2500，上限 8000）
  *   WB_OUT         可选：输出文件，默认 weibo-comments.json
  *   WB_DRY         可选：1 时只打印、不写文件
  *
  * 说明：
- *   - 只用 m.weibo.cn 的公开访客接口，不登录、不读账号 Cookie；
- *   - 同时抓热评和热评下已返回的回复；
+ *   - 只用微博公开访客接口（genvisitor2 的 SUB/SUBP），不登录、不读账号 Cookie；
+ *   - m.weibo.cn 的 hotflow 只能翻到 ~500 条，所以再用 weibo.com 的
+ *     ajax/statuses/buildComments?flow=1 按时间翻页，访客态能稳定翻上千条；
+ *   - 桌面接口被挡时自动退回手机热评 + 最新几页，不影响出结果；
  *   - 评论直达链接使用已在浏览器验证过的
  *     https://m.weibo.cn/detail/<博文id>?comment_id=<评论id>；
  *   - 抓取失败也会写一条 status=error 的结果，让页面能显示原因。
@@ -26,11 +29,17 @@ const REQUEST_ID = String(process.env.WB_REQUEST_ID || ('manual-' + Date.now()))
 const RAW_URL = String(process.env.WB_URL || process.env.WB_MID || '').trim();
 const RAW_KEYWORDS = String(process.env.WB_KEYWORDS || '');
 const DRY = process.env.WB_DRY === '1';
-const MAX_RESULTS = clamp(Number(process.env.WB_MAX) || 20, 1, 20);
-const MAX_FETCH = 1500;
-const MAX_PAGES = 40;
+const MAX_RESULTS = clamp(Number(process.env.WB_MAX) || 100, 1, 500);
+/* WB_SCAN：最多扫多少条评论。按时间翻页没有热评接口那道 500 条的墙，默认扫 2500 条。 */
+const SCAN_LIMIT = clamp(Number(process.env.WB_SCAN) || 2500, 50, 8000);
+const MAX_FETCH = 8000;
+const MAX_PAGES = 400;
 const FETCH_TIMEOUT_MS = 20000;
 const PAGE_GAP_MS = 700;
+const DESKTOP_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+const DESKTOP_GAP_MS = 260;
+/* 工作流硬超时 15 分钟，抓取只用到 8 分钟，剩下留给回写和提交 */
+const SCAN_BUDGET_MS = 8 * 60 * 1000;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const nowIso = () => new Date().toISOString();
@@ -64,7 +73,8 @@ function jsonpPayload(text) {
   return JSON.parse(text.slice(start + 1, end + 1));
 }
 
-async function createVisitorSession() {
+async function createVisitorSession(uaIn) {
+  const ua = String(uaIn || UA);
   const jar = new Map();
   const requestId = [...crypto.getRandomValues(new Uint8Array(16))]
     .map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -81,7 +91,7 @@ async function createVisitorSession() {
   const genRes = await fetchTimed('https://visitor.passport.weibo.cn/visitor/genvisitor2', {
     method: 'POST',
     headers: {
-      'user-agent': UA,
+      'user-agent': ua,
       'content-type': 'application/x-www-form-urlencoded',
       origin: 'https://visitor.passport.weibo.cn',
       referer: 'https://visitor.passport.weibo.cn/'
@@ -102,7 +112,7 @@ async function createVisitorSession() {
     '&w=2&c=' + encodeURIComponent(String(data.confidence || 100)) +
     '&gc=&cb=cross_domain&from=weibo&_rand=' + Math.random();
   const incRes = await fetchTimed(incUrl, {
-    headers: { 'user-agent': UA, referer: 'https://visitor.passport.weibo.cn/' },
+    headers: { 'user-agent': ua, referer: 'https://visitor.passport.weibo.cn/' },
     redirect: 'manual'
   });
   absorbCookies(jar, incRes);
@@ -110,11 +120,11 @@ async function createVisitorSession() {
   return jar;
 }
 
-async function openVisitorSession() {
+async function openVisitorSession(uaIn) {
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
-      return await createVisitorSession();
+      return await createVisitorSession(uaIn);
     } catch (e) {
       lastError = e;
       log('visitor session attempt ' + attempt + ' failed:', e.message);
@@ -207,6 +217,7 @@ function appCommentLink(comment, isReply) {
 }
 
 async function collect(session, postKey) {
+  const startedAt = Date.now();
   const cookie = cookieHeader(session);
   const headers = { 'user-agent': UA, cookie, referer: 'https://m.weibo.cn/status/' + encodeURIComponent(postKey) };
 
@@ -238,11 +249,11 @@ async function collect(session, postKey) {
   };
 
   const addItem = (item, isReply, parent) => {
-    if (!item || !item.id) return;
+    if (!item || !item.id) return false;
     const id = String(item.id);
-    if (seen.has(id)) return;
+    if (seen.has(id)) return false;
     const text = cleanText(item.text);
-    if (!text) return;
+    if (!text) return false;
     seen.add(id);
     const rootId = String(item.rootid || (parent && parent.id) || item.id);
     const likes = item.like_count !== undefined ? item.like_count : item.like_counts;
@@ -261,6 +272,7 @@ async function collect(session, postKey) {
     record.link = commentLink(mid, record, !!isReply);
     record.appLink = appCommentLink(record, !!isReply);
     collected.push(record);
+    return true;
   };
 
   const addHotflowData = (data) => {
@@ -273,8 +285,8 @@ async function collect(session, postKey) {
   };
 
   /* 游客访问时，微博在翻页（max_id / page>=3）会 302 登录；这里统一识别并停止。 */
-  const fetchJsonPage = async (url) => {
-    const res = await fetchTimed(url, { headers, redirect: 'manual' });
+  const fetchJsonPage = async (url, hdrs) => {
+    const res = await fetchTimed(url, { headers: hdrs || headers, redirect: 'manual' });
     if (res.status >= 300 && res.status < 400) {
       const loc = res.headers.get('location') || '';
       if (/passport|signin|login/i.test(loc)) loginRequired = true;
@@ -313,6 +325,52 @@ async function collect(session, postKey) {
     if (collected.length >= MAX_FETCH) break;
   }
 
+  /* 4) 桌面访客接口按时间翻页。热评接口翻到 ~500 条就断，这个没有那道墙，可以一直翻。 */
+  const loginBefore = loginRequired;
+  let deskScanned = 0;
+  let deskPages = 0;
+  let deskReason = '';
+  try {
+    const deskJar = await openVisitorSession(DESKTOP_UA);
+    const deskHeaders = {
+      'user-agent': DESKTOP_UA,
+      cookie: cookieHeader(deskJar),
+      referer: 'https://weibo.com/detail/' + encodeURIComponent(mid),
+      accept: 'application/json'
+    };
+    let maxId = 0;
+    let maxIdType = 1;
+    for (let page = 1; page <= MAX_PAGES; page += 1) {
+      if (collected.length >= MAX_FETCH) { deskReason = 'fetch-cap'; break; }
+      if (deskScanned >= SCAN_LIMIT) { deskReason = 'scan-cap'; break; }
+      if (Date.now() - startedAt > SCAN_BUDGET_MS) { deskReason = 'time-cap'; break; }
+      await sleep(DESKTOP_GAP_MS);
+      const url = 'https://weibo.com/ajax/statuses/buildComments?is_reload=' + (page === 1 ? '1' : '0') +
+        '&id=' + encodeURIComponent(mid) + '&is_show_bulletin=2&is_mix=0&count=50&flow=1' +
+        '&max_id=' + maxId + '&max_id_type=' + maxIdType + '&fetch_level=0';
+      const json = await fetchJsonPage(url, deskHeaders);
+      if (!json || json.ok !== 1) { deskReason = deskReason || (loginRequired ? 'login' : 'blocked'); break; }
+      const list = Array.isArray(json.data) ? json.data : [];
+      if (!list.length) { deskReason = 'end'; break; }
+      rememberTotal(json.total_number);
+      deskScanned += list.length;
+      deskPages = page;
+      for (const item of list) {
+        addItem(item, false, null);
+        for (const reply of (Array.isArray(item.comments) ? item.comments : [])) addItem(reply, true, item);
+      }
+      if (page % 25 === 0) log('desktop sweep page ' + page + ', scanned ' + deskScanned + ', kept ' + collected.length);
+      if (!json.max_id) { deskReason = 'end'; break; }
+      maxId = String(json.max_id);
+      if (json.max_id_type !== undefined) maxIdType = Number(json.max_id_type) || maxIdType;
+    }
+  } catch (e) {
+    deskReason = deskReason || 'error';
+    log('desktop sweep failed:', e && e.message ? e.message : String(e));
+  }
+  /* 桌面接口被登录墙挡掉不算整体失败：手机那几页仍是真实数据，别把它标成需要登录 */
+  loginRequired = loginBefore;
+
   const keywords = parseKeywords(RAW_KEYWORDS);
   const lowered = keywords.map((k) => k.toLowerCase());
   const matched = collected.filter((item) => {
@@ -322,6 +380,15 @@ async function collect(session, postKey) {
   }).sort((a, b) => b.likes - a.likes || String(a.id).localeCompare(String(b.id)));
   const incomplete = !!(totalReported && collected.length < totalReported);
   const truncated = incomplete || matched.length > MAX_RESULTS;
+  const noteMap = {
+    'scan-cap': '本次按时间翻了 ' + deskScanned + ' 条评论（到设定的扫描上限），更早的没有读；想要更全就调大扫描上限或分时段再跑一次。',
+    'time-cap': '本次抓取到达时间上限（已扫 ' + deskScanned + ' 条），更早的评论没有读。',
+    'fetch-cap': '已抓到单次保留上限（' + deskScanned + ' 条），更早的评论没有读。',
+    login: '微博对这台机器的翻页要求登录，只读到了热评和最新几页；隔一会儿再试通常能多拿一些。',
+    blocked: '桌面评论接口没连上（网络或风控），这次只读到热评和最新几页。',
+    error: '桌面评论接口读取中断，这次只读到热评和最新几页。'
+  };
+  const note = noteMap[deskReason] || (incomplete ? '微博访客能看到的评论列表本身少于接口报的总数，已把可见部分全部读完。' : '');
 
   return {
     requestId: REQUEST_ID,
@@ -329,15 +396,16 @@ async function collect(session, postKey) {
     generatedAt: nowIso(),
     keywords,
     post,
-    coverage: 'guest',
-    loginRequired: loginRequired || incomplete,
+    coverage: deskScanned ? 'time-sweep' : 'guest',
+    loginRequired: deskScanned ? false : loginRequired || incomplete,
     fetched: collected.length,
     matched: matched.length,
     totalReported,
+    scanned: deskScanned,
+    sweepPages: deskPages,
+    sweepReason: deskReason,
     truncated,
-    note: incomplete
-      ? '游客访问只能获取热门第一页和最新前几页评论；更多评论需要登录微博后翻页。'
-      : '',
+    note,
     comments: matched.slice(0, MAX_RESULTS),
     error: null
   };
@@ -378,7 +446,7 @@ function writeResult(result) {
   file.handled = handled.slice(-200);
   const ids = Object.keys(file.results).sort((a, b) =>
     String(file.results[b].generatedAt || '').localeCompare(String(file.results[a].generatedAt || '')));
-  ids.slice(20).forEach((id) => { delete file.results[id]; });
+  ids.slice(10).forEach((id) => { delete file.results[id]; });
   file.updatedAt = result.generatedAt;
   const tmp = OUT + '.tmp';
   fs.writeFileSync(tmp, JSON.stringify(file, null, 2) + '\n');
