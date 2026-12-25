@@ -30,7 +30,7 @@ const ALBUM_URL = 'https://www.iqiyi.com/a_1qa82m2hda9.html';
 const WINDOW_MS = 10 * 60 * 1000;
 const WINDOW_OPEN_MS = 5 * 60 * 1000;
 const COMMENT_BLOCK_TTL = 6 * 60 * 60 * 1000;
-const HEAT_FULL_MS = 7 * 24 * 60 * 60 * 1000;
+const HEAT_FULL_MS = 22 * 24 * 60 * 60 * 1000; /* 全分辨率留 22 天：第 8 天就降到 3 小时一个点，「上周同期」整列会对不上 */
 const HEAT_FINE_MS = 90 * 24 * 60 * 60 * 1000;
 const HEAT_KEEP_MS = 3 * 365 * 24 * 60 * 60 * 1000;
 const HEAT_MAX_POINTS = 6000;
@@ -734,7 +734,7 @@ async function fetchHeat() {
   if (value === null) throw new Error('heat not found');
   return value;
 }
-/* 热度历史压缩：近 7 天保留原始点；7–90 天降到 3 小时一个点；更早降到每天一个点。
+/* 热度历史压缩：近 22 天保留原始点（覆盖上周同期对比）；22–90 天降到 3 小时一个点；更早降到每天一个点。
    只压缩、不丢时间轴，保证几个月后打开仍能看到完整曲线。 */
 function trimHeat(list) {
   const now = Date.now();
