@@ -4876,7 +4876,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
               <input type="text" id="wbToolKeywords" placeholder="例如：开播 预约" autocomplete="off">
             </label>
             <div class="wb-tool-grid">
-              <label class="wb-field">最多返回（上限 500）
+              <label class="wb-field">最多返回（登录管理员上限 500，未登录上限 20）
                 <input type="number" id="wbToolMax" min="1" max="500" value="100">
               </label>
               <button type="submit" class="btn btn-primary" id="wbToolSubmit">提取评论</button>
@@ -13892,6 +13892,14 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         throw err;
       });
   }
+  function dispatchRequest(request, adminQueue) {
+    if (!adminQueue) return submitRequest(request);
+    return writeQueue(request).catch(function (err) {
+      var light = Object.assign({}, request, { inputs: Object.assign({}, request.inputs, { max: String(Math.min(20, Number(request.inputs.max) || 20)) }) });
+      setStatus('后台队列写入失败（' + (err && err.message ? err.message : '未知错误') + '），改走免登录通道，本次最多返回 20 条。', 'err');
+      return submitRequest(light);
+    });
+  }
   function submitRequest(request) {
     return api('/rest/v1/rpc/submit_weibo_comment_request', {
       method: 'POST',
@@ -14105,6 +14113,9 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       setStatus('请粘贴一条微博链接。', 'err');
       return;
     }
+    /* 公开提交接口在数据库侧限定 1-20 条；登录管理员后走后台队列，就能拿到最多 500 条 */
+    var adminQueue = !!readSession();
+    if (!adminQueue && max > 20) max = 20;
     var keywords = keywordsRaw.split(/[\s,，、;；|]+/).filter(Boolean).slice(0, 20);
     var id = String(Date.now()) + '-' + Math.random().toString(36).slice(2, 8);
     var request = {
@@ -14123,14 +14134,16 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var button = $('wbToolSubmit');
     if (button) { button.disabled = true; button.textContent = '提交中…'; }
     setStatus('正在提交提取请求…');
-    submitRequest(request).then(function () {
+    dispatchRequest(request, adminQueue).then(function () {
       saveLast({ id: id, url: url, keywords: keywordsRaw, max: max, at: request.at });
       currentRequest = request;
       var wrap = $('wbToolResults');
       var actions = $('wbToolActions');
       if (wrap) wrap.innerHTML = '';
       if (actions) actions.hidden = true;
-      setStatus('已提交给专用提取任务，翻页扫描约需 3~8 分钟，请保持页面打开。', 'ok');
+      setStatus(adminQueue
+        ? '已写入后台队列（本次最多返回 ' + max + ' 条），翻页扫描约需 3~8 分钟，请保持页面打开。'
+        : '已提交给专用提取任务，免登录通道单次最多 20 条；登录管理员后可放到 500 条。扫描约需 3~8 分钟。', 'ok');
       poll(request);
     }).catch(function (err) {
       if (err && (err.status === 404 || (err.data && String(err.data.code) === 'PGRST202'))) {
