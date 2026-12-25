@@ -1,4 +1,5 @@
-# 数据已由 sync-collect 接管，仅保留手动触发。
+# 数据已由 sync-collect 接管，仅保留手动触发。提交前会把 main 上的 heatHistory
+# 按时间戳并回来，不整份覆盖采样点（和 sync-collect 的 commit 作业同一套脚本）。
 name: Weibo snapshot
 
 on:
@@ -58,13 +59,34 @@ jobs:
 
       - name: Commit snapshot if changed
         run: |
-          if git diff --quiet -- weibo.json douyin-profile.json hotsearch.json rising-hot.json weibo-ent.json douyin-hot.json iqiyi-metrics.json mango-metrics.json iqiyi-rank.json maoyan-heat.json third-party.json; then
+          DATA_FILES="weibo.json douyin-profile.json hotsearch.json rising-hot.json weibo-ent.json douyin-hot.json iqiyi-metrics.json mango-metrics.json iqiyi-rank.json maoyan-heat.json third-party.json"
+          KEEP="${RUNNER_TEMP:-/tmp}/snapshot-head"
+          # 采集读的是本轮 checkout 时的 main。这中间 sync-collect 可能已经落了新的
+          # heatHistory 采样点，整份覆盖会把它们抹掉，所以提交前先对齐最新 main：
+          # 同一时间戳以本次采集为准，只把 main 独有的时间戳并回来。没有 heatHistory
+          # 的文件脚本自己会跳过，不产生改动。
+          align_history() {
+            local f out
+            mkdir -p "$KEEP" || return 0
+            for f in $DATA_FILES; do
+              [ -f "$f" ] || continue
+              if ! git cat-file -e "origin/main:$f" 2>/dev/null; then continue; fi
+              if ! git show "origin/main:$f" > "$KEEP/$f" 2>/dev/null; then continue; fi
+              out=$(node scripts/merge-heat-history.mjs --new="$f" --base="$KEEP/$f" 2>&1 || true)
+              case "$out" in *完成：*) echo "$out" ;; esac
+              rm -f "$KEEP/$f"
+            done
+            return 0
+          }
+          if git diff --quiet -- $DATA_FILES; then
             echo "No content change; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add weibo.json douyin-profile.json hotsearch.json rising-hot.json weibo-ent.json douyin-hot.json iqiyi-metrics.json mango-metrics.json iqiyi-rank.json maoyan-heat.json third-party.json
+          git fetch --no-tags origin main || echo "latest main 拉取失败，只能对齐 checkout 时的版本"
+          align_history
+          git add $DATA_FILES
           git commit -m "Update public snapshots [skip ci]"
           for i in 1 2 3 4; do
             git fetch origin main
@@ -72,6 +94,12 @@ jobs:
               git merge --abort 2>/dev/null || true
               sleep 5
               continue
+            fi
+            # -X ours 冲突时偏向本地，刚并进来的 main 采样点可能又被吃掉，推之前再对齐一次。
+            align_history
+            git add $DATA_FILES
+            if ! git diff --cached --quiet; then
+              git commit -m "Reconcile heatHistory with main [skip ci]" || true
             fi
             if git push origin HEAD:main; then
               exit 0
