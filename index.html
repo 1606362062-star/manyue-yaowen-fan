@@ -4863,7 +4863,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
           <div class="wb-tool-head">
             <div>
               <h3>微博评论提取</h3>
-              <p class="wb-tool-sub">按关键词提取一条微博下的评论，每条给出直达链接；一次约翻 2500 条评论，最多返回 500 条命中，通常 2~4 分钟出结果。</p>
+              <p class="wb-tool-sub">按关键词提取一条微博下的评论，每条给出直达链接；一次最多翻 8000 条评论、最多返回 500 条命中，通常 3~8 分钟出结果。</p>
               <p class="wb-tool-sub">全程不用登录微博。评论很多时会翻页扫描，结果上方会写明这次实际读到多少条、有没有被上限截断。</p>
             </div>
             <span class="tag" id="wbToolAuth">无需登录</span>
@@ -13956,7 +13956,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           setStatus('专用任务 12 分钟内没有返回结果，请稍后刷新页面或重新提交。', 'err');
           return;
         }
-        setStatus('正在翻页读取评论，约需 2~4 分钟…（已等待 ' + waited + ' 秒）', 'ok');
+        setStatus('正在翻页读取评论，约需 3~8 分钟…（已等待 ' + waited + ' 秒）', 'ok');
         pollTimer = setTimeout(tick, 2000);
       });
     }
@@ -14130,7 +14130,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       var actions = $('wbToolActions');
       if (wrap) wrap.innerHTML = '';
       if (actions) actions.hidden = true;
-      setStatus('已提交给专用提取任务，翻页扫描约需 2~4 分钟，请保持页面打开。', 'ok');
+      setStatus('已提交给专用提取任务，翻页扫描约需 3~8 分钟，请保持页面打开。', 'ok');
       poll(request);
     }).catch(function (err) {
       if (err && (err.status === 404 || (err.data && String(err.data.code) === 'PGRST202'))) {
