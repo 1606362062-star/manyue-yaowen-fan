@@ -1,42 +1,42 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T08:15:22.551Z",
+    "checked_at": "2026-12-25T08:25:24.524Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-25T08:05:24.261Z",
+    "previous_checked_at": "2026-12-25T08:15:22.551Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
-      "word": "哈利波特",
-      "hot": 2020961,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798184779,
-      "rank_delta": 7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%23"
-    },
-    {
-      "rank": 2,
       "word": "雷军点错了直播间",
-      "hot": 1541969,
+      "hot": 1631316,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798184960,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%82%B9%E9%94%99%E4%BA%86%E7%9B%B4%E6%92%AD%E9%97%B4%23"
     },
     {
+      "rank": 2,
+      "word": "哈利波特",
+      "hot": 1375974,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798184779,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%23"
+    },
+    {
       "rank": 3,
       "word": "三十项举措护航民营经济高质量发展",
-      "hot": 1535570,
+      "hot": 1199199,
       "label": "新",
       "category": "国内时政",
       "onboard_time": 1798183881,
@@ -47,18 +47,18 @@
     {
       "rank": 4,
       "word": "马天宇回应不和好",
-      "hot": 1534528,
+      "hot": 1177511,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798180281,
-      "rank_delta": 7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23"
     },
     {
       "rank": 5,
       "word": "上海司机一天跑3600像回十年前",
-      "hot": 1293108,
+      "hot": 1063607,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798184960,
@@ -69,139 +69,139 @@
     {
       "rank": 6,
       "word": "后会友期下期才是真结局",
-      "hot": 1274642,
-      "label": "热",
+      "hot": 893289,
+      "label": "",
       "category": "综艺",
       "onboard_time": 1798177102,
-      "rank_delta": -5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80%23"
     },
     {
       "rank": 7,
+      "word": "青稚两个小时太久了",
+      "hot": 475371,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798180882,
+      "rank_delta": 8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%A4%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%A4%AA%E4%B9%85%E4%BA%86%23"
+    },
+    {
+      "rank": 8,
+      "word": "哈利波特 腾讯不同步",
+      "hot": 473983,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798186101,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E8%85%BE%E8%AE%AF%E4%B8%8D%E5%90%8C%E6%AD%A5%23"
+    },
+    {
+      "rank": 9,
       "word": "县城体制内女性为什么难找对象",
-      "hot": 612753,
+      "hot": 450929,
       "label": "新",
       "category": "议题讨论",
       "onboard_time": 1798182141,
-      "rank_delta": -1,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BF%E5%9F%8E%E4%BD%93%E5%88%B6%E5%86%85%E5%A5%B3%E6%80%A7%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E6%89%BE%E5%AF%B9%E8%B1%A1%23"
     },
     {
-      "rank": 8,
-      "word": "许飞厉娜没和好",
-      "hot": 605894,
-      "label": "沸",
-      "category": "综艺",
-      "onboard_time": 1798172601,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD%23"
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "word": "微博年度报告",
-      "hot": 583875,
+      "hot": 405855,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798180824,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
     },
     {
-      "rank": 10,
-      "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
-      "hot": 563746,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798176020,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4%23"
-    },
-    {
       "rank": 11,
       "word": "马天宇张萌居然没和好",
-      "hot": 544175,
+      "hot": 405571,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798174280,
-      "rank_delta": -7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%23"
     },
     {
       "rank": 12,
       "word": "时代峰峻严峻至此了吗",
-      "hot": 525420,
+      "hot": 404919,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798185319,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%E4%B8%A5%E5%B3%BB%E8%87%B3%E6%AD%A4%E4%BA%86%E5%90%97%23"
     },
     {
       "rank": 13,
-      "word": "哈利波特 腾讯不同步",
-      "hot": 505517,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798186101,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E8%85%BE%E8%AE%AF%E4%B8%8D%E5%90%8C%E6%AD%A5%23"
+      "word": "许飞厉娜没和好",
+      "hot": 404417,
+      "label": "沸",
+      "category": "综艺",
+      "onboard_time": 1798172601,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD%23"
     },
     {
       "rank": 14,
       "word": "王一楠婆婆竟是上戏老师",
-      "hot": 504597,
+      "hot": 403342,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798185021,
-      "rank_delta": 9,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E6%A5%A0%E5%A9%86%E5%A9%86%E7%AB%9F%E6%98%AF%E4%B8%8A%E6%88%8F%E8%80%81%E5%B8%88%23"
     },
     {
       "rank": 15,
-      "word": "青稚两个小时太久了",
-      "hot": 486351,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798180882,
-      "rank_delta": 7,
+      "word": "马斯克称日本正走向消亡",
+      "hot": 402892,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798184600,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%A4%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%A4%AA%E4%B9%85%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1%23"
     },
     {
       "rank": 16,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 483588,
+      "hot": 402270,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798128681,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86%23"
     },
     {
       "rank": 17,
-      "word": "马斯克称日本正走向消亡",
-      "hot": 482224,
-      "label": "新",
-      "category": "海外新闻",
-      "onboard_time": 1798184600,
-      "rank_delta": -1,
+      "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
+      "hot": 401837,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798176020,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4%23"
     },
     {
       "rank": 18,
       "word": "AI的发展速度被严重低估了",
-      "hot": 478325,
+      "hot": 400978,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798170260,
@@ -212,128 +212,128 @@
     {
       "rank": 19,
       "word": "金智秀歌谣大战红毯",
-      "hot": 476119,
+      "hot": 400763,
       "label": "新",
       "category": "演出",
       "onboard_time": 1798186041,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%BA%E7%A7%80%E6%AD%8C%E8%B0%A3%E5%A4%A7%E6%88%98%E7%BA%A2%E6%AF%AF%23"
     },
     {
       "rank": 20,
       "word": "河南社保费缴费年度调整",
-      "hot": 472060,
+      "hot": 400059,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798186161,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%B3%E5%8D%97%E7%A4%BE%E4%BF%9D%E8%B4%B9%E7%BC%B4%E8%B4%B9%E5%B9%B4%E5%BA%A6%E8%B0%83%E6%95%B4%23"
     },
     {
       "rank": 21,
-      "word": "26岁规培女医生海边失联7天",
-      "hot": 470249,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798186041,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2326%E5%B2%81%E8%A7%84%E5%9F%B9%E5%A5%B3%E5%8C%BB%E7%94%9F%E6%B5%B7%E8%BE%B9%E5%A4%B1%E8%81%947%E5%A4%A9%23"
-    },
-    {
-      "rank": 22,
-      "word": "沈阳保洁大叔被上海冷到了",
-      "hot": 465987,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798185801,
-      "rank_delta": 13,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E8%A2%AB%E4%B8%8A%E6%B5%B7%E5%86%B7%E5%88%B0%E4%BA%86%23"
-    },
-    {
-      "rank": 23,
-      "word": "金晨被曝耍大牌",
-      "hot": 462775,
-      "label": "热",
-      "category": "艺人",
-      "onboard_time": 1798176982,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%A2%AB%E6%9B%9D%E8%80%8D%E5%A4%A7%E7%89%8C%23"
-    },
-    {
-      "rank": 24,
       "word": "张萌最后一天也是破罐破摔了",
-      "hot": 459739,
+      "hot": 399149,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798183702,
-      "rank_delta": -12,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9%E4%B9%9F%E6%98%AF%E7%A0%B4%E7%BD%90%E7%A0%B4%E6%91%94%E4%BA%86%23"
     },
     {
-      "rank": 25,
+      "rank": 22,
+      "word": "26岁规培女医生海边失联7天",
+      "hot": 398811,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798186041,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2326%E5%B2%81%E8%A7%84%E5%9F%B9%E5%A5%B3%E5%8C%BB%E7%94%9F%E6%B5%B7%E8%BE%B9%E5%A4%B1%E8%81%947%E5%A4%A9%23"
+    },
+    {
+      "rank": 23,
       "word": "新娘姓主父全国仅3000人",
-      "hot": 457841,
+      "hot": 397827,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798176861,
-      "rank_delta": -11,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%A8%98%E5%A7%93%E4%B8%BB%E7%88%B6%E5%85%A8%E5%9B%BD%E4%BB%853000%E4%BA%BA%23"
     },
     {
+      "rank": 24,
+      "word": "金晨被曝耍大牌",
+      "hot": 397487,
+      "label": "热",
+      "category": "艺人",
+      "onboard_time": 1798176982,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%A2%AB%E6%9B%9D%E8%80%8D%E5%A4%A7%E7%89%8C%23"
+    },
+    {
+      "rank": 25,
+      "word": "后会友期 耍我",
+      "hot": 396945,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798187001,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%80%8D%E6%88%91%23"
+    },
+    {
       "rank": 26,
       "word": "青稚白小纯十指相扣",
-      "hot": 451672,
+      "hot": 396384,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798177102,
-      "rank_delta": 5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8D%81%E6%8C%87%E7%9B%B8%E6%89%A3%23"
     },
     {
       "rank": 27,
-      "word": "许飞说现在不想和过去的厉娜做朋友",
-      "hot": 420191,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798184779,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E8%AF%B4%E7%8E%B0%E5%9C%A8%E4%B8%8D%E6%83%B3%E5%92%8C%E8%BF%87%E5%8E%BB%E7%9A%84%E5%8E%89%E5%A8%9C%E5%81%9A%E6%9C%8B%E5%8F%8B%23"
-    },
-    {
-      "rank": 28,
       "word": "A股",
-      "hot": 317981,
+      "hot": 396358,
       "label": "",
       "category": "财经",
       "onboard_time": 1798166479,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%23"
     },
     {
+      "rank": 28,
+      "word": "上海7米C罗雕像连夜拆除",
+      "hot": 396136,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798186820,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B77%E7%B1%B3C%E7%BD%97%E9%9B%95%E5%83%8F%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4%23"
+    },
+    {
       "rank": 29,
       "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 292949,
+      "hot": 396005,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798165460,
-      "rank_delta": -12,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%231.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23"
     },
     {
       "rank": 30,
       "word": "母亲冒用22岁女儿身份出境证件被收缴",
-      "hot": 284423,
+      "hot": 395746,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798176020,
@@ -343,85 +343,96 @@
     },
     {
       "rank": 31,
+      "word": "沈阳保洁大叔被上海冷到了",
+      "hot": 395569,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798185801,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E8%A2%AB%E4%B8%8A%E6%B5%B7%E5%86%B7%E5%88%B0%E4%BA%86%23"
+    },
+    {
+      "rank": 32,
+      "word": "厉娜掉粉1.5万许飞涨26.5万粉",
+      "hot": 395498,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798186701,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E6%8E%89%E7%B2%891.5%E4%B8%87%E8%AE%B8%E9%A3%9E%E6%B6%A826.5%E4%B8%87%E7%B2%89%23"
+    },
+    {
+      "rank": 33,
       "word": "白小纯说以朋友角度不是恋人角度",
-      "hot": 276111,
+      "hot": 257170,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798178181,
-      "rank_delta": -6,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E4%BB%A5%E6%9C%8B%E5%8F%8B%E8%A7%92%E5%BA%A6%E4%B8%8D%E6%98%AF%E6%81%8B%E4%BA%BA%E8%A7%92%E5%BA%A6%23"
     },
     {
-      "rank": 32,
-      "word": "王子璇文吉儿没结局",
-      "hot": 266117,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798173862,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E6%96%87%E5%90%89%E5%84%BF%E6%B2%A1%E7%BB%93%E5%B1%80%23"
-    },
-    {
-      "rank": 33,
+      "rank": 34,
       "word": "iPhone20Pro盖板曝光",
-      "hot": 265720,
+      "hot": 254809,
       "label": "",
       "category": "数码",
       "onboard_time": 1798176742,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23iPhone20Pro%E7%9B%96%E6%9D%BF%E6%9B%9D%E5%85%89%23"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "word": "有了电动车之后才知道的事",
-      "hot": 265461,
+      "hot": 222204,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798174403,
-      "rank_delta": -8,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9C%89%E4%BA%86%E7%94%B5%E5%8A%A8%E8%BD%A6%E4%B9%8B%E5%90%8E%E6%89%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B%23"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "word": "宝宝名字像新开楼盘",
-      "hot": 265029,
+      "hot": 221859,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798178421,
-      "rank_delta": -6,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E5%AE%9D%E5%90%8D%E5%AD%97%E5%83%8F%E6%96%B0%E5%BC%80%E6%A5%BC%E7%9B%98%23"
     },
     {
-      "rank": 36,
-      "word": "雷军直播车内车外温差超50度",
-      "hot": 264093,
+      "rank": 37,
+      "word": "女子花3万相亲被介绍负债4000万男子",
+      "hot": 221489,
       "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798185381,
-      "rank_delta": -2,
+      "category": "民生新闻",
+      "onboard_time": 1798184420,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%BD%A6%E5%86%85%E8%BD%A6%E5%A4%96%E6%B8%A9%E5%B7%AE%E8%B6%8550%E5%BA%A6%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%8A%B13%E4%B8%87%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4000%E4%B8%87%E7%94%B7%E5%AD%90%23"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "word": "年度报告",
-      "hot": 263945,
+      "hot": 220699,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798183220,
-      "rank_delta": -9,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "word": "一家四口减肥半年掉了159斤",
-      "hot": 263280,
+      "hot": 220656,
       "label": "",
       "category": "运动健身",
       "onboard_time": 1798176380,
@@ -430,31 +441,53 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E5%87%8F%E8%82%A5%E5%8D%8A%E5%B9%B4%E6%8E%89%E4%BA%86159%E6%96%A4%23"
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "word": "喜人后期你就惯着胡先煦吧",
+      "hot": 219638,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798186640,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA%E5%90%8E%E6%9C%9F%E4%BD%A0%E5%B0%B1%E6%83%AF%E7%9D%80%E8%83%A1%E5%85%88%E7%85%A6%E5%90%A7%23"
+    },
+    {
+      "rank": 41,
       "word": "曝时代峰峻艺人不参加跨年",
-      "hot": 262645,
+      "hot": 219432,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798185562,
-      "rank_delta": 2,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%E8%89%BA%E4%BA%BA%E4%B8%8D%E5%8F%82%E5%8A%A0%E8%B7%A8%E5%B9%B4%23"
     },
     {
-      "rank": 40,
-      "word": "女子花3万相亲被介绍负债4000万男子",
-      "hot": 262213,
+      "rank": 42,
+      "word": "雷军直播车内车外温差超50度",
+      "hot": 218900,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798184420,
-      "rank_delta": 5,
+      "category": "互联网",
+      "onboard_time": 1798185381,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%8A%B13%E4%B8%87%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4000%E4%B8%87%E7%94%B7%E5%AD%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%BD%A6%E5%86%85%E8%BD%A6%E5%A4%96%E6%B8%A9%E5%B7%AE%E8%B6%8550%E5%BA%A6%23"
     },
     {
-      "rank": 41,
+      "rank": 43,
+      "word": "午餐肉风波误伤了谁",
+      "hot": 218457,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798187062,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%88%E9%A4%90%E8%82%89%E9%A3%8E%E6%B3%A2%E8%AF%AF%E4%BC%A4%E4%BA%86%E8%B0%81%23"
+    },
+    {
+      "rank": 44,
       "word": "小胖 大家多来鞭策我就好了",
-      "hot": 261481,
+      "hot": 218033,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798185081,
@@ -463,53 +496,42 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E8%83%96%20%E5%A4%A7%E5%AE%B6%E5%A4%9A%E6%9D%A5%E9%9E%AD%E7%AD%96%E6%88%91%E5%B0%B1%E5%A5%BD%E4%BA%86%23"
     },
     {
-      "rank": 42,
-      "word": "王安宇看孔令美不觉得像白敬亭吗",
-      "hot": 261378,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798183581,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E7%9C%8B%E5%AD%94%E4%BB%A4%E7%BE%8E%E4%B8%8D%E8%A7%89%E5%BE%97%E5%83%8F%E7%99%BD%E6%95%AC%E4%BA%AD%E5%90%97%23"
-    },
-    {
-      "rank": 43,
-      "word": "杨超越 红了真好",
-      "hot": 260645,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798181542,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%20%E7%BA%A2%E4%BA%86%E7%9C%9F%E5%A5%BD%23"
-    },
-    {
-      "rank": 44,
+      "rank": 45,
       "word": "62岁阿姨每年换城市住3个月",
-      "hot": 259964,
+      "hot": 217310,
       "label": "新",
       "category": "情感",
       "onboard_time": 1798181840,
-      "rank_delta": 3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2362%E5%B2%81%E9%98%BF%E5%A7%A8%E6%AF%8F%E5%B9%B4%E6%8D%A2%E5%9F%8E%E5%B8%82%E4%BD%8F3%E4%B8%AA%E6%9C%88%23"
     },
     {
-      "rank": 45,
-      "word": "刘雨辰黄雅琼北京vlog",
-      "hot": 259503,
+      "rank": 46,
+      "word": "王安宇看孔令美不觉得像白敬亭吗",
+      "hot": 216591,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798181660,
-      "rank_delta": -6,
+      "category": "综艺",
+      "onboard_time": 1798183581,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E9%9B%A8%E8%BE%B0%E9%BB%84%E9%9B%85%E7%90%BC%E5%8C%97%E4%BA%ACvlog%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E7%9C%8B%E5%AD%94%E4%BB%A4%E7%BE%8E%E4%B8%8D%E8%A7%89%E5%BE%97%E5%83%8F%E7%99%BD%E6%95%AC%E4%BA%AD%E5%90%97%23"
     },
     {
-      "rank": 46,
+      "rank": 47,
+      "word": "杨超越 红了真好",
+      "hot": 216128,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798181542,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%20%E7%BA%A2%E4%BA%86%E7%9C%9F%E5%A5%BD%23"
+    },
+    {
+      "rank": 48,
       "word": "AI结婚",
-      "hot": 259096,
+      "hot": 215691,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798179202,
@@ -518,350 +540,328 @@
       "url": "https://s.weibo.com/weibo?q=%23AI%E7%BB%93%E5%A9%9A%23"
     },
     {
-      "rank": 47,
-      "word": "告别冬日米其林造型",
-      "hot": 258434,
-      "label": "新",
-      "category": "时尚",
-      "onboard_time": 1798186101,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%91%8A%E5%88%AB%E5%86%AC%E6%97%A5%E7%B1%B3%E5%85%B6%E6%9E%97%E9%80%A0%E5%9E%8B%23"
-    },
-    {
-      "rank": 48,
-      "word": "天冷脸蛋也要在线营业",
-      "hot": 258211,
-      "label": "新",
-      "category": "美妆",
-      "onboard_time": 1798184361,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E5%86%B7%E8%84%B8%E8%9B%8B%E4%B9%9F%E8%A6%81%E5%9C%A8%E7%BA%BF%E8%90%A5%E4%B8%9A%23"
-    },
-    {
       "rank": 49,
-      "word": "小胖回应陈王杯输了",
-      "hot": 257582,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798186401,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E8%83%96%E5%9B%9E%E5%BA%94%E9%99%88%E7%8E%8B%E6%9D%AF%E8%BE%93%E4%BA%86%23"
-    },
-    {
-      "rank": 50,
       "word": "蒙古遭遇白灾",
-      "hot": 256821,
+      "hot": 215193,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798169720,
-      "rank_delta": -4,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%92%99%E5%8F%A4%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%23"
+    },
+    {
+      "rank": 50,
+      "word": "告别冬日米其林造型",
+      "hot": 214640,
+      "label": "新",
+      "category": "时尚",
+      "onboard_time": 1798186101,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%91%8A%E5%88%AB%E5%86%AC%E6%97%A5%E7%B1%B3%E5%85%B6%E6%9E%97%E9%80%A0%E5%9E%8B%23"
     }
   ],
   "top": [
     {
       "rank": 1,
-      "word": "哈利波特",
-      "hot": 2020961,
+      "word": "雷军点错了直播间",
+      "hot": 1631316,
       "label": "新"
     },
     {
       "rank": 2,
-      "word": "雷军点错了直播间",
-      "hot": 1541969,
+      "word": "哈利波特",
+      "hot": 1375974,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "三十项举措护航民营经济高质量发展",
-      "hot": 1535570,
+      "hot": 1199199,
       "label": "新"
     },
     {
       "rank": 4,
       "word": "马天宇回应不和好",
-      "hot": 1534528,
+      "hot": 1177511,
       "label": "热"
     },
     {
       "rank": 5,
       "word": "上海司机一天跑3600像回十年前",
-      "hot": 1293108,
+      "hot": 1063607,
       "label": "新"
     },
     {
       "rank": 6,
       "word": "后会友期下期才是真结局",
-      "hot": 1274642,
-      "label": "热"
-    },
-    {
-      "rank": 7,
-      "word": "县城体制内女性为什么难找对象",
-      "hot": 612753,
-      "label": "新"
-    },
-    {
-      "rank": 8,
-      "word": "许飞厉娜没和好",
-      "hot": 605894,
-      "label": "沸"
-    },
-    {
-      "rank": 9,
-      "word": "微博年度报告",
-      "hot": 583875,
+      "hot": 893289,
       "label": ""
     },
     {
+      "rank": 7,
+      "word": "青稚两个小时太久了",
+      "hot": 475371,
+      "label": ""
+    },
+    {
+      "rank": 8,
+      "word": "哈利波特 腾讯不同步",
+      "hot": 473983,
+      "label": "新"
+    },
+    {
+      "rank": 9,
+      "word": "县城体制内女性为什么难找对象",
+      "hot": 450929,
+      "label": "新"
+    },
+    {
       "rank": 10,
-      "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
-      "hot": 563746,
+      "word": "微博年度报告",
+      "hot": 405855,
       "label": ""
     },
     {
       "rank": 11,
       "word": "马天宇张萌居然没和好",
-      "hot": 544175,
+      "hot": 405571,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "时代峰峻严峻至此了吗",
-      "hot": 525420,
+      "hot": 404919,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "哈利波特 腾讯不同步",
-      "hot": 505517,
-      "label": "新"
+      "word": "许飞厉娜没和好",
+      "hot": 404417,
+      "label": "沸"
     },
     {
       "rank": 14,
       "word": "王一楠婆婆竟是上戏老师",
-      "hot": 504597,
+      "hot": 403342,
       "label": "新"
     },
     {
       "rank": 15,
-      "word": "青稚两个小时太久了",
-      "hot": 486351,
-      "label": ""
+      "word": "马斯克称日本正走向消亡",
+      "hot": 402892,
+      "label": "新"
     },
     {
       "rank": 16,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 483588,
+      "hot": 402270,
       "label": "热"
     },
     {
       "rank": 17,
-      "word": "马斯克称日本正走向消亡",
-      "hot": 482224,
-      "label": "新"
+      "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
+      "hot": 401837,
+      "label": ""
     },
     {
       "rank": 18,
       "word": "AI的发展速度被严重低估了",
-      "hot": 478325,
+      "hot": 400978,
       "label": ""
     },
     {
       "rank": 19,
       "word": "金智秀歌谣大战红毯",
-      "hot": 476119,
+      "hot": 400763,
       "label": "新"
     },
     {
       "rank": 20,
       "word": "河南社保费缴费年度调整",
-      "hot": 472060,
+      "hot": 400059,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "26岁规培女医生海边失联7天",
-      "hot": 470249,
+      "word": "张萌最后一天也是破罐破摔了",
+      "hot": 399149,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "沈阳保洁大叔被上海冷到了",
-      "hot": 465987,
+      "word": "26岁规培女医生海边失联7天",
+      "hot": 398811,
       "label": "新"
     },
     {
       "rank": 23,
-      "word": "金晨被曝耍大牌",
-      "hot": 462775,
-      "label": "热"
+      "word": "新娘姓主父全国仅3000人",
+      "hot": 397827,
+      "label": ""
     },
     {
       "rank": 24,
-      "word": "张萌最后一天也是破罐破摔了",
-      "hot": 459739,
-      "label": "新"
+      "word": "金晨被曝耍大牌",
+      "hot": 397487,
+      "label": "热"
     },
     {
       "rank": 25,
-      "word": "新娘姓主父全国仅3000人",
-      "hot": 457841,
-      "label": ""
+      "word": "后会友期 耍我",
+      "hot": 396945,
+      "label": "新"
     },
     {
       "rank": 26,
       "word": "青稚白小纯十指相扣",
-      "hot": 451672,
+      "hot": 396384,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "许飞说现在不想和过去的厉娜做朋友",
-      "hot": 420191,
-      "label": "新"
+      "word": "A股",
+      "hot": 396358,
+      "label": ""
     },
     {
       "rank": 28,
-      "word": "A股",
-      "hot": 317981,
-      "label": ""
+      "word": "上海7米C罗雕像连夜拆除",
+      "hot": 396136,
+      "label": "新"
     },
     {
       "rank": 29,
       "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 292949,
+      "hot": 396005,
       "label": ""
     },
     {
       "rank": 30,
       "word": "母亲冒用22岁女儿身份出境证件被收缴",
-      "hot": 284423,
+      "hot": 395746,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "白小纯说以朋友角度不是恋人角度",
-      "hot": 276111,
-      "label": ""
+      "word": "沈阳保洁大叔被上海冷到了",
+      "hot": 395569,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "王子璇文吉儿没结局",
-      "hot": 266117,
-      "label": ""
+      "word": "厉娜掉粉1.5万许飞涨26.5万粉",
+      "hot": 395498,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "iPhone20Pro盖板曝光",
-      "hot": 265720,
+      "word": "白小纯说以朋友角度不是恋人角度",
+      "hot": 257170,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "有了电动车之后才知道的事",
-      "hot": 265461,
+      "word": "iPhone20Pro盖板曝光",
+      "hot": 254809,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "宝宝名字像新开楼盘",
-      "hot": 265029,
+      "word": "有了电动车之后才知道的事",
+      "hot": 222204,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "雷军直播车内车外温差超50度",
-      "hot": 264093,
-      "label": "新"
+      "word": "宝宝名字像新开楼盘",
+      "hot": 221859,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "年度报告",
-      "hot": 263945,
+      "word": "女子花3万相亲被介绍负债4000万男子",
+      "hot": 221489,
       "label": "新"
     },
     {
       "rank": 38,
-      "word": "一家四口减肥半年掉了159斤",
-      "hot": 263280,
-      "label": ""
-    },
-    {
-      "rank": 39,
-      "word": "曝时代峰峻艺人不参加跨年",
-      "hot": 262645,
+      "word": "年度报告",
+      "hot": 220699,
       "label": "新"
     },
     {
+      "rank": 39,
+      "word": "一家四口减肥半年掉了159斤",
+      "hot": 220656,
+      "label": ""
+    },
+    {
       "rank": 40,
-      "word": "女子花3万相亲被介绍负债4000万男子",
-      "hot": 262213,
+      "word": "喜人后期你就惯着胡先煦吧",
+      "hot": 219638,
       "label": "新"
     },
     {
       "rank": 41,
-      "word": "小胖 大家多来鞭策我就好了",
-      "hot": 261481,
+      "word": "曝时代峰峻艺人不参加跨年",
+      "hot": 219432,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "王安宇看孔令美不觉得像白敬亭吗",
-      "hot": 261378,
+      "word": "雷军直播车内车外温差超50度",
+      "hot": 218900,
       "label": "新"
     },
     {
       "rank": 43,
-      "word": "杨超越 红了真好",
-      "hot": 260645,
+      "word": "午餐肉风波误伤了谁",
+      "hot": 218457,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "62岁阿姨每年换城市住3个月",
-      "hot": 259964,
+      "word": "小胖 大家多来鞭策我就好了",
+      "hot": 218033,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "刘雨辰黄雅琼北京vlog",
-      "hot": 259503,
+      "word": "62岁阿姨每年换城市住3个月",
+      "hot": 217310,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "AI结婚",
-      "hot": 259096,
-      "label": ""
+      "word": "王安宇看孔令美不觉得像白敬亭吗",
+      "hot": 216591,
+      "label": "新"
     },
     {
       "rank": 47,
-      "word": "告别冬日米其林造型",
-      "hot": 258434,
-      "label": "新"
+      "word": "杨超越 红了真好",
+      "hot": 216128,
+      "label": ""
     },
     {
       "rank": 48,
-      "word": "天冷脸蛋也要在线营业",
-      "hot": 258211,
-      "label": "新"
+      "word": "AI结婚",
+      "hot": 215691,
+      "label": ""
     },
     {
       "rank": 49,
-      "word": "小胖回应陈王杯输了",
-      "hot": 257582,
-      "label": "新"
+      "word": "蒙古遭遇白灾",
+      "hot": 215193,
+      "label": ""
     },
     {
       "rank": 50,
-      "word": "蒙古遭遇白灾",
-      "hot": 256821,
-      "label": ""
+      "word": "告别冬日米其林造型",
+      "hot": 214640,
+      "label": "新"
     }
   ]
 }
