@@ -79,7 +79,7 @@ function processRequest(request, cfg) {
     WB_URL: String(inputs.url || ''),
     WB_KEYWORDS: String(inputs.keywords || ''),
     WB_MAX: String(inputs.max || '100'),
-    WB_SCAN: String(inputs.scan || '2500'),
+    WB_SCAN: String(inputs.scan || '8000'),
     WB_OUT: RESULT_PATH
   });
   const extracted = spawnSync(process.execPath, ['scripts/weibo-comments.mjs'], {
