@@ -4135,8 +4135,6 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
   .xh-table td.is-up { color: #4d6b52; }
   .xh-table td.is-down { color: #8b6262; }
   .xh-table td.is-empty { color: #b0b3b8; }
-  .xh-table td .xh-match-off { margin-left: 4px; color: #9a9da2; font-size: 9px; }
-  .xh-table td.is-far { opacity: .5; }
   .xh-table td.xh-empty-cell { padding: 16px 8px; color: #9a9da2; font-size: 10px; text-align: center; white-space: normal; }
 
   /* 团建任务卡 */
@@ -6873,10 +6871,6 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var best = xhNearestByMinute(pts, minute, XH_MATCH_TOL);
     return best ? { p: best, off: Math.round(Math.abs(best.m - minute)) } : null;
   }
-  function xhMatchNote(match) {
-    if (!match || match.off <= 5) return '';
-    return '<span class="xh-match-off">' + esc(heatClock(match.p.t)) + '</span>';
-  }
   function xhMatchTitle(label, match) {
     if (!match) return '';
     return ' title="' + esc(label + '：' + heatClock(match.p.t, true) + ' 的真实采样，相差 ' + match.off + ' 分钟') + '"';
@@ -7185,11 +7179,11 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       /* 开关关掉时只看「相邻时刻变化」；打开后只留同期对比三列，不重复展示变化列。 */
       return '<tr><td>' + esc(heatClock(p.t)) + '</td><td>' + xhNum(p.v) + '</td>' +
         (showWeekCol
-          ? '<td class="' + (weekSame ? '' : 'is-empty') + '"' + xhMatchTitle('上周同期', weekSame) + '>' + (weekSame ? xhNum(weekSame.p.v) + xhMatchNote(weekSame) : '—') + '</td>' +
-            '<td class="' + weekSameDeltaText.cls + (weekSame && weekSame.off > 30 ? ' is-far' : '') + '">' + weekSameDeltaText.text + '</td>'
+          ? '<td class="' + (weekSame ? '' : 'is-empty') + '"' + xhMatchTitle('上周同期', weekSame) + '>' + (weekSame ? xhNum(weekSame.p.v) : '—') + '</td>' +
+            '<td class="' + weekSameDeltaText.cls + '">' + weekSameDeltaText.text + '</td>'
           : '') +
         (showPrevCol
-          ? '<td class="' + sameText.cls + (same && same.off > 30 ? ' is-far' : '') + '"' + xhMatchTitle('前一日同期', same) + '>' + sameText.text + '</td>'
+          ? '<td class="' + sameText.cls + '"' + xhMatchTitle('前一日同期', same) + '>' + sameText.text + '</td>'
           : (!xhState.compare ? '<td class="' + adjText.cls + '">' + adjText.text + '</td>' : '')) +
         '</tr>';
     }).join('');
@@ -7234,7 +7228,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         compareNote +
         '<p class="xh-note">按时间倒序，最新的在最上面。' +
           (xhState.compare
-            ? '「上周同期」取上周同一天最接近该时刻的真实采样（1 小时内），灰色小字是实际采样时间；对不上的显示「—」，不做插值。'
+            ? '「上周同期」「较前一日」取对应那天最接近该时刻的真实采样（1 小时内），对不上的显示「—」，不做插值；长按可看实际采样时间。'
             : '「相邻时刻变化」是与上一个 30 分钟相比的差值；没有数据显示「—」。') + '</p>' +
       '</section>';
 
