@@ -7117,6 +7117,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var selPts = xhDayPoints(all, selected);
     var prevPts = xhDayPoints(all, xhDayAdd(selected, -1));
     var weekPts = xhDayPoints(all, xhDayAdd(selected, -7));
+    var showWeekCol = xhState.compare && weekPts.length > 0;
+    var showPrevCol = xhState.compare && prevPts.length > 0;
     /* 所选这一天（含前一天对比用的窗口）是否落在采集中断里，用于如实标注缺口。 */
     var outages = xhOutages(all);
     var dayStart = xhDayStart(selected);
@@ -7144,13 +7146,27 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       { key: 'prev', label: '前一日 ' + xhDayShort(xhDayAdd(selected, -1)), tipLabel: '前一日', color: XH_COLOR_PREV, width: 1.4, fill: false, pts: prevPts },
       { key: 'week', label: '上周同日 ' + xhDayShort(xhDayAdd(selected, -7)), tipLabel: '上周同日', color: XH_COLOR_WEEK, width: 1.3, fill: false, pts: weekPts }
     ];
-    var trendChart = (selPts.length || prevPts.length || weekPts.length)
-      ? xhChart(trendSeries, { grid: xhState.grid, aria: '宇宙闪烁请注意2 当日、前一日与上周同日的热度曲线' })
+    var trendLive = trendSeries.filter(function (s) { return s.pts.length; });
+    var trendChart = trendLive.length
+      ? xhChart(trendLive, { grid: xhState.grid, aria: '宇宙闪烁请注意2 当日、前一日与上周同日的热度曲线' })
       : '';
     var trendEmpty = trendChart ? '' : '<p class="xh-empty">' + (selOutage ? esc(outageText) : '这几天还没有数据。') + '</p>';
     var insuff = selPts.length === 1 ? '<p class="xh-note">这天只有 1 个数据，暂时连不成曲线。</p>' : '';
     /* 缺口标注：只在图中确实存在中断时说一句，曲线照旧断开，不做估算补数。 */
     var gapNote = selOutage ? '<p class="xh-note xh-gap">' + esc(outageText) + '</p>' : '';
+    /* 对比日整天空白时收起该列并说明原因；只缺半天则点明从几点起才有记录。 */
+    var compareNote = '';
+    if (xhState.compare) {
+      var notes = [];
+      if (!weekPts.length) notes.push('上周同期 ' + xhDayShort(xhDayAdd(selected, -7)) + ' 当天没有采集记录，该列已隐藏。');
+      if (!prevPts.length) notes.push('前一日 ' + xhDayShort(xhDayAdd(selected, -1)) + ' 当天没有采集记录，该列已隐藏。');
+      if (prevPts.length && selPts.length) {
+        var firstSel = Math.min.apply(null, selPts.map(function (p) { return p.t; }));
+        var firstPrev = Math.min.apply(null, prevPts.map(function (p) { return p.t; }));
+        if (firstPrev - firstSel > 2 * 3600 * 1000) notes.push(xhDayShort(xhDayAdd(selected, -1)) + ' 从 ' + heatClock(firstPrev) + ' 起才有记录，更早的行没有同期可比。');
+      }
+      if (notes.length) compareNote = '<p class="xh-note xh-gap">' + esc(notes.join('')) + '</p>';
+    }
 
     var detailPts = selPts.slice().sort(function (a, b) { return b.t - a.t; });
     var priorByT = {};
@@ -7168,15 +7184,17 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       var weekSameDeltaText = xhDeltaText(weekSame ? p.v - weekSame.p.v : null);
       /* 开关关掉时只看「相邻时刻变化」；打开后只留同期对比三列，不重复展示变化列。 */
       return '<tr><td>' + esc(heatClock(p.t)) + '</td><td>' + xhNum(p.v) + '</td>' +
-        (xhState.compare
+        (showWeekCol
           ? '<td class="' + (weekSame ? '' : 'is-empty') + '"' + xhMatchTitle('上周同期', weekSame) + '>' + (weekSame ? xhNum(weekSame.p.v) + xhMatchNote(weekSame) : '—') + '</td>' +
-            '<td class="' + weekSameDeltaText.cls + (weekSame && weekSame.off > 30 ? ' is-far' : '') + '">' + weekSameDeltaText.text + '</td>' +
-            '<td class="' + sameText.cls + (same && same.off > 30 ? ' is-far' : '') + '"' + xhMatchTitle('前一日同期', same) + '>' + sameText.text + '</td>'
-          : '<td class="' + adjText.cls + '">' + adjText.text + '</td>') +
+            '<td class="' + weekSameDeltaText.cls + (weekSame && weekSame.off > 30 ? ' is-far' : '') + '">' + weekSameDeltaText.text + '</td>'
+          : '') +
+        (showPrevCol
+          ? '<td class="' + sameText.cls + (same && same.off > 30 ? ' is-far' : '') + '"' + xhMatchTitle('前一日同期', same) + '>' + sameText.text + '</td>'
+          : (!xhState.compare ? '<td class="' + adjText.cls + '">' + adjText.text + '</td>' : '')) +
         '</tr>';
     }).join('');
     if (!rows) {
-      rows = '<tr><td colspan="' + (xhState.compare ? 5 : 3) + '" class="xh-empty-cell">' +
+      rows = '<tr><td colspan="' + (2 + (showWeekCol ? 2 : 0) + (showPrevCol ? 1 : 0) + (!xhState.compare ? 1 : 0)) + '" class="xh-empty-cell">' +
         (selOutage ? esc(outageText) : '这天还没有数据。') + '</td></tr>';
     }
 
@@ -7202,7 +7220,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         '<div class="xh-card-head"><div><h4>日内走势</h4><p class="xh-card-sub">' + esc(xhDayShort(selected)) + ' 对比 ' + esc(xhDayShort(xhDayAdd(selected, -1))) + ' / 上周同日</p></div>' +
           '<label class="xh-switch"><input type="checkbox" id="xhGridToggle"' + (xhState.grid ? ' checked' : '') + '><span class="xh-switch-track"></span>网格线</label></div>' +
         datePick +
-        xhSeriesLegend(trendSeries) +
+        xhSeriesLegend(trendLive) +
         (trendChart ? '<div class="xh-chart">' + trendChart + '<div class="xh-tip" role="status" hidden></div></div>' : trendEmpty) +
         insuff +
         gapNote +
@@ -7212,7 +7230,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         '<div class="xh-card-head"><div><h4>每日明细</h4><p class="xh-card-sub">' + esc(xhDayFull(selected)) + ' · ' + selPts.length + ' 个数据</p></div>' +
           '<button type="button" class="xh-compare' + (xhState.compare ? ' is-on' : '') + '" id="xhCompareBtn" aria-pressed="' + (xhState.compare ? 'true' : 'false') + '">' + (xhState.compare ? '隐藏同期对比' : '显示同期对比') + '</button></div>' +
         '<div class="xh-table-wrap"><table class="xh-table"><thead><tr><th>时间</th><th>热度值</th>' +
-          (xhState.compare ? '<th>上周同期</th><th>较上周</th><th>较前一日</th>' : '<th>相邻时刻变化</th>') + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+          (showWeekCol ? '<th>上周同期</th><th>较上周</th>' : '') + (showPrevCol ? '<th>较前一日</th>' : (!xhState.compare ? '<th>相邻时刻变化</th>' : '')) + '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        compareNote +
         '<p class="xh-note">按时间倒序，最新的在最上面。' +
           (xhState.compare
             ? '「上周同期」取上周同一天最接近该时刻的真实采样（1 小时内），灰色小字是实际采样时间；对不上的显示「—」，不做插值。'
