@@ -209,6 +209,8 @@ jobs:
             cp -a artifacts/.collect-status/. .collect-status/
           fi
           applied=0
+          merged=0
+          TMPD="${RUNNER_TEMP:-/tmp}"
           if [ -d artifacts ]; then
             while IFS= read -r f; do
               [ -z "$f" ] && continue
@@ -219,13 +221,27 @@ jobs:
                 echo "missing artifact file: $f"
                 exit 1
               fi
+              # 采集作业读的是本轮开始时的 main。这中间要是有人并回过采样点（或别的组
+              # 先落了一个新点），整份覆盖就会把它们抹掉，所以先留一份 main 版本，
+              # 落盘后按时间戳并回来自 main 的那部分；同一时间戳以本次采集值为准。
+              slug=$(printf '%s' "$f" | tr '/ ' '__')
+              keep="$TMPD/head-$slug"
+              if [ -f "$f" ]; then cp -a "$f" "$keep"; fi
               cp -a "artifacts/$f" "$f"
+              if [ -f "$keep" ]; then
+                out=$(node scripts/merge-heat-history.mjs --new="$f" --base="$keep" 2>&1 || true)
+                if [ -n "$out" ]; then echo "$out"; fi
+                case "$out" in *完成：*) merged=$((merged + 1)) ;; esac
+                rm -f "$keep"
+              fi
               applied=$((applied + 1))
             done < <(cat .collect-status/*.changed 2>/dev/null | sort -u)
           fi
           rm -rf artifacts
           echo "APPLIED_FILES=$applied"
           echo "APPLIED_FILES=$applied" >> "$GITHUB_ENV"
+          echo "MERGED_HEAT=$merged"
+          echo "MERGED_HEAT=$merged" >> "$GITHUB_ENV"
 
       - name: Merge collect health
         run: |
@@ -286,6 +302,7 @@ jobs:
             echo ""
             echo "- commit：\`$sha\`"
             echo "- 更新文件数：${APPLIED_FILES:-0}"
+            echo "- heatHistory 与 main 并回：${MERGED_HEAT:-0} 个文件（同时间戳以本次采集为准）"
             echo "- 超时跳过组：${SKIPPED_GROUPS:-无}"
             echo "- collect-health.json 已随本轮更新"
           } >> "$GITHUB_STEP_SUMMARY"
