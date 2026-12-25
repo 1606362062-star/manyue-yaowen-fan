@@ -4863,8 +4863,8 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
           <div class="wb-tool-head">
             <div>
               <h3>微博评论提取</h3>
-              <p class="wb-tool-sub">按关键词提取一条微博下的评论，每条给出直达链接；最多 20 条，通常 30~60 秒出结果。</p>
-              <p class="wb-tool-sub">未登录微博时只能读取热门第一页和最新几页评论，结果会标明读取范围。</p>
+              <p class="wb-tool-sub">按关键词提取一条微博下的评论，每条给出直达链接；一次约翻 2500 条评论，最多返回 500 条命中，通常 2~4 分钟出结果。</p>
+              <p class="wb-tool-sub">全程不用登录微博。评论很多时会翻页扫描，结果上方会写明这次实际读到多少条、有没有被上限截断。</p>
             </div>
             <span class="tag" id="wbToolAuth">无需登录</span>
           </div>
@@ -4876,8 +4876,8 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
               <input type="text" id="wbToolKeywords" placeholder="例如：开播 预约" autocomplete="off">
             </label>
             <div class="wb-tool-grid">
-              <label class="wb-field">最多提取（上限 20）
-                <input type="number" id="wbToolMax" min="1" max="20" value="20">
+              <label class="wb-field">最多返回（上限 500）
+                <input type="number" id="wbToolMax" min="1" max="500" value="100">
               </label>
               <button type="submit" class="btn btn-primary" id="wbToolSubmit">提取评论</button>
             </div>
@@ -13951,11 +13951,12 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           renderResult(result);
           return;
         }
-        if (Date.now() - startedAt > 5 * 60 * 1000) {
-          setStatus('专用任务 5 分钟内没有返回结果，请稍后刷新页面或重新提交。', 'err');
+        var waited = Math.round((Date.now() - startedAt) / 1000);
+        if (waited > 12 * 60) {
+          setStatus('专用任务 12 分钟内没有返回结果，请稍后刷新页面或重新提交。', 'err');
           return;
         }
-        setStatus('正在读取评论，请稍候…', 'ok');
+        setStatus('正在翻页读取评论，约需 2~4 分钟…（已等待 ' + waited + ' 秒）', 'ok');
         pollTimer = setTimeout(tick, 2000);
       });
     }
@@ -14003,7 +14004,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var coverage = '';
     if (result.note || result.truncated || result.loginRequired) {
       coverage = '<p class="wb-coverage">' +
-        esc(result.note || '游客访问只能获取部分评论，更多评论需要登录微博后翻页。') +
+        esc(result.note || '微博访客能看到的评论列表少于接口报的总数，已读完可见部分。') +
         (total != null ? '（已抓取 ' + fetched + ' / 共 ' + total + ' 条）' : '') +
         '</p>';
     }
@@ -14041,12 +14042,13 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     }
     wrap.innerHTML = postHtml + coverage +
       '<p class="wb-result-count">命中 ' + comments.length + ' 条 / 已读取 ' + fetched + ' 条' +
+      (result.scanned ? ' / 已扫描 ' + Number(result.scanned) + ' 条' : '') +
       (result.matched != null && Number(result.matched) !== comments.length ? ' / 匹配 ' + Number(result.matched) + ' 条' : '') +
       (result.keywords && result.keywords.length ? ' · 关键词：' + esc(result.keywords.join('、')) : '') + '</p>' +
       listHtml;
     if (actions) actions.hidden = comments.length === 0;
     currentResult = result;
-    setStatus('提取完成：找到 ' + comments.length + ' 条命中关键词的评论。' + (result.truncated ? '（游客可见范围有限）' : ''), 'ok');
+    setStatus('提取完成：读取 ' + fetched + ' 条，找到 ' + comments.length + ' 条命中关键词的评论。' + (result.truncated ? '（本次没翻到最早，详见上方说明）' : ''), 'ok');
   }
   function copyFallback(text, done) {
     var area = document.createElement('textarea');
@@ -14098,7 +14100,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     event.preventDefault();
     var url = String(($('wbToolUrl') || {}).value || '').trim();
     var keywordsRaw = String(($('wbToolKeywords') || {}).value || '').trim();
-    var max = Math.max(1, Math.min(20, Number(($('wbToolMax') || {}).value) || 20));
+    var max = Math.max(1, Math.min(500, Number(($('wbToolMax') || {}).value) || 100));
     if (!url) {
       setStatus('请粘贴一条微博链接。', 'err');
       return;
@@ -14128,7 +14130,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       var actions = $('wbToolActions');
       if (wrap) wrap.innerHTML = '';
       if (actions) actions.hidden = true;
-      setStatus('已提交给专用提取任务，通常 30~60 秒内出结果。', 'ok');
+      setStatus('已提交给专用提取任务，翻页扫描约需 2~4 分钟，请保持页面打开。', 'ok');
       poll(request);
     }).catch(function (err) {
       if (err && (err.status === 404 || (err.data && String(err.data.code) === 'PGRST202'))) {
@@ -14167,7 +14169,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (last) {
       if (last.url) $('wbToolUrl').value = last.url;
       if (last.keywords) $('wbToolKeywords').value = last.keywords;
-      if (last.max) $('wbToolMax').value = Math.max(1, Math.min(20, Number(last.max) || 20));
+      if (last.max) $('wbToolMax').value = Math.max(1, Math.min(500, Number(last.max) || 100));
       currentRequest = { id: last.id };
       setStatus('正在查看上次提交的提取结果…');
       poll(last);
