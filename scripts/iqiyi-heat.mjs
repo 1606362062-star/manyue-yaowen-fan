@@ -20,7 +20,7 @@ const OUT = path.resolve(process.cwd(), 'iqiyi-metrics.json');
 /* 每个 10 分钟窗口只在前半段采一次：时间戳写实际采样时间，调度晚了也不漂移。 */
 const WINDOW_MS = 10 * 60 * 1000;
 const WINDOW_OPEN_MS = 5 * 60 * 1000;
-const HEAT_FULL_MS = 7 * 24 * 60 * 60 * 1000;
+const HEAT_FULL_MS = 22 * 24 * 60 * 60 * 1000; /* 与 iqiyi-metrics.mjs 保持一致：这个脚本先跑，7 天会把上周同期的密集点压成 3 小时点 */
 const HEAT_FINE_MS = 90 * 24 * 60 * 60 * 1000;
 const HEAT_KEEP_MS = 3 * 365 * 24 * 60 * 60 * 1000;
 const HEAT_MAX_POINTS = 6000;
