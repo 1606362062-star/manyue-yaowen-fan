@@ -19,9 +19,14 @@ on:
         default: ''
         type: string
       max:
-        description: '最多返回条数（上限 20）'
+        description: '最多返回条数（上限 500）'
         required: false
-        default: '20'
+        default: '100'
+        type: string
+      scan:
+        description: '最多扫描评论数（上限 8000）'
+        required: false
+        default: '2500'
         type: string
 
 permissions:
@@ -50,6 +55,7 @@ jobs:
           WB_URL: ${{ inputs.url }}
           WB_KEYWORDS: ${{ inputs.keywords }}
           WB_MAX: ${{ inputs.max }}
+          WB_SCAN: ${{ inputs.scan }}
         run: node scripts/weibo-comments.mjs
 
       - name: Commit result
