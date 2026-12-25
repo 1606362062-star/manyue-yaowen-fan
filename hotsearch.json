@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T06:55:27.351Z",
+    "checked_at": "2026-12-25T07:05:27.838Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-25T06:45:24.912Z",
+    "previous_checked_at": "2026-12-25T06:55:27.351Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "后会友期下期才是真结局",
-      "hot": 1917498,
+      "hot": 1861437,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798177102,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "海底捞工作人员回应午餐肉像假的",
-      "hot": 1438839,
+      "hot": 1421351,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798173142,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "国宝时刻",
-      "hot": 1020957,
+      "hot": 980287,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798167199,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "海底捞称午餐肉事件会与当事人沟通",
-      "hot": 941546,
+      "hot": 882431,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798174882,
@@ -58,8 +58,8 @@
     {
       "rank": 5,
       "word": "后会友期居然只有纯稚和好了",
-      "hot": 685123,
-      "label": "新",
+      "hot": 598966,
+      "label": "",
       "category": "综艺",
       "onboard_time": 1798176681,
       "rank_delta": 0,
@@ -69,7 +69,7 @@
     {
       "rank": 6,
       "word": "王楚然把金晨拉到大家中间",
-      "hot": 684565,
+      "hot": 593518,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798164861,
@@ -80,18 +80,18 @@
     {
       "rank": 7,
       "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
-      "hot": 680329,
+      "hot": 518464,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798176020,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4%23"
     },
     {
       "rank": 8,
       "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 677709,
+      "hot": 517607,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798165460,
@@ -102,29 +102,29 @@
     {
       "rank": 9,
       "word": "医院通报15岁少年做CT摔落后身亡",
-      "hot": 674614,
+      "hot": 515978,
       "label": "",
       "category": "辟谣/通报",
       "onboard_time": 1798172482,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23"
     },
     {
       "rank": 10,
       "word": "医生回应肺结节2年未体检确诊肺癌",
-      "hot": 671444,
+      "hot": 513888,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798180162,
-      "rank_delta": 21,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E6%9C%AA%E4%BD%93%E6%A3%80%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23"
     },
     {
       "rank": 11,
       "word": "马天宇张萌居然没和好",
-      "hot": 669648,
+      "hot": 512839,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798174280,
@@ -135,7 +135,7 @@
     {
       "rank": 12,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 666483,
+      "hot": 511177,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798128681,
@@ -146,7 +146,7 @@
     {
       "rank": 13,
       "word": "许飞厉娜没和好",
-      "hot": 664668,
+      "hot": 509642,
       "label": "沸",
       "category": "综艺",
       "onboard_time": 1798172601,
@@ -156,218 +156,229 @@
     },
     {
       "rank": 14,
-      "word": "AI的发展速度被严重低估了",
-      "hot": 661045,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798170260,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%8F%91%E5%B1%95%E9%80%9F%E5%BA%A6%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
-    },
-    {
-      "rank": 15,
       "word": "青稚白小纯十指相扣",
-      "hot": 659373,
+      "hot": 507655,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798177102,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8D%81%E6%8C%87%E7%9B%B8%E6%89%A3%23"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "word": "新娘姓主父全国仅3000人",
-      "hot": 656969,
-      "label": "新",
+      "hot": 506850,
+      "label": "",
       "category": "民生新闻",
       "onboard_time": 1798176861,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%A8%98%E5%A7%93%E4%B8%BB%E7%88%B6%E5%85%A8%E5%9B%BD%E4%BB%853000%E4%BA%BA%23"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "word": "午餐肉小姐",
-      "hot": 495648,
+      "hot": 506049,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798176142,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%23"
     },
     {
+      "rank": 17,
+      "word": "AI的发展速度被严重低估了",
+      "hot": 504568,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798170260,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%8F%91%E5%B1%95%E9%80%9F%E5%BA%A6%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
+    },
+    {
       "rank": 18,
       "word": "蒙古遭遇白灾",
-      "hot": 489590,
+      "hot": 503381,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798169720,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%92%99%E5%8F%A4%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%23"
     },
     {
       "rank": 19,
       "word": "年终奖10万到账",
-      "hot": 485108,
+      "hot": 498682,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798162340,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6%23"
     },
     {
       "rank": 20,
       "word": "京东2026年终奖公告",
-      "hot": 473097,
+      "hot": 497154,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798167199,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A%23"
     },
     {
       "rank": 21,
       "word": "马天宇回应不和好",
-      "hot": 464501,
+      "hot": 494818,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798180281,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23"
     },
     {
       "rank": 22,
-      "word": "零下25度停暖普京质问钱去哪了",
-      "hot": 455225,
+      "word": "小纯bxc",
+      "hot": 493279,
       "label": "新",
-      "category": "国际时政",
-      "onboard_time": 1798180701,
-      "rank_delta": -1,
+      "category": "电竞",
+      "onboard_time": 1798181360,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B6%E4%B8%8B25%E5%BA%A6%E5%81%9C%E6%9A%96%E6%99%AE%E4%BA%AC%E8%B4%A8%E9%97%AE%E9%92%B1%E5%8E%BB%E5%93%AA%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%BA%AFbxc%23"
     },
     {
       "rank": 23,
       "word": "张萌哭着说为什么一定要BE",
-      "hot": 452110,
+      "hot": 488744,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798175901,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E5%93%AD%E7%9D%80%E8%AF%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%80%E5%AE%9A%E8%A6%81BE%23"
     },
     {
       "rank": 24,
-      "word": "小纯bxc",
-      "hot": 441429,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798181360,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%BA%AFbxc%23"
-    },
-    {
-      "rank": 25,
       "word": "海底捞回应午餐肉网络争议",
-      "hot": 434865,
+      "hot": 481611,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798178361,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E7%BD%91%E7%BB%9C%E4%BA%89%E8%AE%AE%23"
     },
     {
-      "rank": 26,
-      "word": "白小纯说以朋友角度不是恋人角度",
-      "hot": 427729,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798178181,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E4%BB%A5%E6%9C%8B%E5%8F%8B%E8%A7%92%E5%BA%A6%E4%B8%8D%E6%98%AF%E6%81%8B%E4%BA%BA%E8%A7%92%E5%BA%A6%23"
-    },
-    {
-      "rank": 27,
-      "word": "有了电动车之后才知道的事",
-      "hot": 337020,
-      "label": "",
-      "category": "汽车",
-      "onboard_time": 1798174403,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%89%E4%BA%86%E7%94%B5%E5%8A%A8%E8%BD%A6%E4%B9%8B%E5%90%8E%E6%89%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B%23"
-    },
-    {
-      "rank": 28,
+      "rank": 25,
       "word": "母亲冒用22岁女儿身份出境证件被收缴",
-      "hot": 336282,
+      "hot": 473964,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798176020,
-      "rank_delta": 1,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%AF%8D%E4%BA%B2%E5%86%92%E7%94%A822%E5%B2%81%E5%A5%B3%E5%84%BF%E8%BA%AB%E4%BB%BD%E5%87%BA%E5%A2%83%E8%AF%81%E4%BB%B6%E8%A2%AB%E6%94%B6%E7%BC%B4%23"
     },
     {
-      "rank": 29,
-      "word": "2026买车不烧心还得看服务",
-      "hot": 329495,
+      "rank": 26,
+      "word": "县城体制内女性为什么难找对象",
+      "hot": 471513,
       "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798181061,
-      "rank_delta": 18,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%232026%E4%B9%B0%E8%BD%A6%E4%B8%8D%E7%83%A7%E5%BF%83%E8%BF%98%E5%BE%97%E7%9C%8B%E6%9C%8D%E5%8A%A1%23"
+      "category": "议题讨论",
+      "onboard_time": 1798182141,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BF%E5%9F%8E%E4%BD%93%E5%88%B6%E5%86%85%E5%A5%B3%E6%80%A7%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E6%89%BE%E5%AF%B9%E8%B1%A1%23"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "word": "研究生培养新方式来了",
-      "hot": 325228,
+      "hot": 462091,
       "label": "",
       "category": "教育",
       "onboard_time": 1798168880,
-      "rank_delta": 0,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86%23"
     },
     {
-      "rank": 31,
-      "word": "张柏芝出来一下子就感觉大明星来了",
-      "hot": 321568,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798172962,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9F%8F%E8%8A%9D%E5%87%BA%E6%9D%A5%E4%B8%80%E4%B8%8B%E5%AD%90%E5%B0%B1%E6%84%9F%E8%A7%89%E5%A4%A7%E6%98%8E%E6%98%9F%E6%9D%A5%E4%BA%86%23"
-    },
-    {
-      "rank": 32,
+      "rank": 28,
       "word": "A股",
-      "hot": 316382,
+      "hot": 460181,
       "label": "",
       "category": "财经",
       "onboard_time": 1798166479,
-      "rank_delta": -4,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%23"
     },
     {
-      "rank": 33,
-      "word": "iPhone20Pro盖板曝光",
-      "hot": 315579,
+      "rank": 29,
+      "word": "虚构劳动关系参保无效",
+      "hot": 452330,
       "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798182201,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%99%9A%E6%9E%84%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E5%8F%82%E4%BF%9D%E6%97%A0%E6%95%88%23"
+    },
+    {
+      "rank": 30,
+      "word": "2026买车不烧心还得看服务",
+      "hot": 443637,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798181061,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%232026%E4%B9%B0%E8%BD%A6%E4%B8%8D%E7%83%A7%E5%BF%83%E8%BF%98%E5%BE%97%E7%9C%8B%E6%9C%8D%E5%8A%A1%23"
+    },
+    {
+      "rank": 31,
+      "word": "白小纯说以朋友角度不是恋人角度",
+      "hot": 440927,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798178181,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%AF%B4%E4%BB%A5%E6%9C%8B%E5%8F%8B%E8%A7%92%E5%BA%A6%E4%B8%8D%E6%98%AF%E6%81%8B%E4%BA%BA%E8%A7%92%E5%BA%A6%23"
+    },
+    {
+      "rank": 32,
+      "word": "有了电动车之后才知道的事",
+      "hot": 440799,
+      "label": "",
+      "category": "汽车",
+      "onboard_time": 1798174403,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%89%E4%BA%86%E7%94%B5%E5%8A%A8%E8%BD%A6%E4%B9%8B%E5%90%8E%E6%89%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B%23"
+    },
+    {
+      "rank": 33,
+      "word": "青稚两个小时太久了",
+      "hot": 437425,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798180882,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%A4%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%A4%AA%E4%B9%85%E4%BA%86%23"
+    },
+    {
+      "rank": 34,
+      "word": "iPhone20Pro盖板曝光",
+      "hot": 434296,
+      "label": "",
       "category": "数码",
       "onboard_time": 1798176742,
       "rank_delta": -1,
@@ -375,32 +386,32 @@
       "url": "https://s.weibo.com/weibo?q=%23iPhone20Pro%E7%9B%96%E6%9D%BF%E6%9B%9D%E5%85%89%23"
     },
     {
-      "rank": 34,
-      "word": "青稚两个小时太久了",
-      "hot": 314574,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798180882,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%A4%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%A4%AA%E4%B9%85%E4%BA%86%23"
-    },
-    {
       "rank": 35,
       "word": "宝宝名字像新开楼盘",
-      "hot": 311811,
+      "hot": 433983,
       "label": "新",
       "category": "幽默",
       "onboard_time": 1798178421,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E5%AE%9D%E5%90%8D%E5%AD%97%E5%83%8F%E6%96%B0%E5%BC%80%E6%A5%BC%E7%9B%98%23"
     },
     {
       "rank": 36,
+      "word": "张柏芝出来一下子就感觉大明星来了",
+      "hot": 429897,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798172962,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9F%8F%E8%8A%9D%E5%87%BA%E6%9D%A5%E4%B8%80%E4%B8%8B%E5%AD%90%E5%B0%B1%E6%84%9F%E8%A7%89%E5%A4%A7%E6%98%8E%E6%98%9F%E6%9D%A5%E4%BA%86%23"
+    },
+    {
+      "rank": 37,
       "word": "一家四口减肥半年掉了159斤",
-      "hot": 310640,
-      "label": "新",
+      "hot": 428747,
+      "label": "",
       "category": "运动健身",
       "onboard_time": 1798176380,
       "rank_delta": -1,
@@ -408,459 +419,448 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A3%E5%87%8F%E8%82%A5%E5%8D%8A%E5%B9%B4%E6%8E%89%E4%BA%86159%E6%96%A4%23"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "word": "曝湖南卫视跨年演唱会节目单",
-      "hot": 307905,
+      "hot": 425531,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798174343,
-      "rank_delta": -4,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95%23"
     },
     {
-      "rank": 38,
-      "word": "青稚说风景没白小纯美",
-      "hot": 306822,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798173081,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%AF%B4%E9%A3%8E%E6%99%AF%E6%B2%A1%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%BE%8E%23"
-    },
-    {
       "rank": 39,
-      "word": "明年要扩大支出规模",
-      "hot": 303987,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798181542,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E8%A6%81%E6%89%A9%E5%A4%A7%E6%94%AF%E5%87%BA%E8%A7%84%E6%A8%A1%23"
-    },
-    {
-      "rank": 40,
       "word": "信号2女主2002年就去世了",
-      "hot": 301407,
+      "hot": 423207,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798178660,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BF%A1%E5%8F%B72%E5%A5%B3%E4%B8%BB2002%E5%B9%B4%E5%B0%B1%E5%8E%BB%E4%B8%96%E4%BA%86%23"
     },
     {
-      "rank": 41,
-      "word": "胡先煦王安宇天津掰掰和宁波公子",
-      "hot": 298729,
+      "rank": 40,
+      "word": "明年要扩大支出规模",
+      "hot": 422217,
       "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798180460,
-      "rank_delta": 2,
+      "category": "财经",
+      "onboard_time": 1798181542,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E5%A4%A9%E6%B4%A5%E6%8E%B0%E6%8E%B0%E5%92%8C%E5%AE%81%E6%B3%A2%E5%85%AC%E5%AD%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E8%A6%81%E6%89%A9%E5%A4%A7%E6%94%AF%E5%87%BA%E8%A7%84%E6%A8%A1%23"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "word": "爱生吃甜椒的天塌了",
-      "hot": 297211,
+      "hot": 419354,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798172842,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E7%94%9F%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86%23"
     },
     {
-      "rank": 43,
-      "word": "美国孕妇吸毒后身体歪曲似丧尸",
-      "hot": 296075,
-      "label": "",
-      "category": "海外新闻",
-      "onboard_time": 1798157780,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8%23"
+      "rank": 42,
+      "word": "韶山毛泽东铜像广场开启实名预约",
+      "hot": 418143,
+      "label": "新",
+      "category": "国内时政",
+      "onboard_time": 1798182080,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%B6%E5%B1%B1%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%93%9C%E5%83%8F%E5%B9%BF%E5%9C%BA%E5%BC%80%E5%90%AF%E5%AE%9E%E5%90%8D%E9%A2%84%E7%BA%A6%23"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "word": "杨超越 红了真好",
-      "hot": 292700,
+      "hot": 416013,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798181542,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 1,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%20%E7%BA%A2%E4%BA%86%E7%9C%9F%E5%A5%BD%23"
     },
     {
+      "rank": 44,
+      "word": "青稚说风景没白小纯美",
+      "hot": 412788,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798173081,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%AF%B4%E9%A3%8E%E6%99%AF%E6%B2%A1%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%BE%8E%23"
+    },
+    {
       "rank": 45,
+      "word": "胡先煦王安宇天津掰掰和宁波公子",
+      "hot": 411902,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798180460,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E5%A4%A9%E6%B4%A5%E6%8E%B0%E6%8E%B0%E5%92%8C%E5%AE%81%E6%B3%A2%E5%85%AC%E5%AD%90%23"
+    },
+    {
+      "rank": 46,
       "word": "王者荣耀 梦江南无双皮肤",
-      "hot": 290488,
+      "hot": 408010,
       "label": "",
       "category": "游戏",
       "onboard_time": 1798166660,
-      "rank_delta": -3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%23"
     },
     {
-      "rank": 46,
-      "word": "AI结婚",
-      "hot": 289005,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798179202,
-      "rank_delta": -6,
+      "rank": 47,
+      "word": "美国孕妇吸毒后身体歪曲似丧尸",
+      "hot": 405678,
+      "label": "",
+      "category": "海外新闻",
+      "onboard_time": 1798157780,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23AI%E7%BB%93%E5%A9%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8%23"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "word": "爸爸说显脸大被女儿逻辑反杀",
-      "hot": 286472,
+      "hot": 403667,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798169419,
-      "rank_delta": -3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%B8%E7%88%B8%E8%AF%B4%E6%98%BE%E8%84%B8%E5%A4%A7%E8%A2%AB%E5%A5%B3%E5%84%BF%E9%80%BB%E8%BE%91%E5%8F%8D%E6%9D%80%23"
     },
     {
-      "rank": 48,
-      "word": "喜人奇妙夜3",
-      "hot": 284358,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798173260,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%23"
-    },
-    {
       "rank": 49,
-      "word": "微博年度报告",
-      "hot": 282607,
+      "word": "AI结婚",
+      "hot": 402929,
       "label": "新",
       "category": "互联网",
-      "onboard_time": 1798180824,
-      "rank_delta": -31,
+      "onboard_time": 1798179202,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
+      "url": "https://s.weibo.com/weibo?q=%23AI%E7%BB%93%E5%A9%9A%23"
     },
     {
       "rank": 50,
-      "word": "刘雨辰黄雅琼北京vlog",
-      "hot": 280156,
+      "word": "62岁阿姨每年换城市住3个月",
+      "hot": 399702,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798181660,
+      "category": "情感",
+      "onboard_time": 1798181840,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E9%9B%A8%E8%BE%B0%E9%BB%84%E9%9B%85%E7%90%BC%E5%8C%97%E4%BA%ACvlog%23"
+      "url": "https://s.weibo.com/weibo?q=%2362%E5%B2%81%E9%98%BF%E5%A7%A8%E6%AF%8F%E5%B9%B4%E6%8D%A2%E5%9F%8E%E5%B8%82%E4%BD%8F3%E4%B8%AA%E6%9C%88%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "后会友期下期才是真结局",
-      "hot": 1917498,
+      "hot": 1861437,
       "label": "新"
     },
     {
       "rank": 2,
       "word": "海底捞工作人员回应午餐肉像假的",
-      "hot": 1438839,
+      "hot": 1421351,
       "label": ""
     },
     {
       "rank": 3,
       "word": "国宝时刻",
-      "hot": 1020957,
+      "hot": 980287,
       "label": ""
     },
     {
       "rank": 4,
       "word": "海底捞称午餐肉事件会与当事人沟通",
-      "hot": 941546,
+      "hot": 882431,
       "label": ""
     },
     {
       "rank": 5,
       "word": "后会友期居然只有纯稚和好了",
-      "hot": 685123,
-      "label": "新"
+      "hot": 598966,
+      "label": ""
     },
     {
       "rank": 6,
       "word": "王楚然把金晨拉到大家中间",
-      "hot": 684565,
+      "hot": 593518,
       "label": "热"
     },
     {
       "rank": 7,
       "word": "做CT摔落身亡15岁少年患恶性淋巴瘤",
-      "hot": 680329,
+      "hot": 518464,
       "label": ""
     },
     {
       "rank": 8,
       "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 677709,
+      "hot": 517607,
       "label": ""
     },
     {
       "rank": 9,
       "word": "医院通报15岁少年做CT摔落后身亡",
-      "hot": 674614,
+      "hot": 515978,
       "label": ""
     },
     {
       "rank": 10,
       "word": "医生回应肺结节2年未体检确诊肺癌",
-      "hot": 671444,
+      "hot": 513888,
       "label": "新"
     },
     {
       "rank": 11,
       "word": "马天宇张萌居然没和好",
-      "hot": 669648,
+      "hot": 512839,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 666483,
+      "hot": 511177,
       "label": "热"
     },
     {
       "rank": 13,
       "word": "许飞厉娜没和好",
-      "hot": 664668,
+      "hot": 509642,
       "label": "沸"
     },
     {
       "rank": 14,
-      "word": "AI的发展速度被严重低估了",
-      "hot": 661045,
-      "label": ""
+      "word": "青稚白小纯十指相扣",
+      "hot": 507655,
+      "label": "新"
     },
     {
       "rank": 15,
-      "word": "青稚白小纯十指相扣",
-      "hot": 659373,
-      "label": "新"
+      "word": "新娘姓主父全国仅3000人",
+      "hot": 506850,
+      "label": ""
     },
     {
       "rank": 16,
-      "word": "新娘姓主父全国仅3000人",
-      "hot": 656969,
-      "label": "新"
+      "word": "午餐肉小姐",
+      "hot": 506049,
+      "label": ""
     },
     {
       "rank": 17,
-      "word": "午餐肉小姐",
-      "hot": 495648,
+      "word": "AI的发展速度被严重低估了",
+      "hot": 504568,
       "label": ""
     },
     {
       "rank": 18,
       "word": "蒙古遭遇白灾",
-      "hot": 489590,
+      "hot": 503381,
       "label": ""
     },
     {
       "rank": 19,
       "word": "年终奖10万到账",
-      "hot": 485108,
+      "hot": 498682,
       "label": ""
     },
     {
       "rank": 20,
       "word": "京东2026年终奖公告",
-      "hot": 473097,
+      "hot": 497154,
       "label": ""
     },
     {
       "rank": 21,
       "word": "马天宇回应不和好",
-      "hot": 464501,
+      "hot": 494818,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "零下25度停暖普京质问钱去哪了",
-      "hot": 455225,
+      "word": "小纯bxc",
+      "hot": 493279,
       "label": "新"
     },
     {
       "rank": 23,
       "word": "张萌哭着说为什么一定要BE",
-      "hot": 452110,
+      "hot": 488744,
       "label": "热"
     },
     {
       "rank": 24,
-      "word": "小纯bxc",
-      "hot": 441429,
+      "word": "海底捞回应午餐肉网络争议",
+      "hot": 481611,
       "label": "新"
     },
     {
       "rank": 25,
-      "word": "海底捞回应午餐肉网络争议",
-      "hot": 434865,
-      "label": "新"
+      "word": "母亲冒用22岁女儿身份出境证件被收缴",
+      "hot": 473964,
+      "label": ""
     },
     {
       "rank": 26,
-      "word": "白小纯说以朋友角度不是恋人角度",
-      "hot": 427729,
+      "word": "县城体制内女性为什么难找对象",
+      "hot": 471513,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "有了电动车之后才知道的事",
-      "hot": 337020,
+      "word": "研究生培养新方式来了",
+      "hot": 462091,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "母亲冒用22岁女儿身份出境证件被收缴",
-      "hot": 336282,
+      "word": "A股",
+      "hot": 460181,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "2026买车不烧心还得看服务",
-      "hot": 329495,
+      "word": "虚构劳动关系参保无效",
+      "hot": 452330,
       "label": "新"
     },
     {
       "rank": 30,
-      "word": "研究生培养新方式来了",
-      "hot": 325228,
-      "label": ""
+      "word": "2026买车不烧心还得看服务",
+      "hot": 443637,
+      "label": "新"
     },
     {
       "rank": 31,
-      "word": "张柏芝出来一下子就感觉大明星来了",
-      "hot": 321568,
-      "label": ""
+      "word": "白小纯说以朋友角度不是恋人角度",
+      "hot": 440927,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "A股",
-      "hot": 316382,
+      "word": "有了电动车之后才知道的事",
+      "hot": 440799,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "iPhone20Pro盖板曝光",
-      "hot": 315579,
+      "word": "青稚两个小时太久了",
+      "hot": 437425,
       "label": "新"
     },
     {
       "rank": 34,
-      "word": "青稚两个小时太久了",
-      "hot": 314574,
-      "label": "新"
+      "word": "iPhone20Pro盖板曝光",
+      "hot": 434296,
+      "label": ""
     },
     {
       "rank": 35,
       "word": "宝宝名字像新开楼盘",
-      "hot": 311811,
+      "hot": 433983,
       "label": "新"
     },
     {
       "rank": 36,
-      "word": "一家四口减肥半年掉了159斤",
-      "hot": 310640,
-      "label": "新"
+      "word": "张柏芝出来一下子就感觉大明星来了",
+      "hot": 429897,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "曝湖南卫视跨年演唱会节目单",
-      "hot": 307905,
+      "word": "一家四口减肥半年掉了159斤",
+      "hot": 428747,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "青稚说风景没白小纯美",
-      "hot": 306822,
+      "word": "曝湖南卫视跨年演唱会节目单",
+      "hot": 425531,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "明年要扩大支出规模",
-      "hot": 303987,
+      "word": "信号2女主2002年就去世了",
+      "hot": 423207,
       "label": "新"
     },
     {
       "rank": 40,
-      "word": "信号2女主2002年就去世了",
-      "hot": 301407,
+      "word": "明年要扩大支出规模",
+      "hot": 422217,
       "label": "新"
     },
     {
       "rank": 41,
-      "word": "胡先煦王安宇天津掰掰和宁波公子",
-      "hot": 298729,
-      "label": "新"
+      "word": "爱生吃甜椒的天塌了",
+      "hot": 419354,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "爱生吃甜椒的天塌了",
-      "hot": 297211,
-      "label": ""
+      "word": "韶山毛泽东铜像广场开启实名预约",
+      "hot": 418143,
+      "label": "新"
     },
     {
       "rank": 43,
-      "word": "美国孕妇吸毒后身体歪曲似丧尸",
-      "hot": 296075,
-      "label": ""
+      "word": "杨超越 红了真好",
+      "hot": 416013,
+      "label": "新"
     },
     {
       "rank": 44,
-      "word": "杨超越 红了真好",
-      "hot": 292700,
-      "label": "新"
-    },
-    {
-      "rank": 45,
-      "word": "王者荣耀 梦江南无双皮肤",
-      "hot": 290488,
+      "word": "青稚说风景没白小纯美",
+      "hot": 412788,
       "label": ""
     },
     {
-      "rank": 46,
-      "word": "AI结婚",
-      "hot": 289005,
+      "rank": 45,
+      "word": "胡先煦王安宇天津掰掰和宁波公子",
+      "hot": 411902,
       "label": "新"
     },
     {
+      "rank": 46,
+      "word": "王者荣耀 梦江南无双皮肤",
+      "hot": 408010,
+      "label": ""
+    },
+    {
       "rank": 47,
-      "word": "爸爸说显脸大被女儿逻辑反杀",
-      "hot": 286472,
+      "word": "美国孕妇吸毒后身体歪曲似丧尸",
+      "hot": 405678,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "喜人奇妙夜3",
-      "hot": 284358,
+      "word": "爸爸说显脸大被女儿逻辑反杀",
+      "hot": 403667,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "微博年度报告",
-      "hot": 282607,
+      "word": "AI结婚",
+      "hot": 402929,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "刘雨辰黄雅琼北京vlog",
-      "hot": 280156,
+      "word": "62岁阿姨每年换城市住3个月",
+      "hot": 399702,
       "label": "新"
     }
   ]
