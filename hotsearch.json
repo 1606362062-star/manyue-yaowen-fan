@@ -1,53 +1,53 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T03:05:25.259Z",
+    "checked_at": "2026-12-25T03:15:25.173Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-25T02:55:20.974Z",
+    "previous_checked_at": "2026-12-25T03:05:25.259Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
+      "word": "山姆取暖神器卖爆了",
+      "hot": 1175571,
+      "label": "热",
+      "category": "民生新闻",
+      "onboard_time": 1798160121,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86%23"
+    },
+    {
+      "rank": 2,
       "word": "七旬老人贷款买880万保险无力续保",
-      "hot": 1141935,
+      "hot": 897240,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798158020,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%97%AC%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D%23"
     },
     {
-      "rank": 2,
-      "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 859174,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798165460,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%231.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23"
-    },
-    {
       "rank": 3,
       "word": "城市更新让老百姓住得更舒心",
-      "hot": 762240,
+      "hot": 867270,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798167440,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83%23"
     },
     {
       "rank": 4,
       "word": "王楚然把金晨拉到大家中间",
-      "hot": 756768,
+      "hot": 864562,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798164861,
@@ -57,52 +57,41 @@
     },
     {
       "rank": 5,
-      "word": "山姆取暖神器卖爆了",
-      "hot": 756235,
-      "label": "热",
+      "word": "1.5cm肺结节2年后确诊肺癌",
+      "hot": 861465,
+      "label": "新",
       "category": "民生新闻",
-      "onboard_time": 1798160121,
-      "rank_delta": 0,
+      "onboard_time": 1798165460,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%231.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23"
     },
     {
       "rank": 6,
-      "word": "A股",
-      "hot": 734435,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798166479,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%23"
-    },
-    {
-      "rank": 7,
-      "word": "美国孕妇吸毒后身体歪曲似丧尸",
-      "hot": 703951,
-      "label": "",
-      "category": "海外新闻",
-      "onboard_time": 1798157780,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8%23"
-    },
-    {
-      "rank": 8,
       "word": "文吉儿疑似对厉娜说你好意思吗",
-      "hot": 497961,
+      "hot": 858224,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798167139,
-      "rank_delta": 24,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E7%96%91%E4%BC%BC%E5%AF%B9%E5%8E%89%E5%A8%9C%E8%AF%B4%E4%BD%A0%E5%A5%BD%E6%84%8F%E6%80%9D%E5%90%97%23"
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "word": "A股",
+      "hot": 809680,
+      "label": "新",
+      "category": "财经",
+      "onboard_time": 1798166479,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%23"
+    },
+    {
+      "rank": 8,
       "word": "王者荣耀 梦江南无双皮肤",
-      "hot": 403109,
+      "hot": 734800,
       "label": "新",
       "category": "游戏",
       "onboard_time": 1798166660,
@@ -111,20 +100,31 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%23"
     },
     {
-      "rank": 10,
-      "word": "搞好股市也是捂好千家万户的钱袋子",
-      "hot": 318767,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798165460,
+      "rank": 9,
+      "word": "美国孕妇吸毒后身体歪曲似丧尸",
+      "hot": 720187,
+      "label": "",
+      "category": "海外新闻",
+      "onboard_time": 1798157780,
       "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8%23"
+    },
+    {
+      "rank": 10,
+      "word": "京东2026年终奖公告",
+      "hot": 707004,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798167199,
+      "rank_delta": 21,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A%23"
     },
     {
       "rank": 11,
       "word": "华为财经22岁女员工疑遭霸凌跳楼",
-      "hot": 318311,
+      "hot": 703996,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798164379,
@@ -135,7 +135,7 @@
     {
       "rank": 12,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 314271,
+      "hot": 684613,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798128681,
@@ -146,7 +146,7 @@
     {
       "rank": 13,
       "word": "华为财经",
-      "hot": 308264,
+      "hot": 676693,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798164741,
@@ -157,73 +157,73 @@
     {
       "rank": 14,
       "word": "年终奖10万到账",
-      "hot": 307516,
+      "hot": 653916,
       "label": "热",
       "category": "幽默",
       "onboard_time": 1798162340,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6%23"
     },
     {
       "rank": 15,
+      "word": "山东一新娘名为主父洪静",
+      "hot": 648160,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798163901,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%23"
+    },
+    {
+      "rank": 16,
       "word": "华为供应商被虐到崩溃",
-      "hot": 302666,
-      "label": "热",
+      "hot": 631964,
+      "label": "",
       "category": "互联网",
       "onboard_time": 1798160660,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83%23"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "word": "王楚然星光大赏邀请函就是午餐肉",
-      "hot": 298564,
+      "hot": 626838,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798154357,
-      "rank_delta": -7,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89%23"
     },
     {
-      "rank": 17,
-      "word": "沈腾马丽听到热巴杨超越名字的反应",
-      "hot": 296535,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798160481,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E9%A9%AC%E4%B8%BD%E5%90%AC%E5%88%B0%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%90%8D%E5%AD%97%E7%9A%84%E5%8F%8D%E5%BA%94%23"
-    },
-    {
       "rank": 18,
       "word": "卫健局介入15岁少年做CT摔落后身亡",
-      "hot": 288953,
+      "hot": 623742,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798125083,
-      "rank_delta": 6,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1%23"
     },
     {
       "rank": 19,
-      "word": "公司回应老人贷款买880万保险",
-      "hot": 287163,
+      "word": "搞好股市也是捂好千家万户的钱袋子",
+      "hot": 611299,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798165221,
-      "rank_delta": -2,
+      "category": "财经",
+      "onboard_time": 1798165460,
+      "rank_delta": -9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%8F%B8%E5%9B%9E%E5%BA%94%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90%23"
     },
     {
       "rank": 20,
       "word": "吴永辉将离开字节跳动",
-      "hot": 286720,
+      "hot": 608985,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798133056,
@@ -233,63 +233,63 @@
     },
     {
       "rank": 21,
-      "word": "酒局吃一半叫你去千万别去",
-      "hot": 286456,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798158560,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB%23"
+      "word": "钱塘区工作组进驻娃哈哈下沙基地",
+      "hot": 598964,
+      "label": "新",
+      "category": "财经",
+      "onboard_time": 1798168099,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%92%B1%E5%A1%98%E5%8C%BA%E5%B7%A5%E4%BD%9C%E7%BB%84%E8%BF%9B%E9%A9%BB%E5%A8%83%E5%93%88%E5%93%88%E4%B8%8B%E6%B2%99%E5%9F%BA%E5%9C%B0%23"
     },
     {
       "rank": 22,
-      "word": "PEL补偿方案",
-      "hot": 286145,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798134856,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%23"
-    },
-    {
-      "rank": 23,
       "word": "官方通报有人火烧活狗",
-      "hot": 279116,
+      "hot": 589488,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798167680,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 1,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9C%89%E4%BA%BA%E7%81%AB%E7%83%A7%E6%B4%BB%E7%8B%97%23"
     },
     {
-      "rank": 24,
-      "word": "山东一新娘名为主父洪静",
-      "hot": 277603,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798163901,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%23"
-    },
-    {
-      "rank": 25,
+      "rank": 23,
       "word": "朋友借一万我出利息让他用借呗",
-      "hot": 258341,
-      "label": "新",
+      "hot": 579260,
+      "label": "",
       "category": "情感",
       "onboard_time": 1798162760,
-      "rank_delta": 0,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9C%8B%E5%8F%8B%E5%80%9F%E4%B8%80%E4%B8%87%E6%88%91%E5%87%BA%E5%88%A9%E6%81%AF%E8%AE%A9%E4%BB%96%E7%94%A8%E5%80%9F%E5%91%97%23"
     },
     {
+      "rank": 24,
+      "word": "特朗普称将签署芯片管制法案",
+      "hot": 573372,
+      "label": "新",
+      "category": "国际时政,财经",
+      "onboard_time": 1798168159,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%23"
+    },
+    {
+      "rank": 25,
+      "word": "PEL补偿方案",
+      "hot": 565209,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798134856,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%23"
+    },
+    {
       "rank": 26,
       "word": "22岁女生痛经连吃6年布洛芬肾坏了",
-      "hot": 255002,
+      "hot": 553872,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798121363,
@@ -299,42 +299,42 @@
     },
     {
       "rank": 27,
-      "word": "27岁未婚养姐姐孤女被说不好嫁",
-      "hot": 218770,
+      "word": "沈腾马丽听到热巴杨超越名字的反应",
+      "hot": 547421,
       "label": "",
-      "category": "情感",
-      "onboard_time": 1798157060,
-      "rank_delta": 4,
+      "category": "综艺",
+      "onboard_time": 1798160481,
+      "rank_delta": -10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2327%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%85%BB%E5%A7%90%E5%A7%90%E5%AD%A4%E5%A5%B3%E8%A2%AB%E8%AF%B4%E4%B8%8D%E5%A5%BD%E5%AB%81%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E9%A9%AC%E4%B8%BD%E5%90%AC%E5%88%B0%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%90%8D%E5%AD%97%E7%9A%84%E5%8F%8D%E5%BA%94%23"
     },
     {
       "rank": 28,
-      "word": "张萌不认识王菲",
-      "hot": 218718,
+      "word": "酒局吃一半叫你去千万别去",
+      "hot": 541968,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798162160,
-      "rank_delta": -9,
+      "category": "情感",
+      "onboard_time": 1798158560,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E4%B8%8D%E8%AE%A4%E8%AF%86%E7%8E%8B%E8%8F%B2%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB%23"
     },
     {
       "rank": 29,
       "word": "辛芷蕾认出自己车急喊别刮",
-      "hot": 218706,
+      "hot": 530418,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798127601,
-      "rank_delta": 4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE%23"
     },
     {
       "rank": 30,
       "word": "村支书被举报出轨生子当地连夜通报",
-      "hot": 218613,
-      "label": "新",
+      "hot": 523036,
+      "label": "",
       "category": "辟谣/通报",
       "onboard_time": 1798162641,
       "rank_delta": 0,
@@ -343,162 +343,206 @@
     },
     {
       "rank": 31,
-      "word": "京东2026年终奖公告",
-      "hot": 218593,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798167199,
-      "rank_delta": 6,
+      "word": "27岁未婚养姐姐孤女被说不好嫁",
+      "hot": 512706,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798157060,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A%23"
+      "url": "https://s.weibo.com/weibo?q=%2327%E5%B2%81%E6%9C%AA%E5%A9%9A%E5%85%BB%E5%A7%90%E5%A7%90%E5%AD%A4%E5%A5%B3%E8%A2%AB%E8%AF%B4%E4%B8%8D%E5%A5%BD%E5%AB%81%23"
     },
     {
       "rank": 32,
-      "word": "李乃文方回应言论争议",
-      "hot": 218478,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798153217,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A8%80%E8%AE%BA%E4%BA%89%E8%AE%AE%23"
-    },
-    {
-      "rank": 33,
-      "word": "后会友期",
-      "hot": 218444,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798161202,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
-    },
-    {
-      "rank": 34,
       "word": "白小纯在告别信演的角色叫钟伟",
-      "hot": 218367,
+      "hot": 508465,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798159101,
-      "rank_delta": 1,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%9C%A8%E5%91%8A%E5%88%AB%E4%BF%A1%E6%BC%94%E7%9A%84%E8%A7%92%E8%89%B2%E5%8F%AB%E9%92%9F%E4%BC%9F%23"
     },
     {
-      "rank": 35,
-      "word": "易立竞 青稚",
-      "hot": 218348,
+      "rank": 33,
+      "word": "公司回应老人贷款买880万保险",
+      "hot": 499180,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798165221,
+      "rank_delta": -14,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%8F%B8%E5%9B%9E%E5%BA%94%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%23"
+    },
+    {
+      "rank": 34,
+      "word": "张萌不认识王菲",
+      "hot": 492866,
       "label": "",
-      "category": "综艺,电竞",
-      "onboard_time": 1798153337,
+      "category": "综艺",
+      "onboard_time": 1798162160,
       "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%AB%8B%E7%AB%9E%20%E9%9D%92%E7%A8%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E4%B8%8D%E8%AE%A4%E8%AF%86%E7%8E%8B%E8%8F%B2%23"
+    },
+    {
+      "rank": 35,
+      "word": "李乃文方回应言论争议",
+      "hot": 484886,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798153217,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A8%80%E8%AE%BA%E4%BA%89%E8%AE%AE%23"
     },
     {
       "rank": 36,
       "word": "金靖谈多位艺人",
-      "hot": 218256,
+      "hot": 471071,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798161681,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%9D%96%E8%B0%88%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%23"
     },
     {
       "rank": 37,
       "word": "南方同事嫌羽绒服太长非要穿棉服",
-      "hot": 218199,
+      "hot": 465560,
       "label": "",
       "category": "情感",
       "onboard_time": 1798156219,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E6%96%B9%E5%90%8C%E4%BA%8B%E5%AB%8C%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%A4%AA%E9%95%BF%E9%9D%9E%E8%A6%81%E7%A9%BF%E6%A3%89%E6%9C%8D%23"
     },
     {
       "rank": 38,
+      "word": "易立竞 青稚",
+      "hot": 457286,
+      "label": "",
+      "category": "综艺,电竞",
+      "onboard_time": 1798153337,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%AB%8B%E7%AB%9E%20%E9%9D%92%E7%A8%9A%23"
+    },
+    {
+      "rank": 39,
       "word": "王楚钦尚未获全锦赛男单冠军",
-      "hot": 218146,
+      "hot": 451187,
       "label": "新",
       "category": "体育",
       "onboard_time": 1798166059,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%B0%9A%E6%9C%AA%E8%8E%B7%E5%85%A8%E9%94%A6%E8%B5%9B%E7%94%B7%E5%8D%95%E5%86%A0%E5%86%9B%23"
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "word": "后会友期",
+      "hot": 443378,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798161202,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
+    },
+    {
+      "rank": 41,
+      "word": "村支书婚内出轨起诉抚养3非婚生子女",
+      "hot": 432191,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798128201,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3%23"
+    },
+    {
+      "rank": 42,
       "word": "赵粤拿柚子叶猛抽自己",
-      "hot": 218087,
+      "hot": 427143,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798162281,
-      "rank_delta": -1,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E7%B2%A4%E6%8B%BF%E6%9F%9A%E5%AD%90%E5%8F%B6%E7%8C%9B%E6%8A%BD%E8%87%AA%E5%B7%B1%23"
     },
     {
-      "rank": 40,
-      "word": "店家用出生4天婴儿宣传双眼皮贴",
-      "hot": 218016,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798161560,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4%23"
-    },
-    {
-      "rank": 41,
-      "word": "王昭君首个无双皮肤梦江南",
-      "hot": 217953,
-      "label": "新",
-      "category": "游戏",
-      "onboard_time": 1798167860,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97%23"
-    },
-    {
-      "rank": 42,
+      "rank": 43,
       "word": "倪妮这种淡人需要辛芷蕾这种浓人",
-      "hot": 217910,
+      "hot": 419163,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798167260,
-      "rank_delta": 7,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%80%AA%E5%A6%AE%E8%BF%99%E7%A7%8D%E6%B7%A1%E4%BA%BA%E9%9C%80%E8%A6%81%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%BF%99%E7%A7%8D%E6%B5%93%E4%BA%BA%23"
     },
     {
-      "rank": 43,
+      "rank": 44,
+      "word": "白小纯青稚播放破100亿",
+      "hot": 412337,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798167680,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%92%AD%E6%94%BE%E7%A0%B4100%E4%BA%BF%23"
+    },
+    {
+      "rank": 45,
+      "word": "沈腾听到马丽喊他老头的反应",
+      "hot": 402970,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798156760,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E5%90%AC%E5%88%B0%E9%A9%AC%E4%B8%BD%E5%96%8A%E4%BB%96%E8%80%81%E5%A4%B4%E7%9A%84%E5%8F%8D%E5%BA%94%23"
+    },
+    {
+      "rank": 46,
+      "word": "店家用出生4天婴儿宣传双眼皮贴",
+      "hot": 393345,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798161560,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4%23"
+    },
+    {
+      "rank": 47,
       "word": "ASML游说美国会保中国维修权",
-      "hot": 217875,
+      "hot": 385416,
       "label": "",
       "category": "财经,互联网",
       "onboard_time": 1798156760,
-      "rank_delta": 0,
+      "rank_delta": -4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23ASML%E6%B8%B8%E8%AF%B4%E7%BE%8E%E5%9B%BD%E4%BC%9A%E4%BF%9D%E4%B8%AD%E5%9B%BD%E7%BB%B4%E4%BF%AE%E6%9D%83%23"
     },
     {
-      "rank": 44,
-      "word": "国宝时刻",
-      "hot": 217802,
+      "rank": 48,
+      "word": "王昭君首个无双皮肤梦江南",
+      "hot": 378506,
       "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798167199,
-      "rank_delta": -41,
+      "category": "游戏",
+      "onboard_time": 1798167860,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%9D%E6%97%B6%E5%88%BB%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97%23"
     },
     {
-      "rank": 45,
+      "rank": 49,
       "word": "我再也不羡慕熊能睡一整个冬天了",
-      "hot": 217734,
+      "hot": 371800,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798155499,
@@ -507,360 +551,316 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E7%BE%A1%E6%85%95%E7%86%8A%E8%83%BD%E7%9D%A1%E4%B8%80%E6%95%B4%E4%B8%AA%E5%86%AC%E5%A4%A9%E4%BA%86%23"
     },
     {
-      "rank": 46,
-      "word": "国家发改委等七部门发文",
-      "hot": 217672,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798157419,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E5%8F%91%E6%94%B9%E5%A7%94%E7%AD%89%E4%B8%83%E9%83%A8%E9%97%A8%E5%8F%91%E6%96%87%23"
-    },
-    {
-      "rank": 47,
-      "word": "沈腾听到马丽喊他老头的反应",
-      "hot": 217643,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798156760,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E5%90%AC%E5%88%B0%E9%A9%AC%E4%B8%BD%E5%96%8A%E4%BB%96%E8%80%81%E5%A4%B4%E7%9A%84%E5%8F%8D%E5%BA%94%23"
-    },
-    {
-      "rank": 48,
-      "word": "白小纯青稚播放破100亿",
-      "hot": 217540,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798167680,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%92%AD%E6%94%BE%E7%A0%B4100%E4%BA%BF%23"
-    },
-    {
-      "rank": 49,
-      "word": "倪妮这护肤流程也太复杂了",
-      "hot": 217524,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798167860,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%80%AA%E5%A6%AE%E8%BF%99%E6%8A%A4%E8%82%A4%E6%B5%81%E7%A8%8B%E4%B9%9F%E5%A4%AA%E5%A4%8D%E6%9D%82%E4%BA%86%23"
-    },
-    {
       "rank": 50,
-      "word": "被亲哥用吹风机吹走了肌肉",
-      "hot": 217432,
+      "word": "柯洁称职业棋手经验价值趋零",
+      "hot": 356483,
       "label": "新",
-      "category": "幽默",
-      "onboard_time": 1798167559,
+      "category": "体育",
+      "onboard_time": 1798167260,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E4%BA%B2%E5%93%A5%E7%94%A8%E5%90%B9%E9%A3%8E%E6%9C%BA%E5%90%B9%E8%B5%B0%E4%BA%86%E8%82%8C%E8%82%89%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9F%AF%E6%B4%81%E7%A7%B0%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E7%BB%8F%E9%AA%8C%E4%BB%B7%E5%80%BC%E8%B6%8B%E9%9B%B6%23"
     }
   ],
   "top": [
     {
       "rank": 1,
-      "word": "七旬老人贷款买880万保险无力续保",
-      "hot": 1141935,
-      "label": ""
+      "word": "山姆取暖神器卖爆了",
+      "hot": 1175571,
+      "label": "热"
     },
     {
       "rank": 2,
-      "word": "1.5cm肺结节2年后确诊肺癌",
-      "hot": 859174,
-      "label": "新"
+      "word": "七旬老人贷款买880万保险无力续保",
+      "hot": 897240,
+      "label": ""
     },
     {
       "rank": 3,
       "word": "城市更新让老百姓住得更舒心",
-      "hot": 762240,
+      "hot": 867270,
       "label": "新"
     },
     {
       "rank": 4,
       "word": "王楚然把金晨拉到大家中间",
-      "hot": 756768,
+      "hot": 864562,
       "label": "新"
     },
     {
       "rank": 5,
-      "word": "山姆取暖神器卖爆了",
-      "hot": 756235,
-      "label": "热"
+      "word": "1.5cm肺结节2年后确诊肺癌",
+      "hot": 861465,
+      "label": "新"
     },
     {
       "rank": 6,
-      "word": "A股",
-      "hot": 734435,
+      "word": "文吉儿疑似对厉娜说你好意思吗",
+      "hot": 858224,
       "label": "新"
     },
     {
       "rank": 7,
-      "word": "美国孕妇吸毒后身体歪曲似丧尸",
-      "hot": 703951,
-      "label": ""
+      "word": "A股",
+      "hot": 809680,
+      "label": "新"
     },
     {
       "rank": 8,
-      "word": "文吉儿疑似对厉娜说你好意思吗",
-      "hot": 497961,
+      "word": "王者荣耀 梦江南无双皮肤",
+      "hot": 734800,
       "label": "新"
     },
     {
       "rank": 9,
-      "word": "王者荣耀 梦江南无双皮肤",
-      "hot": 403109,
-      "label": "新"
+      "word": "美国孕妇吸毒后身体歪曲似丧尸",
+      "hot": 720187,
+      "label": ""
     },
     {
       "rank": 10,
-      "word": "搞好股市也是捂好千家万户的钱袋子",
-      "hot": 318767,
+      "word": "京东2026年终奖公告",
+      "hot": 707004,
       "label": "新"
     },
     {
       "rank": 11,
       "word": "华为财经22岁女员工疑遭霸凌跳楼",
-      "hot": 318311,
+      "hot": 703996,
       "label": "新"
     },
     {
       "rank": 12,
       "word": "金晨团队让她不要再提节目了",
-      "hot": 314271,
+      "hot": 684613,
       "label": "热"
     },
     {
       "rank": 13,
       "word": "华为财经",
-      "hot": 308264,
+      "hot": 676693,
       "label": "新"
     },
     {
       "rank": 14,
       "word": "年终奖10万到账",
-      "hot": 307516,
+      "hot": 653916,
       "label": "热"
     },
     {
       "rank": 15,
-      "word": "华为供应商被虐到崩溃",
-      "hot": 302666,
-      "label": "热"
+      "word": "山东一新娘名为主父洪静",
+      "hot": 648160,
+      "label": "新"
     },
     {
       "rank": 16,
-      "word": "王楚然星光大赏邀请函就是午餐肉",
-      "hot": 298564,
+      "word": "华为供应商被虐到崩溃",
+      "hot": 631964,
       "label": ""
     },
     {
       "rank": 17,
-      "word": "沈腾马丽听到热巴杨超越名字的反应",
-      "hot": 296535,
+      "word": "王楚然星光大赏邀请函就是午餐肉",
+      "hot": 626838,
       "label": ""
     },
     {
       "rank": 18,
       "word": "卫健局介入15岁少年做CT摔落后身亡",
-      "hot": 288953,
+      "hot": 623742,
       "label": ""
     },
     {
       "rank": 19,
-      "word": "公司回应老人贷款买880万保险",
-      "hot": 287163,
+      "word": "搞好股市也是捂好千家万户的钱袋子",
+      "hot": 611299,
       "label": "新"
     },
     {
       "rank": 20,
       "word": "吴永辉将离开字节跳动",
-      "hot": 286720,
+      "hot": 608985,
       "label": ""
     },
     {
       "rank": 21,
-      "word": "酒局吃一半叫你去千万别去",
-      "hot": 286456,
-      "label": ""
-    },
-    {
-      "rank": 22,
-      "word": "PEL补偿方案",
-      "hot": 286145,
-      "label": ""
-    },
-    {
-      "rank": 23,
-      "word": "官方通报有人火烧活狗",
-      "hot": 279116,
+      "word": "钱塘区工作组进驻娃哈哈下沙基地",
+      "hot": 598964,
       "label": "新"
     },
     {
+      "rank": 22,
+      "word": "官方通报有人火烧活狗",
+      "hot": 589488,
+      "label": "新"
+    },
+    {
+      "rank": 23,
+      "word": "朋友借一万我出利息让他用借呗",
+      "hot": 579260,
+      "label": ""
+    },
+    {
       "rank": 24,
-      "word": "山东一新娘名为主父洪静",
-      "hot": 277603,
+      "word": "特朗普称将签署芯片管制法案",
+      "hot": 573372,
       "label": "新"
     },
     {
       "rank": 25,
-      "word": "朋友借一万我出利息让他用借呗",
-      "hot": 258341,
-      "label": "新"
+      "word": "PEL补偿方案",
+      "hot": 565209,
+      "label": ""
     },
     {
       "rank": 26,
       "word": "22岁女生痛经连吃6年布洛芬肾坏了",
-      "hot": 255002,
+      "hot": 553872,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "27岁未婚养姐姐孤女被说不好嫁",
-      "hot": 218770,
+      "word": "沈腾马丽听到热巴杨超越名字的反应",
+      "hot": 547421,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "张萌不认识王菲",
-      "hot": 218718,
+      "word": "酒局吃一半叫你去千万别去",
+      "hot": 541968,
       "label": ""
     },
     {
       "rank": 29,
       "word": "辛芷蕾认出自己车急喊别刮",
-      "hot": 218706,
+      "hot": 530418,
       "label": ""
     },
     {
       "rank": 30,
       "word": "村支书被举报出轨生子当地连夜通报",
-      "hot": 218613,
-      "label": "新"
+      "hot": 523036,
+      "label": ""
     },
     {
       "rank": 31,
-      "word": "京东2026年终奖公告",
-      "hot": 218593,
-      "label": "新"
+      "word": "27岁未婚养姐姐孤女被说不好嫁",
+      "hot": 512706,
+      "label": ""
     },
     {
       "rank": 32,
-      "word": "李乃文方回应言论争议",
-      "hot": 218478,
+      "word": "白小纯在告别信演的角色叫钟伟",
+      "hot": 508465,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "后会友期",
-      "hot": 218444,
-      "label": ""
+      "word": "公司回应老人贷款买880万保险",
+      "hot": 499180,
+      "label": "新"
     },
     {
       "rank": 34,
-      "word": "白小纯在告别信演的角色叫钟伟",
-      "hot": 218367,
+      "word": "张萌不认识王菲",
+      "hot": 492866,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "易立竞 青稚",
-      "hot": 218348,
+      "word": "李乃文方回应言论争议",
+      "hot": 484886,
       "label": ""
     },
     {
       "rank": 36,
       "word": "金靖谈多位艺人",
-      "hot": 218256,
+      "hot": 471071,
       "label": ""
     },
     {
       "rank": 37,
       "word": "南方同事嫌羽绒服太长非要穿棉服",
-      "hot": 218199,
+      "hot": 465560,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "王楚钦尚未获全锦赛男单冠军",
-      "hot": 218146,
-      "label": "新"
-    },
-    {
-      "rank": 39,
-      "word": "赵粤拿柚子叶猛抽自己",
-      "hot": 218087,
+      "word": "易立竞 青稚",
+      "hot": 457286,
       "label": ""
     },
     {
+      "rank": 39,
+      "word": "王楚钦尚未获全锦赛男单冠军",
+      "hot": 451187,
+      "label": "新"
+    },
+    {
       "rank": 40,
-      "word": "店家用出生4天婴儿宣传双眼皮贴",
-      "hot": 218016,
+      "word": "后会友期",
+      "hot": 443378,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "王昭君首个无双皮肤梦江南",
-      "hot": 217953,
-      "label": "新"
-    },
-    {
-      "rank": 42,
-      "word": "倪妮这种淡人需要辛芷蕾这种浓人",
-      "hot": 217910,
-      "label": "新"
-    },
-    {
-      "rank": 43,
-      "word": "ASML游说美国会保中国维修权",
-      "hot": 217875,
+      "word": "村支书婚内出轨起诉抚养3非婚生子女",
+      "hot": 432191,
       "label": ""
     },
     {
+      "rank": 42,
+      "word": "赵粤拿柚子叶猛抽自己",
+      "hot": 427143,
+      "label": ""
+    },
+    {
+      "rank": 43,
+      "word": "倪妮这种淡人需要辛芷蕾这种浓人",
+      "hot": 419163,
+      "label": "新"
+    },
+    {
       "rank": 44,
-      "word": "国宝时刻",
-      "hot": 217802,
+      "word": "白小纯青稚播放破100亿",
+      "hot": 412337,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "我再也不羡慕熊能睡一整个冬天了",
-      "hot": 217734,
+      "word": "沈腾听到马丽喊他老头的反应",
+      "hot": 402970,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "国家发改委等七部门发文",
-      "hot": 217672,
+      "word": "店家用出生4天婴儿宣传双眼皮贴",
+      "hot": 393345,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "沈腾听到马丽喊他老头的反应",
-      "hot": 217643,
+      "word": "ASML游说美国会保中国维修权",
+      "hot": 385416,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "白小纯青稚播放破100亿",
-      "hot": 217540,
+      "word": "王昭君首个无双皮肤梦江南",
+      "hot": 378506,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "倪妮这护肤流程也太复杂了",
-      "hot": 217524,
-      "label": "新"
+      "word": "我再也不羡慕熊能睡一整个冬天了",
+      "hot": 371800,
+      "label": ""
     },
     {
       "rank": 50,
-      "word": "被亲哥用吹风机吹走了肌肉",
-      "hot": 217432,
+      "word": "柯洁称职业棋手经验价值趋零",
+      "hot": 356483,
       "label": "新"
     }
   ]
