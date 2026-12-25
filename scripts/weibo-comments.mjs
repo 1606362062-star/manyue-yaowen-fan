@@ -7,7 +7,7 @@
  *   WB_URL         微博链接（也接受纯 mid/bid，或包含链接的分享文案）
  *   WB_KEYWORDS    关键词（空格 / 逗号 / 顿号分隔；留空表示不过滤）
  *   WB_MAX         最多返回多少条（默认 100，上限 500）
- *   WB_SCAN        最多扫多少条评论（默认 2500，上限 8000）
+ *   WB_SCAN        最多扫多少条评论（默认 8000，上限 20000）
  *   WB_OUT         可选：输出文件，默认 weibo-comments.json
  *   WB_DRY         可选：1 时只打印、不写文件
  *
@@ -30,16 +30,16 @@ const RAW_URL = String(process.env.WB_URL || process.env.WB_MID || '').trim();
 const RAW_KEYWORDS = String(process.env.WB_KEYWORDS || '');
 const DRY = process.env.WB_DRY === '1';
 const MAX_RESULTS = clamp(Number(process.env.WB_MAX) || 100, 1, 500);
-/* WB_SCAN：最多扫多少条评论。按时间翻页没有热评接口那道 500 条的墙，默认扫 2500 条。 */
-const SCAN_LIMIT = clamp(Number(process.env.WB_SCAN) || 2500, 50, 8000);
+/* WB_SCAN：最多扫多少条评论。按时间翻页没有热评接口那道 500 条的墙，默认一直翻到访客列表见底。 */
+const SCAN_LIMIT = clamp(Number(process.env.WB_SCAN) || 8000, 50, 20000);
 const MAX_FETCH = 8000;
 const MAX_PAGES = 400;
 const FETCH_TIMEOUT_MS = 20000;
 const PAGE_GAP_MS = 700;
 const DESKTOP_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 const DESKTOP_GAP_MS = 260;
-/* 工作流硬超时 15 分钟，抓取只用到 8 分钟，剩下留给回写和提交 */
-const SCAN_BUDGET_MS = 8 * 60 * 1000;
+/* 工作流硬超时 20 分钟，抓取最多 13 分钟，剩下留给回写和提交 */
+const SCAN_BUDGET_MS = 13 * 60 * 1000;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const nowIso = () => new Date().toISOString();
