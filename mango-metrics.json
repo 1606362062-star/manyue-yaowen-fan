@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:50:49.560Z",
+  "updatedAt": "2026-12-26T03:55:36.980Z",
   "items": {
     "ssbx": {
       "program": "声生不息·天涯共此时",
@@ -25,7 +25,15 @@
       },
       "selectorLabel": "内容",
       "note": "",
-      "latest": null,
+      "latest": {
+        "label": "加更版第6期",
+        "text": "陈楚生万妮达职业感悟",
+        "title": "加更版：陈楚生万妮达职业感悟",
+        "date": "2026-12-26",
+        "url": "https://www.mgtv.com/b/918293/24924954.html",
+        "videoId": "24924954",
+        "kind": "special"
+      },
       "next": null,
       "episodes": [
         {
@@ -5422,10 +5430,10 @@
           "cover": "https://2img.hitv.com/preview/sp_images/2026/12/16/202612162353220259413.jpg?x-oss-process=image/resize,w_360",
           "durationSec": 1819,
           "date": "2026-12-17",
-          "danmaku": 1608,
+          "danmaku": 1606,
           "comments": 202,
-          "capturedAt": "2026-12-26T03:50:46.101Z",
-          "danmakuCapturedAt": "2026-12-25T20:40:30.026Z",
+          "capturedAt": "2026-12-26T03:55:30.572Z",
+          "danmakuCapturedAt": "2026-12-26T03:55:30.572Z",
           "commentCapturedAt": "2026-12-26T03:50:46.101Z",
           "commentCheckedAt": "2026-12-26T03:50:46.101Z",
           "commentBlockedUntil": null,
@@ -6178,6 +6186,13 @@
               "d": 1608,
               "c": 202,
               "td": "2026-12-25T20:40:30.026Z",
+              "tc": "2026-12-26T03:50:46.101Z"
+            },
+            {
+              "t": "2026-12-26T03:55:30.572Z",
+              "d": 1606,
+              "c": 202,
+              "td": "2026-12-26T03:55:30.572Z",
               "tc": "2026-12-26T03:50:46.101Z"
             }
           ]
@@ -8492,6 +8507,35 @@
               "c": 119,
               "td": "2026-12-25T21:50:31.136Z",
               "tc": "2026-12-26T03:50:46.790Z"
+            }
+          ]
+        },
+        {
+          "key": "24924954",
+          "tvId": "24924954",
+          "kind": "clip",
+          "group": "extra",
+          "label": "加更版第6期",
+          "title": "加更版：陈楚生万妮达职业感悟",
+          "pageUrl": "https://www.mgtv.com/b/918293/24924954.html",
+          "cover": "https://3img.hitv.com/preview/sp_images/2026/12/25/202612252251218519711.jpg?x-oss-process=image/resize,w_360",
+          "durationSec": 1980,
+          "date": "2026-12-26",
+          "danmaku": 0,
+          "comments": 0,
+          "capturedAt": "2026-12-26T03:55:36.978Z",
+          "danmakuCapturedAt": "2026-12-26T03:55:35.156Z",
+          "commentCapturedAt": "2026-12-26T03:55:36.978Z",
+          "commentCheckedAt": "2026-12-26T03:55:36.978Z",
+          "commentBlockedUntil": null,
+          "note": "",
+          "samples": [
+            {
+              "t": "2026-12-26T03:55:36.978Z",
+              "d": 0,
+              "c": 0,
+              "td": "2026-12-26T03:55:35.156Z",
+              "tc": "2026-12-26T03:55:36.978Z"
             }
           ]
         },
@@ -17734,10 +17778,10 @@
           ]
         }
       ],
-      "danmakuTotal": 119113,
+      "danmakuTotal": 119111,
       "commentsTotal": 11319,
-      "danmakuCovered": 23,
-      "commentsCovered": 23
+      "danmakuCovered": 24,
+      "commentsCovered": 24
     }
   }
 }
