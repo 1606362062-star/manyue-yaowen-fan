@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T09:25:24.585Z",
+    "checked_at": "2026-12-26T09:35:22.121Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-26T09:15:24.860Z",
+    "previous_checked_at": "2026-12-26T09:25:24.585Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "四川泸州地震",
-      "hot": 2488189,
+      "hot": 1726186,
       "label": "新",
       "category": "突发/灾害",
       "onboard_time": 1798276039,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "10元咖啡10元肠粉100块没了",
-      "hot": 1031347,
+      "hot": 924791,
       "label": "新",
       "category": "幽默",
       "onboard_time": 1798272500,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "财政加码投资于人厚植民生福祉",
-      "hot": 819395,
+      "hot": 716657,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798269380,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "豆包反复提醒男子就医查出颅内出血",
-      "hot": 712188,
+      "hot": 659676,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798267460,
@@ -58,95 +58,51 @@
     {
       "rank": 5,
       "word": "PEL春季赛公示期",
-      "hot": 428383,
+      "hot": 420616,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798268000,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23PEL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%85%AC%E7%A4%BA%E6%9C%9F%23"
     },
     {
       "rank": 6,
+      "word": "天霸麋鹿单挑王冠军",
+      "hot": 393780,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798277241,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E9%BA%8B%E9%B9%BF%E5%8D%95%E6%8C%91%E7%8E%8B%E5%86%A0%E5%86%9B%23"
+    },
+    {
+      "rank": 7,
       "word": "厉娜还在跨晚许飞已经在春晚了",
-      "hot": 381927,
+      "hot": 352514,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798263978,
-      "rank_delta": 2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86%23"
     },
     {
-      "rank": 7,
-      "word": "重庆震感",
-      "hot": 320869,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798276340,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%8D%E5%BA%86%E9%9C%87%E6%84%9F%23"
-    },
-    {
       "rank": 8,
       "word": "美国一AI公司囤了850吨实体书",
-      "hot": 318321,
+      "hot": 351226,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798262360,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23"
     },
     {
       "rank": 9,
-      "word": "只有辛芷蕾没有李宇春的微信",
-      "hot": 317659,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798264941,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%AA%E6%9C%89%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%B2%A1%E6%9C%89%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9A%84%E5%BE%AE%E4%BF%A1%23"
-    },
-    {
-      "rank": 10,
-      "word": "男子徒步被困获救后需付2.7万救援费",
-      "hot": 313447,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798276100,
-      "rank_delta": 11,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%BE%92%E6%AD%A5%E8%A2%AB%E5%9B%B0%E8%8E%B7%E6%95%91%E5%90%8E%E9%9C%80%E4%BB%982.7%E4%B8%87%E6%95%91%E6%8F%B4%E8%B4%B9%23"
-    },
-    {
-      "rank": 11,
-      "word": "林更新虞书欣澄清恋情传闻",
-      "hot": 310039,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798274421,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB%23"
-    },
-    {
-      "rank": 12,
-      "word": "一个综艺咋闹成这样了",
-      "hot": 307631,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798269141,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23"
-    },
-    {
-      "rank": 13,
       "word": "车船税明年有重要调整",
-      "hot": 304596,
+      "hot": 343673,
       "label": "",
       "category": "财经",
       "onboard_time": 1798269020,
@@ -155,185 +111,185 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E8%88%B9%E7%A8%8E%E6%98%8E%E5%B9%B4%E6%9C%89%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4%23"
     },
     {
-      "rank": 14,
+      "rank": 10,
+      "word": "只有辛芷蕾没有李宇春的微信",
+      "hot": 340123,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798264941,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%AA%E6%9C%89%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%B2%A1%E6%9C%89%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9A%84%E5%BE%AE%E4%BF%A1%23"
+    },
+    {
+      "rank": 11,
+      "word": "林更新虞书欣澄清恋情传闻",
+      "hot": 336696,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798274421,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB%23"
+    },
+    {
+      "rank": 12,
+      "word": "一个综艺咋闹成这样了",
+      "hot": 329850,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798269141,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23"
+    },
+    {
+      "rank": 13,
       "word": "海底捞 金晨",
-      "hot": 302015,
+      "hot": 325465,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798263378,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%20%E9%87%91%E6%99%A8%23"
     },
     {
+      "rank": 14,
+      "word": "毛主席孙媳回应我失杨花君失柳",
+      "hot": 320361,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798268839,
+      "rank_delta": 18,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%AD%99%E5%AA%B3%E5%9B%9E%E5%BA%94%E6%88%91%E5%A4%B1%E6%9D%A8%E8%8A%B1%E5%90%9B%E5%A4%B1%E6%9F%B3%23"
+    },
+    {
       "rank": 15,
       "word": "拆迁款487万不买房住酒店",
-      "hot": 300872,
+      "hot": 317899,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798252519,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97%23"
     },
     {
       "rank": 16,
       "word": "海底捞午餐肉卖得更好了",
-      "hot": 296497,
+      "hot": 312671,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798268059,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%8D%88%E9%A4%90%E8%82%89%E5%8D%96%E5%BE%97%E6%9B%B4%E5%A5%BD%E4%BA%86%23"
     },
     {
       "rank": 17,
       "word": "宫百万 葱姜蒜",
-      "hot": 295007,
+      "hot": 305484,
       "label": "",
       "category": "网红",
       "onboard_time": 1798270100,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AB%E7%99%BE%E4%B8%87%20%E8%91%B1%E5%A7%9C%E8%92%9C%23"
     },
     {
       "rank": 18,
       "word": "郑合惠子说在任宥纶之前从未想过婚姻",
-      "hot": 291082,
+      "hot": 303135,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798272320,
-      "rank_delta": 5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E8%AF%B4%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E4%B9%8B%E5%89%8D%E4%BB%8E%E6%9C%AA%E6%83%B3%E8%BF%87%E5%A9%9A%E5%A7%BB%23"
     },
     {
       "rank": 19,
-      "word": "普京计划征兵28.6万人",
-      "hot": 287417,
-      "label": "新",
-      "category": "国际时政",
-      "onboard_time": 1798276221,
-      "rank_delta": 5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%99%AE%E4%BA%AC%E8%AE%A1%E5%88%92%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA%23"
-    },
-    {
-      "rank": 20,
       "word": "西安白鹿原网红孤独树被连根拔走",
-      "hot": 286667,
+      "hot": 297760,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798276759,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 1,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0%23"
     },
     {
-      "rank": 21,
-      "word": "勇士三连败跌出附加赛",
-      "hot": 282385,
+      "rank": 20,
+      "word": "打游戏和电竞是两码事",
+      "hot": 297558,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798276039,
-      "rank_delta": -1,
+      "category": "电竞,民生新闻",
+      "onboard_time": 1798277000,
+      "rank_delta": 14,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8B%87%E5%A3%AB%E4%B8%89%E8%BF%9E%E8%B4%A5%E8%B7%8C%E5%87%BA%E9%99%84%E5%8A%A0%E8%B5%9B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E6%B8%B8%E6%88%8F%E5%92%8C%E7%94%B5%E7%AB%9E%E6%98%AF%E4%B8%A4%E7%A0%81%E4%BA%8B%23"
+    },
+    {
+      "rank": 21,
+      "word": "周佑凌说在弥补柳柳了",
+      "hot": 297479,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798275320,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E4%BD%91%E5%87%8C%E8%AF%B4%E5%9C%A8%E5%BC%A5%E8%A1%A5%E6%9F%B3%E6%9F%B3%E4%BA%86%23"
     },
     {
       "rank": 22,
       "word": "王者心魔六耳业火焚心皮肤",
-      "hot": 281080,
+      "hot": 273705,
       "label": "新",
       "category": "游戏",
       "onboard_time": 1798275380,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%BF%83%E9%AD%94%E5%85%AD%E8%80%B3%E4%B8%9A%E7%81%AB%E7%84%9A%E5%BF%83%E7%9A%AE%E8%82%A4%23"
     },
     {
       "rank": 23,
-      "word": "周佑凌说在弥补柳柳了",
-      "hot": 256475,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798275320,
-      "rank_delta": 7,
+      "word": "22岁乡镇女教师厕所烧炭身亡",
+      "hot": 250046,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798254499,
+      "rank_delta": 4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E4%BD%91%E5%87%8C%E8%AF%B4%E5%9C%A8%E5%BC%A5%E8%A1%A5%E6%9F%B3%E6%9F%B3%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
     },
     {
       "rank": 24,
-      "word": "东风日产NX7上市首月大定超1.8万",
-      "hot": 254755,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798274180,
-      "rank_delta": -2,
+      "word": "金晨 王楚然",
+      "hot": 246092,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798266500,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E9%A3%8E%E6%97%A5%E4%BA%A7NX7%E4%B8%8A%E5%B8%82%E9%A6%96%E6%9C%88%E5%A4%A7%E5%AE%9A%E8%B6%851.8%E4%B8%87%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%20%E7%8E%8B%E6%A5%9A%E7%84%B6%23"
     },
     {
       "rank": 25,
       "word": "斯内普 换人",
-      "hot": 254077,
+      "hot": 232825,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798267819,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%AF%E5%86%85%E6%99%AE%20%E6%8D%A2%E4%BA%BA%23"
     },
     {
       "rank": 26,
-      "word": "金晨 王楚然",
-      "hot": 251043,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798266500,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%20%E7%8E%8B%E6%A5%9A%E7%84%B6%23"
-    },
-    {
-      "rank": 27,
-      "word": "22岁乡镇女教师厕所烧炭身亡",
-      "hot": 248090,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798254499,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
-    },
-    {
-      "rank": 28,
-      "word": "伞兵vs麋鹿",
-      "hot": 229269,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798276700,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5vs%E9%BA%8B%E9%B9%BF%23"
-    },
-    {
-      "rank": 29,
-      "word": "河南在编教师新疆卖玉的三重追问",
-      "hot": 224408,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798275802,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%B3%E5%8D%97%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E6%96%B0%E7%96%86%E5%8D%96%E7%8E%89%E7%9A%84%E4%B8%89%E9%87%8D%E8%BF%BD%E9%97%AE%23"
-    },
-    {
-      "rank": 30,
       "word": "男友当面叫金智秀老婆我有点膈应",
-      "hot": 222665,
+      "hot": 211140,
       "label": "新",
       "category": "情感",
       "onboard_time": 1798273338,
@@ -342,9 +298,53 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%8F%8B%E5%BD%93%E9%9D%A2%E5%8F%AB%E9%87%91%E6%99%BA%E7%A7%80%E8%80%81%E5%A9%86%E6%88%91%E6%9C%89%E7%82%B9%E8%86%88%E5%BA%94%23"
     },
     {
+      "rank": 27,
+      "word": "重庆震感",
+      "hot": 180110,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798276340,
+      "rank_delta": -20,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%8D%E5%BA%86%E9%9C%87%E6%84%9F%23"
+    },
+    {
+      "rank": 28,
+      "word": "韩国出版社收到疑似AI训练焚书订单",
+      "hot": 179646,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798274241,
+      "rank_delta": 17,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E5%87%BA%E7%89%88%E7%A4%BE%E6%94%B6%E5%88%B0%E7%96%91%E4%BC%BCAI%E8%AE%AD%E7%BB%83%E7%84%9A%E4%B9%A6%E8%AE%A2%E5%8D%95%23"
+    },
+    {
+      "rank": 29,
+      "word": "林高远已解锁开赛车打网球",
+      "hot": 173586,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798277540,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E9%AB%98%E8%BF%9C%E5%B7%B2%E8%A7%A3%E9%94%81%E5%BC%80%E8%B5%9B%E8%BD%A6%E6%89%93%E7%BD%91%E7%90%83%23"
+    },
+    {
+      "rank": 30,
+      "word": "东风日产NX7上市首月大定超1.8万",
+      "hot": 167176,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798274180,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E9%A3%8E%E6%97%A5%E4%BA%A7NX7%E4%B8%8A%E5%B8%82%E9%A6%96%E6%9C%88%E5%A4%A7%E5%AE%9A%E8%B6%851.8%E4%B8%87%23"
+    },
+    {
       "rank": 31,
       "word": "天霸",
-      "hot": 216994,
+      "hot": 163501,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798274180,
@@ -354,20 +354,31 @@
     },
     {
       "rank": 32,
-      "word": "毛主席孙媳回应我失杨花君失柳",
-      "hot": 204954,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798268839,
-      "rank_delta": 4,
+      "word": "伞兵vs麋鹿",
+      "hot": 159730,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798276700,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%AD%99%E5%AA%B3%E5%9B%9E%E5%BA%94%E6%88%91%E5%A4%B1%E6%9D%A8%E8%8A%B1%E5%90%9B%E5%A4%B1%E6%9F%B3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5vs%E9%BA%8B%E9%B9%BF%23"
     },
     {
       "rank": 33,
+      "word": "中国人均每年吃巧克力不到100克",
+      "hot": 158092,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798257619,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23"
+    },
+    {
+      "rank": 34,
       "word": "JK罗琳大赞剧版斯内普",
-      "hot": 185477,
-      "label": "新",
+      "hot": 157492,
+      "label": "",
       "category": "剧集",
       "onboard_time": 1798271961,
       "rank_delta": -1,
@@ -375,20 +386,31 @@
       "url": "https://s.weibo.com/weibo?q=%23JK%E7%BD%97%E7%90%B3%E5%A4%A7%E8%B5%9E%E5%89%A7%E7%89%88%E6%96%AF%E5%86%85%E6%99%AE%23"
     },
     {
-      "rank": 34,
-      "word": "打游戏和电竞是两码事",
-      "hot": 179904,
-      "label": "新",
-      "category": "电竞,民生新闻",
-      "onboard_time": 1798277000,
+      "rank": 35,
+      "word": "PEL",
+      "hot": 153867,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798258760,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E6%B8%B8%E6%88%8F%E5%92%8C%E7%94%B5%E7%AB%9E%E6%98%AF%E4%B8%A4%E7%A0%81%E4%BA%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23PEL%23"
     },
     {
-      "rank": 35,
+      "rank": 36,
+      "word": "童锦程不承认有孩子",
+      "hot": 144962,
+      "label": "新",
+      "category": "网红",
+      "onboard_time": 1798276700,
+      "rank_delta": 11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%AB%A5%E9%94%A6%E7%A8%8B%E4%B8%8D%E6%89%BF%E8%AE%A4%E6%9C%89%E5%AD%A9%E5%AD%90%23"
+    },
+    {
+      "rank": 37,
       "word": "比亚迪闪充覆盖国内近一半高速服务区",
-      "hot": 178509,
+      "hot": 144217,
       "label": "新",
       "category": "汽车",
       "onboard_time": 1798274241,
@@ -397,470 +419,448 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E4%BA%9A%E8%BF%AA%E9%97%AA%E5%85%85%E8%A6%86%E7%9B%96%E5%9B%BD%E5%86%85%E8%BF%91%E4%B8%80%E5%8D%8A%E9%AB%98%E9%80%9F%E6%9C%8D%E5%8A%A1%E5%8C%BA%23"
     },
     {
-      "rank": 36,
-      "word": "中国人均每年吃巧克力不到100克",
-      "hot": 178121,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798257619,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23"
-    },
-    {
-      "rank": 37,
+      "rank": 38,
       "word": "妈妈带的孩子袜子都是分季节的",
-      "hot": 158079,
+      "hot": 143516,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798254800,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E5%B8%A6%E7%9A%84%E5%AD%A9%E5%AD%90%E8%A2%9C%E5%AD%90%E9%83%BD%E6%98%AF%E5%88%86%E5%AD%A3%E8%8A%82%E7%9A%84%23"
     },
     {
-      "rank": 38,
-      "word": "剧版哈利波特 细节",
-      "hot": 144305,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798272919,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E7%BB%86%E8%8A%82%23"
-    },
-    {
       "rank": 39,
-      "word": "500块钱让谢浩男和父母分离24年",
-      "hot": 134610,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798276880,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23500%E5%9D%97%E9%92%B1%E8%AE%A9%E8%B0%A2%E6%B5%A9%E7%94%B7%E5%92%8C%E7%88%B6%E6%AF%8D%E5%88%86%E7%A6%BB24%E5%B9%B4%23"
-    },
-    {
-      "rank": 40,
       "word": "吒宝这是什么动静",
-      "hot": 131485,
+      "hot": 140541,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798268239,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%92%E5%AE%9D%E8%BF%99%E6%98%AF%E4%BB%80%E4%B9%88%E5%8A%A8%E9%9D%99%23"
     },
     {
+      "rank": 40,
+      "word": "胡一天简直是请神上身了",
+      "hot": 136956,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798277241,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%83%A1%E4%B8%80%E5%A4%A9%E7%AE%80%E7%9B%B4%E6%98%AF%E8%AF%B7%E7%A5%9E%E4%B8%8A%E8%BA%AB%E4%BA%86%23"
+    },
+    {
       "rank": 41,
+      "word": "500块钱让谢浩男和父母分离24年",
+      "hot": 135351,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798276880,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23500%E5%9D%97%E9%92%B1%E8%AE%A9%E8%B0%A2%E6%B5%A9%E7%94%B7%E5%92%8C%E7%88%B6%E6%AF%8D%E5%88%86%E7%A6%BB24%E5%B9%B4%23"
+    },
+    {
+      "rank": 42,
+      "word": "剧版哈利波特 细节",
+      "hot": 134702,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798272919,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E7%BB%86%E8%8A%82%23"
+    },
+    {
+      "rank": 43,
       "word": "花豹mini",
-      "hot": 127469,
+      "hot": 125398,
       "label": "新",
       "category": "民生新闻,网红",
       "onboard_time": 1798273639,
-      "rank_delta": 2,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E8%B1%B9mini%23"
     },
     {
-      "rank": 42,
-      "word": "瑶霜冬藏皮肤首曝",
-      "hot": 126388,
-      "label": "新",
-      "category": "游戏",
-      "onboard_time": 1798275080,
-      "rank_delta": -37,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%91%B6%E9%9C%9C%E5%86%AC%E8%97%8F%E7%9A%AE%E8%82%A4%E9%A6%96%E6%9B%9D%23"
-    },
-    {
-      "rank": 43,
-      "word": "郑合惠子回复包上恩",
-      "hot": 123489,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798267520,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%9B%9E%E5%A4%8D%E5%8C%85%E4%B8%8A%E6%81%A9%23"
-    },
-    {
       "rank": 44,
+      "word": "普京计划征兵28.6万人",
+      "hot": 118802,
+      "label": "新",
+      "category": "国际时政",
+      "onboard_time": 1798276221,
+      "rank_delta": -25,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%99%AE%E4%BA%AC%E8%AE%A1%E5%88%92%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA%23"
+    },
+    {
+      "rank": 45,
       "word": "甲亢哥在韩国见到中国粉丝双眼放光",
-      "hot": 123076,
+      "hot": 117765,
       "label": "新",
       "category": "网红",
       "onboard_time": 1798275499,
-      "rank_delta": 3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%9C%A8%E9%9F%A9%E5%9B%BD%E8%A7%81%E5%88%B0%E4%B8%AD%E5%9B%BD%E7%B2%89%E4%B8%9D%E5%8F%8C%E7%9C%BC%E6%94%BE%E5%85%89%23"
     },
     {
-      "rank": 45,
-      "word": "韩国出版社收到疑似AI训练焚书订单",
-      "hot": 121789,
-      "label": "新",
-      "category": "海外新闻",
-      "onboard_time": 1798274241,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E5%87%BA%E7%89%88%E7%A4%BE%E6%94%B6%E5%88%B0%E7%96%91%E4%BC%BCAI%E8%AE%AD%E7%BB%83%E7%84%9A%E4%B9%A6%E8%AE%A2%E5%8D%95%23"
-    },
-    {
       "rank": 46,
-      "word": "李宇春听高叶说多住一晚的反应",
-      "hot": 110957,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798270459,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%AE%87%E6%98%A5%E5%90%AC%E9%AB%98%E5%8F%B6%E8%AF%B4%E5%A4%9A%E4%BD%8F%E4%B8%80%E6%99%9A%E7%9A%84%E5%8F%8D%E5%BA%94%23"
+      "word": "突然发现AI已经闯进各种圈子了",
+      "hot": 114500,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798275020,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%AA%81%E7%84%B6%E5%8F%91%E7%8E%B0AI%E5%B7%B2%E7%BB%8F%E9%97%AF%E8%BF%9B%E5%90%84%E7%A7%8D%E5%9C%88%E5%AD%90%E4%BA%86%23"
     },
     {
       "rank": 47,
-      "word": "童锦程不承认有孩子",
-      "hot": 107296,
-      "label": "新",
-      "category": "网红",
-      "onboard_time": 1798276700,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%AB%A5%E9%94%A6%E7%A8%8B%E4%B8%8D%E6%89%BF%E8%AE%A4%E6%9C%89%E5%AD%A9%E5%AD%90%23"
+      "word": "郑合惠子回复包上恩",
+      "hot": 114096,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798267520,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%9B%9E%E5%A4%8D%E5%8C%85%E4%B8%8A%E6%81%A9%23"
     },
     {
       "rank": 48,
-      "word": "陈靖可为虞书欣辟谣",
-      "hot": 107031,
+      "word": "男子徒步被困获救后需付2.7万救援费",
+      "hot": 113244,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798276820,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E9%9D%96%E5%8F%AF%E4%B8%BA%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%BE%9F%E8%B0%A3%23"
+      "category": "民生新闻",
+      "onboard_time": 1798276100,
+      "rank_delta": -38,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E5%BE%92%E6%AD%A5%E8%A2%AB%E5%9B%B0%E8%8E%B7%E6%95%91%E5%90%8E%E9%9C%80%E4%BB%982.7%E4%B8%87%E6%95%91%E6%8F%B4%E8%B4%B9%23"
     },
     {
       "rank": 49,
-      "word": "13岁男孩遭围殴后被认定殴打他人",
-      "hot": 105732,
+      "word": "李沁算错经费多出近7000",
+      "hot": 107986,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798273220,
+      "category": "综艺",
+      "onboard_time": 1798277600,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2313%E5%B2%81%E7%94%B7%E5%AD%A9%E9%81%AD%E5%9B%B4%E6%AE%B4%E5%90%8E%E8%A2%AB%E8%AE%A4%E5%AE%9A%E6%AE%B4%E6%89%93%E4%BB%96%E4%BA%BA%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%B2%81%E7%AE%97%E9%94%99%E7%BB%8F%E8%B4%B9%E5%A4%9A%E5%87%BA%E8%BF%917000%23"
     },
     {
       "rank": 50,
-      "word": "林诗栋直言决赛对手实力更强",
-      "hot": 105540,
+      "word": "电影人和造车人的创造居然同频",
+      "hot": 107821,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798275560,
-      "rank_delta": -32,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E8%AF%97%E6%A0%8B%E7%9B%B4%E8%A8%80%E5%86%B3%E8%B5%9B%E5%AF%B9%E6%89%8B%E5%AE%9E%E5%8A%9B%E6%9B%B4%E5%BC%BA%23"
+      "category": "汽车",
+      "onboard_time": 1798277660,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B5%E5%BD%B1%E4%BA%BA%E5%92%8C%E9%80%A0%E8%BD%A6%E4%BA%BA%E7%9A%84%E5%88%9B%E9%80%A0%E5%B1%85%E7%84%B6%E5%90%8C%E9%A2%91%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "四川泸州地震",
-      "hot": 2488189,
+      "hot": 1726186,
       "label": "新"
     },
     {
       "rank": 2,
       "word": "10元咖啡10元肠粉100块没了",
-      "hot": 1031347,
+      "hot": 924791,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "财政加码投资于人厚植民生福祉",
-      "hot": 819395,
+      "hot": 716657,
       "label": ""
     },
     {
       "rank": 4,
       "word": "豆包反复提醒男子就医查出颅内出血",
-      "hot": 712188,
+      "hot": 659676,
       "label": "热"
     },
     {
       "rank": 5,
       "word": "PEL春季赛公示期",
-      "hot": 428383,
+      "hot": 420616,
       "label": ""
     },
     {
       "rank": 6,
-      "word": "厉娜还在跨晚许飞已经在春晚了",
-      "hot": 381927,
-      "label": ""
+      "word": "天霸麋鹿单挑王冠军",
+      "hot": 393780,
+      "label": "新"
     },
     {
       "rank": 7,
-      "word": "重庆震感",
-      "hot": 320869,
-      "label": "新"
+      "word": "厉娜还在跨晚许飞已经在春晚了",
+      "hot": 352514,
+      "label": ""
     },
     {
       "rank": 8,
       "word": "美国一AI公司囤了850吨实体书",
-      "hot": 318321,
+      "hot": 351226,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "只有辛芷蕾没有李宇春的微信",
-      "hot": 317659,
+      "word": "车船税明年有重要调整",
+      "hot": 343673,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "男子徒步被困获救后需付2.7万救援费",
-      "hot": 313447,
-      "label": "新"
+      "word": "只有辛芷蕾没有李宇春的微信",
+      "hot": 340123,
+      "label": ""
     },
     {
       "rank": 11,
       "word": "林更新虞书欣澄清恋情传闻",
-      "hot": 310039,
+      "hot": 336696,
       "label": "新"
     },
     {
       "rank": 12,
       "word": "一个综艺咋闹成这样了",
-      "hot": 307631,
+      "hot": 329850,
       "label": "热"
     },
     {
       "rank": 13,
-      "word": "车船税明年有重要调整",
-      "hot": 304596,
-      "label": ""
+      "word": "海底捞 金晨",
+      "hot": 325465,
+      "label": "热"
     },
     {
       "rank": 14,
-      "word": "海底捞 金晨",
-      "hot": 302015,
-      "label": "热"
+      "word": "毛主席孙媳回应我失杨花君失柳",
+      "hot": 320361,
+      "label": ""
     },
     {
       "rank": 15,
       "word": "拆迁款487万不买房住酒店",
-      "hot": 300872,
+      "hot": 317899,
       "label": "热"
     },
     {
       "rank": 16,
       "word": "海底捞午餐肉卖得更好了",
-      "hot": 296497,
+      "hot": 312671,
       "label": "热"
     },
     {
       "rank": 17,
       "word": "宫百万 葱姜蒜",
-      "hot": 295007,
+      "hot": 305484,
       "label": ""
     },
     {
       "rank": 18,
       "word": "郑合惠子说在任宥纶之前从未想过婚姻",
-      "hot": 291082,
+      "hot": 303135,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "普京计划征兵28.6万人",
-      "hot": 287417,
+      "word": "西安白鹿原网红孤独树被连根拔走",
+      "hot": 297760,
       "label": "新"
     },
     {
       "rank": 20,
-      "word": "西安白鹿原网红孤独树被连根拔走",
-      "hot": 286667,
+      "word": "打游戏和电竞是两码事",
+      "hot": 297558,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "勇士三连败跌出附加赛",
-      "hot": 282385,
+      "word": "周佑凌说在弥补柳柳了",
+      "hot": 297479,
       "label": "新"
     },
     {
       "rank": 22,
       "word": "王者心魔六耳业火焚心皮肤",
-      "hot": 281080,
+      "hot": 273705,
       "label": "新"
     },
     {
       "rank": 23,
-      "word": "周佑凌说在弥补柳柳了",
-      "hot": 256475,
-      "label": "新"
+      "word": "22岁乡镇女教师厕所烧炭身亡",
+      "hot": 250046,
+      "label": ""
     },
     {
       "rank": 24,
-      "word": "东风日产NX7上市首月大定超1.8万",
-      "hot": 254755,
-      "label": "新"
+      "word": "金晨 王楚然",
+      "hot": 246092,
+      "label": ""
     },
     {
       "rank": 25,
       "word": "斯内普 换人",
-      "hot": 254077,
+      "hot": 232825,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "金晨 王楚然",
-      "hot": 251043,
-      "label": ""
+      "word": "男友当面叫金智秀老婆我有点膈应",
+      "hot": 211140,
+      "label": "新"
     },
     {
       "rank": 27,
-      "word": "22岁乡镇女教师厕所烧炭身亡",
-      "hot": 248090,
-      "label": ""
+      "word": "重庆震感",
+      "hot": 180110,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "伞兵vs麋鹿",
-      "hot": 229269,
+      "word": "韩国出版社收到疑似AI训练焚书订单",
+      "hot": 179646,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "河南在编教师新疆卖玉的三重追问",
-      "hot": 224408,
+      "word": "林高远已解锁开赛车打网球",
+      "hot": 173586,
       "label": "新"
     },
     {
       "rank": 30,
-      "word": "男友当面叫金智秀老婆我有点膈应",
-      "hot": 222665,
+      "word": "东风日产NX7上市首月大定超1.8万",
+      "hot": 167176,
       "label": "新"
     },
     {
       "rank": 31,
       "word": "天霸",
-      "hot": 216994,
+      "hot": 163501,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "毛主席孙媳回应我失杨花君失柳",
-      "hot": 204954,
-      "label": ""
+      "word": "伞兵vs麋鹿",
+      "hot": 159730,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "JK罗琳大赞剧版斯内普",
-      "hot": 185477,
-      "label": "新"
+      "word": "中国人均每年吃巧克力不到100克",
+      "hot": 158092,
+      "label": ""
     },
     {
       "rank": 34,
-      "word": "打游戏和电竞是两码事",
-      "hot": 179904,
-      "label": "新"
+      "word": "JK罗琳大赞剧版斯内普",
+      "hot": 157492,
+      "label": ""
     },
     {
       "rank": 35,
-      "word": "比亚迪闪充覆盖国内近一半高速服务区",
-      "hot": 178509,
-      "label": "新"
+      "word": "PEL",
+      "hot": 153867,
+      "label": ""
     },
     {
       "rank": 36,
-      "word": "中国人均每年吃巧克力不到100克",
-      "hot": 178121,
-      "label": ""
+      "word": "童锦程不承认有孩子",
+      "hot": 144962,
+      "label": "新"
     },
     {
       "rank": 37,
-      "word": "妈妈带的孩子袜子都是分季节的",
-      "hot": 158079,
-      "label": ""
+      "word": "比亚迪闪充覆盖国内近一半高速服务区",
+      "hot": 144217,
+      "label": "新"
     },
     {
       "rank": 38,
-      "word": "剧版哈利波特 细节",
-      "hot": 144305,
-      "label": "新"
-    },
-    {
-      "rank": 39,
-      "word": "500块钱让谢浩男和父母分离24年",
-      "hot": 134610,
-      "label": "新"
-    },
-    {
-      "rank": 40,
-      "word": "吒宝这是什么动静",
-      "hot": 131485,
+      "word": "妈妈带的孩子袜子都是分季节的",
+      "hot": 143516,
       "label": ""
     },
     {
+      "rank": 39,
+      "word": "吒宝这是什么动静",
+      "hot": 140541,
+      "label": ""
+    },
+    {
+      "rank": 40,
+      "word": "胡一天简直是请神上身了",
+      "hot": 136956,
+      "label": "新"
+    },
+    {
       "rank": 41,
-      "word": "花豹mini",
-      "hot": 127469,
+      "word": "500块钱让谢浩男和父母分离24年",
+      "hot": 135351,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "瑶霜冬藏皮肤首曝",
-      "hot": 126388,
+      "word": "剧版哈利波特 细节",
+      "hot": 134702,
       "label": "新"
     },
     {
       "rank": 43,
-      "word": "郑合惠子回复包上恩",
-      "hot": 123489,
-      "label": ""
+      "word": "花豹mini",
+      "hot": 125398,
+      "label": "新"
     },
     {
       "rank": 44,
-      "word": "甲亢哥在韩国见到中国粉丝双眼放光",
-      "hot": 123076,
+      "word": "普京计划征兵28.6万人",
+      "hot": 118802,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "韩国出版社收到疑似AI训练焚书订单",
-      "hot": 121789,
+      "word": "甲亢哥在韩国见到中国粉丝双眼放光",
+      "hot": 117765,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "李宇春听高叶说多住一晚的反应",
-      "hot": 110957,
-      "label": ""
-    },
-    {
-      "rank": 47,
-      "word": "童锦程不承认有孩子",
-      "hot": 107296,
+      "word": "突然发现AI已经闯进各种圈子了",
+      "hot": 114500,
       "label": "新"
     },
     {
+      "rank": 47,
+      "word": "郑合惠子回复包上恩",
+      "hot": 114096,
+      "label": ""
+    },
+    {
       "rank": 48,
-      "word": "陈靖可为虞书欣辟谣",
-      "hot": 107031,
+      "word": "男子徒步被困获救后需付2.7万救援费",
+      "hot": 113244,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "13岁男孩遭围殴后被认定殴打他人",
-      "hot": 105732,
+      "word": "李沁算错经费多出近7000",
+      "hot": 107986,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "林诗栋直言决赛对手实力更强",
-      "hot": 105540,
+      "word": "电影人和造车人的创造居然同频",
+      "hot": 107821,
       "label": "新"
     }
   ]
