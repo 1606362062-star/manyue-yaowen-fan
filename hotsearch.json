@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T21:20:38.066Z",
+    "checked_at": "2026-12-26T21:30:23.935Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-26T21:10:21.047Z",
+    "previous_checked_at": "2026-12-26T21:20:38.066Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "幽门螺杆菌致癌量排名第一",
-      "hot": 128433,
+      "hot": 155604,
       "label": "热",
       "category": "健康医疗",
       "onboard_time": 1798299201,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "我国近一半人感染幽门螺杆菌",
-      "hot": 91658,
+      "hot": 112193,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798301719,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "元旦临近各地消费市场暖意浓",
-      "hot": 76247,
+      "hot": 103479,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798286000,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "华晨宇肋骨摔断了",
-      "hot": 64365,
+      "hot": 98330,
       "label": "热",
       "category": "演出",
       "onboard_time": 1798291701,
@@ -58,7 +58,7 @@
     {
       "rank": 5,
       "word": "黄晓明 闹太套去你的",
-      "hot": 51849,
+      "hot": 55205,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798285941,
@@ -69,7 +69,7 @@
     {
       "rank": 6,
       "word": "迪士尼在逃公主道歉",
-      "hot": 50663,
+      "hot": 49712,
       "label": "热",
       "category": "网红",
       "onboard_time": 1798294941,
@@ -79,19 +79,8 @@
     },
     {
       "rank": 7,
-      "word": "厉娜 唱功",
-      "hot": 46525,
-      "label": "",
-      "category": "演出",
-      "onboard_time": 1798289660,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E5%94%B1%E5%8A%9F%23"
-    },
-    {
-      "rank": 8,
       "word": "一年一度笑声大会选手发文质疑节目组",
-      "hot": 42944,
+      "hot": 42532,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798305497,
@@ -100,20 +89,31 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E9%80%89%E6%89%8B%E5%8F%91%E6%96%87%E8%B4%A8%E7%96%91%E8%8A%82%E7%9B%AE%E7%BB%84%23"
     },
     {
+      "rank": 8,
+      "word": "厉娜 唱功",
+      "hot": 42100,
+      "label": "",
+      "category": "演出",
+      "onboard_time": 1798289660,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E5%94%B1%E5%8A%9F%23"
+    },
+    {
       "rank": 9,
       "word": "曝iPhone20Pro四曲面屏",
-      "hot": 42137,
+      "hot": 41227,
       "label": "",
       "category": "数码",
       "onboard_time": 1798309096,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiPhone20Pro%E5%9B%9B%E6%9B%B2%E9%9D%A2%E5%B1%8F%23"
     },
     {
       "rank": 10,
       "word": "39.9元一斤卤牛肉竟是纯猪肉",
-      "hot": 34957,
+      "hot": 40368,
       "label": "",
       "category": "舆论监督",
       "onboard_time": 1798286900,
@@ -124,7 +124,7 @@
     {
       "rank": 11,
       "word": "一个综艺咋闹成这样了",
-      "hot": 34905,
+      "hot": 40093,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798269141,
@@ -135,7 +135,7 @@
     {
       "rank": 12,
       "word": "青稚调侃以后不缺果盘吃了",
-      "hot": 34468,
+      "hot": 38652,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798306756,
@@ -145,96 +145,96 @@
     },
     {
       "rank": 13,
-      "word": "白小纯转会挂牌",
-      "hot": 34288,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798284200,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C%23"
-    },
-    {
-      "rank": 14,
       "word": "虹桥机场千余叫车仅35名司机",
-      "hot": 34190,
+      "hot": 38197,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798290561,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%99%B9%E6%A1%A5%E6%9C%BA%E5%9C%BA%E5%8D%83%E4%BD%99%E5%8F%AB%E8%BD%A6%E4%BB%8535%E5%90%8D%E5%8F%B8%E6%9C%BA%23"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "word": "多家银企直联账户遭AI攻击",
-      "hot": 33822,
+      "hot": 36839,
       "label": "",
       "category": "财经",
       "onboard_time": 1798301778,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23"
     },
     {
+      "rank": 15,
+      "word": "白小纯转会挂牌",
+      "hot": 35944,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798284200,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C%23"
+    },
+    {
       "rank": 16,
       "word": "古巴",
-      "hot": 33668,
+      "hot": 35586,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798279340,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%23"
     },
     {
       "rank": 17,
       "word": "感觉林一快被冻哭了",
-      "hot": 33432,
+      "hot": 33139,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798301360,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E6%9E%97%E4%B8%80%E5%BF%AB%E8%A2%AB%E5%86%BB%E5%93%AD%E4%BA%86%23"
     },
     {
       "rank": 18,
-      "word": "王楚然被cue午餐肉小姐",
-      "hot": 32445,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798316114,
-      "rank_delta": -3,
+      "word": "科学家发现幽门螺杆菌天然抗体",
+      "hot": 30565,
+      "label": "",
+      "category": "健康医疗,互联网",
+      "onboard_time": 1798286000,
+      "rank_delta": 7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%A2%ABcue%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E5%AD%A6%E5%AE%B6%E5%8F%91%E7%8E%B0%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%A4%A9%E7%84%B6%E6%8A%97%E4%BD%93%23"
     },
     {
       "rank": 19,
-      "word": "王楚钦vs向鹏",
-      "hot": 32110,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798303338,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%90%91%E9%B9%8F%23"
-    },
-    {
-      "rank": 20,
       "word": "山姆取暖神器在合肥卖爆了",
-      "hot": 32081,
+      "hot": 30563,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798299861,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%9C%A8%E5%90%88%E8%82%A5%E5%8D%96%E7%88%86%E4%BA%86%23"
     },
     {
+      "rank": 20,
+      "word": "王楚钦vs向鹏",
+      "hot": 30559,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798303338,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%90%91%E9%B9%8F%23"
+    },
+    {
       "rank": 21,
       "word": "总在凌晨2到4点醒可能是身体在求救",
-      "hot": 32080,
+      "hot": 30555,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798291760,
@@ -244,96 +244,96 @@
     },
     {
       "rank": 22,
-      "word": "那英唱了王菲的主角",
-      "hot": 32056,
-      "label": "",
-      "category": "音乐",
-      "onboard_time": 1798289781,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%82%A3%E8%8B%B1%E5%94%B1%E4%BA%86%E7%8E%8B%E8%8F%B2%E7%9A%84%E4%B8%BB%E8%A7%92%23"
-    },
-    {
-      "rank": 23,
       "word": "王楚然热巴后第二个综艺大爆流量花",
-      "hot": 31626,
+      "hot": 30552,
       "label": "",
       "category": "作品衍生",
       "onboard_time": 1798293261,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%83%AD%E5%B7%B4%E5%90%8E%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%A4%A7%E7%88%86%E6%B5%81%E9%87%8F%E8%8A%B1%23"
     },
     {
+      "rank": 23,
+      "word": "那英唱了王菲的主角",
+      "hot": 30551,
+      "label": "",
+      "category": "音乐",
+      "onboard_time": 1798289781,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%82%A3%E8%8B%B1%E5%94%B1%E4%BA%86%E7%8E%8B%E8%8F%B2%E7%9A%84%E4%B8%BB%E8%A7%92%23"
+    },
+    {
       "rank": 24,
       "word": "曾辉韩雨彤恋综恋爱3年",
-      "hot": 31194,
+      "hot": 30317,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798303458,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%81%8B%E7%BB%BC%E6%81%8B%E7%88%B13%E5%B9%B4%23"
     },
     {
       "rank": 25,
-      "word": "科学家发现幽门螺杆菌天然抗体",
-      "hot": 30465,
+      "word": "刘德华演唱会嘉宾林俊杰",
+      "hot": 29934,
       "label": "",
-      "category": "健康医疗,互联网",
-      "onboard_time": 1798286000,
-      "rank_delta": 1,
+      "category": "演出",
+      "onboard_time": 1798299201,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E5%AD%A6%E5%AE%B6%E5%8F%91%E7%8E%B0%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%A4%A9%E7%84%B6%E6%8A%97%E4%BD%93%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%98%89%E5%AE%BE%E6%9E%97%E4%BF%8A%E6%9D%B0%23"
     },
     {
       "rank": 26,
       "word": "suk绷不住了",
-      "hot": 28981,
+      "hot": 29850,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798297701,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23suk%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86%23"
     },
     {
       "rank": 27,
-      "word": "刘德华演唱会嘉宾林俊杰",
-      "hot": 28843,
-      "label": "",
-      "category": "演出",
-      "onboard_time": 1798299201,
-      "rank_delta": 6,
+      "word": "王楚然被cue午餐肉小姐",
+      "hot": 29831,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798316114,
+      "rank_delta": -9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%98%89%E5%AE%BE%E6%9E%97%E4%BF%8A%E6%9D%B0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%A2%ABcue%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%23"
     },
     {
       "rank": 28,
-      "word": "李雪琴给王一通写的序",
-      "hot": 28571,
+      "word": "偷偷称体重瘦了六斤半",
+      "hot": 29635,
       "label": "",
-      "category": "艺人",
-      "onboard_time": 1798296921,
-      "rank_delta": -1,
+      "category": "情感",
+      "onboard_time": 1798299501,
+      "rank_delta": 7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E7%BB%99%E7%8E%8B%E4%B8%80%E9%80%9A%E5%86%99%E7%9A%84%E5%BA%8F%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%81%B7%E5%81%B7%E7%A7%B0%E4%BD%93%E9%87%8D%E7%98%A6%E4%BA%86%E5%85%AD%E6%96%A4%E5%8D%8A%23"
     },
     {
       "rank": 29,
       "word": "韩国前总统千金离婚分走47亿",
-      "hot": 28349,
+      "hot": 29576,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798284200,
-      "rank_delta": 7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E5%89%8D%E6%80%BB%E7%BB%9F%E5%8D%83%E9%87%91%E7%A6%BB%E5%A9%9A%E5%88%86%E8%B5%B047%E4%BA%BF%23"
     },
     {
       "rank": 30,
       "word": "三甲医生回应百斤成人踩孩子做康复",
-      "hot": 28282,
+      "hot": 29569,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798306216,
@@ -343,74 +343,41 @@
     },
     {
       "rank": 31,
-      "word": "龚俊虞书欣 秉灯游",
-      "hot": 28098,
+      "word": "青稚休息室吃西瓜",
+      "hot": 29568,
       "label": "",
-      "category": "剧集",
-      "onboard_time": 1798295661,
-      "rank_delta": 0,
+      "category": "电竞",
+      "onboard_time": 1798311074,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BE%9A%E4%BF%8A%E8%99%9E%E4%B9%A6%E6%AC%A3%20%E7%A7%89%E7%81%AF%E6%B8%B8%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%BC%91%E6%81%AF%E5%AE%A4%E5%90%83%E8%A5%BF%E7%93%9C%23"
     },
     {
       "rank": 32,
       "word": "喝下一瓶可乐身体会发生什么变化",
-      "hot": 27840,
+      "hot": 29522,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798308856,
-      "rank_delta": 5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%96%9D%E4%B8%8B%E4%B8%80%E7%93%B6%E5%8F%AF%E4%B9%90%E8%BA%AB%E4%BD%93%E4%BC%9A%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%23"
     },
     {
       "rank": 33,
-      "word": "青稚休息室吃西瓜",
-      "hot": 27625,
+      "word": "龚俊虞书欣 秉灯游",
+      "hot": 28391,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798311074,
-      "rank_delta": -1,
+      "category": "剧集",
+      "onboard_time": 1798295661,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%BC%91%E6%81%AF%E5%AE%A4%E5%90%83%E8%A5%BF%E7%93%9C%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BE%9A%E4%BF%8A%E8%99%9E%E4%B9%A6%E6%AC%A3%20%E7%A7%89%E7%81%AF%E6%B8%B8%23"
     },
     {
       "rank": 34,
-      "word": "孙凡清演技",
-      "hot": 27433,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798288881,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%87%A1%E6%B8%85%E6%BC%94%E6%8A%80%23"
-    },
-    {
-      "rank": 35,
-      "word": "偷偷称体重瘦了六斤半",
-      "hot": 27055,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798299501,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%81%B7%E5%81%B7%E7%A7%B0%E4%BD%93%E9%87%8D%E7%98%A6%E4%BA%86%E5%85%AD%E6%96%A4%E5%8D%8A%23"
-    },
-    {
-      "rank": 36,
-      "word": "2026和平精英刺激杯",
-      "hot": 27023,
-      "label": "新",
-      "category": "电竞,游戏",
-      "onboard_time": 1798315873,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%232026%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%23"
-    },
-    {
-      "rank": 37,
       "word": "幽门螺杆菌为啥会导致胃癌",
-      "hot": 27014,
+      "hot": 27289,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798312034,
@@ -419,75 +386,86 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E4%B8%BA%E5%95%A5%E4%BC%9A%E5%AF%BC%E8%87%B4%E8%83%83%E7%99%8C%23"
     },
     {
+      "rank": 35,
+      "word": "孙凡清演技",
+      "hot": 26679,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798288881,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%87%A1%E6%B8%85%E6%BC%94%E6%8A%80%23"
+    },
+    {
+      "rank": 36,
+      "word": "李雪琴给王一通写的序",
+      "hot": 26650,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798296921,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E7%BB%99%E7%8E%8B%E4%B8%80%E9%80%9A%E5%86%99%E7%9A%84%E5%BA%8F%23"
+    },
+    {
+      "rank": 37,
+      "word": "2026和平精英刺激杯",
+      "hot": 26636,
+      "label": "新",
+      "category": "电竞,游戏",
+      "onboard_time": 1798315873,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%232026%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%88%BA%E6%BF%80%E6%9D%AF%23"
+    },
+    {
       "rank": 38,
       "word": "央视曝光网红零食配料表造假",
-      "hot": 26952,
+      "hot": 26604,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798297161,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E7%BD%91%E7%BA%A2%E9%9B%B6%E9%A3%9F%E9%85%8D%E6%96%99%E8%A1%A8%E9%80%A0%E5%81%87%23"
     },
     {
       "rank": 39,
-      "word": "新聊斋",
-      "hot": 26918,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798312515,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%81%8A%E6%96%8B%23"
-    },
-    {
-      "rank": 40,
-      "word": "曝虞书欣秉游灯1月底开机",
-      "hot": 26896,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798307596,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%A7%89%E6%B8%B8%E7%81%AF1%E6%9C%88%E5%BA%95%E5%BC%80%E6%9C%BA%23"
-    },
-    {
-      "rank": 41,
       "word": "华晨宇带伤上台",
-      "hot": 26865,
+      "hot": 26568,
       "label": "新",
       "category": "演出",
       "onboard_time": 1798317073,
-      "rank_delta": 4,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E6%99%A8%E5%AE%87%E5%B8%A6%E4%BC%A4%E4%B8%8A%E5%8F%B0%23"
     },
     {
-      "rank": 42,
+      "rank": 40,
+      "word": "新聊斋",
+      "hot": 26562,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798312515,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%81%8A%E6%96%8B%23"
+    },
+    {
+      "rank": 41,
       "word": "伞稚了我庆功宴了",
-      "hot": 26835,
+      "hot": 26546,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798301299,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E7%A8%9A%E4%BA%86%E6%88%91%E5%BA%86%E5%8A%9F%E5%AE%B4%E4%BA%86%23"
     },
     {
-      "rank": 43,
-      "word": "顾居居用春之天霸礼仪感谢粉丝",
-      "hot": 26798,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798304658,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%B1%85%E5%B1%85%E7%94%A8%E6%98%A5%E4%B9%8B%E5%A4%A9%E9%9C%B8%E7%A4%BC%E4%BB%AA%E6%84%9F%E8%B0%A2%E7%B2%89%E4%B8%9D%23"
-    },
-    {
-      "rank": 44,
+      "rank": 42,
       "word": "甲亢哥惊讶Minnie六岁学中文",
-      "hot": 26747,
+      "hot": 26491,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798294821,
@@ -496,371 +474,393 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E6%83%8A%E8%AE%B6Minnie%E5%85%AD%E5%B2%81%E5%AD%A6%E4%B8%AD%E6%96%87%23"
     },
     {
+      "rank": 43,
+      "word": "顾居居用春之天霸礼仪感谢粉丝",
+      "hot": 26414,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798304658,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%B1%85%E5%B1%85%E7%94%A8%E6%98%A5%E4%B9%8B%E5%A4%A9%E9%9C%B8%E7%A4%BC%E4%BB%AA%E6%84%9F%E8%B0%A2%E7%B2%89%E4%B8%9D%23"
+    },
+    {
+      "rank": 44,
+      "word": "马天宇音乐节口碑",
+      "hot": 26342,
+      "label": "",
+      "category": "演出",
+      "onboard_time": 1798298780,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E9%9F%B3%E4%B9%90%E8%8A%82%E5%8F%A3%E7%A2%91%23"
+    },
+    {
       "rank": 45,
+      "word": "王楚钦说行了行了成座谈了",
+      "hot": 26314,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798308975,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AF%B4%E8%A1%8C%E4%BA%86%E8%A1%8C%E4%BA%86%E6%88%90%E5%BA%A7%E8%B0%88%E4%BA%86%23"
+    },
+    {
+      "rank": 46,
       "word": "一年一度笑声大会",
-      "hot": 26711,
+      "hot": 26272,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798288761,
-      "rank_delta": 2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%23"
     },
     {
-      "rank": 46,
-      "word": "刺激杯决赛第一天排名",
-      "hot": 26673,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798294941,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B%E7%AC%AC%E4%B8%80%E5%A4%A9%E6%8E%92%E5%90%8D%23"
-    },
-    {
       "rank": 47,
-      "word": "一诺说戈娅FMVP皮肤手感很好",
-      "hot": 26639,
+      "word": "曝虞书欣秉游灯1月底开机",
+      "hot": 26205,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798293802,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E8%AF%B4%E6%88%88%E5%A8%85FMVP%E7%9A%AE%E8%82%A4%E6%89%8B%E6%84%9F%E5%BE%88%E5%A5%BD%23"
+      "category": "剧集",
+      "onboard_time": 1798307596,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%A7%89%E6%B8%B8%E7%81%AF1%E6%9C%88%E5%BA%95%E5%BC%80%E6%9C%BA%23"
     },
     {
       "rank": 48,
+      "word": "一诺说戈娅FMVP皮肤手感很好",
+      "hot": 26116,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798293802,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E8%AF%B4%E6%88%88%E5%A8%85FMVP%E7%9A%AE%E8%82%A4%E6%89%8B%E6%84%9F%E5%BE%88%E5%A5%BD%23"
+    },
+    {
+      "rank": 49,
       "word": "张萌真把马天宇的话放心上了",
-      "hot": 26618,
+      "hot": 26068,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798303038,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E7%9C%9F%E6%8A%8A%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E8%AF%9D%E6%94%BE%E5%BF%83%E4%B8%8A%E4%BA%86%23"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "word": "乒超男团决赛王楚钦领衔争冠",
-      "hot": 26560,
+      "hot": 26022,
       "label": "",
       "category": "体育",
       "onboard_time": 1798295602,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%86%B3%E8%B5%9B%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%A2%86%E8%A1%94%E4%BA%89%E5%86%A0%23"
-    },
-    {
-      "rank": 50,
-      "word": "王楚钦说行了行了成座谈了",
-      "hot": 26556,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798308975,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%AF%B4%E8%A1%8C%E4%BA%86%E8%A1%8C%E4%BA%86%E6%88%90%E5%BA%A7%E8%B0%88%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%86%B3%E8%B5%9B%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%A2%86%E8%A1%94%E4%BA%89%E5%86%A0%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "幽门螺杆菌致癌量排名第一",
-      "hot": 128433,
+      "hot": 155604,
       "label": "热"
     },
     {
       "rank": 2,
       "word": "我国近一半人感染幽门螺杆菌",
-      "hot": 91658,
+      "hot": 112193,
       "label": ""
     },
     {
       "rank": 3,
       "word": "元旦临近各地消费市场暖意浓",
-      "hot": 76247,
+      "hot": 103479,
       "label": ""
     },
     {
       "rank": 4,
       "word": "华晨宇肋骨摔断了",
-      "hot": 64365,
+      "hot": 98330,
       "label": "热"
     },
     {
       "rank": 5,
       "word": "黄晓明 闹太套去你的",
-      "hot": 51849,
+      "hot": 55205,
       "label": ""
     },
     {
       "rank": 6,
       "word": "迪士尼在逃公主道歉",
-      "hot": 50663,
+      "hot": 49712,
       "label": "热"
     },
     {
       "rank": 7,
-      "word": "厉娜 唱功",
-      "hot": 46525,
+      "word": "一年一度笑声大会选手发文质疑节目组",
+      "hot": 42532,
       "label": ""
     },
     {
       "rank": 8,
-      "word": "一年一度笑声大会选手发文质疑节目组",
-      "hot": 42944,
+      "word": "厉娜 唱功",
+      "hot": 42100,
       "label": ""
     },
     {
       "rank": 9,
       "word": "曝iPhone20Pro四曲面屏",
-      "hot": 42137,
+      "hot": 41227,
       "label": ""
     },
     {
       "rank": 10,
       "word": "39.9元一斤卤牛肉竟是纯猪肉",
-      "hot": 34957,
+      "hot": 40368,
       "label": ""
     },
     {
       "rank": 11,
       "word": "一个综艺咋闹成这样了",
-      "hot": 34905,
+      "hot": 40093,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "青稚调侃以后不缺果盘吃了",
-      "hot": 34468,
+      "hot": 38652,
       "label": ""
     },
     {
       "rank": 13,
-      "word": "白小纯转会挂牌",
-      "hot": 34288,
-      "label": ""
-    },
-    {
-      "rank": 14,
       "word": "虹桥机场千余叫车仅35名司机",
-      "hot": 34190,
+      "hot": 38197,
       "label": "热"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "word": "多家银企直联账户遭AI攻击",
-      "hot": 33822,
+      "hot": 36839,
+      "label": ""
+    },
+    {
+      "rank": 15,
+      "word": "白小纯转会挂牌",
+      "hot": 35944,
       "label": ""
     },
     {
       "rank": 16,
       "word": "古巴",
-      "hot": 33668,
+      "hot": 35586,
       "label": ""
     },
     {
       "rank": 17,
       "word": "感觉林一快被冻哭了",
-      "hot": 33432,
+      "hot": 33139,
       "label": ""
     },
     {
       "rank": 18,
-      "word": "王楚然被cue午餐肉小姐",
-      "hot": 32445,
-      "label": "新"
+      "word": "科学家发现幽门螺杆菌天然抗体",
+      "hot": 30565,
+      "label": ""
     },
     {
       "rank": 19,
-      "word": "王楚钦vs向鹏",
-      "hot": 32110,
+      "word": "山姆取暖神器在合肥卖爆了",
+      "hot": 30563,
       "label": ""
     },
     {
       "rank": 20,
-      "word": "山姆取暖神器在合肥卖爆了",
-      "hot": 32081,
+      "word": "王楚钦vs向鹏",
+      "hot": 30559,
       "label": ""
     },
     {
       "rank": 21,
       "word": "总在凌晨2到4点醒可能是身体在求救",
-      "hot": 32080,
+      "hot": 30555,
       "label": ""
     },
     {
       "rank": 22,
-      "word": "那英唱了王菲的主角",
-      "hot": 32056,
+      "word": "王楚然热巴后第二个综艺大爆流量花",
+      "hot": 30552,
       "label": ""
     },
     {
       "rank": 23,
-      "word": "王楚然热巴后第二个综艺大爆流量花",
-      "hot": 31626,
+      "word": "那英唱了王菲的主角",
+      "hot": 30551,
       "label": ""
     },
     {
       "rank": 24,
       "word": "曾辉韩雨彤恋综恋爱3年",
-      "hot": 31194,
+      "hot": 30317,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "科学家发现幽门螺杆菌天然抗体",
-      "hot": 30465,
+      "word": "刘德华演唱会嘉宾林俊杰",
+      "hot": 29934,
       "label": ""
     },
     {
       "rank": 26,
       "word": "suk绷不住了",
-      "hot": 28981,
+      "hot": 29850,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "刘德华演唱会嘉宾林俊杰",
-      "hot": 28843,
-      "label": ""
+      "word": "王楚然被cue午餐肉小姐",
+      "hot": 29831,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "李雪琴给王一通写的序",
-      "hot": 28571,
+      "word": "偷偷称体重瘦了六斤半",
+      "hot": 29635,
       "label": ""
     },
     {
       "rank": 29,
       "word": "韩国前总统千金离婚分走47亿",
-      "hot": 28349,
+      "hot": 29576,
       "label": ""
     },
     {
       "rank": 30,
       "word": "三甲医生回应百斤成人踩孩子做康复",
-      "hot": 28282,
+      "hot": 29569,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "龚俊虞书欣 秉灯游",
-      "hot": 28098,
+      "word": "青稚休息室吃西瓜",
+      "hot": 29568,
       "label": ""
     },
     {
       "rank": 32,
       "word": "喝下一瓶可乐身体会发生什么变化",
-      "hot": 27840,
+      "hot": 29522,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "青稚休息室吃西瓜",
-      "hot": 27625,
+      "word": "龚俊虞书欣 秉灯游",
+      "hot": 28391,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "孙凡清演技",
-      "hot": 27433,
+      "word": "幽门螺杆菌为啥会导致胃癌",
+      "hot": 27289,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "偷偷称体重瘦了六斤半",
-      "hot": 27055,
+      "word": "孙凡清演技",
+      "hot": 26679,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "2026和平精英刺激杯",
-      "hot": 27023,
-      "label": "新"
+      "word": "李雪琴给王一通写的序",
+      "hot": 26650,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "幽门螺杆菌为啥会导致胃癌",
-      "hot": 27014,
-      "label": ""
+      "word": "2026和平精英刺激杯",
+      "hot": 26636,
+      "label": "新"
     },
     {
       "rank": 38,
       "word": "央视曝光网红零食配料表造假",
-      "hot": 26952,
+      "hot": 26604,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "新聊斋",
-      "hot": 26918,
-      "label": ""
+      "word": "华晨宇带伤上台",
+      "hot": 26568,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "曝虞书欣秉游灯1月底开机",
-      "hot": 26896,
+      "word": "新聊斋",
+      "hot": 26562,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "华晨宇带伤上台",
-      "hot": 26865,
-      "label": "新"
+      "word": "伞稚了我庆功宴了",
+      "hot": 26546,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "伞稚了我庆功宴了",
-      "hot": 26835,
+      "word": "甲亢哥惊讶Minnie六岁学中文",
+      "hot": 26491,
       "label": ""
     },
     {
       "rank": 43,
       "word": "顾居居用春之天霸礼仪感谢粉丝",
-      "hot": 26798,
+      "hot": 26414,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "甲亢哥惊讶Minnie六岁学中文",
-      "hot": 26747,
+      "word": "马天宇音乐节口碑",
+      "hot": 26342,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "一年一度笑声大会",
-      "hot": 26711,
+      "word": "王楚钦说行了行了成座谈了",
+      "hot": 26314,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "刺激杯决赛第一天排名",
-      "hot": 26673,
+      "word": "一年一度笑声大会",
+      "hot": 26272,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "一诺说戈娅FMVP皮肤手感很好",
-      "hot": 26639,
+      "word": "曝虞书欣秉游灯1月底开机",
+      "hot": 26205,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "张萌真把马天宇的话放心上了",
-      "hot": 26618,
+      "word": "一诺说戈娅FMVP皮肤手感很好",
+      "hot": 26116,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "乒超男团决赛王楚钦领衔争冠",
-      "hot": 26560,
+      "word": "张萌真把马天宇的话放心上了",
+      "hot": 26068,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "王楚钦说行了行了成座谈了",
-      "hot": 26556,
+      "word": "乒超男团决赛王楚钦领衔争冠",
+      "hot": 26022,
       "label": ""
     }
   ]
