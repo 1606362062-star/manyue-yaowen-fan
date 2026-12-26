@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T06:15:38.863Z",
+    "checked_at": "2026-12-26T06:25:25.351Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-26T06:05:25.928Z",
+    "previous_checked_at": "2026-12-26T06:15:38.863Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "中国人均每年吃巧克力不到100克",
-      "hot": 1097876,
+      "hot": 1100819,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798257619,
@@ -25,18 +25,18 @@
     {
       "rank": 2,
       "word": "海底捞称午餐肉经三方送检",
-      "hot": 818709,
+      "hot": 783020,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798264400,
-      "rank_delta": 17,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E7%BB%8F%E4%B8%89%E6%96%B9%E9%80%81%E6%A3%80%23"
     },
     {
       "rank": 3,
       "word": "30项硬举措护航民营经济",
-      "hot": 607614,
+      "hot": 639044,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798252880,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "黄晓明曾因闹太套差点轻生",
-      "hot": 536384,
+      "hot": 555784,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798263201,
@@ -57,19 +57,8 @@
     },
     {
       "rank": 5,
-      "word": "TES官宣369离队",
-      "hot": 460795,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798261940,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F%23"
-    },
-    {
-      "rank": 6,
       "word": "美国一AI公司囤了850吨实体书",
-      "hot": 373659,
+      "hot": 413278,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798262360,
@@ -78,53 +67,64 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "word": "厉娜还在跨晚许飞已经在春晚了",
-      "hot": 366742,
+      "hot": 404806,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798263978,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86%23"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "word": "PEL",
-      "hot": 359183,
+      "hot": 298975,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798258760,
-      "rank_delta": -6,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23PEL%23"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "word": "存储芯片价格或将反转",
-      "hot": 261098,
+      "hot": 296013,
       "label": "",
       "category": "财经,互联网",
       "onboard_time": 1798255159,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "word": "金价暴跌核心原因",
-      "hot": 260811,
+      "hot": 295060,
       "label": "",
       "category": "财经",
       "onboard_time": 1798253419,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23"
     },
     {
+      "rank": 10,
+      "word": "为啥有那么多人相信有假鸡蛋的原因",
+      "hot": 288656,
+      "label": "",
+      "category": "休闲",
+      "onboard_time": 1798255519,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23"
+    },
+    {
       "rank": 11,
       "word": "拆迁款487万不买房住酒店",
-      "hot": 257974,
+      "hot": 286485,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798252519,
@@ -135,7 +135,7 @@
     {
       "rank": 12,
       "word": "海底捞 金晨",
-      "hot": 256549,
+      "hot": 280841,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798263378,
@@ -145,63 +145,63 @@
     },
     {
       "rank": 13,
-      "word": "李奕臻 午餐肉好最爱午餐肉",
-      "hot": 256256,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798262659,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%A5%95%E8%87%BB%20%E5%8D%88%E9%A4%90%E8%82%89%E5%A5%BD%E6%9C%80%E7%88%B1%E5%8D%88%E9%A4%90%E8%82%89%23"
-    },
-    {
-      "rank": 14,
       "word": "22岁乡镇女教师厕所烧炭身亡",
-      "hot": 253692,
-      "label": "热",
+      "hot": 277886,
+      "label": "",
       "category": "民生新闻",
       "onboard_time": 1798254499,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
     },
     {
+      "rank": 14,
+      "word": "李奕臻 午餐肉好最爱午餐肉",
+      "hot": 273471,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798262659,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%A5%95%E8%87%BB%20%E5%8D%88%E9%A4%90%E8%82%89%E5%A5%BD%E6%9C%80%E7%88%B1%E5%8D%88%E9%A4%90%E8%82%89%23"
+    },
+    {
       "rank": 15,
+      "word": "TES官宣369离队",
+      "hot": 270558,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798261940,
+      "rank_delta": -10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F%23"
+    },
+    {
+      "rank": 16,
       "word": "后会友期节目组太傲慢了",
-      "hot": 251839,
+      "hot": 267754,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798215260,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "word": "22岁女教师烧炭轻生民警提供遗书",
-      "hot": 251000,
+      "hot": 264539,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798259180,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6%23"
     },
     {
-      "rank": 17,
-      "word": "黄多多在妈妈的镜头下更漂亮了",
-      "hot": 250082,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798246398,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86%23"
-    },
-    {
       "rank": 18,
       "word": "在编教师吃空饷直播卖玉",
-      "hot": 246256,
+      "hot": 261187,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798262480,
@@ -211,30 +211,30 @@
     },
     {
       "rank": 19,
-      "word": "为啥有那么多人相信有假鸡蛋的原因",
-      "hot": 218234,
+      "word": "黄多多在妈妈的镜头下更漂亮了",
+      "hot": 229825,
       "label": "",
-      "category": "休闲",
-      "onboard_time": 1798255519,
-      "rank_delta": -9,
+      "category": "艺人",
+      "onboard_time": 1798246398,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86%23"
     },
     {
       "rank": 20,
-      "word": "369回应离队",
-      "hot": 189899,
+      "word": "王俊凯劲仔直播原地过年",
+      "hot": 225985,
       "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798265419,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23369%E5%9B%9E%E5%BA%94%E7%A6%BB%E9%98%9F%23"
+      "category": "艺人",
+      "onboard_time": 1798265239,
+      "rank_delta": 10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8A%B2%E4%BB%94%E7%9B%B4%E6%92%AD%E5%8E%9F%E5%9C%B0%E8%BF%87%E5%B9%B4%23"
     },
     {
       "rank": 21,
       "word": "妈妈带的孩子袜子都是分季节的",
-      "hot": 188286,
+      "hot": 225834,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798254800,
@@ -245,319 +245,319 @@
     {
       "rank": 22,
       "word": "曾辉韩雨彤想结婚了",
-      "hot": 186747,
+      "hot": 224929,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798255578,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%83%B3%E7%BB%93%E5%A9%9A%E4%BA%86%23"
     },
     {
       "rank": 23,
-      "word": "王昭君无双闪光海报",
-      "hot": 186310,
-      "label": "",
-      "category": "游戏",
-      "onboard_time": 1798259719,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E6%97%A0%E5%8F%8C%E9%97%AA%E5%85%89%E6%B5%B7%E6%8A%A5%23"
-    },
-    {
-      "rank": 24,
-      "word": "曝ally和韩奎真谈过",
-      "hot": 184159,
-      "label": "",
-      "category": "网红",
-      "onboard_time": 1798257740,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9Dally%E5%92%8C%E9%9F%A9%E5%A5%8E%E7%9C%9F%E8%B0%88%E8%BF%87%23"
-    },
-    {
-      "rank": 25,
       "word": "网传保姆霸占雇主房子现实版寄生虫",
-      "hot": 174505,
+      "hot": 223932,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798261279,
-      "rank_delta": 7,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E4%BF%9D%E5%A7%86%E9%9C%B8%E5%8D%A0%E9%9B%87%E4%B8%BB%E6%88%BF%E5%AD%90%E7%8E%B0%E5%AE%9E%E7%89%88%E5%AF%84%E7%94%9F%E8%99%AB%23"
     },
     {
+      "rank": 24,
+      "word": "只有辛芷蕾没有李宇春的微信",
+      "hot": 203617,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798264941,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%AA%E6%9C%89%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%B2%A1%E6%9C%89%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9A%84%E5%BE%AE%E4%BF%A1%23"
+    },
+    {
+      "rank": 25,
+      "word": "王昭君无双闪光海报",
+      "hot": 194263,
+      "label": "",
+      "category": "游戏",
+      "onboard_time": 1798259719,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E6%97%A0%E5%8F%8C%E9%97%AA%E5%85%89%E6%B5%B7%E6%8A%A5%23"
+    },
+    {
       "rank": 26,
       "word": "吃不吃锅包肉的都沉默了",
-      "hot": 168398,
+      "hot": 187556,
       "label": "新",
       "category": "美食",
       "onboard_time": 1798264460,
-      "rank_delta": 15,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%83%E4%B8%8D%E5%90%83%E9%94%85%E5%8C%85%E8%82%89%E7%9A%84%E9%83%BD%E6%B2%89%E9%BB%98%E4%BA%86%23"
     },
     {
       "rank": 27,
+      "word": "曝ally和韩奎真谈过",
+      "hot": 173441,
+      "label": "",
+      "category": "网红",
+      "onboard_time": 1798257740,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9Dally%E5%92%8C%E9%9F%A9%E5%A5%8E%E7%9C%9F%E8%B0%88%E8%BF%87%23"
+    },
+    {
+      "rank": 28,
       "word": "1米6妈妈生出壮汉儿子2岁半40斤",
-      "hot": 162168,
+      "hot": 160598,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798262240,
-      "rank_delta": 3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B36%E5%A6%88%E5%A6%88%E7%94%9F%E5%87%BA%E5%A3%AE%E6%B1%89%E5%84%BF%E5%AD%902%E5%B2%81%E5%8D%8A40%E6%96%A4%23"
     },
     {
-      "rank": 28,
-      "word": "只有辛芷蕾没有李宇春的微信",
-      "hot": 152884,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798264941,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%AA%E6%9C%89%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%B2%A1%E6%9C%89%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9A%84%E5%BE%AE%E4%BF%A1%23"
-    },
-    {
       "rank": 29,
-      "word": "詹姆斯拥抱布朗尼",
-      "hot": 143339,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798259480,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E6%8B%A5%E6%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC%23"
-    },
-    {
-      "rank": 30,
-      "word": "王俊凯劲仔直播原地过年",
-      "hot": 142287,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798265239,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8A%B2%E4%BB%94%E7%9B%B4%E6%92%AD%E5%8E%9F%E5%9C%B0%E8%BF%87%E5%B9%B4%23"
-    },
-    {
-      "rank": 31,
       "word": "乒超空座率近九成",
-      "hot": 142138,
+      "hot": 150169,
       "label": "",
       "category": "体育",
       "onboard_time": 1798251319,
-      "rank_delta": -7,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B9%92%E8%B6%85%E7%A9%BA%E5%BA%A7%E7%8E%87%E8%BF%91%E4%B9%9D%E6%88%90%23"
     },
     {
+      "rank": 30,
+      "word": "詹姆斯拥抱布朗尼",
+      "hot": 146703,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798259480,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E6%8B%A5%E6%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC%23"
+    },
+    {
+      "rank": 31,
+      "word": "369回应离队",
+      "hot": 145752,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798265419,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23369%E5%9B%9E%E5%BA%94%E7%A6%BB%E9%98%9F%23"
+    },
+    {
       "rank": 32,
-      "word": "虞书欣把陈靖可搂在怀里抹泥",
-      "hot": 141573,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798257140,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%8A%8A%E9%99%88%E9%9D%96%E5%8F%AF%E6%90%82%E5%9C%A8%E6%80%80%E9%87%8C%E6%8A%B9%E6%B3%A5%23"
-    },
-    {
-      "rank": 33,
-      "word": "凡人修仙传",
-      "hot": 141155,
-      "label": "",
-      "category": "动漫",
-      "onboard_time": 1798257680,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%23"
-    },
-    {
-      "rank": 34,
       "word": "王昭君无双皮肤太美了",
-      "hot": 130725,
+      "hot": 138945,
       "label": "新",
       "category": "游戏",
       "onboard_time": 1798262360,
-      "rank_delta": 3,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E5%A4%AA%E7%BE%8E%E4%BA%86%23"
     },
     {
-      "rank": 35,
-      "word": "檀健次深圳演唱会抢票",
-      "hot": 128246,
-      "label": "新",
-      "category": "演出",
-      "onboard_time": 1798263080,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AA%80%E5%81%A5%E6%AC%A1%E6%B7%B1%E5%9C%B3%E6%BC%94%E5%94%B1%E4%BC%9A%E6%8A%A2%E7%A5%A8%23"
-    },
-    {
-      "rank": 36,
-      "word": "字节这几年太猛了",
-      "hot": 128141,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798254199,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E8%BF%99%E5%87%A0%E5%B9%B4%E5%A4%AA%E7%8C%9B%E4%BA%86%23"
-    },
-    {
-      "rank": 37,
-      "word": "小说中的瞳孔地震终于有画面感了",
-      "hot": 128044,
+      "rank": 33,
+      "word": "虞书欣把陈靖可搂在怀里抹泥",
+      "hot": 131200,
       "label": "",
       "category": "综艺",
-      "onboard_time": 1798259360,
-      "rank_delta": 2,
+      "onboard_time": 1798257140,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E8%AF%B4%E4%B8%AD%E7%9A%84%E7%9E%B3%E5%AD%94%E5%9C%B0%E9%9C%87%E7%BB%88%E4%BA%8E%E6%9C%89%E7%94%BB%E9%9D%A2%E6%84%9F%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%8A%8A%E9%99%88%E9%9D%96%E5%8F%AF%E6%90%82%E5%9C%A8%E6%80%80%E9%87%8C%E6%8A%B9%E6%B3%A5%23"
     },
     {
-      "rank": 38,
-      "word": "89岁院士直言不喜欢中国最帅院士称号",
-      "hot": 125083,
+      "rank": 34,
+      "word": "凡人修仙传",
+      "hot": 128280,
       "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798246219,
-      "rank_delta": -4,
+      "category": "动漫",
+      "onboard_time": 1798257680,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2389%E5%B2%81%E9%99%A2%E5%A3%AB%E7%9B%B4%E8%A8%80%E4%B8%8D%E5%96%9C%E6%AC%A2%E4%B8%AD%E5%9B%BD%E6%9C%80%E5%B8%85%E9%99%A2%E5%A3%AB%E7%A7%B0%E5%8F%B7%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0%23"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "word": "PEL刺激杯总决赛跳点",
-      "hot": 124818,
+      "hot": 125415,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798258461,
-      "rank_delta": -8,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E8%B7%B3%E7%82%B9%23"
     },
     {
-      "rank": 40,
-      "word": "李勒优的拼豆店比晋妈的面馆生意好",
-      "hot": 124039,
+      "rank": 36,
+      "word": "小说中的瞳孔地震终于有画面感了",
+      "hot": 123771,
       "label": "",
-      "category": "艺人",
-      "onboard_time": 1798245018,
-      "rank_delta": -12,
+      "category": "综艺",
+      "onboard_time": 1798259360,
+      "rank_delta": 1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%8B%92%E4%BC%98%E7%9A%84%E6%8B%BC%E8%B1%86%E5%BA%97%E6%AF%94%E6%99%8B%E5%A6%88%E7%9A%84%E9%9D%A2%E9%A6%86%E7%94%9F%E6%84%8F%E5%A5%BD%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E8%AF%B4%E4%B8%AD%E7%9A%84%E7%9E%B3%E5%AD%94%E5%9C%B0%E9%9C%87%E7%BB%88%E4%BA%8E%E6%9C%89%E7%94%BB%E9%9D%A2%E6%84%9F%E4%BA%86%23"
     },
     {
-      "rank": 41,
+      "rank": 37,
+      "word": "檀健次深圳演唱会抢票",
+      "hot": 118751,
+      "label": "新",
+      "category": "演出",
+      "onboard_time": 1798263080,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AA%80%E5%81%A5%E6%AC%A1%E6%B7%B1%E5%9C%B3%E6%BC%94%E5%94%B1%E4%BC%9A%E6%8A%A2%E7%A5%A8%23"
+    },
+    {
+      "rank": 38,
+      "word": "字节这几年太猛了",
+      "hot": 113830,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798254199,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82%E8%BF%99%E5%87%A0%E5%B9%B4%E5%A4%AA%E7%8C%9B%E4%BA%86%23"
+    },
+    {
+      "rank": 39,
       "word": "周笔畅问张真源在跑男不用保护你了吧",
-      "hot": 122578,
+      "hot": 111732,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798265299,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 2,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E7%AC%94%E7%95%85%E9%97%AE%E5%BC%A0%E7%9C%9F%E6%BA%90%E5%9C%A8%E8%B7%91%E7%94%B7%E4%B8%8D%E7%94%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0%E4%BA%86%E5%90%A7%23"
     },
     {
-      "rank": 42,
-      "word": "女子卖4公斤金较今年高点少赚140万",
-      "hot": 121888,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798260739,
-      "rank_delta": 3,
+      "rank": 40,
+      "word": "89岁院士直言不喜欢中国最帅院士称号",
+      "hot": 111061,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798246219,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%8D%964%E5%85%AC%E6%96%A4%E9%87%91%E8%BE%83%E4%BB%8A%E5%B9%B4%E9%AB%98%E7%82%B9%E5%B0%91%E8%B5%9A140%E4%B8%87%23"
+      "url": "https://s.weibo.com/weibo?q=%2389%E5%B2%81%E9%99%A2%E5%A3%AB%E7%9B%B4%E8%A8%80%E4%B8%8D%E5%96%9C%E6%AC%A2%E4%B8%AD%E5%9B%BD%E6%9C%80%E5%B8%85%E9%99%A2%E5%A3%AB%E7%A7%B0%E5%8F%B7%23"
+    },
+    {
+      "rank": 41,
+      "word": "王者荣耀王昭君",
+      "hot": 110711,
+      "label": "",
+      "category": "游戏",
+      "onboard_time": 1798256899,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E7%8E%8B%E6%98%AD%E5%90%9B%23"
+    },
+    {
+      "rank": 42,
+      "word": "邵子恒给刘耀文整出工伤了",
+      "hot": 110325,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798262178,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%82%B5%E5%AD%90%E6%81%92%E7%BB%99%E5%88%98%E8%80%80%E6%96%87%E6%95%B4%E5%87%BA%E5%B7%A5%E4%BC%A4%E4%BA%86%23"
     },
     {
       "rank": 43,
       "word": "郑合惠子没在任宥纶面前犯过错",
-      "hot": 118169,
+      "hot": 108769,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798255159,
-      "rank_delta": -7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E6%B2%A1%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E9%9D%A2%E5%89%8D%E7%8A%AF%E8%BF%87%E9%94%99%23"
     },
     {
       "rank": 44,
-      "word": "邵子恒给刘耀文整出工伤了",
-      "hot": 115127,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798262178,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%82%B5%E5%AD%90%E6%81%92%E7%BB%99%E5%88%98%E8%80%80%E6%96%87%E6%95%B4%E5%87%BA%E5%B7%A5%E4%BC%A4%E4%BA%86%23"
-    },
-    {
-      "rank": 45,
-      "word": "不吃饿啊常驻阵容",
-      "hot": 104863,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798251979,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E5%90%83%E9%A5%BF%E5%95%8A%E5%B8%B8%E9%A9%BB%E9%98%B5%E5%AE%B9%23"
-    },
-    {
-      "rank": 46,
       "word": "雷军说回京请俞敏洪喝酒",
-      "hot": 104152,
+      "hot": 103665,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798265600,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 2,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E8%AF%B4%E5%9B%9E%E4%BA%AC%E8%AF%B7%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%96%9D%E9%85%92%23"
     },
     {
-      "rank": 47,
-      "word": "向野的我们",
-      "hot": 104073,
+      "rank": 45,
+      "word": "李勒优的拼豆店比晋妈的面馆生意好",
+      "hot": 103654,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798259360,
-      "rank_delta": -14,
+      "category": "艺人",
+      "onboard_time": 1798245018,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%8B%92%E4%BC%98%E7%9A%84%E6%8B%BC%E8%B1%86%E5%BA%97%E6%AF%94%E6%99%8B%E5%A6%88%E7%9A%84%E9%9D%A2%E9%A6%86%E7%94%9F%E6%84%8F%E5%A5%BD%23"
+    },
+    {
+      "rank": 46,
+      "word": "曾辉韩雨彤拿枕头挡着亲亲",
+      "hot": 102600,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798266259,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%8B%BF%E6%9E%95%E5%A4%B4%E6%8C%A1%E7%9D%80%E4%BA%B2%E4%BA%B2%23"
+    },
+    {
+      "rank": 47,
+      "word": "刘耀文一边生气一边提裤子",
+      "hot": 100451,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798266140,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E4%B8%80%E8%BE%B9%E7%94%9F%E6%B0%94%E4%B8%80%E8%BE%B9%E6%8F%90%E8%A3%A4%E5%AD%90%23"
     },
     {
       "rank": 48,
-      "word": "斯内普 speed",
-      "hot": 98364,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798265720,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%AF%E5%86%85%E6%99%AE%20speed%23"
+      "word": "女子卖4公斤金较今年高点少赚140万",
+      "hot": 100391,
+      "label": "",
+      "category": "财经",
+      "onboard_time": 1798260739,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%8D%964%E5%85%AC%E6%96%A4%E9%87%91%E8%BE%83%E4%BB%8A%E5%B9%B4%E9%AB%98%E7%82%B9%E5%B0%91%E8%B5%9A140%E4%B8%87%23"
     },
     {
       "rank": 49,
-      "word": "89岁最帅院士每周健身3到4次",
-      "hot": 95849,
+      "word": "别把什么都归咎于年轻人不抗压",
+      "hot": 100335,
       "label": "新",
       "category": "民生新闻",
-      "onboard_time": 1798264160,
+      "onboard_time": 1798261760,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2389%E5%B2%81%E6%9C%80%E5%B8%85%E9%99%A2%E5%A3%AB%E6%AF%8F%E5%91%A8%E5%81%A5%E8%BA%AB3%E5%88%B04%E6%AC%A1%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%AB%E6%8A%8A%E4%BB%80%E4%B9%88%E9%83%BD%E5%BD%92%E5%92%8E%E4%BA%8E%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%8D%E6%8A%97%E5%8E%8B%23"
     },
     {
       "rank": 50,
       "word": "中国AI公司拒绝向Anthropic授权",
-      "hot": 95652,
+      "hot": 100137,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798246098,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23"
     }
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "中国人均每年吃巧克力不到100克",
-      "hot": 1097876,
+      "hot": 1100819,
       "label": ""
     },
     {
       "rank": 2,
       "word": "海底捞称午餐肉经三方送检",
-      "hot": 818709,
+      "hot": 783020,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "30项硬举措护航民营经济",
-      "hot": 607614,
+      "hot": 639044,
       "label": ""
     },
     {
       "rank": 4,
       "word": "黄晓明曾因闹太套差点轻生",
-      "hot": 536384,
+      "hot": 555784,
       "label": "新"
     },
     {
       "rank": 5,
-      "word": "TES官宣369离队",
-      "hot": 460795,
+      "word": "美国一AI公司囤了850吨实体书",
+      "hot": 413278,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "美国一AI公司囤了850吨实体书",
-      "hot": 373659,
+      "word": "厉娜还在跨晚许飞已经在春晚了",
+      "hot": 404806,
       "label": "新"
     },
     {
       "rank": 7,
-      "word": "厉娜还在跨晚许飞已经在春晚了",
-      "hot": 366742,
-      "label": "新"
+      "word": "PEL",
+      "hot": 298975,
+      "label": ""
     },
     {
       "rank": 8,
-      "word": "PEL",
-      "hot": 359183,
+      "word": "存储芯片价格或将反转",
+      "hot": 296013,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "存储芯片价格或将反转",
-      "hot": 261098,
+      "word": "金价暴跌核心原因",
+      "hot": 295060,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "金价暴跌核心原因",
-      "hot": 260811,
+      "word": "为啥有那么多人相信有假鸡蛋的原因",
+      "hot": 288656,
       "label": ""
     },
     {
       "rank": 11,
       "word": "拆迁款487万不买房住酒店",
-      "hot": 257974,
+      "hot": 286485,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "海底捞 金晨",
-      "hot": 256549,
+      "hot": 280841,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "李奕臻 午餐肉好最爱午餐肉",
-      "hot": 256256,
-      "label": "新"
-    },
-    {
-      "rank": 14,
       "word": "22岁乡镇女教师厕所烧炭身亡",
-      "hot": 253692,
-      "label": "热"
-    },
-    {
-      "rank": 15,
-      "word": "后会友期节目组太傲慢了",
-      "hot": 251839,
-      "label": "热"
-    },
-    {
-      "rank": 16,
-      "word": "22岁女教师烧炭轻生民警提供遗书",
-      "hot": 251000,
+      "hot": 277886,
       "label": ""
     },
     {
+      "rank": 14,
+      "word": "李奕臻 午餐肉好最爱午餐肉",
+      "hot": 273471,
+      "label": "新"
+    },
+    {
+      "rank": 15,
+      "word": "TES官宣369离队",
+      "hot": 270558,
+      "label": "新"
+    },
+    {
+      "rank": 16,
+      "word": "后会友期节目组太傲慢了",
+      "hot": 267754,
+      "label": "热"
+    },
+    {
       "rank": 17,
-      "word": "黄多多在妈妈的镜头下更漂亮了",
-      "hot": 250082,
+      "word": "22岁女教师烧炭轻生民警提供遗书",
+      "hot": 264539,
       "label": ""
     },
     {
       "rank": 18,
       "word": "在编教师吃空饷直播卖玉",
-      "hot": 246256,
+      "hot": 261187,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "为啥有那么多人相信有假鸡蛋的原因",
-      "hot": 218234,
+      "word": "黄多多在妈妈的镜头下更漂亮了",
+      "hot": 229825,
       "label": ""
     },
     {
       "rank": 20,
-      "word": "369回应离队",
-      "hot": 189899,
+      "word": "王俊凯劲仔直播原地过年",
+      "hot": 225985,
       "label": "新"
     },
     {
       "rank": 21,
       "word": "妈妈带的孩子袜子都是分季节的",
-      "hot": 188286,
+      "hot": 225834,
       "label": ""
     },
     {
       "rank": 22,
       "word": "曾辉韩雨彤想结婚了",
-      "hot": 186747,
+      "hot": 224929,
       "label": ""
     },
     {
       "rank": 23,
-      "word": "王昭君无双闪光海报",
-      "hot": 186310,
-      "label": ""
+      "word": "网传保姆霸占雇主房子现实版寄生虫",
+      "hot": 223932,
+      "label": "新"
     },
     {
       "rank": 24,
-      "word": "曝ally和韩奎真谈过",
-      "hot": 184159,
-      "label": ""
+      "word": "只有辛芷蕾没有李宇春的微信",
+      "hot": 203617,
+      "label": "新"
     },
     {
       "rank": 25,
-      "word": "网传保姆霸占雇主房子现实版寄生虫",
-      "hot": 174505,
-      "label": "新"
+      "word": "王昭君无双闪光海报",
+      "hot": 194263,
+      "label": ""
     },
     {
       "rank": 26,
       "word": "吃不吃锅包肉的都沉默了",
-      "hot": 168398,
+      "hot": 187556,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "1米6妈妈生出壮汉儿子2岁半40斤",
-      "hot": 162168,
-      "label": "新"
+      "word": "曝ally和韩奎真谈过",
+      "hot": 173441,
+      "label": ""
     },
     {
       "rank": 28,
-      "word": "只有辛芷蕾没有李宇春的微信",
-      "hot": 152884,
+      "word": "1米6妈妈生出壮汉儿子2岁半40斤",
+      "hot": 160598,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "詹姆斯拥抱布朗尼",
-      "hot": 143339,
+      "word": "乒超空座率近九成",
+      "hot": 150169,
       "label": ""
     },
     {
       "rank": 30,
-      "word": "王俊凯劲仔直播原地过年",
-      "hot": 142287,
-      "label": "新"
+      "word": "詹姆斯拥抱布朗尼",
+      "hot": 146703,
+      "label": ""
     },
     {
       "rank": 31,
-      "word": "乒超空座率近九成",
-      "hot": 142138,
-      "label": ""
+      "word": "369回应离队",
+      "hot": 145752,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "虞书欣把陈靖可搂在怀里抹泥",
-      "hot": 141573,
-      "label": ""
+      "word": "王昭君无双皮肤太美了",
+      "hot": 138945,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "凡人修仙传",
-      "hot": 141155,
+      "word": "虞书欣把陈靖可搂在怀里抹泥",
+      "hot": 131200,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "王昭君无双皮肤太美了",
-      "hot": 130725,
-      "label": "新"
+      "word": "凡人修仙传",
+      "hot": 128280,
+      "label": ""
     },
     {
       "rank": 35,
-      "word": "檀健次深圳演唱会抢票",
-      "hot": 128246,
-      "label": "新"
+      "word": "PEL刺激杯总决赛跳点",
+      "hot": 125415,
+      "label": ""
     },
     {
       "rank": 36,
-      "word": "字节这几年太猛了",
-      "hot": 128141,
+      "word": "小说中的瞳孔地震终于有画面感了",
+      "hot": 123771,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "小说中的瞳孔地震终于有画面感了",
-      "hot": 128044,
-      "label": ""
+      "word": "檀健次深圳演唱会抢票",
+      "hot": 118751,
+      "label": "新"
     },
     {
       "rank": 38,
-      "word": "89岁院士直言不喜欢中国最帅院士称号",
-      "hot": 125083,
+      "word": "字节这几年太猛了",
+      "hot": 113830,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "PEL刺激杯总决赛跳点",
-      "hot": 124818,
-      "label": ""
+      "word": "周笔畅问张真源在跑男不用保护你了吧",
+      "hot": 111732,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "李勒优的拼豆店比晋妈的面馆生意好",
-      "hot": 124039,
+      "word": "89岁院士直言不喜欢中国最帅院士称号",
+      "hot": 111061,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "周笔畅问张真源在跑男不用保护你了吧",
-      "hot": 122578,
-      "label": "新"
+      "word": "王者荣耀王昭君",
+      "hot": 110711,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "女子卖4公斤金较今年高点少赚140万",
-      "hot": 121888,
+      "word": "邵子恒给刘耀文整出工伤了",
+      "hot": 110325,
       "label": "新"
     },
     {
       "rank": 43,
       "word": "郑合惠子没在任宥纶面前犯过错",
-      "hot": 118169,
+      "hot": 108769,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "邵子恒给刘耀文整出工伤了",
-      "hot": 115127,
+      "word": "雷军说回京请俞敏洪喝酒",
+      "hot": 103665,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "不吃饿啊常驻阵容",
-      "hot": 104863,
+      "word": "李勒优的拼豆店比晋妈的面馆生意好",
+      "hot": 103654,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "雷军说回京请俞敏洪喝酒",
-      "hot": 104152,
+      "word": "曾辉韩雨彤拿枕头挡着亲亲",
+      "hot": 102600,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "向野的我们",
-      "hot": 104073,
-      "label": ""
-    },
-    {
-      "rank": 48,
-      "word": "斯内普 speed",
-      "hot": 98364,
+      "word": "刘耀文一边生气一边提裤子",
+      "hot": 100451,
       "label": "新"
     },
     {
+      "rank": 48,
+      "word": "女子卖4公斤金较今年高点少赚140万",
+      "hot": 100391,
+      "label": ""
+    },
+    {
       "rank": 49,
-      "word": "89岁最帅院士每周健身3到4次",
-      "hot": 95849,
+      "word": "别把什么都归咎于年轻人不抗压",
+      "hot": 100335,
       "label": "新"
     },
     {
       "rank": 50,
       "word": "中国AI公司拒绝向Anthropic授权",
-      "hot": 95652,
+      "hot": 100137,
       "label": ""
     }
   ]
