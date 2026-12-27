@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-27T06:50:23.612Z",
+    "checked_at": "2026-12-27T07:00:22.230Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-27T06:40:22.461Z",
+    "previous_checked_at": "2026-12-27T06:50:23.612Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "买短途高铁蹭商务座饭将成历史",
-      "hot": 1066950,
+      "hot": 1078531,
       "label": "",
       "category": "舆论监督",
       "onboard_time": 1798346719,
@@ -24,19 +24,19 @@
     },
     {
       "rank": 2,
-      "word": "百万主播被家暴第二天照样化妆开播",
-      "hot": 772878,
+      "word": "TES宣布JackeyLove离队",
+      "hot": 797611,
       "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798343899,
+      "category": "电竞",
+      "onboard_time": 1798345819,
       "rank_delta": 5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BE%E4%B8%87%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%8C%96%E5%A6%86%E5%BC%80%E6%92%AD%23"
+      "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
     },
     {
       "rank": 3,
       "word": "以智能制造激活工业新动能",
-      "hot": 740652,
+      "hot": 746591,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798336278,
@@ -46,85 +46,85 @@
     },
     {
       "rank": 4,
-      "word": "郑合惠子任宥纶吵着吵着亲上了",
-      "hot": 735771,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798347680,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23"
-    },
-    {
-      "rank": 5,
       "word": "马斯克预测2035工作成爱好",
-      "hot": 733861,
+      "hot": 735380,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798348579,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD%23"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "word": "文吉儿嘴型被分析后涨粉4000",
-      "hot": 721383,
+      "hot": 715203,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798345400,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000%23"
     },
     {
-      "rank": 7,
-      "word": "TES宣布JackeyLove离队",
-      "hot": 462867,
+      "rank": 6,
+      "word": "百万主播被家暴第二天照样化妆开播",
+      "hot": 318729,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798345819,
-      "rank_delta": 6,
+      "category": "民生新闻",
+      "onboard_time": 1798343899,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BE%E4%B8%87%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%8C%96%E5%A6%86%E5%BC%80%E6%92%AD%23"
+    },
+    {
+      "rank": 7,
+      "word": "曾辉曾因自卑主动和韩雨彤断联",
+      "hot": 277171,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798345039,
+      "rank_delta": 12,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E6%9B%BE%E5%9B%A0%E8%87%AA%E5%8D%91%E4%B8%BB%E5%8A%A8%E5%92%8C%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%96%AD%E8%81%94%23"
     },
     {
       "rank": 8,
       "word": "DeepSeek Harness",
-      "hot": 456514,
+      "hot": 275453,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798345098,
-      "rank_delta": 11,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23DeepSeek%20Harness%23"
     },
     {
       "rank": 9,
       "word": "请原地结婚",
-      "hot": 442847,
+      "hot": 274560,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798344379,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A%23"
     },
     {
       "rank": 10,
       "word": "古巴已进入备战状态",
-      "hot": 435151,
+      "hot": 273634,
       "label": "",
       "category": "军事",
       "onboard_time": 1798338019,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81%23"
     },
     {
       "rank": 11,
       "word": "曝孙怡吴宜泽恋情",
-      "hot": 425021,
+      "hot": 271664,
       "label": "热",
       "category": "艺人,体育",
       "onboard_time": 1798337119,
@@ -134,19 +134,30 @@
     },
     {
       "rank": 12,
+      "word": "郑合惠子任宥纶吵着吵着亲上了",
+      "hot": 268783,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798347680,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23"
+    },
+    {
+      "rank": 13,
       "word": "女子吐槽怀孕32周地铁无人让座",
-      "hot": 414775,
+      "hot": 267730,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798352778,
-      "rank_delta": 2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%90%90%E6%A7%BD%E6%80%80%E5%AD%9532%E5%91%A8%E5%9C%B0%E9%93%81%E6%97%A0%E4%BA%BA%E8%AE%A9%E5%BA%A7%23"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "word": "董子健 吴宜泽",
-      "hot": 396503,
+      "hot": 265037,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798346719,
@@ -155,31 +166,20 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E5%AD%90%E5%81%A5%20%E5%90%B4%E5%AE%9C%E6%B3%BD%23"
     },
     {
-      "rank": 14,
-      "word": "小狗车库被碾死主人称赔钱没多大意义",
-      "hot": 391914,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798346121,
-      "rank_delta": -12,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23"
-    },
-    {
       "rank": 15,
-      "word": "鲜牛肉43元一斤卤好只卖39块9",
-      "hot": 378833,
-      "label": "",
-      "category": "美食",
-      "onboard_time": 1798326316,
-      "rank_delta": -5,
+      "word": "36岁百万粉丝网红小李教练心梗去世",
+      "hot": 263132,
+      "label": "新",
+      "category": "网红",
+      "onboard_time": 1798351399,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23"
+      "url": "https://s.weibo.com/weibo?q=%2336%E5%B2%81%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96%23"
     },
     {
       "rank": 16,
       "word": "感觉孙怡马上又要发文让吴宜泽滚了",
-      "hot": 361838,
+      "hot": 261566,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798351220,
@@ -189,41 +189,8 @@
     },
     {
       "rank": 17,
-      "word": "36岁百万粉丝网红小李教练心梗去世",
-      "hot": 358936,
-      "label": "新",
-      "category": "网红",
-      "onboard_time": 1798351399,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2336%E5%B2%81%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96%23"
-    },
-    {
-      "rank": 18,
-      "word": "国家队持仓家底披露",
-      "hot": 308970,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798353381,
-      "rank_delta": 12,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%8C%81%E4%BB%93%E5%AE%B6%E5%BA%95%E6%8A%AB%E9%9C%B2%23"
-    },
-    {
-      "rank": 19,
-      "word": "曾辉曾因自卑主动和韩雨彤断联",
-      "hot": 296809,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798345039,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E6%9B%BE%E5%9B%A0%E8%87%AA%E5%8D%91%E4%B8%BB%E5%8A%A8%E5%92%8C%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%96%AD%E8%81%94%23"
-    },
-    {
-      "rank": 20,
       "word": "吴宜泽 手表落你房间了",
-      "hot": 264082,
+      "hot": 261357,
       "label": "",
       "category": "艺人,体育",
       "onboard_time": 1798337598,
@@ -232,9 +199,42 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E6%89%8B%E8%A1%A8%E8%90%BD%E4%BD%A0%E6%88%BF%E9%97%B4%E4%BA%86%23"
     },
     {
+      "rank": 18,
+      "word": "国家队持仓家底披露",
+      "hot": 257411,
+      "label": "新",
+      "category": "财经",
+      "onboard_time": 1798353381,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%8C%81%E4%BB%93%E5%AE%B6%E5%BA%95%E6%8A%AB%E9%9C%B2%23"
+    },
+    {
+      "rank": 19,
+      "word": "郑合惠子任宥纶得知恋情曝光的反应",
+      "hot": 255378,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798344560,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%BE%97%E7%9F%A5%E6%81%8B%E6%83%85%E6%9B%9D%E5%85%89%E7%9A%84%E5%8F%8D%E5%BA%94%23"
+    },
+    {
+      "rank": 20,
+      "word": "老人被骗中奖9000万又被介绍去放羊",
+      "hot": 247314,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798347078,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E4%BA%BA%E8%A2%AB%E9%AA%97%E4%B8%AD%E5%A5%969000%E4%B8%87%E5%8F%88%E8%A2%AB%E4%BB%8B%E7%BB%8D%E5%8E%BB%E6%94%BE%E7%BE%8A%23"
+    },
+    {
       "rank": 21,
       "word": "王楚然 金晨",
-      "hot": 263878,
+      "hot": 245311,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798351039,
@@ -244,623 +244,623 @@
     },
     {
       "rank": 22,
-      "word": "郑合惠子任宥纶得知恋情曝光的反应",
-      "hot": 262561,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798344560,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%BE%97%E7%9F%A5%E6%81%8B%E6%83%85%E6%9B%9D%E5%85%89%E7%9A%84%E5%8F%8D%E5%BA%94%23"
-    },
-    {
-      "rank": 23,
-      "word": "日本网友被中国人背诗震住了",
-      "hot": 258198,
-      "label": "新",
-      "category": "海外新闻",
-      "onboard_time": 1798349420,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E7%BD%91%E5%8F%8B%E8%A2%AB%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%83%8C%E8%AF%97%E9%9C%87%E4%BD%8F%E4%BA%86%23"
-    },
-    {
-      "rank": 24,
       "word": "现在就出发 资源位",
-      "hot": 255613,
+      "hot": 242769,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798334059,
-      "rank_delta": 0,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%20%E8%B5%84%E6%BA%90%E4%BD%8D%23"
     },
     {
-      "rank": 25,
-      "word": "老人被骗中奖9000万又被介绍去放羊",
-      "hot": 222235,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798347078,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E4%BA%BA%E8%A2%AB%E9%AA%97%E4%B8%AD%E5%A5%969000%E4%B8%87%E5%8F%88%E8%A2%AB%E4%BB%8B%E7%BB%8D%E5%8E%BB%E6%94%BE%E7%BE%8A%23"
-    },
-    {
-      "rank": 26,
+      "rank": 23,
       "word": "韩雨彤说和曾辉首次约会零肢体接触",
-      "hot": 211970,
+      "hot": 214790,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798352418,
-      "rank_delta": 1,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E9%9B%A8%E5%BD%A4%E8%AF%B4%E5%92%8C%E6%9B%BE%E8%BE%89%E9%A6%96%E6%AC%A1%E7%BA%A6%E4%BC%9A%E9%9B%B6%E8%82%A2%E4%BD%93%E6%8E%A5%E8%A7%A6%23"
     },
     {
+      "rank": 24,
+      "word": "日本网友被中国人背诗震住了",
+      "hot": 182065,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798349420,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E7%BD%91%E5%8F%8B%E8%A2%AB%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%83%8C%E8%AF%97%E9%9C%87%E4%BD%8F%E4%BA%86%23"
+    },
+    {
+      "rank": 25,
+      "word": "海外博主称刘玉玲非中国美女典范",
+      "hot": 176383,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798349540,
+      "rank_delta": 10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%A4%96%E5%8D%9A%E4%B8%BB%E7%A7%B0%E5%88%98%E7%8E%89%E7%8E%B2%E9%9D%9E%E4%B8%AD%E5%9B%BD%E7%BE%8E%E5%A5%B3%E5%85%B8%E8%8C%83%23"
+    },
+    {
+      "rank": 26,
+      "word": "白小纯杂志退单16744份",
+      "hot": 150720,
+      "label": "",
+      "category": "电竞,作品衍生",
+      "onboard_time": 1798338919,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%9D%82%E5%BF%97%E9%80%80%E5%8D%9516744%E4%BB%BD%23"
+    },
+    {
       "rank": 27,
       "word": "刘德华蹲下的时候两次看向工作台",
-      "hot": 169610,
+      "hot": 149068,
       "label": "",
       "category": "演出",
       "onboard_time": 1798339999,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E8%B9%B2%E4%B8%8B%E7%9A%84%E6%97%B6%E5%80%99%E4%B8%A4%E6%AC%A1%E7%9C%8B%E5%90%91%E5%B7%A5%E4%BD%9C%E5%8F%B0%23"
     },
     {
       "rank": 28,
-      "word": "白小纯杂志退单16744份",
-      "hot": 165799,
-      "label": "",
-      "category": "电竞,作品衍生",
-      "onboard_time": 1798338919,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%9D%82%E5%BF%97%E9%80%80%E5%8D%9516744%E4%BB%BD%23"
-    },
-    {
-      "rank": 29,
       "word": "JackeyLove回应离队",
-      "hot": 156411,
+      "hot": 135646,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798347800,
-      "rank_delta": 6,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23JackeyLove%E5%9B%9E%E5%BA%94%E7%A6%BB%E9%98%9F%23"
     },
     {
+      "rank": 29,
+      "word": "王者农家乐元旦特辑官宣",
+      "hot": 129719,
+      "label": "新",
+      "category": "游戏",
+      "onboard_time": 1798351280,
+      "rank_delta": 8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%86%9C%E5%AE%B6%E4%B9%90%E5%85%83%E6%97%A6%E7%89%B9%E8%BE%91%E5%AE%98%E5%AE%A3%23"
+    },
+    {
       "rank": 30,
       "word": "学校通报收750元餐费月底清零",
-      "hot": 155816,
+      "hot": 128028,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798346179,
-      "rank_delta": 12,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E6%A0%A1%E9%80%9A%E6%8A%A5%E6%94%B6750%E5%85%83%E9%A4%90%E8%B4%B9%E6%9C%88%E5%BA%95%E6%B8%85%E9%9B%B6%23"
     },
     {
       "rank": 31,
-      "word": "JackeyLove效力TES七年",
-      "hot": 155109,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798352119,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23JackeyLove%E6%95%88%E5%8A%9BTES%E4%B8%83%E5%B9%B4%23"
-    },
-    {
-      "rank": 32,
       "word": "年度报告",
-      "hot": 154595,
+      "hot": 125513,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798334059,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "word": "马斯克预判AI明年走向",
-      "hot": 153556,
+      "hot": 123295,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798354159,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 1,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E5%88%A4AI%E6%98%8E%E5%B9%B4%E8%B5%B0%E5%90%91%23"
     },
     {
-      "rank": 34,
-      "word": "游客坐悬空石拍照脚下是万丈深渊",
-      "hot": 153016,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798352838,
-      "rank_delta": -12,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B8%B8%E5%AE%A2%E5%9D%90%E6%82%AC%E7%A9%BA%E7%9F%B3%E6%8B%8D%E7%85%A7%E8%84%9A%E4%B8%8B%E6%98%AF%E4%B8%87%E4%B8%88%E6%B7%B1%E6%B8%8A%23"
-    },
-    {
-      "rank": 35,
-      "word": "海外博主称刘玉玲非中国美女典范",
-      "hot": 152700,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798349540,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%A4%96%E5%8D%9A%E4%B8%BB%E7%A7%B0%E5%88%98%E7%8E%89%E7%8E%B2%E9%9D%9E%E4%B8%AD%E5%9B%BD%E7%BE%8E%E5%A5%B3%E5%85%B8%E8%8C%83%23"
-    },
-    {
-      "rank": 36,
+      "rank": 33,
       "word": "徐艺洋剪完头发直接变黄子韬了",
-      "hot": 145561,
+      "hot": 121034,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798330939,
-      "rank_delta": -2,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BE%90%E8%89%BA%E6%B4%8B%E5%89%AA%E5%AE%8C%E5%A4%B4%E5%8F%91%E7%9B%B4%E6%8E%A5%E5%8F%98%E9%BB%84%E5%AD%90%E9%9F%AC%E4%BA%86%23"
     },
     {
-      "rank": 37,
-      "word": "王者农家乐元旦特辑官宣",
-      "hot": 138449,
-      "label": "新",
-      "category": "游戏",
-      "onboard_time": 1798351280,
-      "rank_delta": -11,
+      "rank": 34,
+      "word": "鲜牛肉43元一斤卤好只卖39块9",
+      "hot": 119155,
+      "label": "",
+      "category": "美食",
+      "onboard_time": 1798326316,
+      "rank_delta": -19,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%86%9C%E5%AE%B6%E4%B9%90%E5%85%83%E6%97%A6%E7%89%B9%E8%BE%91%E5%AE%98%E5%AE%A3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23"
     },
     {
-      "rank": 38,
+      "rank": 35,
       "word": "幽门螺杆菌可治愈更可预防",
-      "hot": 119203,
+      "hot": 119141,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798339818,
-      "rank_delta": -1,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%8F%AF%E6%B2%BB%E6%84%88%E6%9B%B4%E5%8F%AF%E9%A2%84%E9%98%B2%23"
     },
     {
-      "rank": 39,
-      "word": "日本12月生意差到一下子垮了",
-      "hot": 110387,
-      "label": "",
-      "category": "海外新闻",
-      "onboard_time": 1798337780,
-      "rank_delta": -3,
+      "rank": 36,
+      "word": "AI的工作效率被严重低估了",
+      "hot": 117898,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798352598,
+      "rank_delta": 6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC12%E6%9C%88%E7%94%9F%E6%84%8F%E5%B7%AE%E5%88%B0%E4%B8%80%E4%B8%8B%E5%AD%90%E5%9E%AE%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
+    },
+    {
+      "rank": 37,
+      "word": "倪妮我不穿衣服能播吗",
+      "hot": 113278,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798354099,
+      "rank_delta": 6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%80%AA%E5%A6%AE%E6%88%91%E4%B8%8D%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%83%BD%E6%92%AD%E5%90%97%23"
+    },
+    {
+      "rank": 38,
+      "word": "小狗车库被碾死主人称赔钱没多大意义",
+      "hot": 111135,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798346121,
+      "rank_delta": -24,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23"
+    },
+    {
+      "rank": 39,
+      "word": "两大顶流组合浙江跨晚同台",
+      "hot": 109073,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798354398,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%A4%A7%E9%A1%B6%E6%B5%81%E7%BB%84%E5%90%88%E6%B5%99%E6%B1%9F%E8%B7%A8%E6%99%9A%E5%90%8C%E5%8F%B0%23"
     },
     {
       "rank": 40,
       "word": "京沪高铁一站不停4小时8分",
-      "hot": 97197,
+      "hot": 108993,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798351700,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E6%B2%AA%E9%AB%98%E9%93%81%E4%B8%80%E7%AB%99%E4%B8%8D%E5%81%9C4%E5%B0%8F%E6%97%B68%E5%88%86%23"
     },
     {
       "rank": 41,
       "word": "DeepSeekHarness发布",
-      "hot": 97072,
-      "label": "新",
+      "hot": 108924,
+      "label": "",
       "category": "互联网",
       "onboard_time": 1798348939,
-      "rank_delta": 9,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23DeepSeekHarness%E5%8F%91%E5%B8%83%23"
     },
     {
       "rank": 42,
-      "word": "AI的工作效率被严重低估了",
-      "hot": 97029,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798352598,
-      "rank_delta": 7,
+      "word": "青稚休息室吃西瓜问丑照片",
+      "hot": 108628,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798349179,
+      "rank_delta": 5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%BC%91%E6%81%AF%E5%AE%A4%E5%90%83%E8%A5%BF%E7%93%9C%E9%97%AE%E4%B8%91%E7%85%A7%E7%89%87%23"
     },
     {
       "rank": 43,
-      "word": "倪妮我不穿衣服能播吗",
-      "hot": 96548,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798354099,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%80%AA%E5%A6%AE%E6%88%91%E4%B8%8D%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%83%BD%E6%92%AD%E5%90%97%23"
+      "word": "日本12月生意差到一下子垮了",
+      "hot": 103620,
+      "label": "",
+      "category": "海外新闻",
+      "onboard_time": 1798337780,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC12%E6%9C%88%E7%94%9F%E6%84%8F%E5%B7%AE%E5%88%B0%E4%B8%80%E4%B8%8B%E5%AD%90%E5%9E%AE%E4%BA%86%23"
     },
     {
       "rank": 44,
       "word": "恋综嘉宾撞脸鹿晗黄子韬",
-      "hot": 96428,
-      "label": "新",
+      "hot": 95224,
+      "label": "",
       "category": "综艺",
       "onboard_time": 1798348820,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%81%8B%E7%BB%BC%E5%98%89%E5%AE%BE%E6%92%9E%E8%84%B8%E9%B9%BF%E6%99%97%E9%BB%84%E5%AD%90%E9%9F%AC%23"
     },
     {
       "rank": 45,
-      "word": "古巴称不会投降也不会措手不及",
-      "hot": 94296,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798339399,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E7%A7%B0%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D%E4%B9%9F%E4%B8%8D%E4%BC%9A%E6%8E%AA%E6%89%8B%E4%B8%8D%E5%8F%8A%23"
+      "word": "导盲犬知道是因为自己才进不去",
+      "hot": 92390,
+      "label": "新",
+      "category": "情感",
+      "onboard_time": 1798352058,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AF%BC%E7%9B%B2%E7%8A%AC%E7%9F%A5%E9%81%93%E6%98%AF%E5%9B%A0%E4%B8%BA%E8%87%AA%E5%B7%B1%E6%89%8D%E8%BF%9B%E4%B8%8D%E5%8E%BB%23"
     },
     {
       "rank": 46,
+      "word": "曝陈星旭团队看好执金钗男主人设",
+      "hot": 91110,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798352479,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%99%88%E6%98%9F%E6%97%AD%E5%9B%A2%E9%98%9F%E7%9C%8B%E5%A5%BD%E6%89%A7%E9%87%91%E9%92%97%E7%94%B7%E4%B8%BB%E4%BA%BA%E8%AE%BE%23"
+    },
+    {
+      "rank": 47,
       "word": "绝大多数患者能一次根除幽门螺杆菌",
-      "hot": 94080,
+      "hot": 89778,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798347680,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BB%9D%E5%A4%A7%E5%A4%9A%E6%95%B0%E6%82%A3%E8%80%85%E8%83%BD%E4%B8%80%E6%AC%A1%E6%A0%B9%E9%99%A4%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23"
     },
     {
-      "rank": 47,
-      "word": "青稚休息室吃西瓜问丑照片",
-      "hot": 92500,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798349179,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%BC%91%E6%81%AF%E5%AE%A4%E5%90%83%E8%A5%BF%E7%93%9C%E9%97%AE%E4%B8%91%E7%85%A7%E7%89%87%23"
-    },
-    {
       "rank": 48,
-      "word": "紫色大丽花辛丽花怀孕",
-      "hot": 91598,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798335138,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E8%BE%9B%E4%B8%BD%E8%8A%B1%E6%80%80%E5%AD%95%23"
+      "word": "向野的我们露营带走排泄物",
+      "hot": 86801,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798354039,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC%E9%9C%B2%E8%90%A5%E5%B8%A6%E8%B5%B0%E6%8E%92%E6%B3%84%E7%89%A9%23"
     },
     {
       "rank": 49,
       "word": "王仕鹏解说资格",
-      "hot": 91580,
+      "hot": 86594,
       "label": "新",
       "category": "体育",
       "onboard_time": 1798351459,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BB%95%E9%B9%8F%E8%A7%A3%E8%AF%B4%E8%B5%84%E6%A0%BC%23"
     },
     {
       "rank": 50,
-      "word": "乒超男团决赛对阵出炉",
-      "hot": 91561,
+      "word": "程序员辞职做AI短剧揽44亿播放",
+      "hot": 86010,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798352119,
+      "category": "民生新闻",
+      "onboard_time": 1798352778,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%92%E8%B6%85%E7%94%B7%E5%9B%A2%E5%86%B3%E8%B5%9B%E5%AF%B9%E9%98%B5%E5%87%BA%E7%82%89%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A8%8B%E5%BA%8F%E5%91%98%E8%BE%9E%E8%81%8C%E5%81%9AAI%E7%9F%AD%E5%89%A7%E6%8F%BD44%E4%BA%BF%E6%92%AD%E6%94%BE%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "买短途高铁蹭商务座饭将成历史",
-      "hot": 1066950,
+      "hot": 1078531,
       "label": ""
     },
     {
       "rank": 2,
-      "word": "百万主播被家暴第二天照样化妆开播",
-      "hot": 772878,
+      "word": "TES宣布JackeyLove离队",
+      "hot": 797611,
       "label": ""
     },
     {
       "rank": 3,
       "word": "以智能制造激活工业新动能",
-      "hot": 740652,
+      "hot": 746591,
       "label": ""
     },
     {
       "rank": 4,
-      "word": "郑合惠子任宥纶吵着吵着亲上了",
-      "hot": 735771,
-      "label": "热"
-    },
-    {
-      "rank": 5,
       "word": "马斯克预测2035工作成爱好",
-      "hot": 733861,
+      "hot": 735380,
       "label": ""
     },
     {
-      "rank": 6,
+      "rank": 5,
       "word": "文吉儿嘴型被分析后涨粉4000",
-      "hot": 721383,
+      "hot": 715203,
       "label": "热"
     },
     {
+      "rank": 6,
+      "word": "百万主播被家暴第二天照样化妆开播",
+      "hot": 318729,
+      "label": ""
+    },
+    {
       "rank": 7,
-      "word": "TES宣布JackeyLove离队",
-      "hot": 462867,
+      "word": "曾辉曾因自卑主动和韩雨彤断联",
+      "hot": 277171,
       "label": ""
     },
     {
       "rank": 8,
       "word": "DeepSeek Harness",
-      "hot": 456514,
+      "hot": 275453,
       "label": ""
     },
     {
       "rank": 9,
       "word": "请原地结婚",
-      "hot": 442847,
+      "hot": 274560,
       "label": ""
     },
     {
       "rank": 10,
       "word": "古巴已进入备战状态",
-      "hot": 435151,
+      "hot": 273634,
       "label": ""
     },
     {
       "rank": 11,
       "word": "曝孙怡吴宜泽恋情",
-      "hot": 425021,
+      "hot": 271664,
       "label": "热"
     },
     {
       "rank": 12,
-      "word": "女子吐槽怀孕32周地铁无人让座",
-      "hot": 414775,
-      "label": "新"
-    },
-    {
-      "rank": 13,
-      "word": "董子健 吴宜泽",
-      "hot": 396503,
+      "word": "郑合惠子任宥纶吵着吵着亲上了",
+      "hot": 268783,
       "label": "热"
     },
     {
+      "rank": 13,
+      "word": "女子吐槽怀孕32周地铁无人让座",
+      "hot": 267730,
+      "label": "新"
+    },
+    {
       "rank": 14,
-      "word": "小狗车库被碾死主人称赔钱没多大意义",
-      "hot": 391914,
-      "label": ""
+      "word": "董子健 吴宜泽",
+      "hot": 265037,
+      "label": "热"
     },
     {
       "rank": 15,
-      "word": "鲜牛肉43元一斤卤好只卖39块9",
-      "hot": 378833,
-      "label": ""
+      "word": "36岁百万粉丝网红小李教练心梗去世",
+      "hot": 263132,
+      "label": "新"
     },
     {
       "rank": 16,
       "word": "感觉孙怡马上又要发文让吴宜泽滚了",
-      "hot": 361838,
+      "hot": 261566,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "36岁百万粉丝网红小李教练心梗去世",
-      "hot": 358936,
-      "label": "新"
+      "word": "吴宜泽 手表落你房间了",
+      "hot": 261357,
+      "label": ""
     },
     {
       "rank": 18,
       "word": "国家队持仓家底披露",
-      "hot": 308970,
+      "hot": 257411,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "曾辉曾因自卑主动和韩雨彤断联",
-      "hot": 296809,
+      "word": "郑合惠子任宥纶得知恋情曝光的反应",
+      "hot": 255378,
       "label": ""
     },
     {
       "rank": 20,
-      "word": "吴宜泽 手表落你房间了",
-      "hot": 264082,
+      "word": "老人被骗中奖9000万又被介绍去放羊",
+      "hot": 247314,
       "label": ""
     },
     {
       "rank": 21,
       "word": "王楚然 金晨",
-      "hot": 263878,
+      "hot": 245311,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "郑合惠子任宥纶得知恋情曝光的反应",
-      "hot": 262561,
+      "word": "现在就出发 资源位",
+      "hot": 242769,
       "label": ""
     },
     {
       "rank": 23,
-      "word": "日本网友被中国人背诗震住了",
-      "hot": 258198,
+      "word": "韩雨彤说和曾辉首次约会零肢体接触",
+      "hot": 214790,
       "label": "新"
     },
     {
       "rank": 24,
-      "word": "现在就出发 资源位",
-      "hot": 255613,
-      "label": ""
+      "word": "日本网友被中国人背诗震住了",
+      "hot": 182065,
+      "label": "新"
     },
     {
       "rank": 25,
-      "word": "老人被骗中奖9000万又被介绍去放羊",
-      "hot": 222235,
-      "label": ""
+      "word": "海外博主称刘玉玲非中国美女典范",
+      "hot": 176383,
+      "label": "新"
     },
     {
       "rank": 26,
-      "word": "韩雨彤说和曾辉首次约会零肢体接触",
-      "hot": 211970,
-      "label": "新"
+      "word": "白小纯杂志退单16744份",
+      "hot": 150720,
+      "label": ""
     },
     {
       "rank": 27,
       "word": "刘德华蹲下的时候两次看向工作台",
-      "hot": 169610,
+      "hot": 149068,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "白小纯杂志退单16744份",
-      "hot": 165799,
+      "word": "JackeyLove回应离队",
+      "hot": 135646,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "JackeyLove回应离队",
-      "hot": 156411,
-      "label": ""
+      "word": "王者农家乐元旦特辑官宣",
+      "hot": 129719,
+      "label": "新"
     },
     {
       "rank": 30,
       "word": "学校通报收750元餐费月底清零",
-      "hot": 155816,
+      "hot": 128028,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "JackeyLove效力TES七年",
-      "hot": 155109,
-      "label": "新"
+      "word": "年度报告",
+      "hot": 125513,
+      "label": ""
     },
     {
       "rank": 32,
-      "word": "年度报告",
-      "hot": 154595,
-      "label": ""
+      "word": "马斯克预判AI明年走向",
+      "hot": 123295,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "马斯克预判AI明年走向",
-      "hot": 153556,
-      "label": "新"
-    },
-    {
-      "rank": 34,
-      "word": "游客坐悬空石拍照脚下是万丈深渊",
-      "hot": 153016,
-      "label": "新"
-    },
-    {
-      "rank": 35,
-      "word": "海外博主称刘玉玲非中国美女典范",
-      "hot": 152700,
-      "label": "新"
-    },
-    {
-      "rank": 36,
       "word": "徐艺洋剪完头发直接变黄子韬了",
-      "hot": 145561,
+      "hot": 121034,
       "label": ""
     },
     {
+      "rank": 34,
+      "word": "鲜牛肉43元一斤卤好只卖39块9",
+      "hot": 119155,
+      "label": ""
+    },
+    {
+      "rank": 35,
+      "word": "幽门螺杆菌可治愈更可预防",
+      "hot": 119141,
+      "label": ""
+    },
+    {
+      "rank": 36,
+      "word": "AI的工作效率被严重低估了",
+      "hot": 117898,
+      "label": "新"
+    },
+    {
       "rank": 37,
-      "word": "王者农家乐元旦特辑官宣",
-      "hot": 138449,
+      "word": "倪妮我不穿衣服能播吗",
+      "hot": 113278,
       "label": "新"
     },
     {
       "rank": 38,
-      "word": "幽门螺杆菌可治愈更可预防",
-      "hot": 119203,
+      "word": "小狗车库被碾死主人称赔钱没多大意义",
+      "hot": 111135,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "日本12月生意差到一下子垮了",
-      "hot": 110387,
-      "label": ""
+      "word": "两大顶流组合浙江跨晚同台",
+      "hot": 109073,
+      "label": "新"
     },
     {
       "rank": 40,
       "word": "京沪高铁一站不停4小时8分",
-      "hot": 97197,
+      "hot": 108993,
       "label": "新"
     },
     {
       "rank": 41,
       "word": "DeepSeekHarness发布",
-      "hot": 97072,
-      "label": "新"
+      "hot": 108924,
+      "label": ""
     },
     {
       "rank": 42,
-      "word": "AI的工作效率被严重低估了",
-      "hot": 97029,
-      "label": "新"
+      "word": "青稚休息室吃西瓜问丑照片",
+      "hot": 108628,
+      "label": ""
     },
     {
       "rank": 43,
-      "word": "倪妮我不穿衣服能播吗",
-      "hot": 96548,
-      "label": "新"
+      "word": "日本12月生意差到一下子垮了",
+      "hot": 103620,
+      "label": ""
     },
     {
       "rank": 44,
       "word": "恋综嘉宾撞脸鹿晗黄子韬",
-      "hot": 96428,
-      "label": "新"
+      "hot": 95224,
+      "label": ""
     },
     {
       "rank": 45,
-      "word": "古巴称不会投降也不会措手不及",
-      "hot": 94296,
-      "label": ""
-    },
-    {
-      "rank": 46,
-      "word": "绝大多数患者能一次根除幽门螺杆菌",
-      "hot": 94080,
-      "label": ""
-    },
-    {
-      "rank": 47,
-      "word": "青稚休息室吃西瓜问丑照片",
-      "hot": 92500,
+      "word": "导盲犬知道是因为自己才进不去",
+      "hot": 92390,
       "label": "新"
     },
     {
-      "rank": 48,
-      "word": "紫色大丽花辛丽花怀孕",
-      "hot": 91598,
+      "rank": 46,
+      "word": "曝陈星旭团队看好执金钗男主人设",
+      "hot": 91110,
+      "label": "新"
+    },
+    {
+      "rank": 47,
+      "word": "绝大多数患者能一次根除幽门螺杆菌",
+      "hot": 89778,
       "label": ""
+    },
+    {
+      "rank": 48,
+      "word": "向野的我们露营带走排泄物",
+      "hot": 86801,
+      "label": "新"
     },
     {
       "rank": 49,
       "word": "王仕鹏解说资格",
-      "hot": 91580,
+      "hot": 86594,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "乒超男团决赛对阵出炉",
-      "hot": 91561,
+      "word": "程序员辞职做AI短剧揽44亿播放",
+      "hot": 86010,
       "label": "新"
     }
   ]
