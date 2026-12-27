@@ -1,42 +1,42 @@
 {
   "meta": {
-    "checked_at": "2026-12-27T02:30:21.877Z",
+    "checked_at": "2026-12-27T02:40:42.390Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-27T02:20:24.270Z",
+    "previous_checked_at": "2026-12-27T02:30:21.877Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "鲜牛肉43元一斤卤好只卖39块9",
-      "hot": 1115570,
+      "hot": 1112458,
       "label": "热",
       "category": "美食",
       "onboard_time": 1798326316,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23"
     },
     {
       "rank": 2,
       "word": "幽门螺杆菌致癌量排名第一",
-      "hot": 827841,
+      "hot": 822060,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798299201,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23"
     },
     {
       "rank": 3,
       "word": "我国日均token调用量突破1200万亿",
-      "hot": 665641,
+      "hot": 658423,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798336759,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "50多家支付机构遭AI黑客入侵",
-      "hot": 359186,
+      "hot": 361244,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798336820,
@@ -58,809 +58,809 @@
     {
       "rank": 5,
       "word": "紫色大丽花辛丽花怀孕",
-      "hot": 317292,
+      "hot": 255016,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798335138,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E8%BE%9B%E4%B8%BD%E8%8A%B1%E6%80%80%E5%AD%95%23"
     },
     {
       "rank": 6,
-      "word": "NBA回应杨瀚森出战3分20秒贡献1助攻",
-      "hot": 306413,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798332738,
-      "rank_delta": 0,
+      "word": "古巴已进入备战状态",
+      "hot": 245405,
+      "label": "新",
+      "category": "军事",
+      "onboard_time": 1798338019,
+      "rank_delta": 29,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23NBA%E5%9B%9E%E5%BA%94%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%87%BA%E6%88%983%E5%88%8620%E7%A7%92%E8%B4%A1%E7%8C%AE1%E5%8A%A9%E6%94%BB%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81%23"
     },
     {
       "rank": 7,
       "word": "我国近一半人感染幽门螺杆菌",
-      "hot": 243951,
+      "hot": 240044,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798301719,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23"
     },
     {
       "rank": 8,
+      "word": "NBA回应杨瀚森出战3分20秒贡献1助攻",
+      "hot": 237916,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798332738,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23NBA%E5%9B%9E%E5%BA%94%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%87%BA%E6%88%983%E5%88%8620%E7%A7%92%E8%B4%A1%E7%8C%AE1%E5%8A%A9%E6%94%BB%23"
+    },
+    {
+      "rank": 9,
       "word": "孙凡清时隔两年复出哭戏的表现力",
-      "hot": 243332,
+      "hot": 237168,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798332079,
-      "rank_delta": -3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%87%A1%E6%B8%85%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B4%E5%A4%8D%E5%87%BA%E5%93%AD%E6%88%8F%E7%9A%84%E8%A1%A8%E7%8E%B0%E5%8A%9B%23"
     },
     {
-      "rank": 9,
-      "word": "多家银企直联账户遭AI攻击",
-      "hot": 242783,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798301778,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23"
-    },
-    {
       "rank": 10,
-      "word": "杨瀚森助攻莫兰特",
-      "hot": 242560,
+      "word": "玉溪地震",
+      "hot": 236034,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798333579,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%8A%A9%E6%94%BB%E8%8E%AB%E5%85%B0%E7%89%B9%23"
+      "category": "突发/灾害",
+      "onboard_time": 1798339159,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%89%E6%BA%AA%E5%9C%B0%E9%9C%87%23"
     },
     {
       "rank": 11,
-      "word": "张继科回顾国乒以前不能输外战",
-      "hot": 241672,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798337539,
-      "rank_delta": 7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%BB%A7%E7%A7%91%E5%9B%9E%E9%A1%BE%E5%9B%BD%E4%B9%92%E4%BB%A5%E5%89%8D%E4%B8%8D%E8%83%BD%E8%BE%93%E5%A4%96%E6%88%98%23"
-    },
-    {
-      "rank": 12,
       "word": "吴宜泽 孙怡",
-      "hot": 240618,
+      "hot": 234091,
       "label": "新",
       "category": "艺人,体育",
       "onboard_time": 1798337119,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E5%AD%99%E6%80%A1%23"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "word": "徐艺洋剪完头发直接变黄子韬了",
-      "hot": 240517,
+      "hot": 233099,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798330939,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BE%90%E8%89%BA%E6%B4%8B%E5%89%AA%E5%AE%8C%E5%A4%B4%E5%8F%91%E7%9B%B4%E6%8E%A5%E5%8F%98%E9%BB%84%E5%AD%90%E9%9F%AC%E4%BA%86%23"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "word": "现在就出发 资源位",
-      "hot": 239474,
+      "hot": 231630,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798334059,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%20%E8%B5%84%E6%BA%90%E4%BD%8D%23"
     },
     {
-      "rank": 15,
-      "word": "曝厉娜抽烟",
-      "hot": 238971,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798326555,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%8E%89%E5%A8%9C%E6%8A%BD%E7%83%9F%23"
-    },
-    {
-      "rank": 16,
-      "word": "伊朗被炸孩子只剩2块10厘米碎片",
-      "hot": 238415,
-      "label": "新",
-      "category": "海外新闻",
-      "onboard_time": 1798335379,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E8%A2%AB%E7%82%B8%E5%AD%A9%E5%AD%90%E5%8F%AA%E5%89%A92%E5%9D%9710%E5%8E%98%E7%B1%B3%E7%A2%8E%E7%89%87%23"
-    },
-    {
-      "rank": 17,
-      "word": "疑似孙怡吴宜泽的聊天记录",
-      "hot": 237102,
-      "label": "新",
-      "category": "艺人,体育",
-      "onboard_time": 1798337839,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BC%E5%AD%99%E6%80%A1%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "word": "吴宜泽 手表落你房间了",
-      "hot": 235264,
+      "hot": 229490,
       "label": "新",
       "category": "艺人,体育",
       "onboard_time": 1798337598,
-      "rank_delta": 1,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E6%89%8B%E8%A1%A8%E8%90%BD%E4%BD%A0%E6%88%BF%E9%97%B4%E4%BA%86%23"
     },
     {
-      "rank": 19,
+      "rank": 15,
+      "word": "伊朗被炸孩子只剩2块10厘米碎片",
+      "hot": 228604,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798335379,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E8%A2%AB%E7%82%B8%E5%AD%A9%E5%AD%90%E5%8F%AA%E5%89%A92%E5%9D%9710%E5%8E%98%E7%B1%B3%E7%A2%8E%E7%89%87%23"
+    },
+    {
+      "rank": 16,
+      "word": "疑似孙怡吴宜泽的聊天记录",
+      "hot": 226525,
+      "label": "新",
+      "category": "艺人,体育",
+      "onboard_time": 1798337839,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BC%E5%AD%99%E6%80%A1%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23"
+    },
+    {
+      "rank": 17,
+      "word": "曝厉娜抽烟",
+      "hot": 225679,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798326555,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%8E%89%E5%A8%9C%E6%8A%BD%E7%83%9F%23"
+    },
+    {
+      "rank": 18,
       "word": "博主质疑林更新虞书欣澄清时机",
-      "hot": 233785,
+      "hot": 224450,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798326616,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E8%B4%A8%E7%96%91%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%97%B6%E6%9C%BA%23"
     },
     {
-      "rank": 20,
-      "word": "李雪琴为减肥曾每天只吃一餐",
-      "hot": 229543,
+      "rank": 19,
+      "word": "多家银企直联账户遭AI攻击",
+      "hot": 222327,
       "label": "",
-      "category": "艺人",
-      "onboard_time": 1798332438,
-      "rank_delta": 3,
+      "category": "财经",
+      "onboard_time": 1798301778,
+      "rank_delta": -10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E4%B8%BA%E5%87%8F%E8%82%A5%E6%9B%BE%E6%AF%8F%E5%A4%A9%E5%8F%AA%E5%90%83%E4%B8%80%E9%A4%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23"
+    },
+    {
+      "rank": 20,
+      "word": "魏哲鸣大女主戏被称男主引粉丝不满",
+      "hot": 221762,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798336160,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AD%8F%E5%93%B2%E9%B8%A3%E5%A4%A7%E5%A5%B3%E4%B8%BB%E6%88%8F%E8%A2%AB%E7%A7%B0%E7%94%B7%E4%B8%BB%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1%23"
     },
     {
       "rank": 21,
       "word": "月薪5000一年存4万生活变廉价",
-      "hot": 214711,
+      "hot": 214136,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798328236,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9C%88%E8%96%AA5000%E4%B8%80%E5%B9%B4%E5%AD%984%E4%B8%87%E7%94%9F%E6%B4%BB%E5%8F%98%E5%BB%89%E4%BB%B7%23"
     },
     {
       "rank": 22,
-      "word": "乌克兰征兵中心现多名白发新兵",
-      "hot": 200622,
-      "label": "",
-      "category": "军事",
-      "onboard_time": 1798328357,
-      "rank_delta": 14,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%8C%E5%85%8B%E5%85%B0%E5%BE%81%E5%85%B5%E4%B8%AD%E5%BF%83%E7%8E%B0%E5%A4%9A%E5%90%8D%E7%99%BD%E5%8F%91%E6%96%B0%E5%85%B5%23"
-    },
-    {
-      "rank": 23,
       "word": "原来我一直在无效送礼",
-      "hot": 199232,
+      "hot": 209332,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798326316,
-      "rank_delta": 2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%88%91%E4%B8%80%E7%9B%B4%E5%9C%A8%E6%97%A0%E6%95%88%E9%80%81%E7%A4%BC%23"
     },
     {
-      "rank": 24,
-      "word": "魏哲鸣大女主戏被称男主引粉丝不满",
-      "hot": 196967,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798336160,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AD%8F%E5%93%B2%E9%B8%A3%E5%A4%A7%E5%A5%B3%E4%B8%BB%E6%88%8F%E8%A2%AB%E7%A7%B0%E7%94%B7%E4%B8%BB%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1%23"
-    },
-    {
-      "rank": 25,
-      "word": "女子带狗就医中途弃养要求免费治疗",
-      "hot": 194223,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798337298,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%B0%B1%E5%8C%BB%E4%B8%AD%E9%80%94%E5%BC%83%E5%85%BB%E8%A6%81%E6%B1%82%E5%85%8D%E8%B4%B9%E6%B2%BB%E7%96%97%23"
-    },
-    {
-      "rank": 26,
-      "word": "青稚调侃以后不缺果盘吃了",
-      "hot": 193209,
+      "rank": 23,
+      "word": "李雪琴为减肥曾每天只吃一餐",
+      "hot": 193787,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798306756,
-      "rank_delta": 2,
+      "category": "艺人",
+      "onboard_time": 1798332438,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E4%B8%BA%E5%87%8F%E8%82%A5%E6%9B%BE%E6%AF%8F%E5%A4%A9%E5%8F%AA%E5%90%83%E4%B8%80%E9%A4%90%23"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "word": "大陆交换生称台湾邮局员工翻白眼",
-      "hot": 187571,
+      "hot": 191080,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798335499,
-      "rank_delta": 7,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%99%86%E4%BA%A4%E6%8D%A2%E7%94%9F%E7%A7%B0%E5%8F%B0%E6%B9%BE%E9%82%AE%E5%B1%80%E5%91%98%E5%B7%A5%E7%BF%BB%E7%99%BD%E7%9C%BC%23"
     },
     {
-      "rank": 28,
-      "word": "曝iPhone20Pro四曲面屏",
-      "hot": 185230,
-      "label": "",
-      "category": "数码",
-      "onboard_time": 1798309096,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiPhone20Pro%E5%9B%9B%E6%9B%B2%E9%9D%A2%E5%B1%8F%23"
-    },
-    {
-      "rank": 29,
-      "word": "迈腾雅阁凯美瑞跌破13万",
-      "hot": 182383,
-      "label": "",
-      "category": "汽车",
-      "onboard_time": 1798323193,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%88%E8%85%BE%E9%9B%85%E9%98%81%E5%87%AF%E7%BE%8E%E7%91%9E%E8%B7%8C%E7%A0%B413%E4%B8%87%23"
-    },
-    {
-      "rank": 30,
-      "word": "辛芷蕾睡觉姿势也太放飞自我了",
-      "hot": 164180,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798337718,
-      "rank_delta": 13,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BE%9B%E8%8A%B7%E8%95%BE%E7%9D%A1%E8%A7%89%E5%A7%BF%E5%8A%BF%E4%B9%9F%E5%A4%AA%E6%94%BE%E9%A3%9E%E8%87%AA%E6%88%91%E4%BA%86%23"
-    },
-    {
-      "rank": 31,
-      "word": "瑞幸香港门店设计被嘲不懂本地文化",
-      "hot": 163904,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798331539,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%91%9E%E5%B9%B8%E9%A6%99%E6%B8%AF%E9%97%A8%E5%BA%97%E8%AE%BE%E8%AE%A1%E8%A2%AB%E5%98%B2%E4%B8%8D%E6%87%82%E6%9C%AC%E5%9C%B0%E6%96%87%E5%8C%96%23"
-    },
-    {
-      "rank": 32,
-      "word": "年度报告",
-      "hot": 163744,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798334059,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
-    },
-    {
-      "rank": 33,
-      "word": "金正恩看女儿金主爱滑雪笑容满面",
-      "hot": 163163,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798329918,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E7%9C%8B%E5%A5%B3%E5%84%BF%E9%87%91%E4%B8%BB%E7%88%B1%E6%BB%91%E9%9B%AA%E7%AC%91%E5%AE%B9%E6%BB%A1%E9%9D%A2%23"
-    },
-    {
-      "rank": 34,
-      "word": "许飞真的没有骗马天宇",
-      "hot": 162951,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798330638,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E9%AA%97%E9%A9%AC%E5%A4%A9%E5%AE%87%23"
-    },
-    {
-      "rank": 35,
-      "word": "古巴已进入备战状态",
-      "hot": 162724,
-      "label": "新",
-      "category": "军事",
-      "onboard_time": 1798338019,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81%23"
-    },
-    {
-      "rank": 36,
-      "word": "华晨宇肋骨摔断了",
-      "hot": 162465,
-      "label": "",
-      "category": "演出",
-      "onboard_time": 1798291701,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86%23"
-    },
-    {
-      "rank": 37,
-      "word": "王楚然热巴后第二个综艺大爆流量花",
-      "hot": 159617,
-      "label": "",
-      "category": "作品衍生",
-      "onboard_time": 1798293261,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%83%AD%E5%B7%B4%E5%90%8E%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%A4%A7%E7%88%86%E6%B5%81%E9%87%8F%E8%8A%B1%23"
-    },
-    {
-      "rank": 38,
-      "word": "省厅邀曝光甲醛白菜的渔猎齐哥座谈",
-      "hot": 146839,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798337239,
-      "rank_delta": -16,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%9C%81%E5%8E%85%E9%82%80%E6%9B%9D%E5%85%89%E7%94%B2%E9%86%9B%E7%99%BD%E8%8F%9C%E7%9A%84%E6%B8%94%E7%8C%8E%E9%BD%90%E5%93%A5%E5%BA%A7%E8%B0%88%23"
-    },
-    {
-      "rank": 39,
-      "word": "美国文化衰败速度太快",
-      "hot": 145280,
-      "label": "",
-      "category": "电影",
-      "onboard_time": 1798326676,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%96%87%E5%8C%96%E8%A1%B0%E8%B4%A5%E9%80%9F%E5%BA%A6%E5%A4%AA%E5%BF%AB%23"
-    },
-    {
-      "rank": 40,
-      "word": "平价羽绒服火爆一天能卖出超30万",
-      "hot": 139741,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798328597,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B3%E4%BB%B7%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%81%AB%E7%88%86%E4%B8%80%E5%A4%A9%E8%83%BD%E5%8D%96%E5%87%BA%E8%B6%8530%E4%B8%87%23"
-    },
-    {
-      "rank": 41,
+      "rank": 25,
       "word": "丁程鑫看刘浩存跳舞的反应",
-      "hot": 136695,
+      "hot": 185932,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798337959,
-      "rank_delta": 9,
+      "rank_delta": 16,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A8%8B%E9%91%AB%E7%9C%8B%E5%88%98%E6%B5%A9%E5%AD%98%E8%B7%B3%E8%88%9E%E7%9A%84%E5%8F%8D%E5%BA%94%23"
     },
     {
-      "rank": 42,
-      "word": "飞雪",
-      "hot": 129765,
-      "label": "",
+      "rank": 26,
+      "word": "辛芷蕾睡觉姿势也太放飞自我了",
+      "hot": 171441,
+      "label": "新",
       "category": "综艺",
-      "onboard_time": 1798327936,
-      "rank_delta": -2,
+      "onboard_time": 1798337718,
+      "rank_delta": 4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A3%9E%E9%9B%AA%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BE%9B%E8%8A%B7%E8%95%BE%E7%9D%A1%E8%A7%89%E5%A7%BF%E5%8A%BF%E4%B9%9F%E5%A4%AA%E6%94%BE%E9%A3%9E%E8%87%AA%E6%88%91%E4%BA%86%23"
     },
     {
-      "rank": 43,
-      "word": "多纳鲁马连场超巨失误",
-      "hot": 116830,
+      "rank": 27,
+      "word": "青稚调侃以后不缺果盘吃了",
+      "hot": 169532,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798306756,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86%23"
+    },
+    {
+      "rank": 28,
+      "word": "王楚然热巴后第二个综艺大爆流量花",
+      "hot": 160456,
+      "label": "",
+      "category": "作品衍生",
+      "onboard_time": 1798293261,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%83%AD%E5%B7%B4%E5%90%8E%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%A4%A7%E7%88%86%E6%B5%81%E9%87%8F%E8%8A%B1%23"
+    },
+    {
+      "rank": 29,
+      "word": "华晨宇肋骨摔断了",
+      "hot": 160394,
+      "label": "",
+      "category": "演出",
+      "onboard_time": 1798291701,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86%23"
+    },
+    {
+      "rank": 30,
+      "word": "杨瀚森助攻莫兰特",
+      "hot": 152648,
       "label": "",
       "category": "体育",
-      "onboard_time": 1798329077,
-      "rank_delta": -2,
+      "onboard_time": 1798333579,
+      "rank_delta": -20,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E7%BA%B3%E9%B2%81%E9%A9%AC%E8%BF%9E%E5%9C%BA%E8%B6%85%E5%B7%A8%E5%A4%B1%E8%AF%AF%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%8A%A9%E6%94%BB%E8%8E%AB%E5%85%B0%E7%89%B9%23"
     },
     {
-      "rank": 44,
+      "rank": 31,
+      "word": "白小纯杂志退单16744份",
+      "hot": 152571,
+      "label": "新",
+      "category": "电竞,作品衍生",
+      "onboard_time": 1798338919,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%9D%82%E5%BF%97%E9%80%80%E5%8D%9516744%E4%BB%BD%23"
+    },
+    {
+      "rank": 32,
+      "word": "曝iPhone20Pro四曲面屏",
+      "hot": 152189,
+      "label": "",
+      "category": "数码",
+      "onboard_time": 1798309096,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiPhone20Pro%E5%9B%9B%E6%9B%B2%E9%9D%A2%E5%B1%8F%23"
+    },
+    {
+      "rank": 33,
+      "word": "瑞幸香港门店设计被嘲不懂本地文化",
+      "hot": 151398,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798331539,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%91%9E%E5%B9%B8%E9%A6%99%E6%B8%AF%E9%97%A8%E5%BA%97%E8%AE%BE%E8%AE%A1%E8%A2%AB%E5%98%B2%E4%B8%8D%E6%87%82%E6%9C%AC%E5%9C%B0%E6%96%87%E5%8C%96%23"
+    },
+    {
+      "rank": 34,
+      "word": "年度报告",
+      "hot": 151323,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798334059,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
+    },
+    {
+      "rank": 35,
+      "word": "金正恩看女儿金主爱滑雪笑容满面",
+      "hot": 150806,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798329918,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E7%9C%8B%E5%A5%B3%E5%84%BF%E9%87%91%E4%B8%BB%E7%88%B1%E6%BB%91%E9%9B%AA%E7%AC%91%E5%AE%B9%E6%BB%A1%E9%9D%A2%23"
+    },
+    {
+      "rank": 36,
+      "word": "迈腾雅阁凯美瑞跌破13万",
+      "hot": 150514,
+      "label": "",
+      "category": "汽车",
+      "onboard_time": 1798323193,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%88%E8%85%BE%E9%9B%85%E9%98%81%E5%87%AF%E7%BE%8E%E7%91%9E%E8%B7%8C%E7%A0%B413%E4%B8%87%23"
+    },
+    {
+      "rank": 37,
+      "word": "乌克兰征兵中心现多名白发新兵",
+      "hot": 150099,
+      "label": "",
+      "category": "军事",
+      "onboard_time": 1798328357,
+      "rank_delta": -15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%8C%E5%85%8B%E5%85%B0%E5%BE%81%E5%85%B5%E4%B8%AD%E5%BF%83%E7%8E%B0%E5%A4%9A%E5%90%8D%E7%99%BD%E5%8F%91%E6%96%B0%E5%85%B5%23"
+    },
+    {
+      "rank": 38,
+      "word": "许飞真的没有骗马天宇",
+      "hot": 149633,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798330638,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E9%AA%97%E9%A9%AC%E5%A4%A9%E5%AE%87%23"
+    },
+    {
+      "rank": 39,
       "word": "何秋亊直播",
-      "hot": 111795,
+      "hot": 140522,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798336458,
-      "rank_delta": 1,
+      "rank_delta": 5,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E7%A7%8B%E4%BA%8A%E7%9B%B4%E6%92%AD%23"
     },
     {
+      "rank": 40,
+      "word": "日本12月生意差到一下子垮了",
+      "hot": 137577,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798337780,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC12%E6%9C%88%E7%94%9F%E6%84%8F%E5%B7%AE%E5%88%B0%E4%B8%80%E4%B8%8B%E5%AD%90%E5%9E%AE%E4%BA%86%23"
+    },
+    {
+      "rank": 41,
+      "word": "18层的楼有14层放了鞋柜",
+      "hot": 133817,
+      "label": "新",
+      "category": "舆论监督",
+      "onboard_time": 1798338680,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%2318%E5%B1%82%E7%9A%84%E6%A5%BC%E6%9C%8914%E5%B1%82%E6%94%BE%E4%BA%86%E9%9E%8B%E6%9F%9C%23"
+    },
+    {
+      "rank": 42,
+      "word": "美国文化衰败速度太快",
+      "hot": 133613,
+      "label": "",
+      "category": "电影",
+      "onboard_time": 1798326676,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%96%87%E5%8C%96%E8%A1%B0%E8%B4%A5%E9%80%9F%E5%BA%A6%E5%A4%AA%E5%BF%AB%23"
+    },
+    {
+      "rank": 43,
+      "word": "飞雪",
+      "hot": 123134,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798327936,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A3%9E%E9%9B%AA%23"
+    },
+    {
+      "rank": 44,
+      "word": "平价羽绒服火爆一天能卖出超30万",
+      "hot": 110617,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798328597,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B3%E4%BB%B7%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%81%AB%E7%88%86%E4%B8%80%E5%A4%A9%E8%83%BD%E5%8D%96%E5%87%BA%E8%B6%8530%E4%B8%87%23"
+    },
+    {
       "rank": 45,
       "word": "迪士尼在逃公主道歉",
-      "hot": 110178,
+      "hot": 110074,
       "label": "",
       "category": "网红",
       "onboard_time": 1798294941,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%9C%A8%E9%80%83%E5%85%AC%E4%B8%BB%E9%81%93%E6%AD%89%23"
     },
     {
       "rank": 46,
-      "word": "总在凌晨2到4点醒可能是身体在求救",
-      "hot": 95472,
+      "word": "多纳鲁马连场超巨失误",
+      "hot": 96718,
       "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798291760,
-      "rank_delta": -2,
+      "category": "体育",
+      "onboard_time": 1798329077,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82%E5%88%B04%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E7%BA%B3%E9%B2%81%E9%A9%AC%E8%BF%9E%E5%9C%BA%E8%B6%85%E5%B7%A8%E5%A4%B1%E8%AF%AF%23"
     },
     {
       "rank": 47,
-      "word": "日本12月生意差到一下子垮了",
-      "hot": 91735,
+      "word": "左奇函元旦晚会彩排",
+      "hot": 94130,
       "label": "新",
-      "category": "海外新闻",
-      "onboard_time": 1798337780,
+      "category": "综艺",
+      "onboard_time": 1798334599,
       "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC12%E6%9C%88%E7%94%9F%E6%84%8F%E5%B7%AE%E5%88%B0%E4%B8%80%E4%B8%8B%E5%AD%90%E5%9E%AE%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A6%E5%A5%87%E5%87%BD%E5%85%83%E6%97%A6%E6%99%9A%E4%BC%9A%E5%BD%A9%E6%8E%92%23"
     },
     {
       "rank": 48,
+      "word": "女子带狗就医中途弃养要求免费治疗",
+      "hot": 91517,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798337298,
+      "rank_delta": -23,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%B0%B1%E5%8C%BB%E4%B8%AD%E9%80%94%E5%BC%83%E5%85%BB%E8%A6%81%E6%B1%82%E5%85%8D%E8%B4%B9%E6%B2%BB%E7%96%97%23"
+    },
+    {
+      "rank": 49,
+      "word": "10元学生午餐鸡腿炒面配四杯饮品",
+      "hot": 91484,
+      "label": "新",
+      "category": "美食",
+      "onboard_time": 1798338680,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%2310%E5%85%83%E5%AD%A6%E7%94%9F%E5%8D%88%E9%A4%90%E9%B8%A1%E8%85%BF%E7%82%92%E9%9D%A2%E9%85%8D%E5%9B%9B%E6%9D%AF%E9%A5%AE%E5%93%81%23"
+    },
+    {
+      "rank": 50,
       "word": "喝下一瓶可乐身体会发生什么变化",
-      "hot": 90797,
+      "hot": 91444,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798308856,
       "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%96%9D%E4%B8%8B%E4%B8%80%E7%93%B6%E5%8F%AF%E4%B9%90%E8%BA%AB%E4%BD%93%E4%BC%9A%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%23"
-    },
-    {
-      "rank": 49,
-      "word": "左奇函元旦晚会彩排",
-      "hot": 90526,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798334599,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A6%E5%A5%87%E5%87%BD%E5%85%83%E6%97%A6%E6%99%9A%E4%BC%9A%E5%BD%A9%E6%8E%92%23"
-    },
-    {
-      "rank": 50,
-      "word": "无痕ob纯稚",
-      "hot": 90217,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798326736,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A0%E7%97%95ob%E7%BA%AF%E7%A8%9A%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "鲜牛肉43元一斤卤好只卖39块9",
-      "hot": 1115570,
+      "hot": 1112458,
       "label": "热"
     },
     {
       "rank": 2,
       "word": "幽门螺杆菌致癌量排名第一",
-      "hot": 827841,
+      "hot": 822060,
       "label": ""
     },
     {
       "rank": 3,
       "word": "我国日均token调用量突破1200万亿",
-      "hot": 665641,
+      "hot": 658423,
       "label": "新"
     },
     {
       "rank": 4,
       "word": "50多家支付机构遭AI黑客入侵",
-      "hot": 359186,
+      "hot": 361244,
       "label": "新"
     },
     {
       "rank": 5,
       "word": "紫色大丽花辛丽花怀孕",
-      "hot": 317292,
+      "hot": 255016,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "NBA回应杨瀚森出战3分20秒贡献1助攻",
-      "hot": 306413,
-      "label": ""
+      "word": "古巴已进入备战状态",
+      "hot": 245405,
+      "label": "新"
     },
     {
       "rank": 7,
       "word": "我国近一半人感染幽门螺杆菌",
-      "hot": 243951,
+      "hot": 240044,
       "label": ""
     },
     {
       "rank": 8,
-      "word": "孙凡清时隔两年复出哭戏的表现力",
-      "hot": 243332,
+      "word": "NBA回应杨瀚森出战3分20秒贡献1助攻",
+      "hot": 237916,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "多家银企直联账户遭AI攻击",
-      "hot": 242783,
+      "word": "孙凡清时隔两年复出哭戏的表现力",
+      "hot": 237168,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "杨瀚森助攻莫兰特",
-      "hot": 242560,
+      "word": "玉溪地震",
+      "hot": 236034,
       "label": "新"
     },
     {
       "rank": 11,
-      "word": "张继科回顾国乒以前不能输外战",
-      "hot": 241672,
+      "word": "吴宜泽 孙怡",
+      "hot": 234091,
       "label": "新"
     },
     {
       "rank": 12,
-      "word": "吴宜泽 孙怡",
-      "hot": 240618,
-      "label": "新"
-    },
-    {
-      "rank": 13,
       "word": "徐艺洋剪完头发直接变黄子韬了",
-      "hot": 240517,
+      "hot": 233099,
       "label": "热"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "word": "现在就出发 资源位",
-      "hot": 239474,
+      "hot": 231630,
+      "label": "新"
+    },
+    {
+      "rank": 14,
+      "word": "吴宜泽 手表落你房间了",
+      "hot": 229490,
       "label": "新"
     },
     {
       "rank": 15,
-      "word": "曝厉娜抽烟",
-      "hot": 238971,
-      "label": ""
+      "word": "伊朗被炸孩子只剩2块10厘米碎片",
+      "hot": 228604,
+      "label": "新"
     },
     {
       "rank": 16,
-      "word": "伊朗被炸孩子只剩2块10厘米碎片",
-      "hot": 238415,
+      "word": "疑似孙怡吴宜泽的聊天记录",
+      "hot": 226525,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "疑似孙怡吴宜泽的聊天记录",
-      "hot": 237102,
-      "label": "新"
+      "word": "曝厉娜抽烟",
+      "hot": 225679,
+      "label": ""
     },
     {
       "rank": 18,
-      "word": "吴宜泽 手表落你房间了",
-      "hot": 235264,
-      "label": "新"
+      "word": "博主质疑林更新虞书欣澄清时机",
+      "hot": 224450,
+      "label": ""
     },
     {
       "rank": 19,
-      "word": "博主质疑林更新虞书欣澄清时机",
-      "hot": 233785,
+      "word": "多家银企直联账户遭AI攻击",
+      "hot": 222327,
       "label": ""
     },
     {
       "rank": 20,
-      "word": "李雪琴为减肥曾每天只吃一餐",
-      "hot": 229543,
-      "label": ""
+      "word": "魏哲鸣大女主戏被称男主引粉丝不满",
+      "hot": 221762,
+      "label": "新"
     },
     {
       "rank": 21,
       "word": "月薪5000一年存4万生活变廉价",
-      "hot": 214711,
+      "hot": 214136,
       "label": ""
     },
     {
       "rank": 22,
-      "word": "乌克兰征兵中心现多名白发新兵",
-      "hot": 200622,
+      "word": "原来我一直在无效送礼",
+      "hot": 209332,
       "label": ""
     },
     {
       "rank": 23,
-      "word": "原来我一直在无效送礼",
-      "hot": 199232,
+      "word": "李雪琴为减肥曾每天只吃一餐",
+      "hot": 193787,
       "label": ""
     },
     {
       "rank": 24,
-      "word": "魏哲鸣大女主戏被称男主引粉丝不满",
-      "hot": 196967,
+      "word": "大陆交换生称台湾邮局员工翻白眼",
+      "hot": 191080,
       "label": "新"
     },
     {
       "rank": 25,
-      "word": "女子带狗就医中途弃养要求免费治疗",
-      "hot": 194223,
+      "word": "丁程鑫看刘浩存跳舞的反应",
+      "hot": 185932,
       "label": "新"
     },
     {
       "rank": 26,
-      "word": "青稚调侃以后不缺果盘吃了",
-      "hot": 193209,
-      "label": ""
-    },
-    {
-      "rank": 27,
-      "word": "大陆交换生称台湾邮局员工翻白眼",
-      "hot": 187571,
+      "word": "辛芷蕾睡觉姿势也太放飞自我了",
+      "hot": 171441,
       "label": "新"
     },
     {
+      "rank": 27,
+      "word": "青稚调侃以后不缺果盘吃了",
+      "hot": 169532,
+      "label": ""
+    },
+    {
       "rank": 28,
-      "word": "曝iPhone20Pro四曲面屏",
-      "hot": 185230,
+      "word": "王楚然热巴后第二个综艺大爆流量花",
+      "hot": 160456,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "迈腾雅阁凯美瑞跌破13万",
-      "hot": 182383,
+      "word": "华晨宇肋骨摔断了",
+      "hot": 160394,
       "label": ""
     },
     {
       "rank": 30,
-      "word": "辛芷蕾睡觉姿势也太放飞自我了",
-      "hot": 164180,
-      "label": "新"
-    },
-    {
-      "rank": 31,
-      "word": "瑞幸香港门店设计被嘲不懂本地文化",
-      "hot": 163904,
+      "word": "杨瀚森助攻莫兰特",
+      "hot": 152648,
       "label": ""
     },
     {
-      "rank": 32,
-      "word": "年度报告",
-      "hot": 163744,
+      "rank": 31,
+      "word": "白小纯杂志退单16744份",
+      "hot": 152571,
       "label": "新"
     },
     {
+      "rank": 32,
+      "word": "曝iPhone20Pro四曲面屏",
+      "hot": 152189,
+      "label": ""
+    },
+    {
       "rank": 33,
-      "word": "金正恩看女儿金主爱滑雪笑容满面",
-      "hot": 163163,
+      "word": "瑞幸香港门店设计被嘲不懂本地文化",
+      "hot": 151398,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "许飞真的没有骗马天宇",
-      "hot": 162951,
-      "label": ""
-    },
-    {
-      "rank": 35,
-      "word": "古巴已进入备战状态",
-      "hot": 162724,
+      "word": "年度报告",
+      "hot": 151323,
       "label": "新"
     },
     {
+      "rank": 35,
+      "word": "金正恩看女儿金主爱滑雪笑容满面",
+      "hot": 150806,
+      "label": ""
+    },
+    {
       "rank": 36,
-      "word": "华晨宇肋骨摔断了",
-      "hot": 162465,
+      "word": "迈腾雅阁凯美瑞跌破13万",
+      "hot": 150514,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "王楚然热巴后第二个综艺大爆流量花",
-      "hot": 159617,
+      "word": "乌克兰征兵中心现多名白发新兵",
+      "hot": 150099,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "省厅邀曝光甲醛白菜的渔猎齐哥座谈",
-      "hot": 146839,
-      "label": "新"
+      "word": "许飞真的没有骗马天宇",
+      "hot": 149633,
+      "label": ""
     },
     {
       "rank": 39,
-      "word": "美国文化衰败速度太快",
-      "hot": 145280,
-      "label": ""
+      "word": "何秋亊直播",
+      "hot": 140522,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "平价羽绒服火爆一天能卖出超30万",
-      "hot": 139741,
-      "label": ""
+      "word": "日本12月生意差到一下子垮了",
+      "hot": 137577,
+      "label": "新"
     },
     {
       "rank": 41,
-      "word": "丁程鑫看刘浩存跳舞的反应",
-      "hot": 136695,
+      "word": "18层的楼有14层放了鞋柜",
+      "hot": 133817,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "飞雪",
-      "hot": 129765,
+      "word": "美国文化衰败速度太快",
+      "hot": 133613,
       "label": ""
     },
     {
       "rank": 43,
-      "word": "多纳鲁马连场超巨失误",
-      "hot": 116830,
+      "word": "飞雪",
+      "hot": 123134,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "何秋亊直播",
-      "hot": 111795,
-      "label": "新"
+      "word": "平价羽绒服火爆一天能卖出超30万",
+      "hot": 110617,
+      "label": ""
     },
     {
       "rank": 45,
       "word": "迪士尼在逃公主道歉",
-      "hot": 110178,
+      "hot": 110074,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "总在凌晨2到4点醒可能是身体在求救",
-      "hot": 95472,
+      "word": "多纳鲁马连场超巨失误",
+      "hot": 96718,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "日本12月生意差到一下子垮了",
-      "hot": 91735,
+      "word": "左奇函元旦晚会彩排",
+      "hot": 94130,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "喝下一瓶可乐身体会发生什么变化",
-      "hot": 90797,
-      "label": ""
+      "word": "女子带狗就医中途弃养要求免费治疗",
+      "hot": 91517,
+      "label": "新"
     },
     {
       "rank": 49,
-      "word": "左奇函元旦晚会彩排",
-      "hot": 90526,
+      "word": "10元学生午餐鸡腿炒面配四杯饮品",
+      "hot": 91484,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "无痕ob纯稚",
-      "hot": 90217,
+      "word": "喝下一瓶可乐身体会发生什么变化",
+      "hot": 91444,
       "label": ""
     }
   ]
