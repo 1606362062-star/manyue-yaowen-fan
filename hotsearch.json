@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-28T20:10:25.214Z",
+    "checked_at": "2026-12-28T20:20:22.923Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-28T20:00:23.720Z",
+    "previous_checked_at": "2026-12-28T20:10:25.214Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "美国打击古巴",
-      "hot": 102965,
+      "hot": 97685,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798442302,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "山姆499元羊毛大衣被抢断货",
-      "hot": 98309,
+      "hot": 94550,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798474879,
@@ -36,19 +36,19 @@
     {
       "rank": 3,
       "word": "我国黑土地体检指标不断转优",
-      "hot": 88934,
+      "hot": 85782,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798458261,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23"
     },
     {
       "rank": 4,
       "word": "美国对古巴敌对政策根源",
-      "hot": 86171,
-      "label": "新",
+      "hot": 84268,
+      "label": "",
       "category": "国际时政",
       "onboard_time": 1798483214,
       "rank_delta": 0,
@@ -58,7 +58,7 @@
     {
       "rank": 5,
       "word": "白小纯彩排慢下来等青稚",
-      "hot": 80312,
+      "hot": 81830,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798479316,
@@ -69,7 +69,7 @@
     {
       "rank": 6,
       "word": "李飞 马东",
-      "hot": 77784,
+      "hot": 77764,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798472541,
@@ -80,7 +80,7 @@
     {
       "rank": 7,
       "word": "文王美颜掉了",
-      "hot": 63414,
+      "hot": 57177,
       "label": "",
       "category": "网红",
       "onboard_time": 1798448482,
@@ -90,41 +90,41 @@
     },
     {
       "rank": 8,
+      "word": "美外交人员必须立即撤离古巴",
+      "hot": 54689,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798473500,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%A4%96%E4%BA%A4%E4%BA%BA%E5%91%98%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB%E5%8F%A4%E5%B7%B4%23"
+    },
+    {
+      "rank": 9,
       "word": "黄轩新剧相亲对象是张雪迎",
-      "hot": 49412,
+      "hot": 50574,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798477517,
-      "rank_delta": 6,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23"
     },
     {
-      "rank": 9,
-      "word": "特朗普把台湾放进括号里",
-      "hot": 47597,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798459759,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23"
-    },
-    {
       "rank": 10,
       "word": "古巴与美国断交",
-      "hot": 47165,
+      "hot": 50109,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798467742,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%23"
     },
     {
       "rank": 11,
       "word": "日本一女议员穿内衣拍照引争议",
-      "hot": 47153,
+      "hot": 49671,
       "label": "热",
       "category": "海外新闻",
       "onboard_time": 1798470982,
@@ -135,106 +135,106 @@
     {
       "rank": 12,
       "word": "白小纯青稚跨年彩排0互动",
-      "hot": 46133,
+      "hot": 49547,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798473920,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%920%E4%BA%92%E5%8A%A8%23"
     },
     {
       "rank": 13,
-      "word": "围堵女教师涉事学生停课家长道歉",
-      "hot": 45745,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798472120,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23"
-    },
-    {
-      "rank": 14,
       "word": "马东 李飞你完了",
-      "hot": 45208,
+      "hot": 48774,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798473920,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E4%B8%9C%20%E6%9D%8E%E9%A3%9E%E4%BD%A0%E5%AE%8C%E4%BA%86%23"
     },
     {
-      "rank": 15,
-      "word": "曝后会友期2原班人马",
-      "hot": 45087,
+      "rank": 14,
+      "word": "围堵女教师涉事学生停课家长道歉",
+      "hot": 48530,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798458200,
-      "rank_delta": 0,
+      "category": "民生新闻",
+      "onboard_time": 1798472120,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23"
+    },
+    {
+      "rank": 15,
+      "word": "古巴否认与美国进行任何谈判",
+      "hot": 47167,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798471761,
+      "rank_delta": 11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4%23"
     },
     {
       "rank": 16,
+      "word": "特朗普把台湾放进括号里",
+      "hot": 44615,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798459759,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%23"
+    },
+    {
+      "rank": 17,
       "word": "炎亚纶纠正吴尊错字",
-      "hot": 43369,
+      "hot": 44525,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798469782,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%82%8E%E4%BA%9A%E7%BA%B6%E7%BA%A0%E6%AD%A3%E5%90%B4%E5%B0%8A%E9%94%99%E5%AD%97%23"
     },
     {
-      "rank": 17,
-      "word": "美外交人员必须立即撤离古巴",
-      "hot": 40321,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798473500,
-      "rank_delta": 9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%A4%96%E4%BA%A4%E4%BA%BA%E5%91%98%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB%E5%8F%A4%E5%B7%B4%23"
-    },
-    {
       "rank": 18,
-      "word": "古巴宣布将予以军事回应",
-      "hot": 40281,
+      "word": "曝后会友期2原班人马",
+      "hot": 44212,
       "label": "",
-      "category": "军事",
-      "onboard_time": 1798459462,
-      "rank_delta": 0,
+      "category": "综艺",
+      "onboard_time": 1798458200,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23"
     },
     {
       "rank": 19,
-      "word": "傅园慧衣柜里全是同款衣服",
-      "hot": 39302,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798462882,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7%E8%A1%A3%E6%9F%9C%E9%87%8C%E5%85%A8%E6%98%AF%E5%90%8C%E6%AC%BE%E8%A1%A3%E6%9C%8D%23"
-    },
-    {
-      "rank": 20,
       "word": "打假网红铁头以曝黑料威胁索要黄金",
-      "hot": 39027,
+      "hot": 44026,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798463541,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E5%81%87%E7%BD%91%E7%BA%A2%E9%93%81%E5%A4%B4%E4%BB%A5%E6%9B%9D%E9%BB%91%E6%96%99%E5%A8%81%E8%83%81%E7%B4%A2%E8%A6%81%E9%BB%84%E9%87%91%23"
     },
     {
+      "rank": 20,
+      "word": "傅园慧衣柜里全是同款衣服",
+      "hot": 43844,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798462882,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7%E8%A1%A3%E6%9F%9C%E9%87%8C%E5%85%A8%E6%98%AF%E5%90%8C%E6%AC%BE%E8%A1%A3%E6%9C%8D%23"
+    },
+    {
       "rank": 21,
       "word": "这个位置你都多余请大师",
-      "hot": 38097,
+      "hot": 43578,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798473739,
@@ -245,29 +245,29 @@
     {
       "rank": 22,
       "word": "韩国女子遭男友长期虐待后服药身亡",
-      "hot": 37408,
+      "hot": 43318,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798472120,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E5%A5%B3%E5%AD%90%E9%81%AD%E7%94%B7%E5%8F%8B%E9%95%BF%E6%9C%9F%E8%99%90%E5%BE%85%E5%90%8E%E6%9C%8D%E8%8D%AF%E8%BA%AB%E4%BA%A1%23"
     },
     {
       "rank": 23,
       "word": "多地宣布结婚发钱了",
-      "hot": 36989,
+      "hot": 43227,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798473080,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23"
     },
     {
       "rank": 24,
       "word": "古巴政府警告美国人民",
-      "hot": 36442,
+      "hot": 43101,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798464382,
@@ -277,75 +277,75 @@
     },
     {
       "rank": 25,
-      "word": "复仇者联盟5",
-      "hot": 36099,
-      "label": "",
-      "category": "电影",
-      "onboard_time": 1798471820,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%23"
-    },
-    {
-      "rank": 26,
-      "word": "古巴否认与美国进行任何谈判",
-      "hot": 35268,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798471761,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%A6%E8%AE%A4%E4%B8%8E%E7%BE%8E%E5%9B%BD%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E8%B0%88%E5%88%A4%23"
-    },
-    {
-      "rank": 27,
       "word": "正确睡眠姿势最关键的一点",
-      "hot": 34937,
+      "hot": 43088,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798474939,
-      "rank_delta": 0,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A3%E7%A1%AE%E7%9D%A1%E7%9C%A0%E5%A7%BF%E5%8A%BF%E6%9C%80%E5%85%B3%E9%94%AE%E7%9A%84%E4%B8%80%E7%82%B9%23"
     },
     {
-      "rank": 28,
+      "rank": 26,
+      "word": "复仇者联盟5",
+      "hot": 43078,
+      "label": "",
+      "category": "电影",
+      "onboard_time": 1798471820,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%23"
+    },
+    {
+      "rank": 27,
       "word": "宋雨琦竟然和关晓彤看起来差不多高",
-      "hot": 33320,
+      "hot": 43073,
       "label": "",
       "category": "演出",
       "onboard_time": 1798456761,
-      "rank_delta": 2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98%23"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "word": "原来我一直在无效保暖",
-      "hot": 32731,
+      "hot": 43051,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798460241,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%88%91%E4%B8%80%E7%9B%B4%E5%9C%A8%E6%97%A0%E6%95%88%E4%BF%9D%E6%9A%96%23"
     },
     {
+      "rank": 29,
+      "word": "迈阿密古巴裔凌晨为轰炸欢呼",
+      "hot": 43047,
+      "label": "",
+      "category": "海外新闻",
+      "onboard_time": 1798461262,
+      "rank_delta": 8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%88%E9%98%BF%E5%AF%86%E5%8F%A4%E5%B7%B4%E8%A3%94%E5%87%8C%E6%99%A8%E4%B8%BA%E8%BD%B0%E7%82%B8%E6%AC%A2%E5%91%BC%23"
+    },
+    {
       "rank": 30,
       "word": "美顺与长生",
-      "hot": 32027,
+      "hot": 43037,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798448002,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%23"
     },
     {
       "rank": 31,
       "word": "古巴领导人目前都在古巴",
-      "hot": 31999,
-      "label": "新",
+      "hot": 43020,
+      "label": "",
       "category": "国际时政",
       "onboard_time": 1798483634,
       "rank_delta": 0,
@@ -354,30 +354,30 @@
     },
     {
       "rank": 32,
-      "word": "年度报告",
-      "hot": 31830,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798464501,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
-    },
-    {
-      "rank": 33,
       "word": "大象被电后转头把朋友往围栏推",
-      "hot": 31733,
+      "hot": 43011,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798474039,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E8%B1%A1%E8%A2%AB%E7%94%B5%E5%90%8E%E8%BD%AC%E5%A4%B4%E6%8A%8A%E6%9C%8B%E5%8F%8B%E5%BE%80%E5%9B%B4%E6%A0%8F%E6%8E%A8%23"
     },
     {
+      "rank": 33,
+      "word": "年度报告",
+      "hot": 42999,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798464501,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
+    },
+    {
       "rank": 34,
       "word": "赔偿20%正好够超时一小时",
-      "hot": 31677,
+      "hot": 42986,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798480456,
@@ -388,7 +388,7 @@
     {
       "rank": 35,
       "word": "美国逼迫古巴作出实质性妥协",
-      "hot": 31562,
+      "hot": 42966,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798476617,
@@ -399,7 +399,7 @@
     {
       "rank": 36,
       "word": "中方回应特朗普重申台湾是中国一部分",
-      "hot": 31451,
+      "hot": 42954,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798482016,
@@ -409,74 +409,74 @@
     },
     {
       "rank": 37,
-      "word": "迈阿密古巴裔凌晨为轰炸欢呼",
-      "hot": 31434,
+      "word": "专家解读美军打击后古巴将如何应对",
+      "hot": 42947,
       "label": "",
-      "category": "海外新闻",
-      "onboard_time": 1798461262,
+      "category": "国际时政",
+      "onboard_time": 1798473261,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%88%E9%98%BF%E5%AF%86%E5%8F%A4%E5%B7%B4%E8%A3%94%E5%87%8C%E6%99%A8%E4%B8%BA%E8%BD%B0%E7%82%B8%E6%AC%A2%E5%91%BC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%86%9B%E6%89%93%E5%87%BB%E5%90%8E%E5%8F%A4%E5%B7%B4%E5%B0%86%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%23"
     },
     {
       "rank": 38,
       "word": "杨采钰难怪生产之后就立刻复出了",
-      "hot": 31232,
+      "hot": 42937,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798470260,
-      "rank_delta": -21,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E9%87%87%E9%92%B0%E9%9A%BE%E6%80%AA%E7%94%9F%E4%BA%A7%E4%B9%8B%E5%90%8E%E5%B0%B1%E7%AB%8B%E5%88%BB%E5%A4%8D%E5%87%BA%E4%BA%86%23"
     },
     {
       "rank": 39,
       "word": "哈利波特",
-      "hot": 31211,
+      "hot": 42928,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798457539,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%23"
     },
     {
       "rank": 40,
-      "word": "美顺儿子北京户口上不了",
-      "hot": 31120,
+      "word": "许飞张萌彩排下班路透",
+      "hot": 42909,
       "label": "",
-      "category": "剧集",
-      "onboard_time": 1798474100,
-      "rank_delta": 0,
+      "category": "艺人",
+      "onboard_time": 1798479856,
+      "rank_delta": 6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E5%84%BF%E5%AD%90%E5%8C%97%E4%BA%AC%E6%88%B7%E5%8F%A3%E4%B8%8A%E4%B8%8D%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%BC%A0%E8%90%8C%E5%BD%A9%E6%8E%92%E4%B8%8B%E7%8F%AD%E8%B7%AF%E9%80%8F%23"
     },
     {
       "rank": 41,
-      "word": "许飞厉娜跨年同台不合唱",
-      "hot": 31078,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798473860,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E8%B7%A8%E5%B9%B4%E5%90%8C%E5%8F%B0%E4%B8%8D%E5%90%88%E5%94%B1%23"
-    },
-    {
-      "rank": 42,
       "word": "杜江问陈立农张艺凡是不是谈了",
-      "hot": 31001,
+      "hot": 42892,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798472779,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%9C%E6%B1%9F%E9%97%AE%E9%99%88%E7%AB%8B%E5%86%9C%E5%BC%A0%E8%89%BA%E5%87%A1%E6%98%AF%E4%B8%8D%E6%98%AF%E8%B0%88%E4%BA%86%23"
     },
     {
+      "rank": 42,
+      "word": "美顺儿子北京户口上不了",
+      "hot": 42885,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798474100,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E5%84%BF%E5%AD%90%E5%8C%97%E4%BA%AC%E6%88%B7%E5%8F%A3%E4%B8%8A%E4%B8%8D%E4%BA%86%23"
+    },
+    {
       "rank": 43,
       "word": "王一博新春系列大片",
-      "hot": 30942,
+      "hot": 42869,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798469481,
@@ -486,63 +486,63 @@
     },
     {
       "rank": 44,
-      "word": "张靓颖回复刘亦菲",
-      "hot": 30873,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798476437,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9D%93%E9%A2%96%E5%9B%9E%E5%A4%8D%E5%88%98%E4%BA%A6%E8%8F%B2%23"
-    },
-    {
-      "rank": 45,
       "word": "蒋敦豪 珍视大家对我们的爱",
-      "hot": 30810,
+      "hot": 42865,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798471761,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%92%8B%E6%95%A6%E8%B1%AA%20%E7%8F%8D%E8%A7%86%E5%A4%A7%E5%AE%B6%E5%AF%B9%E6%88%91%E4%BB%AC%E7%9A%84%E7%88%B1%23"
     },
     {
-      "rank": 46,
-      "word": "许飞张萌彩排下班路透",
-      "hot": 30741,
+      "rank": 45,
+      "word": "许飞厉娜跨年同台不合唱",
+      "hot": 42848,
       "label": "",
       "category": "艺人",
-      "onboard_time": 1798479856,
-      "rank_delta": 0,
+      "onboard_time": 1798473860,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%BC%A0%E8%90%8C%E5%BD%A9%E6%8E%92%E4%B8%8B%E7%8F%AD%E8%B7%AF%E9%80%8F%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E8%B7%A8%E5%B9%B4%E5%90%8C%E5%8F%B0%E4%B8%8D%E5%90%88%E5%94%B1%23"
+    },
+    {
+      "rank": 46,
+      "word": "张靓颖回复刘亦菲",
+      "hot": 42836,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798476437,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9D%93%E9%A2%96%E5%9B%9E%E5%A4%8D%E5%88%98%E4%BA%A6%E8%8F%B2%23"
     },
     {
       "rank": 47,
-      "word": "你好种地少年道歉",
-      "hot": 30703,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798469362,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BD%A0%E5%A5%BD%E7%A7%8D%E5%9C%B0%E5%B0%91%E5%B9%B4%E9%81%93%E6%AD%89%23"
-    },
-    {
-      "rank": 48,
       "word": "刘浩存演技",
-      "hot": 30650,
+      "hot": 42824,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798460121,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E6%BC%94%E6%8A%80%23"
+    },
+    {
+      "rank": 48,
+      "word": "粥饼伦自曝流量退潮后生意平淡",
+      "hot": 42815,
+      "label": "新",
+      "category": "网红",
+      "onboard_time": 1798489094,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E6%BC%94%E6%8A%80%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B2%A5%E9%A5%BC%E4%BC%A6%E8%87%AA%E6%9B%9D%E6%B5%81%E9%87%8F%E9%80%80%E6%BD%AE%E5%90%8E%E7%94%9F%E6%84%8F%E5%B9%B3%E6%B7%A1%23"
     },
     {
       "rank": 49,
       "word": "郑钦文在澳大利亚邂逅考拉",
-      "hot": 30549,
+      "hot": 42799,
       "label": "",
       "category": "体育",
       "onboard_time": 1798479195,
@@ -552,316 +552,316 @@
     },
     {
       "rank": 50,
-      "word": "30克金手镯便宜1.68万元",
-      "hot": 30537,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798471342,
+      "word": "足协公布U16国足新一期集训名单",
+      "hot": 42791,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798488794,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2330%E5%85%8B%E9%87%91%E6%89%8B%E9%95%AF%E4%BE%BF%E5%AE%9C1.68%E4%B8%87%E5%85%83%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B6%B3%E5%8D%8F%E5%85%AC%E5%B8%83U16%E5%9B%BD%E8%B6%B3%E6%96%B0%E4%B8%80%E6%9C%9F%E9%9B%86%E8%AE%AD%E5%90%8D%E5%8D%95%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "美国打击古巴",
-      "hot": 102965,
+      "hot": 97685,
       "label": ""
     },
     {
       "rank": 2,
       "word": "山姆499元羊毛大衣被抢断货",
-      "hot": 98309,
+      "hot": 94550,
       "label": "热"
     },
     {
       "rank": 3,
       "word": "我国黑土地体检指标不断转优",
-      "hot": 88934,
+      "hot": 85782,
       "label": ""
     },
     {
       "rank": 4,
       "word": "美国对古巴敌对政策根源",
-      "hot": 86171,
-      "label": "新"
+      "hot": 84268,
+      "label": ""
     },
     {
       "rank": 5,
       "word": "白小纯彩排慢下来等青稚",
-      "hot": 80312,
+      "hot": 81830,
       "label": ""
     },
     {
       "rank": 6,
       "word": "李飞 马东",
-      "hot": 77784,
+      "hot": 77764,
       "label": "热"
     },
     {
       "rank": 7,
       "word": "文王美颜掉了",
-      "hot": 63414,
+      "hot": 57177,
       "label": ""
     },
     {
       "rank": 8,
-      "word": "黄轩新剧相亲对象是张雪迎",
-      "hot": 49412,
+      "word": "美外交人员必须立即撤离古巴",
+      "hot": 54689,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "特朗普把台湾放进括号里",
-      "hot": 47597,
+      "word": "黄轩新剧相亲对象是张雪迎",
+      "hot": 50574,
       "label": ""
     },
     {
       "rank": 10,
       "word": "古巴与美国断交",
-      "hot": 47165,
+      "hot": 50109,
       "label": ""
     },
     {
       "rank": 11,
       "word": "日本一女议员穿内衣拍照引争议",
-      "hot": 47153,
+      "hot": 49671,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "白小纯青稚跨年彩排0互动",
-      "hot": 46133,
+      "hot": 49547,
       "label": ""
     },
     {
       "rank": 13,
-      "word": "围堵女教师涉事学生停课家长道歉",
-      "hot": 45745,
+      "word": "马东 李飞你完了",
+      "hot": 48774,
       "label": ""
     },
     {
       "rank": 14,
-      "word": "马东 李飞你完了",
-      "hot": 45208,
+      "word": "围堵女教师涉事学生停课家长道歉",
+      "hot": 48530,
       "label": ""
     },
     {
       "rank": 15,
-      "word": "曝后会友期2原班人马",
-      "hot": 45087,
+      "word": "古巴否认与美国进行任何谈判",
+      "hot": 47167,
       "label": ""
     },
     {
       "rank": 16,
-      "word": "炎亚纶纠正吴尊错字",
-      "hot": 43369,
+      "word": "特朗普把台湾放进括号里",
+      "hot": 44615,
       "label": ""
     },
     {
       "rank": 17,
-      "word": "美外交人员必须立即撤离古巴",
-      "hot": 40321,
+      "word": "炎亚纶纠正吴尊错字",
+      "hot": 44525,
       "label": ""
     },
     {
       "rank": 18,
-      "word": "古巴宣布将予以军事回应",
-      "hot": 40281,
+      "word": "曝后会友期2原班人马",
+      "hot": 44212,
       "label": ""
     },
     {
       "rank": 19,
-      "word": "傅园慧衣柜里全是同款衣服",
-      "hot": 39302,
+      "word": "打假网红铁头以曝黑料威胁索要黄金",
+      "hot": 44026,
       "label": ""
     },
     {
       "rank": 20,
-      "word": "打假网红铁头以曝黑料威胁索要黄金",
-      "hot": 39027,
+      "word": "傅园慧衣柜里全是同款衣服",
+      "hot": 43844,
       "label": ""
     },
     {
       "rank": 21,
       "word": "这个位置你都多余请大师",
-      "hot": 38097,
+      "hot": 43578,
       "label": ""
     },
     {
       "rank": 22,
       "word": "韩国女子遭男友长期虐待后服药身亡",
-      "hot": 37408,
+      "hot": 43318,
       "label": ""
     },
     {
       "rank": 23,
       "word": "多地宣布结婚发钱了",
-      "hot": 36989,
+      "hot": 43227,
       "label": ""
     },
     {
       "rank": 24,
       "word": "古巴政府警告美国人民",
-      "hot": 36442,
+      "hot": 43101,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "复仇者联盟5",
-      "hot": 36099,
+      "word": "正确睡眠姿势最关键的一点",
+      "hot": 43088,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "古巴否认与美国进行任何谈判",
-      "hot": 35268,
+      "word": "复仇者联盟5",
+      "hot": 43078,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "正确睡眠姿势最关键的一点",
-      "hot": 34937,
+      "word": "宋雨琦竟然和关晓彤看起来差不多高",
+      "hot": 43073,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "宋雨琦竟然和关晓彤看起来差不多高",
-      "hot": 33320,
+      "word": "原来我一直在无效保暖",
+      "hot": 43051,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "原来我一直在无效保暖",
-      "hot": 32731,
+      "word": "迈阿密古巴裔凌晨为轰炸欢呼",
+      "hot": 43047,
       "label": ""
     },
     {
       "rank": 30,
       "word": "美顺与长生",
-      "hot": 32027,
+      "hot": 43037,
       "label": ""
     },
     {
       "rank": 31,
       "word": "古巴领导人目前都在古巴",
-      "hot": 31999,
-      "label": "新"
+      "hot": 43020,
+      "label": ""
     },
     {
       "rank": 32,
-      "word": "年度报告",
-      "hot": 31830,
+      "word": "大象被电后转头把朋友往围栏推",
+      "hot": 43011,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "大象被电后转头把朋友往围栏推",
-      "hot": 31733,
+      "word": "年度报告",
+      "hot": 42999,
       "label": ""
     },
     {
       "rank": 34,
       "word": "赔偿20%正好够超时一小时",
-      "hot": 31677,
+      "hot": 42986,
       "label": ""
     },
     {
       "rank": 35,
       "word": "美国逼迫古巴作出实质性妥协",
-      "hot": 31562,
+      "hot": 42966,
       "label": ""
     },
     {
       "rank": 36,
       "word": "中方回应特朗普重申台湾是中国一部分",
-      "hot": 31451,
+      "hot": 42954,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "迈阿密古巴裔凌晨为轰炸欢呼",
-      "hot": 31434,
+      "word": "专家解读美军打击后古巴将如何应对",
+      "hot": 42947,
       "label": ""
     },
     {
       "rank": 38,
       "word": "杨采钰难怪生产之后就立刻复出了",
-      "hot": 31232,
+      "hot": 42937,
       "label": ""
     },
     {
       "rank": 39,
       "word": "哈利波特",
-      "hot": 31211,
+      "hot": 42928,
       "label": ""
     },
     {
       "rank": 40,
-      "word": "美顺儿子北京户口上不了",
-      "hot": 31120,
+      "word": "许飞张萌彩排下班路透",
+      "hot": 42909,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "许飞厉娜跨年同台不合唱",
-      "hot": 31078,
+      "word": "杜江问陈立农张艺凡是不是谈了",
+      "hot": 42892,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "杜江问陈立农张艺凡是不是谈了",
-      "hot": 31001,
+      "word": "美顺儿子北京户口上不了",
+      "hot": 42885,
       "label": ""
     },
     {
       "rank": 43,
       "word": "王一博新春系列大片",
-      "hot": 30942,
+      "hot": 42869,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "张靓颖回复刘亦菲",
-      "hot": 30873,
+      "word": "蒋敦豪 珍视大家对我们的爱",
+      "hot": 42865,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "蒋敦豪 珍视大家对我们的爱",
-      "hot": 30810,
+      "word": "许飞厉娜跨年同台不合唱",
+      "hot": 42848,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "许飞张萌彩排下班路透",
-      "hot": 30741,
+      "word": "张靓颖回复刘亦菲",
+      "hot": 42836,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "你好种地少年道歉",
-      "hot": 30703,
+      "word": "刘浩存演技",
+      "hot": 42824,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "刘浩存演技",
-      "hot": 30650,
-      "label": ""
+      "word": "粥饼伦自曝流量退潮后生意平淡",
+      "hot": 42815,
+      "label": "新"
     },
     {
       "rank": 49,
       "word": "郑钦文在澳大利亚邂逅考拉",
-      "hot": 30549,
+      "hot": 42799,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "30克金手镯便宜1.68万元",
-      "hot": 30537,
-      "label": ""
+      "word": "足协公布U16国足新一期集训名单",
+      "hot": 42791,
+      "label": "新"
     }
   ]
 }
