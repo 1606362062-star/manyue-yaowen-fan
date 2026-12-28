@@ -1,42 +1,42 @@
 {
   "meta": {
-    "checked_at": "2026-12-28T07:40:22.203Z",
+    "checked_at": "2026-12-28T07:50:23.469Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-28T07:30:24.544Z",
+    "previous_checked_at": "2026-12-28T07:40:22.203Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
-      "word": "杭州延安路车祸有人员受伤",
-      "hot": 17168953,
-      "label": "爆",
-      "category": "民生新闻",
-      "onboard_time": 1798441040,
-      "rank_delta": 13,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%AD%E5%B7%9E%E5%BB%B6%E5%AE%89%E8%B7%AF%E8%BD%A6%E7%A5%B8%E6%9C%89%E4%BA%BA%E5%91%98%E5%8F%97%E4%BC%A4%23"
-    },
-    {
-      "rank": 2,
       "word": "美国打击古巴",
-      "hot": 3573121,
+      "hot": 5285928,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798442302,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23"
     },
     {
+      "rank": 2,
+      "word": "青稚成立新公司",
+      "hot": 1366268,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798440921,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8%23"
+    },
+    {
       "rank": 3,
       "word": "视频回顾2026十大新闻",
-      "hot": 1709956,
+      "hot": 1094548,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798441944,
@@ -46,63 +46,63 @@
     },
     {
       "rank": 4,
-      "word": "青稚成立新公司",
-      "hot": 1299131,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798440921,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8%23"
-    },
-    {
-      "rank": 5,
       "word": "男子为讨吉利在新房放烟花女儿气炸",
-      "hot": 548982,
+      "hot": 505483,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798422440,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23"
     },
     {
-      "rank": 6,
-      "word": "千万别穿珊瑚绒睡衣做饭了",
-      "hot": 470604,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798424719,
-      "rank_delta": -1,
+      "rank": 5,
+      "word": "特朗普称古巴所有进攻性武器被摧毁",
+      "hot": 394807,
+      "label": "新",
+      "category": "国际时政",
+      "onboard_time": 1798442966,
+      "rank_delta": 6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%89%80%E6%9C%89%E8%BF%9B%E6%94%BB%E6%80%A7%E6%AD%A6%E5%99%A8%E8%A2%AB%E6%91%A7%E6%AF%81%23"
+    },
+    {
+      "rank": 6,
+      "word": "杭州延安路车祸有人员受伤",
+      "hot": 16673260,
+      "label": "爆",
+      "category": "民生新闻",
+      "onboard_time": 1798441040,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%AD%E5%B7%9E%E5%BB%B6%E5%AE%89%E8%B7%AF%E8%BD%A6%E7%A5%B8%E6%9C%89%E4%BA%BA%E5%91%98%E5%8F%97%E4%BC%A4%23"
     },
     {
       "rank": 7,
       "word": "DeepSeek研究员称不能大睡",
-      "hot": 373442,
+      "hot": 352962,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798432701,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E7%A7%B0%E4%B8%8D%E8%83%BD%E5%A4%A7%E7%9D%A1%23"
     },
     {
       "rank": 8,
-      "word": "GDP最终核实减少1306亿",
-      "hot": 370227,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798440321,
+      "word": "千万别穿珊瑚绒睡衣做饭了",
+      "hot": 349214,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798424719,
       "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23GDP%E6%9C%80%E7%BB%88%E6%A0%B8%E5%AE%9E%E5%87%8F%E5%B0%911306%E4%BA%BF%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86%23"
     },
     {
       "rank": 9,
       "word": "郑合惠子叫任宥纶老公",
-      "hot": 341496,
+      "hot": 335952,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798434501,
@@ -113,7 +113,7 @@
     {
       "rank": 10,
       "word": "紫色大丽花价值观",
-      "hot": 341280,
+      "hot": 335947,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798439420,
@@ -123,63 +123,52 @@
     },
     {
       "rank": 11,
-      "word": "特朗普称古巴所有进攻性武器被摧毁",
-      "hot": 339816,
-      "label": "新",
-      "category": "国际时政",
-      "onboard_time": 1798442966,
-      "rank_delta": 24,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%A4%E5%B7%B4%E6%89%80%E6%9C%89%E8%BF%9B%E6%94%BB%E6%80%A7%E6%AD%A6%E5%99%A8%E8%A2%AB%E6%91%A7%E6%AF%81%23"
-    },
-    {
-      "rank": 12,
       "word": "古巴",
-      "hot": 338893,
+      "hot": 335724,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798442482,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%23"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "word": "女子3个月不交物业费怼哑物业",
-      "hot": 338233,
+      "hot": 335625,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798439660,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%903%E4%B8%AA%E6%9C%88%E4%B8%8D%E4%BA%A4%E7%89%A9%E4%B8%9A%E8%B4%B9%E6%80%BC%E5%93%91%E7%89%A9%E4%B8%9A%23"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "word": "米津玄师疑似发表不当言论",
-      "hot": 336274,
+      "hot": 335521,
       "label": "热",
       "category": "演出",
       "onboard_time": 1798428800,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%88%E7%96%91%E4%BC%BC%E5%8F%91%E8%A1%A8%E4%B8%8D%E5%BD%93%E8%A8%80%E8%AE%BA%23"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "word": "王楚然18岁对比28岁",
-      "hot": 335995,
+      "hot": 335375,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798434680,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B618%E5%B2%81%E5%AF%B9%E6%AF%9428%E5%B2%81%23"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "word": "许飞 退群",
-      "hot": 334272,
+      "hot": 335264,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798415540,
@@ -188,196 +177,174 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%20%E9%80%80%E7%BE%A4%23"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "word": "文王被指辱女",
-      "hot": 333500,
+      "hot": 335165,
       "label": "新",
       "category": "网红",
       "onboard_time": 1798440139,
-      "rank_delta": 7,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E8%A2%AB%E6%8C%87%E8%BE%B1%E5%A5%B3%23"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "word": "沈阳保洁大叔登上时尚芭莎",
-      "hot": 332831,
+      "hot": 335117,
       "label": "新",
       "category": "民生新闻,时尚",
       "onboard_time": 1798441643,
-      "rank_delta": 5,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%99%BB%E4%B8%8A%E6%97%B6%E5%B0%9A%E8%8A%AD%E8%8E%8E%23"
     },
     {
-      "rank": 19,
-      "word": "杭州车祸事件致多人倒地不起",
-      "hot": 331838,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798442724,
-      "rank_delta": -12,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%AD%E5%B7%9E%E8%BD%A6%E7%A5%B8%E4%BA%8B%E4%BB%B6%E8%87%B4%E5%A4%9A%E4%BA%BA%E5%80%92%E5%9C%B0%E4%B8%8D%E8%B5%B7%23"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "word": "古巴不希望但也不惧怕战争",
-      "hot": 330497,
+      "hot": 305746,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798443443,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 2,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8D%E5%B8%8C%E6%9C%9B%E4%BD%86%E4%B9%9F%E4%B8%8D%E6%83%A7%E6%80%95%E6%88%98%E4%BA%89%23"
+    },
+    {
+      "rank": 19,
+      "word": "孙怡夹了一筷子还分了三口来吃",
+      "hot": 295159,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798438220,
+      "rank_delta": 6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E5%A4%B9%E4%BA%86%E4%B8%80%E7%AD%B7%E5%AD%90%E8%BF%98%E5%88%86%E4%BA%86%E4%B8%89%E5%8F%A3%E6%9D%A5%E5%90%83%23"
+    },
+    {
+      "rank": 20,
+      "word": "丹凤中学称已安排心理疏导",
+      "hot": 280259,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798439660,
+      "rank_delta": 16,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%B9%E5%87%A4%E4%B8%AD%E5%AD%A6%E7%A7%B0%E5%B7%B2%E5%AE%89%E6%8E%92%E5%BF%83%E7%90%86%E7%96%8F%E5%AF%BC%23"
     },
     {
       "rank": 21,
       "word": "儿子瞒父母攒五年买45平二手房",
-      "hot": 329712,
+      "hot": 273120,
       "label": "新",
       "category": "情感",
       "onboard_time": 1798441222,
-      "rank_delta": 7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%84%BF%E5%AD%90%E7%9E%92%E7%88%B6%E6%AF%8D%E6%94%92%E4%BA%94%E5%B9%B4%E4%B9%B045%E5%B9%B3%E4%BA%8C%E6%89%8B%E6%88%BF%23"
     },
     {
       "rank": 22,
       "word": "奉劝大家旧车千万不要卖",
-      "hot": 305349,
+      "hot": 271400,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798432460,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%89%E5%8A%9D%E5%A4%A7%E5%AE%B6%E6%97%A7%E8%BD%A6%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E5%8D%96%23"
     },
     {
       "rank": 23,
-      "word": "手表小艺能指挥电脑了",
-      "hot": 299933,
-      "label": "新",
-      "category": "数码",
-      "onboard_time": 1798441462,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%89%8B%E8%A1%A8%E5%B0%8F%E8%89%BA%E8%83%BD%E6%8C%87%E6%8C%A5%E7%94%B5%E8%84%91%E4%BA%86%23"
-    },
-    {
-      "rank": 24,
-      "word": "去崂山看新年的第一场美景",
-      "hot": 296878,
-      "label": "新",
-      "category": "旅游",
-      "onboard_time": 1798441462,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BB%E5%B4%82%E5%B1%B1%E7%9C%8B%E6%96%B0%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E5%9C%BA%E7%BE%8E%E6%99%AF%23"
-    },
-    {
-      "rank": 25,
-      "word": "孙怡夹了一筷子还分了三口来吃",
-      "hot": 295669,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798438220,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E5%A4%B9%E4%BA%86%E4%B8%80%E7%AD%B7%E5%AD%90%E8%BF%98%E5%88%86%E4%BA%86%E4%B8%89%E5%8F%A3%E6%9D%A5%E5%90%83%23"
-    },
-    {
-      "rank": 26,
-      "word": "赵冬苓 生子当如青稚",
-      "hot": 283217,
-      "label": "",
-      "category": "电竞,作品衍生",
-      "onboard_time": 1798433241,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E5%86%AC%E8%8B%93%20%E7%94%9F%E5%AD%90%E5%BD%93%E5%A6%82%E9%9D%92%E7%A8%9A%23"
-    },
-    {
-      "rank": 27,
-      "word": "演员杨采钰和丈夫张弘正",
-      "hot": 271352,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798421480,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E4%B8%88%E5%A4%AB%E5%BC%A0%E5%BC%98%E6%AD%A3%23"
-    },
-    {
-      "rank": 28,
-      "word": "贾静雯52岁演姐弟恋",
-      "hot": 178753,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798441764,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E9%9D%99%E9%9B%AF52%E5%B2%81%E6%BC%94%E5%A7%90%E5%BC%9F%E6%81%8B%23"
-    },
-    {
-      "rank": 29,
-      "word": "武亮承认张雪峰光环流量谁都接不住",
-      "hot": 169774,
-      "label": "",
-      "category": "教育",
-      "onboard_time": 1798434799,
-      "rank_delta": 17,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A6%E4%BA%AE%E6%89%BF%E8%AE%A4%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%89%E7%8E%AF%E6%B5%81%E9%87%8F%E8%B0%81%E9%83%BD%E6%8E%A5%E4%B8%8D%E4%BD%8F%23"
-    },
-    {
-      "rank": 30,
-      "word": "郑合惠子趴在任宥纶身上睡觉",
-      "hot": 137919,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798443082,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E8%B6%B4%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%BA%AB%E4%B8%8A%E7%9D%A1%E8%A7%89%23"
-    },
-    {
-      "rank": 31,
       "word": "井柏然韩国人气",
-      "hot": 137670,
+      "hot": 262325,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798435760,
-      "rank_delta": 0,
+      "rank_delta": 8,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E9%9F%A9%E5%9B%BD%E4%BA%BA%E6%B0%94%23"
     },
     {
-      "rank": 32,
-      "word": "王者荣耀元旦12款皮肤",
-      "hot": 136945,
-      "label": "新",
-      "category": "游戏",
-      "onboard_time": 1798441823,
-      "rank_delta": 1,
+      "rank": 24,
+      "word": "赵冬苓 生子当如青稚",
+      "hot": 255286,
+      "label": "",
+      "category": "电竞,作品衍生",
+      "onboard_time": 1798433241,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%85%83%E6%97%A612%E6%AC%BE%E7%9A%AE%E8%82%A4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E5%86%AC%E8%8B%93%20%E7%94%9F%E5%AD%90%E5%BD%93%E5%A6%82%E9%9D%92%E7%A8%9A%23"
     },
     {
-      "rank": 33,
-      "word": "武亮回应张雪峰去世后人心就散了",
-      "hot": 136634,
+      "rank": 25,
+      "word": "GDP最终核实减少1306亿",
+      "hot": 242036,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798439601,
+      "category": "财经",
+      "onboard_time": 1798440321,
       "rank_delta": -17,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A6%E4%BA%AE%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%8E%BB%E4%B8%96%E5%90%8E%E4%BA%BA%E5%BF%83%E5%B0%B1%E6%95%A3%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23GDP%E6%9C%80%E7%BB%88%E6%A0%B8%E5%AE%9E%E5%87%8F%E5%B0%911306%E4%BA%BF%23"
     },
     {
-      "rank": 34,
+      "rank": 26,
+      "word": "演员杨采钰和丈夫张弘正",
+      "hot": 238924,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798421480,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E4%B8%88%E5%A4%AB%E5%BC%A0%E5%BC%98%E6%AD%A3%23"
+    },
+    {
+      "rank": 27,
+      "word": "贾静雯52岁演姐弟恋",
+      "hot": 237270,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798441764,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E9%9D%99%E9%9B%AF52%E5%B2%81%E6%BC%94%E5%A7%90%E5%BC%9F%E6%81%8B%23"
+    },
+    {
+      "rank": 28,
+      "word": "去崂山看新年的第一场美景",
+      "hot": 235570,
+      "label": "新",
+      "category": "旅游",
+      "onboard_time": 1798441462,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BB%E5%B4%82%E5%B1%B1%E7%9C%8B%E6%96%B0%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E5%9C%BA%E7%BE%8E%E6%99%AF%23"
+    },
+    {
+      "rank": 29,
+      "word": "手表小艺能指挥电脑了",
+      "hot": 230711,
+      "label": "新",
+      "category": "数码",
+      "onboard_time": 1798441462,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%89%8B%E8%A1%A8%E5%B0%8F%E8%89%BA%E8%83%BD%E6%8C%87%E6%8C%A5%E7%94%B5%E8%84%91%E4%BA%86%23"
+    },
+    {
+      "rank": 30,
+      "word": "李宇春新专婚纱造型",
+      "hot": 228468,
+      "label": "新",
+      "category": "音乐",
+      "onboard_time": 1798444043,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%AE%87%E6%98%A5%E6%96%B0%E4%B8%93%E5%A9%9A%E7%BA%B1%E9%80%A0%E5%9E%8B%23"
+    },
+    {
+      "rank": 31,
       "word": "微博之夜",
-      "hot": 135885,
+      "hot": 227675,
       "label": "新",
       "category": "作品衍生",
       "onboard_time": 1798441342,
@@ -386,482 +353,515 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E4%B9%8B%E5%A4%9C%23"
     },
     {
-      "rank": 35,
-      "word": "正畸科坐满被爱和不被爱的孩子",
-      "hot": 135434,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798435460,
-      "rank_delta": -14,
+      "rank": 32,
+      "word": "A股成交1.13万亿",
+      "hot": 223285,
+      "label": "新",
+      "category": "财经",
+      "onboard_time": 1798443563,
+      "rank_delta": 16,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A3%E7%95%B8%E7%A7%91%E5%9D%90%E6%BB%A1%E8%A2%AB%E7%88%B1%E5%92%8C%E4%B8%8D%E8%A2%AB%E7%88%B1%E7%9A%84%E5%AD%A9%E5%AD%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E6%88%90%E4%BA%A41.13%E4%B8%87%E4%BA%BF%23"
+    },
+    {
+      "rank": 33,
+      "word": "王者荣耀元旦12款皮肤",
+      "hot": 223017,
+      "label": "新",
+      "category": "游戏",
+      "onboard_time": 1798441823,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%85%83%E6%97%A612%E6%AC%BE%E7%9A%AE%E8%82%A4%23"
+    },
+    {
+      "rank": 34,
+      "word": "孙怡 吴宜泽",
+      "hot": 214192,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798444102,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%20%E5%90%B4%E5%AE%9C%E6%B3%BD%23"
+    },
+    {
+      "rank": 35,
+      "word": "特朗普发布被打击的古巴目标照片",
+      "hot": 213159,
+      "label": "新",
+      "category": "国际时政",
+      "onboard_time": 1798444162,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E5%B8%83%E8%A2%AB%E6%89%93%E5%87%BB%E7%9A%84%E5%8F%A4%E5%B7%B4%E7%9B%AE%E6%A0%87%E7%85%A7%E7%89%87%23"
     },
     {
       "rank": 36,
-      "word": "丹凤中学称已安排心理疏导",
-      "hot": 134577,
+      "word": "郑合惠子趴在任宥纶身上睡觉",
+      "hot": 212283,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798439660,
-      "rank_delta": -2,
+      "category": "综艺",
+      "onboard_time": 1798443082,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%B9%E5%87%A4%E4%B8%AD%E5%AD%A6%E7%A7%B0%E5%B7%B2%E5%AE%89%E6%8E%92%E5%BF%83%E7%90%86%E7%96%8F%E5%AF%BC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E8%B6%B4%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%BA%AB%E4%B8%8A%E7%9D%A1%E8%A7%89%23"
     },
     {
       "rank": 37,
       "word": "王者懒羊羊特效",
-      "hot": 134329,
+      "hot": 212167,
       "label": "",
       "category": "游戏",
       "onboard_time": 1798434979,
-      "rank_delta": -5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E6%87%92%E7%BE%8A%E7%BE%8A%E7%89%B9%E6%95%88%23"
     },
     {
       "rank": 38,
-      "word": "女教师被围堵教育局介入",
-      "hot": 133721,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798439721,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%95%99%E5%B8%88%E8%A2%AB%E5%9B%B4%E5%A0%B5%E6%95%99%E8%82%B2%E5%B1%80%E4%BB%8B%E5%85%A5%23"
+      "word": "杨采钰和张弘正在北京300平的豪宅",
+      "hot": 203745,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798438099,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E5%BC%A0%E5%BC%98%E6%AD%A3%E5%9C%A8%E5%8C%97%E4%BA%AC300%E5%B9%B3%E7%9A%84%E8%B1%AA%E5%AE%85%23"
     },
     {
       "rank": 39,
       "word": "辞编制移民美国到鸡肉厂做包装工",
-      "hot": 133205,
+      "hot": 201889,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798435041,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BE%9E%E7%BC%96%E5%88%B6%E7%A7%BB%E6%B0%91%E7%BE%8E%E5%9B%BD%E5%88%B0%E9%B8%A1%E8%82%89%E5%8E%82%E5%81%9A%E5%8C%85%E8%A3%85%E5%B7%A5%23"
     },
     {
       "rank": 40,
-      "word": "杨采钰和张弘正在北京300平的豪宅",
-      "hot": 132203,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798438099,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E5%BC%A0%E5%BC%98%E6%AD%A3%E5%9C%A8%E5%8C%97%E4%BA%AC300%E5%B9%B3%E7%9A%84%E8%B1%AA%E5%AE%85%23"
+      "word": "男学生用球拍碰女老师头",
+      "hot": 194419,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798444162,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%A6%E7%94%9F%E7%94%A8%E7%90%83%E6%8B%8D%E7%A2%B0%E5%A5%B3%E8%80%81%E5%B8%88%E5%A4%B4%23"
     },
     {
       "rank": 41,
-      "word": "美顺与长生 生男孩才让搬新房",
-      "hot": 132202,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798443504,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%20%E7%94%9F%E7%94%B7%E5%AD%A9%E6%89%8D%E8%AE%A9%E6%90%AC%E6%96%B0%E6%88%BF%23"
+      "word": "武亮承认张雪峰光环流量谁都接不住",
+      "hot": 170770,
+      "label": "",
+      "category": "教育",
+      "onboard_time": 1798434799,
+      "rank_delta": -12,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A6%E4%BA%AE%E6%89%BF%E8%AE%A4%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%89%E7%8E%AF%E6%B5%81%E9%87%8F%E8%B0%81%E9%83%BD%E6%8E%A5%E4%B8%8D%E4%BD%8F%23"
     },
     {
       "rank": 42,
-      "word": "湖南卫视跨年第五波阵容",
-      "hot": 131982,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798443203,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E7%AC%AC%E4%BA%94%E6%B3%A2%E9%98%B5%E5%AE%B9%23"
-    },
-    {
-      "rank": 43,
       "word": "秉灯游",
-      "hot": 128535,
+      "hot": 164702,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798442482,
-      "rank_delta": -14,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%A7%89%E7%81%AF%E6%B8%B8%23"
     },
     {
+      "rank": 43,
+      "word": "荣耀拍出的非遗电影感有多震撼",
+      "hot": 153177,
+      "label": "新",
+      "category": "数码",
+      "onboard_time": 1798444043,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8D%A3%E8%80%80%E6%8B%8D%E5%87%BA%E7%9A%84%E9%9D%9E%E9%81%97%E7%94%B5%E5%BD%B1%E6%84%9F%E6%9C%89%E5%A4%9A%E9%9C%87%E6%92%BC%23"
+    },
+    {
       "rank": 44,
-      "word": "大疆竞业仲裁3名前员工违约成立",
-      "hot": 127273,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798435940,
-      "rank_delta": -6,
+      "word": "美顺与长生 生男孩才让搬新房",
+      "hot": 151522,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798443504,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E4%BB%B2%E8%A3%813%E5%90%8D%E5%89%8D%E5%91%98%E5%B7%A5%E8%BF%9D%E7%BA%A6%E6%88%90%E7%AB%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%20%E7%94%9F%E7%94%B7%E5%AD%A9%E6%89%8D%E8%AE%A9%E6%90%AC%E6%96%B0%E6%88%BF%23"
     },
     {
       "rank": 45,
-      "word": "孙千Burberry官宣照",
-      "hot": 121124,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798425799,
-      "rank_delta": 4,
+      "word": "湖南卫视跨年第五波阵容",
+      "hot": 137005,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798443203,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%8D%83Burberry%E5%AE%98%E5%AE%A3%E7%85%A7%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E7%AC%AC%E4%BA%94%E6%B3%A2%E9%98%B5%E5%AE%B9%23"
     },
     {
       "rank": 46,
       "word": "羊了个羊成被执行人",
-      "hot": 118566,
+      "hot": 126209,
       "label": "",
       "category": "民生新闻,游戏",
       "onboard_time": 1798428740,
-      "rank_delta": 4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A%E6%88%90%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA%23"
     },
     {
       "rank": 47,
-      "word": "王者喜羊羊联动原班人马",
-      "hot": 118541,
-      "label": "",
+      "word": "孙权喜羊羊皮肤像敖隐",
+      "hot": 123507,
+      "label": "新",
       "category": "游戏",
-      "onboard_time": 1798427780,
+      "onboard_time": 1798443744,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%9D%83%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%AE%E8%82%A4%E5%83%8F%E6%95%96%E9%9A%90%23"
     },
     {
       "rank": 48,
-      "word": "A股成交1.13万亿",
-      "hot": 118290,
-      "label": "新",
-      "category": "财经",
-      "onboard_time": 1798443563,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E6%88%90%E4%BA%A41.13%E4%B8%87%E4%BA%BF%23"
+      "word": "王者喜羊羊联动原班人马",
+      "hot": 119733,
+      "label": "",
+      "category": "游戏",
+      "onboard_time": 1798427780,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23"
     },
     {
       "rank": 49,
-      "word": "杨紫东方卫视跨年盛典官宣",
-      "hot": 117850,
+      "word": "于适回应舒淇刘雯刘浩存吴彦姝",
+      "hot": 116336,
       "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798439601,
+      "category": "艺人",
+      "onboard_time": 1798443923,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E7%9B%9B%E5%85%B8%E5%AE%98%E5%AE%A3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8E%E9%80%82%E5%9B%9E%E5%BA%94%E8%88%92%E6%B7%87%E5%88%98%E9%9B%AF%E5%88%98%E6%B5%A9%E5%AD%98%E5%90%B4%E5%BD%A6%E5%A7%9D%23"
     },
     {
       "rank": 50,
-      "word": "美军远征基地舰逼近古巴画面",
-      "hot": 112114,
-      "label": "新",
-      "category": "军事",
-      "onboard_time": 1798441342,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E8%BF%9C%E5%BE%81%E5%9F%BA%E5%9C%B0%E8%88%B0%E9%80%BC%E8%BF%91%E5%8F%A4%E5%B7%B4%E7%94%BB%E9%9D%A2%23"
+      "word": "孙千Burberry官宣照",
+      "hot": 115218,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798425799,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%8D%83Burberry%E5%AE%98%E5%AE%A3%E7%85%A7%23"
     }
   ],
   "top": [
     {
       "rank": 1,
-      "word": "杭州延安路车祸有人员受伤",
-      "hot": 17168953,
-      "label": "爆"
+      "word": "美国打击古巴",
+      "hot": 5285928,
+      "label": "新"
     },
     {
       "rank": 2,
-      "word": "美国打击古巴",
-      "hot": 3573121,
+      "word": "青稚成立新公司",
+      "hot": 1366268,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "视频回顾2026十大新闻",
-      "hot": 1709956,
+      "hot": 1094548,
       "label": "新"
     },
     {
       "rank": 4,
-      "word": "青稚成立新公司",
-      "hot": 1299131,
-      "label": "新"
+      "word": "男子为讨吉利在新房放烟花女儿气炸",
+      "hot": 505483,
+      "label": ""
     },
     {
       "rank": 5,
-      "word": "男子为讨吉利在新房放烟花女儿气炸",
-      "hot": 548982,
-      "label": ""
+      "word": "特朗普称古巴所有进攻性武器被摧毁",
+      "hot": 394807,
+      "label": "新"
     },
     {
       "rank": 6,
-      "word": "千万别穿珊瑚绒睡衣做饭了",
-      "hot": 470604,
-      "label": ""
+      "word": "杭州延安路车祸有人员受伤",
+      "hot": 16673260,
+      "label": "爆"
     },
     {
       "rank": 7,
       "word": "DeepSeek研究员称不能大睡",
-      "hot": 373442,
+      "hot": 352962,
       "label": ""
     },
     {
       "rank": 8,
-      "word": "GDP最终核实减少1306亿",
-      "hot": 370227,
-      "label": "新"
+      "word": "千万别穿珊瑚绒睡衣做饭了",
+      "hot": 349214,
+      "label": ""
     },
     {
       "rank": 9,
       "word": "郑合惠子叫任宥纶老公",
-      "hot": 341496,
+      "hot": 335952,
       "label": ""
     },
     {
       "rank": 10,
       "word": "紫色大丽花价值观",
-      "hot": 341280,
+      "hot": 335947,
       "label": "新"
     },
     {
       "rank": 11,
-      "word": "特朗普称古巴所有进攻性武器被摧毁",
-      "hot": 339816,
+      "word": "古巴",
+      "hot": 335724,
       "label": "新"
     },
     {
       "rank": 12,
-      "word": "古巴",
-      "hot": 338893,
+      "word": "女子3个月不交物业费怼哑物业",
+      "hot": 335625,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "女子3个月不交物业费怼哑物业",
-      "hot": 338233,
-      "label": "新"
+      "word": "米津玄师疑似发表不当言论",
+      "hot": 335521,
+      "label": "热"
     },
     {
       "rank": 14,
-      "word": "米津玄师疑似发表不当言论",
-      "hot": 336274,
+      "word": "王楚然18岁对比28岁",
+      "hot": 335375,
       "label": "热"
     },
     {
       "rank": 15,
-      "word": "王楚然18岁对比28岁",
-      "hot": 335995,
+      "word": "许飞 退群",
+      "hot": 335264,
       "label": "热"
     },
     {
       "rank": 16,
-      "word": "许飞 退群",
-      "hot": 334272,
-      "label": "热"
+      "word": "文王被指辱女",
+      "hot": 335165,
+      "label": "新"
     },
     {
       "rank": 17,
-      "word": "文王被指辱女",
-      "hot": 333500,
+      "word": "沈阳保洁大叔登上时尚芭莎",
+      "hot": 335117,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "沈阳保洁大叔登上时尚芭莎",
-      "hot": 332831,
+      "word": "古巴不希望但也不惧怕战争",
+      "hot": 305746,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "杭州车祸事件致多人倒地不起",
-      "hot": 331838,
-      "label": "新"
+      "word": "孙怡夹了一筷子还分了三口来吃",
+      "hot": 295159,
+      "label": ""
     },
     {
       "rank": 20,
-      "word": "古巴不希望但也不惧怕战争",
-      "hot": 330497,
+      "word": "丹凤中学称已安排心理疏导",
+      "hot": 280259,
       "label": "新"
     },
     {
       "rank": 21,
       "word": "儿子瞒父母攒五年买45平二手房",
-      "hot": 329712,
+      "hot": 273120,
       "label": "新"
     },
     {
       "rank": 22,
       "word": "奉劝大家旧车千万不要卖",
-      "hot": 305349,
+      "hot": 271400,
       "label": ""
     },
     {
       "rank": 23,
-      "word": "手表小艺能指挥电脑了",
-      "hot": 299933,
-      "label": "新"
+      "word": "井柏然韩国人气",
+      "hot": 262325,
+      "label": ""
     },
     {
       "rank": 24,
-      "word": "去崂山看新年的第一场美景",
-      "hot": 296878,
-      "label": "新"
+      "word": "赵冬苓 生子当如青稚",
+      "hot": 255286,
+      "label": ""
     },
     {
       "rank": 25,
-      "word": "孙怡夹了一筷子还分了三口来吃",
-      "hot": 295669,
+      "word": "GDP最终核实减少1306亿",
+      "hot": 242036,
       "label": "新"
     },
     {
       "rank": 26,
-      "word": "赵冬苓 生子当如青稚",
-      "hot": 283217,
+      "word": "演员杨采钰和丈夫张弘正",
+      "hot": 238924,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "演员杨采钰和丈夫张弘正",
-      "hot": 271352,
-      "label": ""
+      "word": "贾静雯52岁演姐弟恋",
+      "hot": 237270,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "贾静雯52岁演姐弟恋",
-      "hot": 178753,
+      "word": "去崂山看新年的第一场美景",
+      "hot": 235570,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "武亮承认张雪峰光环流量谁都接不住",
-      "hot": 169774,
-      "label": ""
+      "word": "手表小艺能指挥电脑了",
+      "hot": 230711,
+      "label": "新"
     },
     {
       "rank": 30,
-      "word": "郑合惠子趴在任宥纶身上睡觉",
-      "hot": 137919,
+      "word": "李宇春新专婚纱造型",
+      "hot": 228468,
       "label": "新"
     },
     {
       "rank": 31,
-      "word": "井柏然韩国人气",
-      "hot": 137670,
-      "label": ""
+      "word": "微博之夜",
+      "hot": 227675,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "王者荣耀元旦12款皮肤",
-      "hot": 136945,
+      "word": "A股成交1.13万亿",
+      "hot": 223285,
       "label": "新"
     },
     {
       "rank": 33,
-      "word": "武亮回应张雪峰去世后人心就散了",
-      "hot": 136634,
+      "word": "王者荣耀元旦12款皮肤",
+      "hot": 223017,
       "label": "新"
     },
     {
       "rank": 34,
-      "word": "微博之夜",
-      "hot": 135885,
+      "word": "孙怡 吴宜泽",
+      "hot": 214192,
       "label": "新"
     },
     {
       "rank": 35,
-      "word": "正畸科坐满被爱和不被爱的孩子",
-      "hot": 135434,
-      "label": ""
+      "word": "特朗普发布被打击的古巴目标照片",
+      "hot": 213159,
+      "label": "新"
     },
     {
       "rank": 36,
-      "word": "丹凤中学称已安排心理疏导",
-      "hot": 134577,
+      "word": "郑合惠子趴在任宥纶身上睡觉",
+      "hot": 212283,
       "label": "新"
     },
     {
       "rank": 37,
       "word": "王者懒羊羊特效",
-      "hot": 134329,
+      "hot": 212167,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "女教师被围堵教育局介入",
-      "hot": 133721,
-      "label": "新"
+      "word": "杨采钰和张弘正在北京300平的豪宅",
+      "hot": 203745,
+      "label": ""
     },
     {
       "rank": 39,
       "word": "辞编制移民美国到鸡肉厂做包装工",
-      "hot": 133205,
+      "hot": 201889,
       "label": ""
     },
     {
       "rank": 40,
-      "word": "杨采钰和张弘正在北京300平的豪宅",
-      "hot": 132203,
-      "label": ""
-    },
-    {
-      "rank": 41,
-      "word": "美顺与长生 生男孩才让搬新房",
-      "hot": 132202,
+      "word": "男学生用球拍碰女老师头",
+      "hot": 194419,
       "label": "新"
     },
     {
+      "rank": 41,
+      "word": "武亮承认张雪峰光环流量谁都接不住",
+      "hot": 170770,
+      "label": ""
+    },
+    {
       "rank": 42,
-      "word": "湖南卫视跨年第五波阵容",
-      "hot": 131982,
+      "word": "秉灯游",
+      "hot": 164702,
       "label": "新"
     },
     {
       "rank": 43,
-      "word": "秉灯游",
-      "hot": 128535,
+      "word": "荣耀拍出的非遗电影感有多震撼",
+      "hot": 153177,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "大疆竞业仲裁3名前员工违约成立",
-      "hot": 127273,
-      "label": ""
+      "word": "美顺与长生 生男孩才让搬新房",
+      "hot": 151522,
+      "label": "新"
     },
     {
       "rank": 45,
-      "word": "孙千Burberry官宣照",
-      "hot": 121124,
-      "label": ""
+      "word": "湖南卫视跨年第五波阵容",
+      "hot": 137005,
+      "label": "新"
     },
     {
       "rank": 46,
       "word": "羊了个羊成被执行人",
-      "hot": 118566,
+      "hot": 126209,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "王者喜羊羊联动原班人马",
-      "hot": 118541,
-      "label": ""
-    },
-    {
-      "rank": 48,
-      "word": "A股成交1.13万亿",
-      "hot": 118290,
+      "word": "孙权喜羊羊皮肤像敖隐",
+      "hot": 123507,
       "label": "新"
     },
     {
+      "rank": 48,
+      "word": "王者喜羊羊联动原班人马",
+      "hot": 119733,
+      "label": ""
+    },
+    {
       "rank": 49,
-      "word": "杨紫东方卫视跨年盛典官宣",
-      "hot": 117850,
+      "word": "于适回应舒淇刘雯刘浩存吴彦姝",
+      "hot": 116336,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "美军远征基地舰逼近古巴画面",
-      "hot": 112114,
-      "label": "新"
+      "word": "孙千Burberry官宣照",
+      "hot": 115218,
+      "label": ""
     }
   ]
 }
