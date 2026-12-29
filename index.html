@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script>
+/* 正式域名启用后，旧入口（github.io / pages.dev）自动跳到规范域名，路径与参数原样保留。
+   CANONICAL_HOST 留空 = 整段不生效；本地 file:// 与 localhost 永不跳转。 */
+(function () {
+  var CANONICAL_HOST = '';
+  if (!CANONICAL_HOST) return;
+  var h = location.hostname.toLowerCase();
+  if (h === CANONICAL_HOST.toLowerCase()) return;
+  if (!/(.github.io|.pages.dev)$/.test(h)) return;
+  location.replace('https://' + CANONICAL_HOST + location.pathname + location.search + location.hash);
+})();
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>满月陪耀文 · 日历记录站</title>
