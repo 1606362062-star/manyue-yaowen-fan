@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T17:45:24.694Z",
+    "checked_at": "2026-12-29T17:55:23.358Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-29T17:35:22.272Z",
+    "previous_checked_at": "2026-12-29T17:45:24.694Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "长白头发可能是身体在保护你",
-      "hot": 376281,
+      "hot": 327650,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798551382,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "内娱拍不出的上位感AI短剧给了",
-      "hot": 281772,
+      "hot": 245672,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798555281,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "稳岗扩容提质行动持续推进",
-      "hot": 214491,
+      "hot": 184715,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798547300,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "王天辰郭晓婷吻戏激烈",
-      "hot": 214283,
+      "hot": 184246,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798557382,
@@ -57,19 +57,19 @@
     },
     {
       "rank": 5,
-      "word": "发现AI的浓度越来越高了",
-      "hot": 213657,
+      "word": "刘浩存黄轩就是教科书版的大大方方",
+      "hot": 183822,
       "label": "",
-      "category": "互联网",
-      "onboard_time": 1798544180,
-      "rank_delta": 0,
+      "category": "剧集",
+      "onboard_time": 1798549580,
+      "rank_delta": 4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E9%BB%84%E8%BD%A9%E5%B0%B1%E6%98%AF%E6%95%99%E7%A7%91%E4%B9%A6%E7%89%88%E7%9A%84%E5%A4%A7%E5%A4%A7%E6%96%B9%E6%96%B9%23"
     },
     {
       "rank": 6,
       "word": "嗯哼男版霍思燕",
-      "hot": 213274,
+      "hot": 183165,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798548920,
@@ -79,19 +79,8 @@
     },
     {
       "rank": 7,
-      "word": "杨超越一直聊八卦被限流",
-      "hot": 213093,
-      "label": "热",
-      "category": "艺人",
-      "onboard_time": 1798560799,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E4%B8%80%E7%9B%B4%E8%81%8A%E5%85%AB%E5%8D%A6%E8%A2%AB%E9%99%90%E6%B5%81%23"
-    },
-    {
-      "rank": 8,
       "word": "文王回应整容",
-      "hot": 212630,
+      "hot": 181781,
       "label": "",
       "category": "网红",
       "onboard_time": 1798553300,
@@ -100,53 +89,75 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E5%9B%9E%E5%BA%94%E6%95%B4%E5%AE%B9%23"
     },
     {
-      "rank": 9,
-      "word": "刘浩存黄轩就是教科书版的大大方方",
-      "hot": 212266,
+      "rank": 8,
+      "word": "发现AI的浓度越来越高了",
+      "hot": 181134,
       "label": "",
-      "category": "剧集",
-      "onboard_time": 1798549580,
-      "rank_delta": 1,
+      "category": "互联网",
+      "onboard_time": 1798544180,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E9%BB%84%E8%BD%A9%E5%B0%B1%E6%98%AF%E6%95%99%E7%A7%91%E4%B9%A6%E7%89%88%E7%9A%84%E5%A4%A7%E5%A4%A7%E6%96%B9%E6%96%B9%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86%23"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "word": "腾势Z三款价格公布",
-      "hot": 211581,
+      "hot": 180576,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798557561,
-      "rank_delta": 5,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E5%8A%BFZ%E4%B8%89%E6%AC%BE%E4%BB%B7%E6%A0%BC%E5%85%AC%E5%B8%83%23"
     },
     {
+      "rank": 10,
+      "word": "千万不要低估坚持带来的改变",
+      "hot": 179674,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798545621,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E4%BD%8E%E4%BC%B0%E5%9D%9A%E6%8C%81%E5%B8%A6%E6%9D%A5%E7%9A%84%E6%94%B9%E5%8F%98%23"
+    },
+    {
       "rank": 11,
+      "word": "杨超越一直聊八卦被限流",
+      "hot": 179134,
+      "label": "热",
+      "category": "艺人",
+      "onboard_time": 1798560799,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E4%B8%80%E7%9B%B4%E8%81%8A%E5%85%AB%E5%8D%A6%E8%A2%AB%E9%99%90%E6%B5%81%23"
+    },
+    {
+      "rank": 12,
       "word": "国补",
-      "hot": 211038,
+      "hot": 178040,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798546821,
-      "rank_delta": -4,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%A1%A5%23"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "word": "金晨路人缘",
-      "hot": 210602,
+      "hot": 177509,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798558282,
-      "rank_delta": -4,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98%23"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "word": "于正吐槽后会友期不真实",
-      "hot": 210495,
+      "hot": 176554,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798553060,
@@ -155,120 +166,120 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8E%E6%AD%A3%E5%90%90%E6%A7%BD%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8D%E7%9C%9F%E5%AE%9E%23"
     },
     {
-      "rank": 14,
-      "word": "千万不要低估坚持带来的改变",
-      "hot": 210125,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798545621,
-      "rank_delta": 23,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E4%BD%8E%E4%BC%B0%E5%9D%9A%E6%8C%81%E5%B8%A6%E6%9D%A5%E7%9A%84%E6%94%B9%E5%8F%98%23"
-    },
-    {
       "rank": 15,
       "word": "2027燃油车退出国补",
-      "hot": 209693,
+      "hot": 176301,
       "label": "",
       "category": "民生新闻,汽车",
       "onboard_time": 1798555162,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%232027%E7%87%83%E6%B2%B9%E8%BD%A6%E9%80%80%E5%87%BA%E5%9B%BD%E8%A1%A5%23"
     },
     {
       "rank": 16,
       "word": "鸿茅药酒事件后谭秦东接受精神治疗",
-      "hot": 141024,
+      "hot": 155340,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798562539,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%8E%A5%E5%8F%97%E7%B2%BE%E7%A5%9E%E6%B2%BB%E7%96%97%23"
     },
     {
       "rank": 17,
-      "word": "古巴问题或成中俄美关系新变量",
-      "hot": 140869,
-      "label": "",
-      "category": "国内时政",
-      "onboard_time": 1798547662,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E6%88%96%E6%88%90%E4%B8%AD%E4%BF%84%E7%BE%8E%E5%85%B3%E7%B3%BB%E6%96%B0%E5%8F%98%E9%87%8F%23"
-    },
-    {
-      "rank": 18,
       "word": "蒯曼父亲发文感谢贵人",
-      "hot": 140107,
+      "hot": 153595,
       "label": "",
       "category": "体育",
       "onboard_time": 1798543401,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%92%AF%E6%9B%BC%E7%88%B6%E4%BA%B2%E5%8F%91%E6%96%87%E6%84%9F%E8%B0%A2%E8%B4%B5%E4%BA%BA%23"
     },
     {
+      "rank": 18,
+      "word": "古巴问题或成中俄美关系新变量",
+      "hot": 149639,
+      "label": "",
+      "category": "国内时政",
+      "onboard_time": 1798547662,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E6%88%96%E6%88%90%E4%B8%AD%E4%BF%84%E7%BE%8E%E5%85%B3%E7%B3%BB%E6%96%B0%E5%8F%98%E9%87%8F%23"
+    },
+    {
       "rank": 19,
       "word": "央企增持股票稳市",
-      "hot": 139725,
+      "hot": 147947,
       "label": "",
       "category": "财经",
       "onboard_time": 1798554501,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E4%BC%81%E5%A2%9E%E6%8C%81%E8%82%A1%E7%A5%A8%E7%A8%B3%E5%B8%82%23"
     },
     {
       "rank": 20,
       "word": "北面3398元露脐羽绒服卖断货",
-      "hot": 138965,
+      "hot": 143805,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798539860,
-      "rank_delta": 30,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E9%9D%A23398%E5%85%83%E9%9C%B2%E8%84%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%8D%96%E6%96%AD%E8%B4%A7%23"
     },
     {
       "rank": 21,
       "word": "2027年手机国补正式退出",
-      "hot": 138299,
+      "hot": 140105,
       "label": "",
       "category": "民生新闻,数码",
       "onboard_time": 1798554862,
-      "rank_delta": -4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA%23"
     },
     {
       "rank": 22,
       "word": "朴灿烈澄清",
-      "hot": 138202,
-      "label": "新",
+      "hot": 137384,
+      "label": "热",
       "category": "艺人",
       "onboard_time": 1798561338,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B4%E7%81%BF%E7%83%88%E6%BE%84%E6%B8%85%23"
     },
     {
       "rank": 23,
       "word": "41万卖儿子画有人问还在吗",
-      "hot": 128884,
+      "hot": 117634,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798549160,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2341%E4%B8%87%E5%8D%96%E5%84%BF%E5%AD%90%E7%94%BB%E6%9C%89%E4%BA%BA%E9%97%AE%E8%BF%98%E5%9C%A8%E5%90%97%23"
     },
     {
       "rank": 24,
+      "word": "张维伊赚点钱都给董璇花了",
+      "hot": 99961,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798557981,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%BB%B4%E4%BC%8A%E8%B5%9A%E7%82%B9%E9%92%B1%E9%83%BD%E7%BB%99%E8%91%A3%E7%92%87%E8%8A%B1%E4%BA%86%23"
+    },
+    {
+      "rank": 25,
       "word": "感觉赵又廷好想牵高圆圆的手",
-      "hot": 110242,
-      "label": "新",
+      "hot": 99895,
+      "label": "",
       "category": "艺人",
       "onboard_time": 1798561220,
       "rank_delta": -1,
@@ -276,43 +287,32 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E8%B5%B5%E5%8F%88%E5%BB%B7%E5%A5%BD%E6%83%B3%E7%89%B5%E9%AB%98%E5%9C%86%E5%9C%86%E7%9A%84%E6%89%8B%23"
     },
     {
-      "rank": 25,
-      "word": "张维伊赚点钱都给董璇花了",
-      "hot": 106507,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798557981,
-      "rank_delta": -9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E7%BB%B4%E4%BC%8A%E8%B5%9A%E7%82%B9%E9%92%B1%E9%83%BD%E7%BB%99%E8%91%A3%E7%92%87%E8%8A%B1%E4%BA%86%23"
-    },
-    {
       "rank": 26,
       "word": "喜人十大名著诞生",
-      "hot": 100632,
+      "hot": 90651,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798546099,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA%E5%8D%81%E5%A4%A7%E5%90%8D%E8%91%97%E8%AF%9E%E7%94%9F%23"
     },
     {
       "rank": 27,
       "word": "爷爷被爷爷的爷爷教育了",
-      "hot": 99576,
+      "hot": 89392,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798556422,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E8%A2%AB%E7%88%B7%E7%88%B7%E7%9A%84%E7%88%B7%E7%88%B7%E6%95%99%E8%82%B2%E4%BA%86%23"
     },
     {
       "rank": 28,
       "word": "河南洛阳李煜墓被曝遭到破坏",
-      "hot": 98723,
-      "label": "新",
+      "hot": 88853,
+      "label": "",
       "category": "民生新闻",
       "onboard_time": 1798561159,
       "rank_delta": 0,
@@ -322,18 +322,18 @@
     {
       "rank": 29,
       "word": "58岁阿姨每天练力量身材如少女",
-      "hot": 98258,
+      "hot": 88271,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798538241,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2358%E5%B2%81%E9%98%BF%E5%A7%A8%E6%AF%8F%E5%A4%A9%E7%BB%83%E5%8A%9B%E9%87%8F%E8%BA%AB%E6%9D%90%E5%A6%82%E5%B0%91%E5%A5%B3%23"
     },
     {
       "rank": 30,
       "word": "抗癌核药关键原料镭226被成功提炼",
-      "hot": 98229,
+      "hot": 87384,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798543100,
@@ -343,63 +343,41 @@
     },
     {
       "rank": 31,
-      "word": "无畏直播",
-      "hot": 98228,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798562720,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A0%E7%95%8F%E7%9B%B4%E6%92%AD%23"
-    },
-    {
-      "rank": 32,
       "word": "朴灿烈 赵贤善",
-      "hot": 98181,
+      "hot": 86639,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798558102,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B4%E7%81%BF%E7%83%88%20%E8%B5%B5%E8%B4%A4%E5%96%84%23"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "word": "白小纯青稚九尾TOP3",
-      "hot": 97806,
+      "hot": 86113,
       "label": "",
       "category": "作品衍生,电竞",
       "onboard_time": 1798556602,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E4%B9%9D%E5%B0%BETOP3%23"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "word": "花稚",
-      "hot": 97220,
+      "hot": 85471,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798553421,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E7%A8%9A%23"
     },
     {
-      "rank": 35,
-      "word": "鸿茅官方店铺恢复商品链接",
-      "hot": 89567,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798553782,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E5%AE%98%E6%96%B9%E5%BA%97%E9%93%BA%E6%81%A2%E5%A4%8D%E5%95%86%E5%93%81%E9%93%BE%E6%8E%A5%23"
-    },
-    {
-      "rank": 36,
+      "rank": 34,
       "word": "AI黑客打穿50多家银企通道",
-      "hot": 83642,
+      "hot": 80234,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798562180,
@@ -408,460 +386,482 @@
       "url": "https://s.weibo.com/weibo?q=%23AI%E9%BB%91%E5%AE%A2%E6%89%93%E7%A9%BF50%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E9%80%9A%E9%81%93%23"
     },
     {
-      "rank": 37,
+      "rank": 35,
+      "word": "鸿茅官方店铺恢复商品链接",
+      "hot": 80191,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798553782,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E5%AE%98%E6%96%B9%E5%BA%97%E9%93%BA%E6%81%A2%E5%A4%8D%E5%95%86%E5%93%81%E9%93%BE%E6%8E%A5%23"
+    },
+    {
+      "rank": 36,
       "word": "AI黑客偷钱损失谁承担",
-      "hot": 78588,
+      "hot": 76342,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798559061,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23AI%E9%BB%91%E5%AE%A2%E5%81%B7%E9%92%B1%E6%8D%9F%E5%A4%B1%E8%B0%81%E6%89%BF%E6%8B%85%23"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "word": "井柏然路上认出粉丝主动打招呼",
-      "hot": 75856,
+      "hot": 68212,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798555763,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%95%E6%9F%8F%E7%84%B6%E8%B7%AF%E4%B8%8A%E8%AE%A4%E5%87%BA%E7%B2%89%E4%B8%9D%E4%B8%BB%E5%8A%A8%E6%89%93%E6%8B%9B%E5%91%BC%23"
     },
     {
+      "rank": 38,
+      "word": "张萌回应后会友期有剧本吗",
+      "hot": 67800,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798565838,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E5%9B%9E%E5%BA%94%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%9C%89%E5%89%A7%E6%9C%AC%E5%90%97%23"
+    },
+    {
       "rank": 39,
       "word": "周杰伦单曲摇滚圣徒上线",
-      "hot": 70078,
+      "hot": 65516,
       "label": "新",
       "category": "音乐",
       "onboard_time": 1798562238,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%8D%95%E6%9B%B2%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92%E4%B8%8A%E7%BA%BF%23"
     },
     {
       "rank": 40,
-      "word": "金灿荣评李乃文批演员不如AI",
-      "hot": 69697,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798563558,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E7%81%BF%E8%8D%A3%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI%23"
-    },
-    {
-      "rank": 41,
       "word": "周深四个月把橘猫养成橘猪",
-      "hot": 68287,
+      "hot": 64147,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798558761,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%8A%8A%E6%A9%98%E7%8C%AB%E5%85%BB%E6%88%90%E6%A9%98%E7%8C%AA%23"
     },
     {
-      "rank": 42,
-      "word": "厉娜许飞跨年彩排互动",
-      "hot": 66806,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798554622,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%92%E4%BA%92%E5%8A%A8%23"
-    },
-    {
-      "rank": 43,
+      "rank": 41,
       "word": "两对夫妻拼车自驾318到波密散伙",
-      "hot": 66098,
+      "hot": 63247,
       "label": "",
       "category": "情感",
       "onboard_time": 1798548801,
-      "rank_delta": -3,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%AF%B9%E5%A4%AB%E5%A6%BB%E6%8B%BC%E8%BD%A6%E8%87%AA%E9%A9%BE318%E5%88%B0%E6%B3%A2%E5%AF%86%E6%95%A3%E4%BC%99%23"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "word": "天霸",
-      "hot": 66015,
+      "hot": 61934,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798538120,
-      "rank_delta": -1,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%23"
     },
     {
-      "rank": 45,
-      "word": "张萌回应后会友期有剧本吗",
-      "hot": 65545,
+      "rank": 43,
+      "word": "无畏直播",
+      "hot": 61784,
       "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798565838,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E5%9B%9E%E5%BA%94%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%9C%89%E5%89%A7%E6%9C%AC%E5%90%97%23"
+      "category": "电竞",
+      "onboard_time": 1798562720,
+      "rank_delta": -12,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A0%E7%95%8F%E7%9B%B4%E6%92%AD%23"
+    },
+    {
+      "rank": 44,
+      "word": "金灿荣评李乃文批演员不如AI",
+      "hot": 60325,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798563558,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E7%81%BF%E8%8D%A3%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI%23"
+    },
+    {
+      "rank": 45,
+      "word": "张凌赫出道6年归来只有29岁",
+      "hot": 55961,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798562838,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%87%BA%E9%81%936%E5%B9%B4%E5%BD%92%E6%9D%A5%E5%8F%AA%E6%9C%8929%E5%B2%81%23"
     },
     {
       "rank": 46,
-      "word": "白小纯听到青稚名字巨反应",
-      "hot": 57902,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798535722,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23"
-    },
-    {
-      "rank": 47,
       "word": "王楚钦感谢大家一年又一年的陪伴",
-      "hot": 56813,
+      "hot": 55748,
       "label": "",
       "category": "体育",
       "onboard_time": 1798546220,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%84%9F%E8%B0%A2%E5%A4%A7%E5%AE%B6%E4%B8%80%E5%B9%B4%E5%8F%88%E4%B8%80%E5%B9%B4%E7%9A%84%E9%99%AA%E4%BC%B4%23"
     },
     {
+      "rank": 47,
+      "word": "厉娜许飞跨年彩排互动",
+      "hot": 55369,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798554622,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%92%E4%BA%92%E5%8A%A8%23"
+    },
+    {
       "rank": 48,
+      "word": "白小纯听到青稚名字巨反应",
+      "hot": 52468,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798535722,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23"
+    },
+    {
+      "rank": 49,
       "word": "国资委重磅发声",
-      "hot": 56121,
+      "hot": 52361,
       "label": "",
       "category": "财经",
       "onboard_time": 1798550060,
-      "rank_delta": -19,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%B5%84%E5%A7%94%E9%87%8D%E7%A3%85%E5%8F%91%E5%A3%B0%23"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "word": "管泽元发文告别游戏风云",
-      "hot": 54468,
+      "hot": 49427,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798550720,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%AE%A1%E6%B3%BD%E5%85%83%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91%23"
-    },
-    {
-      "rank": 50,
-      "word": "张凌赫出道6年归来只有29岁",
-      "hot": 53295,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798562838,
-      "rank_delta": -3,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%87%BA%E9%81%936%E5%B9%B4%E5%BD%92%E6%9D%A5%E5%8F%AA%E6%9C%8929%E5%B2%81%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%AE%A1%E6%B3%BD%E5%85%83%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "长白头发可能是身体在保护你",
-      "hot": 376281,
+      "hot": 327650,
       "label": ""
     },
     {
       "rank": 2,
       "word": "内娱拍不出的上位感AI短剧给了",
-      "hot": 281772,
+      "hot": 245672,
       "label": ""
     },
     {
       "rank": 3,
       "word": "稳岗扩容提质行动持续推进",
-      "hot": 214491,
+      "hot": 184715,
       "label": ""
     },
     {
       "rank": 4,
       "word": "王天辰郭晓婷吻戏激烈",
-      "hot": 214283,
+      "hot": 184246,
       "label": ""
     },
     {
       "rank": 5,
-      "word": "发现AI的浓度越来越高了",
-      "hot": 213657,
+      "word": "刘浩存黄轩就是教科书版的大大方方",
+      "hot": 183822,
       "label": ""
     },
     {
       "rank": 6,
       "word": "嗯哼男版霍思燕",
-      "hot": 213274,
+      "hot": 183165,
       "label": "热"
     },
     {
       "rank": 7,
-      "word": "杨超越一直聊八卦被限流",
-      "hot": 213093,
-      "label": "热"
+      "word": "文王回应整容",
+      "hot": 181781,
+      "label": ""
     },
     {
       "rank": 8,
-      "word": "文王回应整容",
-      "hot": 212630,
+      "word": "发现AI的浓度越来越高了",
+      "hot": 181134,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "刘浩存黄轩就是教科书版的大大方方",
-      "hot": 212266,
+      "word": "腾势Z三款价格公布",
+      "hot": 180576,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "腾势Z三款价格公布",
-      "hot": 211581,
+      "word": "千万不要低估坚持带来的改变",
+      "hot": 179674,
       "label": ""
     },
     {
       "rank": 11,
-      "word": "国补",
-      "hot": 211038,
+      "word": "杨超越一直聊八卦被限流",
+      "hot": 179134,
       "label": "热"
     },
     {
       "rank": 12,
-      "word": "金晨路人缘",
-      "hot": 210602,
+      "word": "国补",
+      "hot": 178040,
       "label": "热"
     },
     {
       "rank": 13,
-      "word": "于正吐槽后会友期不真实",
-      "hot": 210495,
+      "word": "金晨路人缘",
+      "hot": 177509,
       "label": "热"
     },
     {
       "rank": 14,
-      "word": "千万不要低估坚持带来的改变",
-      "hot": 210125,
-      "label": ""
+      "word": "于正吐槽后会友期不真实",
+      "hot": 176554,
+      "label": "热"
     },
     {
       "rank": 15,
       "word": "2027燃油车退出国补",
-      "hot": 209693,
+      "hot": 176301,
       "label": ""
     },
     {
       "rank": 16,
       "word": "鸿茅药酒事件后谭秦东接受精神治疗",
-      "hot": 141024,
+      "hot": 155340,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "古巴问题或成中俄美关系新变量",
-      "hot": 140869,
+      "word": "蒯曼父亲发文感谢贵人",
+      "hot": 153595,
       "label": ""
     },
     {
       "rank": 18,
-      "word": "蒯曼父亲发文感谢贵人",
-      "hot": 140107,
+      "word": "古巴问题或成中俄美关系新变量",
+      "hot": 149639,
       "label": ""
     },
     {
       "rank": 19,
       "word": "央企增持股票稳市",
-      "hot": 139725,
+      "hot": 147947,
       "label": ""
     },
     {
       "rank": 20,
       "word": "北面3398元露脐羽绒服卖断货",
-      "hot": 138965,
+      "hot": 143805,
       "label": ""
     },
     {
       "rank": 21,
       "word": "2027年手机国补正式退出",
-      "hot": 138299,
+      "hot": 140105,
       "label": ""
     },
     {
       "rank": 22,
       "word": "朴灿烈澄清",
-      "hot": 138202,
-      "label": "新"
+      "hot": 137384,
+      "label": "热"
     },
     {
       "rank": 23,
       "word": "41万卖儿子画有人问还在吗",
-      "hot": 128884,
+      "hot": 117634,
       "label": ""
     },
     {
       "rank": 24,
-      "word": "感觉赵又廷好想牵高圆圆的手",
-      "hot": 110242,
-      "label": "新"
+      "word": "张维伊赚点钱都给董璇花了",
+      "hot": 99961,
+      "label": ""
     },
     {
       "rank": 25,
-      "word": "张维伊赚点钱都给董璇花了",
-      "hot": 106507,
+      "word": "感觉赵又廷好想牵高圆圆的手",
+      "hot": 99895,
       "label": ""
     },
     {
       "rank": 26,
       "word": "喜人十大名著诞生",
-      "hot": 100632,
+      "hot": 90651,
       "label": ""
     },
     {
       "rank": 27,
       "word": "爷爷被爷爷的爷爷教育了",
-      "hot": 99576,
+      "hot": 89392,
       "label": ""
     },
     {
       "rank": 28,
       "word": "河南洛阳李煜墓被曝遭到破坏",
-      "hot": 98723,
-      "label": "新"
+      "hot": 88853,
+      "label": ""
     },
     {
       "rank": 29,
       "word": "58岁阿姨每天练力量身材如少女",
-      "hot": 98258,
+      "hot": 88271,
       "label": ""
     },
     {
       "rank": 30,
       "word": "抗癌核药关键原料镭226被成功提炼",
-      "hot": 98229,
+      "hot": 87384,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "无畏直播",
-      "hot": 98228,
-      "label": "新"
+      "word": "朴灿烈 赵贤善",
+      "hot": 86639,
+      "label": ""
     },
     {
       "rank": 32,
-      "word": "朴灿烈 赵贤善",
-      "hot": 98181,
+      "word": "白小纯青稚九尾TOP3",
+      "hot": 86113,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "白小纯青稚九尾TOP3",
-      "hot": 97806,
+      "word": "花稚",
+      "hot": 85471,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "花稚",
-      "hot": 97220,
-      "label": ""
+      "word": "AI黑客打穿50多家银企通道",
+      "hot": 80234,
+      "label": "新"
     },
     {
       "rank": 35,
       "word": "鸿茅官方店铺恢复商品链接",
-      "hot": 89567,
+      "hot": 80191,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "AI黑客打穿50多家银企通道",
-      "hot": 83642,
-      "label": "新"
+      "word": "AI黑客偷钱损失谁承担",
+      "hot": 76342,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "AI黑客偷钱损失谁承担",
-      "hot": 78588,
+      "word": "井柏然路上认出粉丝主动打招呼",
+      "hot": 68212,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "井柏然路上认出粉丝主动打招呼",
-      "hot": 75856,
-      "label": ""
+      "word": "张萌回应后会友期有剧本吗",
+      "hot": 67800,
+      "label": "新"
     },
     {
       "rank": 39,
       "word": "周杰伦单曲摇滚圣徒上线",
-      "hot": 70078,
+      "hot": 65516,
       "label": "新"
     },
     {
       "rank": 40,
-      "word": "金灿荣评李乃文批演员不如AI",
-      "hot": 69697,
-      "label": "新"
+      "word": "周深四个月把橘猫养成橘猪",
+      "hot": 64147,
+      "label": ""
     },
     {
       "rank": 41,
-      "word": "周深四个月把橘猫养成橘猪",
-      "hot": 68287,
+      "word": "两对夫妻拼车自驾318到波密散伙",
+      "hot": 63247,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "厉娜许飞跨年彩排互动",
-      "hot": 66806,
+      "word": "天霸",
+      "hot": 61934,
       "label": ""
     },
     {
       "rank": 43,
-      "word": "两对夫妻拼车自驾318到波密散伙",
-      "hot": 66098,
-      "label": ""
+      "word": "无畏直播",
+      "hot": 61784,
+      "label": "新"
     },
     {
       "rank": 44,
-      "word": "天霸",
-      "hot": 66015,
-      "label": ""
+      "word": "金灿荣评李乃文批演员不如AI",
+      "hot": 60325,
+      "label": "新"
     },
     {
       "rank": 45,
-      "word": "张萌回应后会友期有剧本吗",
-      "hot": 65545,
+      "word": "张凌赫出道6年归来只有29岁",
+      "hot": 55961,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "白小纯听到青稚名字巨反应",
-      "hot": 57902,
+      "word": "王楚钦感谢大家一年又一年的陪伴",
+      "hot": 55748,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "王楚钦感谢大家一年又一年的陪伴",
-      "hot": 56813,
+      "word": "厉娜许飞跨年彩排互动",
+      "hot": 55369,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "国资委重磅发声",
-      "hot": 56121,
+      "word": "白小纯听到青稚名字巨反应",
+      "hot": 52468,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "管泽元发文告别游戏风云",
-      "hot": 54468,
+      "word": "国资委重磅发声",
+      "hot": 52361,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "张凌赫出道6年归来只有29岁",
-      "hot": 53295,
-      "label": "新"
+      "word": "管泽元发文告别游戏风云",
+      "hot": 49427,
+      "label": ""
     }
   ]
 }
