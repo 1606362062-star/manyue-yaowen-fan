@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T07:50:28.303Z",
+    "checked_at": "2026-12-29T08:00:31.656Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-29T07:40:21.965Z",
+    "previous_checked_at": "2026-12-29T07:50:28.303Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "鸿茅药酒案当事人谭秦东医生去世",
-      "hot": 3693615,
+      "hot": 3403664,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798526180,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "2027春晚分会场发布",
-      "hot": 1163281,
+      "hot": 1274424,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798529240,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "多措并举做实民生保障",
-      "hot": 893654,
+      "hot": 896264,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798527561,
@@ -46,52 +46,63 @@
     },
     {
       "rank": 4,
-      "word": "谭秦东因突发心脏骤停去世",
-      "hot": 613044,
+      "word": "DeepSeek崩了",
+      "hot": 456457,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798527920,
-      "rank_delta": 5,
+      "category": "互联网",
+      "onboard_time": 1798530260,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%9B%A0%E7%AA%81%E5%8F%91%E5%BF%83%E8%84%8F%E9%AA%A4%E5%81%9C%E5%8E%BB%E4%B8%96%23"
+      "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B4%A9%E4%BA%86%23"
     },
     {
       "rank": 5,
       "word": "李飞扫脸权限冻结",
-      "hot": 435879,
+      "hot": 426192,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798522939,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%A3%9E%E6%89%AB%E8%84%B8%E6%9D%83%E9%99%90%E5%86%BB%E7%BB%93%23"
     },
     {
       "rank": 6,
-      "word": "谭秦东",
-      "hot": 356644,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798528279,
-      "rank_delta": -1,
+      "word": "现在就出发",
+      "hot": 416415,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798520781,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
     },
     {
       "rank": 7,
-      "word": "DeepSeek崩了",
-      "hot": 302208,
+      "word": "谭秦东因突发心脏骤停去世",
+      "hot": 401812,
       "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798530260,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B4%A9%E4%BA%86%23"
+      "category": "民生新闻",
+      "onboard_time": 1798527920,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%9B%A0%E7%AA%81%E5%8F%91%E5%BF%83%E8%84%8F%E9%AA%A4%E5%81%9C%E5%8E%BB%E4%B8%96%23"
     },
     {
       "rank": 8,
+      "word": "米村拌饭情况说明",
+      "hot": 297906,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798518560,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23"
+    },
+    {
+      "rank": 9,
       "word": "部分地区结婚发钱对女方年龄限制",
-      "hot": 294462,
+      "hot": 297343,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798522461,
@@ -100,465 +111,454 @@
       "url": "https://s.weibo.com/weibo?q=%23%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E5%AF%B9%E5%A5%B3%E6%96%B9%E5%B9%B4%E9%BE%84%E9%99%90%E5%88%B6%23"
     },
     {
-      "rank": 9,
-      "word": "现在就出发",
-      "hot": 291312,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798520781,
-      "rank_delta": 16,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
-    },
-    {
       "rank": 10,
-      "word": "米村拌饭情况说明",
-      "hot": 286751,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798518560,
-      "rank_delta": -2,
+      "word": "摩尔线程创始人称中美AI算力1比7",
+      "hot": 296915,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798527561,
+      "rank_delta": 15,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%88%9B%E5%A7%8B%E4%BA%BA%E7%A7%B0%E4%B8%AD%E7%BE%8EAI%E7%AE%97%E5%8A%9B1%E6%AF%947%23"
     },
     {
       "rank": 11,
       "word": "南大碎尸案",
-      "hot": 284414,
+      "hot": 296698,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798527860,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%23"
     },
     {
       "rank": 12,
       "word": "高鑫家庭条件真的尔豪本豪",
-      "hot": 282921,
+      "hot": 295707,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798509199,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E9%91%AB%E5%AE%B6%E5%BA%AD%E6%9D%A1%E4%BB%B6%E7%9C%9F%E7%9A%84%E5%B0%94%E8%B1%AA%E6%9C%AC%E8%B1%AA%23"
     },
     {
       "rank": 13,
       "word": "周柏豪",
-      "hot": 279096,
-      "label": "热",
+      "hot": 295425,
+      "label": "",
       "category": "艺人",
       "onboard_time": 1798520660,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%9F%8F%E8%B1%AA%23"
     },
     {
       "rank": 14,
       "word": "张馨予自曝患松子口综合症",
-      "hot": 273294,
+      "hot": 294310,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798516461,
-      "rank_delta": 3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%A6%A8%E4%BA%88%E8%87%AA%E6%9B%9D%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%BB%BC%E5%90%88%E7%97%87%23"
     },
     {
       "rank": 15,
+      "word": "孙怡 吴宜泽",
+      "hot": 293649,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798530980,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%20%E5%90%B4%E5%AE%9C%E6%B3%BD%23"
+    },
+    {
+      "rank": 16,
       "word": "邻居给打豆浆的我写了篇论文",
-      "hot": 268489,
+      "hot": 293257,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798522759,
-      "rank_delta": 3,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%82%BB%E5%B1%85%E7%BB%99%E6%89%93%E8%B1%86%E6%B5%86%E7%9A%84%E6%88%91%E5%86%99%E4%BA%86%E7%AF%87%E8%AE%BA%E6%96%87%23"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "word": "古巴吸取委内瑞拉伊朗教训",
-      "hot": 268429,
+      "hot": 292400,
       "label": "",
       "category": "军事",
       "onboard_time": 1798519701,
-      "rank_delta": 7,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%90%B8%E5%8F%96%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E4%BC%8A%E6%9C%97%E6%95%99%E8%AE%AD%23"
     },
     {
-      "rank": 17,
-      "word": "王力宏火力全开飘移",
-      "hot": 263191,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798528400,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%8A%9B%E5%AE%8F%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80%E9%A3%98%E7%A7%BB%23"
-    },
-    {
       "rank": 18,
-      "word": "现在就出发特别加更",
-      "hot": 261171,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798515499,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%89%B9%E5%88%AB%E5%8A%A0%E6%9B%B4%23"
-    },
-    {
-      "rank": 19,
       "word": "曝广电新规管制非歌手演唱会",
-      "hot": 260078,
+      "hot": 292291,
       "label": "",
       "category": "演出",
       "onboard_time": 1798522281,
-      "rank_delta": 5,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%B9%BF%E7%94%B5%E6%96%B0%E8%A7%84%E7%AE%A1%E5%88%B6%E9%9D%9E%E6%AD%8C%E6%89%8B%E6%BC%94%E5%94%B1%E4%BC%9A%23"
     },
     {
+      "rank": 19,
+      "word": "谭秦东才47岁",
+      "hot": 291242,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798529181,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%89%8D47%E5%B2%81%23"
+    },
+    {
       "rank": 20,
       "word": "一图看懂美国为何打击古巴",
-      "hot": 254122,
+      "hot": 286345,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798527920,
-      "rank_delta": 10,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%9B%BE%E7%9C%8B%E6%87%82%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23"
     },
     {
       "rank": 21,
+      "word": "王力宏火力全开飘移",
+      "hot": 285196,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798528400,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%8A%9B%E5%AE%8F%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80%E9%A3%98%E7%A7%BB%23"
+    },
+    {
+      "rank": 22,
       "word": "后会友期 调解之后变成仇人",
-      "hot": 250505,
+      "hot": 279872,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798515980,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%B0%83%E8%A7%A3%E4%B9%8B%E5%90%8E%E5%8F%98%E6%88%90%E4%BB%87%E4%BA%BA%23"
     },
     {
-      "rank": 22,
-      "word": "张靓颖薛之谦互发大头照",
-      "hot": 246261,
-      "label": "新",
-      "category": "音乐",
-      "onboard_time": 1798529900,
-      "rank_delta": 14,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9D%93%E9%A2%96%E8%96%9B%E4%B9%8B%E8%B0%A6%E4%BA%92%E5%8F%91%E5%A4%A7%E5%A4%B4%E7%85%A7%23"
-    },
-    {
       "rank": 23,
       "word": "全场就白小纯不穿外套",
-      "hot": 243478,
+      "hot": 278020,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798524561,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9C%BA%E5%B0%B1%E7%99%BD%E5%B0%8F%E7%BA%AF%E4%B8%8D%E7%A9%BF%E5%A4%96%E5%A5%97%23"
     },
     {
       "rank": 24,
       "word": "3纯",
-      "hot": 236784,
+      "hot": 274182,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798523781,
-      "rank_delta": 7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%233%E7%BA%AF%23"
     },
     {
       "rank": 25,
-      "word": "摩尔线程创始人称中美AI算力1比7",
-      "hot": 236598,
+      "word": "周柏豪老婆",
+      "hot": 269748,
       "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798527561,
-      "rank_delta": -6,
+      "category": "艺人",
+      "onboard_time": 1798530560,
+      "rank_delta": 7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%88%9B%E5%A7%8B%E4%BA%BA%E7%A7%B0%E4%B8%AD%E7%BE%8EAI%E7%AE%97%E5%8A%9B1%E6%AF%947%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%9F%8F%E8%B1%AA%E8%80%81%E5%A9%86%23"
     },
     {
       "rank": 26,
-      "word": "赵志伟再回应与虞书欣争议",
-      "hot": 236595,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798518861,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E5%BF%97%E4%BC%9F%E5%86%8D%E5%9B%9E%E5%BA%94%E4%B8%8E%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%89%E8%AE%AE%23"
-    },
-    {
-      "rank": 27,
-      "word": "特朗普一条短信让反华分子破防",
-      "hot": 236574,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798515621,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%80%E6%9D%A1%E7%9F%AD%E4%BF%A1%E8%AE%A9%E5%8F%8D%E5%8D%8E%E5%88%86%E5%AD%90%E7%A0%B4%E9%98%B2%23"
-    },
-    {
-      "rank": 28,
-      "word": "谭秦东才47岁",
-      "hot": 236564,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798529181,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%89%8D47%E5%B2%81%23"
-    },
-    {
-      "rank": 29,
-      "word": "丁禹兮说的到底是谁",
-      "hot": 236545,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798528581,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A6%B9%E5%85%AE%E8%AF%B4%E7%9A%84%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%23"
-    },
-    {
-      "rank": 30,
       "word": "老外开始抢中国车了",
-      "hot": 236527,
+      "hot": 265939,
       "label": "新",
       "category": "汽车",
       "onboard_time": 1798529540,
-      "rank_delta": 10,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E5%A4%96%E5%BC%80%E5%A7%8B%E6%8A%A2%E4%B8%AD%E5%9B%BD%E8%BD%A6%E4%BA%86%23"
     },
     {
-      "rank": 31,
-      "word": "疑似Celine大中华区总监辟谣白鹿商务",
-      "hot": 236518,
+      "rank": 27,
+      "word": "丁禹兮说的到底是谁",
+      "hot": 265875,
       "label": "新",
       "category": "艺人",
-      "onboard_time": 1798529840,
-      "rank_delta": 3,
+      "onboard_time": 1798528581,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BCCeline%E5%A4%A7%E4%B8%AD%E5%8D%8E%E5%8C%BA%E6%80%BB%E7%9B%91%E8%BE%9F%E8%B0%A3%E7%99%BD%E9%B9%BF%E5%95%86%E5%8A%A1%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A6%B9%E5%85%AE%E8%AF%B4%E7%9A%84%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%23"
     },
     {
-      "rank": 32,
-      "word": "周柏豪老婆",
-      "hot": 236506,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798530560,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%9F%8F%E8%B1%AA%E8%80%81%E5%A9%86%23"
-    },
-    {
-      "rank": 33,
-      "word": "高鑫对王一楠完全是生理性喜欢",
-      "hot": 224917,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798523661,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E9%91%AB%E5%AF%B9%E7%8E%8B%E4%B8%80%E6%A5%A0%E5%AE%8C%E5%85%A8%E6%98%AF%E7%94%9F%E7%90%86%E6%80%A7%E5%96%9C%E6%AC%A2%23"
-    },
-    {
-      "rank": 34,
-      "word": "坚持一个习惯三年后变化有多大",
-      "hot": 220271,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798515800,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B9%A0%E6%83%AF%E4%B8%89%E5%B9%B4%E5%90%8E%E5%8F%98%E5%8C%96%E6%9C%89%E5%A4%9A%E5%A4%A7%23"
-    },
-    {
-      "rank": 35,
+      "rank": 28,
       "word": "多地宣布结婚发钱了",
-      "hot": 219312,
+      "hot": 261879,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798473080,
-      "rank_delta": 0,
+      "rank_delta": 7,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23"
     },
     {
+      "rank": 29,
+      "word": "直播间羽绒服造假一天退货几千件",
+      "hot": 259659,
+      "label": "新",
+      "category": "舆论监督",
+      "onboard_time": 1798527679,
+      "rank_delta": 14,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%9B%B4%E6%92%AD%E9%97%B4%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%80%A0%E5%81%87%E4%B8%80%E5%A4%A9%E9%80%80%E8%B4%A7%E5%87%A0%E5%8D%83%E4%BB%B6%23"
+    },
+    {
+      "rank": 30,
+      "word": "特朗普一条短信让反华分子破防",
+      "hot": 253702,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798515621,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%80%E6%9D%A1%E7%9F%AD%E4%BF%A1%E8%AE%A9%E5%8F%8D%E5%8D%8E%E5%88%86%E5%AD%90%E7%A0%B4%E9%98%B2%23"
+    },
+    {
+      "rank": 31,
+      "word": "张靓颖薛之谦互发大头照",
+      "hot": 248231,
+      "label": "新",
+      "category": "音乐",
+      "onboard_time": 1798529900,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9D%93%E9%A2%96%E8%96%9B%E4%B9%8B%E8%B0%A6%E4%BA%92%E5%8F%91%E5%A4%A7%E5%A4%B4%E7%85%A7%23"
+    },
+    {
+      "rank": 32,
+      "word": "疑似Celine大中华区总监辟谣白鹿商务",
+      "hot": 242908,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798529840,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E4%BC%BCCeline%E5%A4%A7%E4%B8%AD%E5%8D%8E%E5%8C%BA%E6%80%BB%E7%9B%91%E8%BE%9F%E8%B0%A3%E7%99%BD%E9%B9%BF%E5%95%86%E5%8A%A1%23"
+    },
+    {
+      "rank": 33,
+      "word": "王一楠第一次去高鑫家就惹婆婆不满",
+      "hot": 237710,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798530680,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E6%A5%A0%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8E%BB%E9%AB%98%E9%91%AB%E5%AE%B6%E5%B0%B1%E6%83%B9%E5%A9%86%E5%A9%86%E4%B8%8D%E6%BB%A1%23"
+    },
+    {
+      "rank": 34,
+      "word": "赵志伟再回应与虞书欣争议",
+      "hot": 235391,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798518861,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E5%BF%97%E4%BC%9F%E5%86%8D%E5%9B%9E%E5%BA%94%E4%B8%8E%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%89%E8%AE%AE%23"
+    },
+    {
+      "rank": 35,
+      "word": "坚持一个习惯三年后变化有多大",
+      "hot": 198903,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798515800,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B9%A0%E6%83%AF%E4%B8%89%E5%B9%B4%E5%90%8E%E5%8F%98%E5%8C%96%E6%9C%89%E5%A4%9A%E5%A4%A7%23"
+    },
+    {
       "rank": 36,
       "word": "伞稚",
-      "hot": 218422,
+      "hot": 185380,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798520841,
-      "rank_delta": -4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E7%A8%9A%23"
     },
     {
       "rank": 37,
       "word": "文王一天掉粉十几万",
-      "hot": 192568,
+      "hot": 185326,
       "label": "",
       "category": "网红",
       "onboard_time": 1798521141,
-      "rank_delta": -4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%8E%8B%E4%B8%80%E5%A4%A9%E6%8E%89%E7%B2%89%E5%8D%81%E5%87%A0%E4%B8%87%23"
     },
     {
       "rank": 38,
-      "word": "PEL运动会奖金",
-      "hot": 189917,
+      "word": "现在就出发特别加更",
+      "hot": 184718,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798523480,
-      "rank_delta": -28,
+      "category": "综艺",
+      "onboard_time": 1798515499,
+      "rank_delta": -20,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E5%A5%96%E9%87%91%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%89%B9%E5%88%AB%E5%8A%A0%E6%9B%B4%23"
     },
     {
       "rank": 39,
-      "word": "原来妈妈趁我睡觉给我穿衣服",
-      "hot": 164125,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798521441,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E5%A6%88%E5%A6%88%E8%B6%81%E6%88%91%E7%9D%A1%E8%A7%89%E7%BB%99%E6%88%91%E7%A9%BF%E8%A1%A3%E6%9C%8D%23"
-    },
-    {
-      "rank": 40,
-      "word": "王牌对王牌10官宣海报",
-      "hot": 154415,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798511479,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C10%E5%AE%98%E5%AE%A3%E6%B5%B7%E6%8A%A5%23"
-    },
-    {
-      "rank": 41,
-      "word": "易梦玲胖到86斤了",
-      "hot": 153049,
-      "label": "",
-      "category": "网红",
-      "onboard_time": 1798515141,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E6%A2%A6%E7%8E%B2%E8%83%96%E5%88%B086%E6%96%A4%E4%BA%86%23"
-    },
-    {
-      "rank": 42,
       "word": "PEL运动会枕头大战",
-      "hot": 150115,
+      "hot": 175960,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798526060,
-      "rank_delta": 6,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E6%9E%95%E5%A4%B4%E5%A4%A7%E6%88%98%23"
     },
     {
-      "rank": 43,
-      "word": "直播间羽绒服造假一天退货几千件",
-      "hot": 144481,
-      "label": "新",
-      "category": "舆论监督",
-      "onboard_time": 1798527679,
-      "rank_delta": 0,
+      "rank": 40,
+      "word": "原来妈妈趁我睡觉给我穿衣服",
+      "hot": 162389,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798521441,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%9B%B4%E6%92%AD%E9%97%B4%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%80%A0%E5%81%87%E4%B8%80%E5%A4%A9%E9%80%80%E8%B4%A7%E5%87%A0%E5%8D%83%E4%BB%B6%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E5%A6%88%E5%A6%88%E8%B6%81%E6%88%91%E7%9D%A1%E8%A7%89%E7%BB%99%E6%88%91%E7%A9%BF%E8%A1%A3%E6%9C%8D%23"
+    },
+    {
+      "rank": 41,
+      "word": "PEL运动会奖金",
+      "hot": 152365,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798523480,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E5%A5%96%E9%87%91%23"
+    },
+    {
+      "rank": 42,
+      "word": "青稚运动会燃尽了",
+      "hot": 145482,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798530980,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%87%83%E5%B0%BD%E4%BA%86%23"
+    },
+    {
+      "rank": 43,
+      "word": "王牌对王牌10官宣海报",
+      "hot": 143729,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798511479,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C10%E5%AE%98%E5%AE%A3%E6%B5%B7%E6%8A%A5%23"
     },
     {
       "rank": 44,
-      "word": "一身聚酯纤维的我怎敢碰纯毛的你",
-      "hot": 142822,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798520181,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%BA%AB%E8%81%9A%E9%85%AF%E7%BA%A4%E7%BB%B4%E7%9A%84%E6%88%91%E6%80%8E%E6%95%A2%E7%A2%B0%E7%BA%AF%E6%AF%9B%E7%9A%84%E4%BD%A0%23"
+      "word": "41岁女主播假扮大学生骗1000万",
+      "hot": 142447,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798530500,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E5%81%87%E6%89%AE%E5%A4%A7%E5%AD%A6%E7%94%9F%E9%AA%971000%E4%B8%87%23"
     },
     {
       "rank": 45,
-      "word": "张水华不跑上马专挑软柿子",
-      "hot": 142320,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798525879,
-      "rank_delta": 1,
+      "word": "一身聚酯纤维的我怎敢碰纯毛的你",
+      "hot": 141762,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798520181,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%B0%B4%E5%8D%8E%E4%B8%8D%E8%B7%91%E4%B8%8A%E9%A9%AC%E4%B8%93%E6%8C%91%E8%BD%AF%E6%9F%BF%E5%AD%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%BA%AB%E8%81%9A%E9%85%AF%E7%BA%A4%E7%BB%B4%E7%9A%84%E6%88%91%E6%80%8E%E6%95%A2%E7%A2%B0%E7%BA%AF%E6%AF%9B%E7%9A%84%E4%BD%A0%23"
     },
     {
       "rank": 46,
       "word": "黄景瑜李昀锐关系",
-      "hot": 139133,
+      "hot": 139495,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798529661,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%AF%E7%91%9C%E6%9D%8E%E6%98%80%E9%94%90%E5%85%B3%E7%B3%BB%23"
     },
     {
       "rank": 47,
-      "word": "肖战连续2年压轴官宣东方跨年",
-      "hot": 137878,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798525041,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%BF%9E%E7%BB%AD2%E5%B9%B4%E5%8E%8B%E8%BD%B4%E5%AE%98%E5%AE%A3%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%23"
+      "word": "天霸专业团队",
+      "hot": 134124,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798531161,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E4%B8%93%E4%B8%9A%E5%9B%A2%E9%98%9F%23"
     },
     {
       "rank": 48,
-      "word": "张惠妹是你吗",
-      "hot": 127638,
+      "word": "谭秦东曾存钱排队等换肾",
+      "hot": 133921,
       "label": "新",
-      "category": "音乐",
-      "onboard_time": 1798526479,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%83%A0%E5%A6%B9%E6%98%AF%E4%BD%A0%E5%90%97%23"
+      "category": "民生新闻",
+      "onboard_time": 1798531161,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%9B%BE%E5%AD%98%E9%92%B1%E6%8E%92%E9%98%9F%E7%AD%89%E6%8D%A2%E8%82%BE%23"
     },
     {
       "rank": 49,
-      "word": "41岁女主播假扮大学生骗1000万",
-      "hot": 127617,
+      "word": "谭秦东",
+      "hot": 133738,
       "label": "新",
       "category": "民生新闻",
-      "onboard_time": 1798530500,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E5%81%87%E6%89%AE%E5%A4%A7%E5%AD%A6%E7%94%9F%E9%AA%971000%E4%B8%87%23"
+      "onboard_time": 1798528279,
+      "rank_delta": -43,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%23"
     },
     {
       "rank": 50,
       "word": "韩国散户今年亏超28万亿韩元",
-      "hot": 127395,
+      "hot": 133216,
       "label": "",
       "category": "财经",
       "onboard_time": 1798520542,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E6%95%A3%E6%88%B7%E4%BB%8A%E5%B9%B4%E4%BA%8F%E8%B6%8528%E4%B8%87%E4%BA%BF%E9%9F%A9%E5%85%83%23"
     }
   ],
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "鸿茅药酒案当事人谭秦东医生去世",
-      "hot": 3693615,
+      "hot": 3403664,
       "label": "新"
     },
     {
       "rank": 2,
       "word": "2027春晚分会场发布",
-      "hot": 1163281,
+      "hot": 1274424,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "多措并举做实民生保障",
-      "hot": 893654,
+      "hot": 896264,
       "label": "新"
     },
     {
       "rank": 4,
-      "word": "谭秦东因突发心脏骤停去世",
-      "hot": 613044,
+      "word": "DeepSeek崩了",
+      "hot": 456457,
       "label": "新"
     },
     {
       "rank": 5,
       "word": "李飞扫脸权限冻结",
-      "hot": 435879,
+      "hot": 426192,
       "label": ""
     },
     {
       "rank": 6,
-      "word": "谭秦东",
-      "hot": 356644,
-      "label": "新"
+      "word": "现在就出发",
+      "hot": 416415,
+      "label": ""
     },
     {
       "rank": 7,
-      "word": "DeepSeek崩了",
-      "hot": 302208,
+      "word": "谭秦东因突发心脏骤停去世",
+      "hot": 401812,
       "label": "新"
     },
     {
       "rank": 8,
-      "word": "部分地区结婚发钱对女方年龄限制",
-      "hot": 294462,
+      "word": "米村拌饭情况说明",
+      "hot": 297906,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "现在就出发",
-      "hot": 291312,
+      "word": "部分地区结婚发钱对女方年龄限制",
+      "hot": 297343,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "米村拌饭情况说明",
-      "hot": 286751,
-      "label": ""
+      "word": "摩尔线程创始人称中美AI算力1比7",
+      "hot": 296915,
+      "label": "新"
     },
     {
       "rank": 11,
       "word": "南大碎尸案",
-      "hot": 284414,
+      "hot": 296698,
       "label": "新"
     },
     {
       "rank": 12,
       "word": "高鑫家庭条件真的尔豪本豪",
-      "hot": 282921,
+      "hot": 295707,
       "label": "热"
     },
     {
       "rank": 13,
       "word": "周柏豪",
-      "hot": 279096,
-      "label": "热"
+      "hot": 295425,
+      "label": ""
     },
     {
       "rank": 14,
       "word": "张馨予自曝患松子口综合症",
-      "hot": 273294,
+      "hot": 294310,
       "label": "热"
     },
     {
       "rank": 15,
-      "word": "邻居给打豆浆的我写了篇论文",
-      "hot": 268489,
-      "label": ""
+      "word": "孙怡 吴宜泽",
+      "hot": 293649,
+      "label": "新"
     },
     {
       "rank": 16,
-      "word": "古巴吸取委内瑞拉伊朗教训",
-      "hot": 268429,
+      "word": "邻居给打豆浆的我写了篇论文",
+      "hot": 293257,
       "label": ""
     },
     {
       "rank": 17,
-      "word": "王力宏火力全开飘移",
-      "hot": 263191,
-      "label": "新"
+      "word": "古巴吸取委内瑞拉伊朗教训",
+      "hot": 292400,
+      "label": ""
     },
     {
       "rank": 18,
-      "word": "现在就出发特别加更",
-      "hot": 261171,
+      "word": "曝广电新规管制非歌手演唱会",
+      "hot": 292291,
       "label": ""
     },
     {
       "rank": 19,
-      "word": "曝广电新规管制非歌手演唱会",
-      "hot": 260078,
-      "label": ""
+      "word": "谭秦东才47岁",
+      "hot": 291242,
+      "label": "新"
     },
     {
       "rank": 20,
       "word": "一图看懂美国为何打击古巴",
-      "hot": 254122,
+      "hot": 286345,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "后会友期 调解之后变成仇人",
-      "hot": 250505,
-      "label": "热"
+      "word": "王力宏火力全开飘移",
+      "hot": 285196,
+      "label": "新"
     },
     {
       "rank": 22,
-      "word": "张靓颖薛之谦互发大头照",
-      "hot": 246261,
-      "label": "新"
+      "word": "后会友期 调解之后变成仇人",
+      "hot": 279872,
+      "label": "热"
     },
     {
       "rank": 23,
       "word": "全场就白小纯不穿外套",
-      "hot": 243478,
+      "hot": 278020,
       "label": ""
     },
     {
       "rank": 24,
       "word": "3纯",
-      "hot": 236784,
+      "hot": 274182,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "摩尔线程创始人称中美AI算力1比7",
-      "hot": 236598,
+      "word": "周柏豪老婆",
+      "hot": 269748,
       "label": "新"
     },
     {
       "rank": 26,
-      "word": "赵志伟再回应与虞书欣争议",
-      "hot": 236595,
-      "label": ""
-    },
-    {
-      "rank": 27,
-      "word": "特朗普一条短信让反华分子破防",
-      "hot": 236574,
-      "label": ""
-    },
-    {
-      "rank": 28,
-      "word": "谭秦东才47岁",
-      "hot": 236564,
+      "word": "老外开始抢中国车了",
+      "hot": 265939,
       "label": "新"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "word": "丁禹兮说的到底是谁",
-      "hot": 236545,
+      "hot": 265875,
+      "label": "新"
+    },
+    {
+      "rank": 28,
+      "word": "多地宣布结婚发钱了",
+      "hot": 261879,
+      "label": ""
+    },
+    {
+      "rank": 29,
+      "word": "直播间羽绒服造假一天退货几千件",
+      "hot": 259659,
       "label": "新"
     },
     {
       "rank": 30,
-      "word": "老外开始抢中国车了",
-      "hot": 236527,
-      "label": "新"
+      "word": "特朗普一条短信让反华分子破防",
+      "hot": 253702,
+      "label": ""
     },
     {
       "rank": 31,
-      "word": "疑似Celine大中华区总监辟谣白鹿商务",
-      "hot": 236518,
+      "word": "张靓颖薛之谦互发大头照",
+      "hot": 248231,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "周柏豪老婆",
-      "hot": 236506,
+      "word": "疑似Celine大中华区总监辟谣白鹿商务",
+      "hot": 242908,
       "label": "新"
     },
     {
       "rank": 33,
-      "word": "高鑫对王一楠完全是生理性喜欢",
-      "hot": 224917,
-      "label": ""
+      "word": "王一楠第一次去高鑫家就惹婆婆不满",
+      "hot": 237710,
+      "label": "新"
     },
     {
       "rank": 34,
-      "word": "坚持一个习惯三年后变化有多大",
-      "hot": 220271,
+      "word": "赵志伟再回应与虞书欣争议",
+      "hot": 235391,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "多地宣布结婚发钱了",
-      "hot": 219312,
+      "word": "坚持一个习惯三年后变化有多大",
+      "hot": 198903,
       "label": ""
     },
     {
       "rank": 36,
       "word": "伞稚",
-      "hot": 218422,
+      "hot": 185380,
       "label": ""
     },
     {
       "rank": 37,
       "word": "文王一天掉粉十几万",
-      "hot": 192568,
+      "hot": 185326,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "PEL运动会奖金",
-      "hot": 189917,
+      "word": "现在就出发特别加更",
+      "hot": 184718,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "原来妈妈趁我睡觉给我穿衣服",
-      "hot": 164125,
-      "label": ""
+      "word": "PEL运动会枕头大战",
+      "hot": 175960,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "王牌对王牌10官宣海报",
-      "hot": 154415,
+      "word": "原来妈妈趁我睡觉给我穿衣服",
+      "hot": 162389,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "易梦玲胖到86斤了",
-      "hot": 153049,
+      "word": "PEL运动会奖金",
+      "hot": 152365,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "PEL运动会枕头大战",
-      "hot": 150115,
+      "word": "青稚运动会燃尽了",
+      "hot": 145482,
       "label": "新"
     },
     {
       "rank": 43,
-      "word": "直播间羽绒服造假一天退货几千件",
-      "hot": 144481,
-      "label": "新"
-    },
-    {
-      "rank": 44,
-      "word": "一身聚酯纤维的我怎敢碰纯毛的你",
-      "hot": 142822,
+      "word": "王牌对王牌10官宣海报",
+      "hot": 143729,
       "label": ""
     },
     {
-      "rank": 45,
-      "word": "张水华不跑上马专挑软柿子",
-      "hot": 142320,
+      "rank": 44,
+      "word": "41岁女主播假扮大学生骗1000万",
+      "hot": 142447,
       "label": "新"
+    },
+    {
+      "rank": 45,
+      "word": "一身聚酯纤维的我怎敢碰纯毛的你",
+      "hot": 141762,
+      "label": ""
     },
     {
       "rank": 46,
       "word": "黄景瑜李昀锐关系",
-      "hot": 139133,
+      "hot": 139495,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "肖战连续2年压轴官宣东方跨年",
-      "hot": 137878,
-      "label": ""
+      "word": "天霸专业团队",
+      "hot": 134124,
+      "label": "新"
     },
     {
       "rank": 48,
-      "word": "张惠妹是你吗",
-      "hot": 127638,
+      "word": "谭秦东曾存钱排队等换肾",
+      "hot": 133921,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "41岁女主播假扮大学生骗1000万",
-      "hot": 127617,
+      "word": "谭秦东",
+      "hot": 133738,
       "label": "新"
     },
     {
       "rank": 50,
       "word": "韩国散户今年亏超28万亿韩元",
-      "hot": 127395,
+      "hot": 133216,
       "label": ""
     }
   ]
