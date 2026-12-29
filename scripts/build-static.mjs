@@ -48,6 +48,31 @@ for (const name of fs.readdirSync(ROOT)) {
   copy(name);
 }
 
+/* Pages 默认会把所有未命中的路径兜底到 index.html（200），放一个真 404 页才会返回 404，
+   顺带避免排查时把「返回了首页」误读成「文件存在」。 */
+const PAGE_404 = [
+  '<!DOCTYPE html>',
+  '<html lang="zh-CN">',
+  '<head>',
+  '<meta charset="UTF-8">',
+  '<meta name="viewport" content="width=device-width, initial-scale=1">',
+  '<meta name="robots" content="noindex">',
+  '<title>页面不存在 · 满月</title>',
+  '<style>',
+  'body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(120% 120% at 50% 0%,#fdf3f7 0%,#f4f5f8 55%,#eceef3 100%);color:#4a4550;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}',
+  '.c{text-align:center;padding:48px 40px;border-radius:20px;background:rgba(255,255,255,.78);border:1px solid rgba(214,196,206,.55);box-shadow:0 18px 48px rgba(120,96,112,.12);max-width:min(92vw,420px)}',
+  '.n{font-size:52px;font-weight:700;letter-spacing:.04em;background:linear-gradient(135deg,#e7a8bd,#b9bdc9);-webkit-background-clip:text;background-clip:text;color:transparent}',
+  'h1{margin:10px 0 6px;font-size:19px;font-weight:600}',
+  'p{margin:0 0 22px;font-size:14px;line-height:1.7;color:#7d7682}',
+  'a{display:inline-block;padding:11px 22px;border-radius:999px;font-size:14px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#e7a8bd,#d68bab);box-shadow:0 8px 20px rgba(214,139,171,.28)}',
+  '</style>',
+  '</head>',
+  '<body><main class="c"><div class="n">404</div><h1>这个页面不存在</h1><p>链接可能过期或写错了，回到首页继续看满月记录。</p><a href="/">返回满月</a></main></body>',
+  '</html>',
+].join('\n') + '\n';
+fs.writeFileSync(path.join(OUT, '404.html'), PAGE_404);
+picked.push('404.html');
+
 /* 自检：dist 里不该有任何后端代码 */
 function walk(rel, out) {
   for (const e of fs.readdirSync(path.join(OUT, rel), { withFileTypes: true })) {
