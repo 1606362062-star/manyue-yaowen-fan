@@ -293,8 +293,10 @@ jobs:
       - name: Commit and push once
         run: |
           rm -rf .collect-status
+          pre=$(git rev-parse HEAD)
           bash scripts/commit-data.sh . collect-health.json
           sha=$(git rev-parse HEAD)
+          if [ "$pre" != "$sha" ]; then echo "DATA_COMMITTED=1" >> "$GITHUB_ENV"; else echo "DATA_COMMITTED=0" >> "$GITHUB_ENV"; fi
           echo "COMMIT_SHA=$sha"
           {
             echo ""
@@ -307,3 +309,26 @@ jobs:
             echo "- collect-health.json 已随本轮更新"
           } >> "$GITHUB_STEP_SUMMARY"
           git show --stat --oneline HEAD
+          echo "COMMIT_SHA=$sha" >> "$GITHUB_ENV"
+
+      - name: Publish dist to Cloudflare Pages
+        if: env.DATA_COMMITTED == '1' && env.CLOUDFLARE_API_TOKEN != ''
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: |
+          # build-static 只打包页面、数据快照和素材；采集脚本、*.sql、supabase 不进 dist。
+          # 没配 CLOUDFLARE_API_TOKEN 时整步跳过，不影响数据采集提交。
+          node scripts/build-static.mjs
+          out=$(npx --yes wrangler@4 pages deploy dist --project-name "$CLOUDFLARE_PROJECT" --commit-dirty=true 2>&1)
+          printf '%s\n' "$out" | tail -8
+          url=$(printf '%s' "$out" | grep -oE 'https://[a-z0-9.-]+\.pages\.dev' | head -1)
+          {
+            echo ""
+            echo "### 发布"
+            echo ""
+            echo "- dist 文件数：$(find dist -type f | wc -l)"
+            echo "- Cloudflare Pages：${url:-已上传（未解析到地址）}"
+          } >> "$GITHUB_STEP_SUMMARY"
