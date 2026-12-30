@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:15:59.582Z",
+  "updated_at": "2026-12-30T09:22:17.725Z",
   "sources": {
     "antiblack": {
       "source": "antiblack",
@@ -10,8 +10,8 @@
     },
     "broadcast": {
       "source": "broadcast",
-      "last_success_at": "2026-12-30T09:15:23.712Z",
-      "last_attempt_at": "2026-12-30T09:15:23.712Z",
+      "last_success_at": "2026-12-30T09:20:28.729Z",
+      "last_attempt_at": "2026-12-30T09:20:28.729Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -38,22 +38,22 @@
     },
     "heat": {
       "source": "heat",
-      "last_success_at": "2026-12-30T09:15:23.614Z",
-      "last_attempt_at": "2026-12-30T09:15:23.614Z",
+      "last_success_at": "2026-12-30T09:20:26.744Z",
+      "last_attempt_at": "2026-12-30T09:20:26.744Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "hotsearch": {
       "source": "hotsearch",
-      "last_success_at": "2026-12-30T09:10:24.122Z",
-      "last_attempt_at": "2026-12-30T09:10:24.122Z",
+      "last_success_at": "2026-12-30T09:20:29.334Z",
+      "last_attempt_at": "2026-12-30T09:20:29.334Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "iqiyi-metrics": {
       "source": "iqiyi-metrics",
-      "last_success_at": "2026-12-30T09:15:23.742Z",
-      "last_attempt_at": "2026-12-30T09:15:23.742Z",
+      "last_success_at": "2026-12-30T09:20:28.765Z",
+      "last_attempt_at": "2026-12-30T09:20:28.765Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -66,8 +66,8 @@
     },
     "mango": {
       "source": "mango",
-      "last_success_at": "2026-12-30T09:15:24.749Z",
-      "last_attempt_at": "2026-12-30T09:15:24.749Z",
+      "last_success_at": "2026-12-30T09:20:53.424Z",
+      "last_attempt_at": "2026-12-30T09:20:53.424Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -81,9 +81,9 @@
     "maoyan-variety": {
       "source": "maoyan-variety",
       "last_success_at": "2026-12-30T03:20:27.061Z",
-      "last_attempt_at": "2026-12-30T03:20:27.061Z",
-      "consecutive_failures": 0,
-      "last_error": null
+      "last_attempt_at": "2026-12-30T09:20:53.424Z",
+      "consecutive_failures": 1,
+      "last_error": "maoyan variety fetch failed: fetch failed keep existing maoyan-variety.json"
     },
     "music": {
       "source": "music",
@@ -94,22 +94,22 @@
     },
     "rising": {
       "source": "rising",
-      "last_success_at": "2026-12-30T09:10:25.447Z",
-      "last_attempt_at": "2026-12-30T09:10:25.447Z",
+      "last_success_at": "2026-12-30T09:20:30.666Z",
+      "last_attempt_at": "2026-12-30T09:20:30.666Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "selected-hot": {
       "source": "selected-hot",
-      "last_success_at": "2026-12-30T09:15:26.083Z",
-      "last_attempt_at": "2026-12-30T09:15:26.083Z",
+      "last_success_at": "2026-12-30T09:20:35.482Z",
+      "last_attempt_at": "2026-12-30T09:20:35.482Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "task-progress": {
       "source": "task-progress",
-      "last_success_at": "2026-12-30T09:12:24.737Z",
-      "last_attempt_at": "2026-12-30T09:12:24.737Z",
+      "last_success_at": "2026-12-30T09:22:10.368Z",
+      "last_attempt_at": "2026-12-30T09:22:10.368Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -122,8 +122,8 @@
     },
     "topic-plays": {
       "source": "topic-plays",
-      "last_success_at": "2026-12-30T08:25:25.979Z",
-      "last_attempt_at": "2026-12-30T08:25:25.979Z",
+      "last_success_at": "2026-12-30T09:20:23.258Z",
+      "last_attempt_at": "2026-12-30T09:20:23.258Z",
       "consecutive_failures": 0,
       "last_error": null
     },
