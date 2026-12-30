@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-30T01:05:34.100Z",
+    "checked_at": "2026-12-30T01:15:23.952Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-30T00:55:23.316Z",
+    "previous_checked_at": "2026-12-30T01:05:34.100Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "浓眉勇士",
-      "hot": 1145292,
+      "hot": 1122391,
       "label": "",
       "category": "体育",
       "onboard_time": 1798585578,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "内娱拍不出的上位感AI短剧给了",
-      "hot": 833787,
+      "hot": 814446,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798555281,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "一组数据感知中国经济发展活力",
-      "hot": 648442,
+      "hot": 670608,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798547181,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "上班的尽头是佛系摸鱼",
-      "hot": 645960,
+      "hot": 652851,
       "label": "新",
       "category": "幽默",
       "onboard_time": 1798588820,
@@ -57,52 +57,63 @@
     },
     {
       "rank": 5,
-      "word": "文科生从月薪6k到年包35万",
-      "hot": 600055,
+      "word": "17岁女孩汤泉馆过夜遭陌生男爬床",
+      "hot": 607900,
       "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798592301,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2317%E5%B2%81%E5%A5%B3%E5%AD%A9%E6%B1%A4%E6%B3%89%E9%A6%86%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E7%88%AC%E5%BA%8A%23"
+    },
+    {
+      "rank": 6,
+      "word": "文科生从月薪6k到年包35万",
+      "hot": 602307,
+      "label": "",
       "category": "情感",
       "onboard_time": 1798587379,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87%23"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "word": "后会友期回门宴开始录制",
-      "hot": 526275,
+      "hot": 509402,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798588279,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6%23"
     },
     {
-      "rank": 7,
-      "word": "格林明年或重返勇士",
-      "hot": 522883,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798588279,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB%23"
-    },
-    {
       "rank": 8,
       "word": "长生被儿子嫌弃是傻子",
-      "hot": 519580,
+      "hot": 379183,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798590380,
-      "rank_delta": 20,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E8%A2%AB%E5%84%BF%E5%AD%90%E5%AB%8C%E5%BC%83%E6%98%AF%E5%82%BB%E5%AD%90%23"
     },
     {
       "rank": 9,
+      "word": "格林明年或重返勇士",
+      "hot": 379131,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798588279,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB%23"
+    },
+    {
+      "rank": 10,
       "word": "160只个股跌入1元区",
-      "hot": 511867,
+      "hot": 378505,
       "label": "新",
       "category": "财经",
       "onboard_time": 1798588219,
@@ -111,42 +122,20 @@
       "url": "https://s.weibo.com/weibo?q=%23160%E5%8F%AA%E4%B8%AA%E8%82%A1%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA%23"
     },
     {
-      "rank": 10,
-      "word": "17岁女孩汤泉馆过夜遭陌生男爬床",
-      "hot": 507396,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798592301,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2317%E5%B2%81%E5%A5%B3%E5%AD%A9%E6%B1%A4%E6%B3%89%E9%A6%86%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E7%88%AC%E5%BA%8A%23"
-    },
-    {
       "rank": 11,
-      "word": "网友疯狂转账致敬谭秦东医生",
-      "hot": 503101,
-      "label": "热",
-      "category": "民生新闻",
-      "onboard_time": 1798586718,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E7%96%AF%E7%8B%82%E8%BD%AC%E8%B4%A6%E8%87%B4%E6%95%AC%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%23"
-    },
-    {
-      "rank": 12,
       "word": "演员袁某某被判赔补拍损失2489万",
-      "hot": 498920,
+      "hot": 377364,
       "label": "热",
       "category": "民生新闻,艺人",
       "onboard_time": 1798586057,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E8%A2%AB%E5%88%A4%E8%B5%94%E8%A1%A5%E6%8B%8D%E6%8D%9F%E5%A4%B12489%E4%B8%87%23"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "word": "金晨路人缘",
-      "hot": 494477,
+      "hot": 377212,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798558282,
@@ -155,130 +144,64 @@
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%B7%AF%E4%BA%BA%E7%BC%98%23"
     },
     {
-      "rank": 14,
-      "word": "鸿茅药酒两次组织大V参观",
-      "hot": 489699,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798589601,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%B8%A4%E6%AC%A1%E7%BB%84%E7%BB%87%E5%A4%A7V%E5%8F%82%E8%A7%82%23"
-    },
-    {
-      "rank": 15,
-      "word": "四大癫公",
-      "hot": 483402,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798589842,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC%23"
-    },
-    {
-      "rank": 16,
-      "word": "王天辰郭晓婷吻戏激烈",
-      "hot": 479581,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798557382,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88%23"
-    },
-    {
-      "rank": 17,
-      "word": "国补",
-      "hot": 477524,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798546821,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%A1%A5%23"
-    },
-    {
-      "rank": 18,
-      "word": "梅婷嫌在网上卖的脆皮捏捏太贵",
-      "hot": 473192,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798588398,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%85%E5%A9%B7%E5%AB%8C%E5%9C%A8%E7%BD%91%E4%B8%8A%E5%8D%96%E7%9A%84%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E5%A4%AA%E8%B4%B5%23"
-    },
-    {
-      "rank": 19,
-      "word": "Gemini代码被盗",
-      "hot": 454677,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798592061,
-      "rank_delta": 18,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23Gemini%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97%23"
-    },
-    {
-      "rank": 20,
-      "word": "于正吐槽娱乐圈四大癫公",
-      "hot": 454316,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798589720,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8E%E6%AD%A3%E5%90%90%E6%A7%BD%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC%23"
-    },
-    {
-      "rank": 21,
+      "rank": 13,
       "word": "谭秦东入职两天因舆情被辞退",
-      "hot": 442058,
+      "hot": 376123,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798589661,
-      "rank_delta": 0,
+      "rank_delta": 8,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%85%A5%E8%81%8C%E4%B8%A4%E5%A4%A9%E5%9B%A0%E8%88%86%E6%83%85%E8%A2%AB%E8%BE%9E%E9%80%80%23"
     },
     {
-      "rank": 22,
-      "word": "袁冰妍赔偿含788元水果费",
-      "hot": 428518,
+      "rank": 14,
+      "word": "四大癫公",
+      "hot": 375381,
       "label": "新",
       "category": "艺人",
-      "onboard_time": 1798587799,
-      "rank_delta": 5,
+      "onboard_time": 1798589842,
+      "rank_delta": 1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%81%E5%86%B0%E5%A6%8D%E8%B5%94%E5%81%BF%E5%90%AB788%E5%85%83%E6%B0%B4%E6%9E%9C%E8%B4%B9%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC%23"
     },
     {
-      "rank": 23,
-      "word": "虞书欣开防火墙了",
-      "hot": 424110,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798589000,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%BC%80%E9%98%B2%E7%81%AB%E5%A2%99%E4%BA%86%23"
-    },
-    {
-      "rank": 24,
-      "word": "追梦格林 买断",
-      "hot": 387610,
+      "rank": 15,
+      "word": "国补",
+      "hot": 374609,
       "label": "",
-      "category": "体育",
-      "onboard_time": 1798587320,
-      "rank_delta": -1,
+      "category": "民生新闻",
+      "onboard_time": 1798546821,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E6%A2%A6%E6%A0%BC%E6%9E%97%20%E4%B9%B0%E6%96%AD%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%A1%A5%23"
     },
     {
-      "rank": 25,
+      "rank": 16,
+      "word": "梅婷嫌在网上卖的脆皮捏捏太贵",
+      "hot": 374453,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798588398,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%85%E5%A9%B7%E5%AB%8C%E5%9C%A8%E7%BD%91%E4%B8%8A%E5%8D%96%E7%9A%84%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E5%A4%AA%E8%B4%B5%23"
+    },
+    {
+      "rank": 17,
+      "word": "于正吐槽娱乐圈四大癫公",
+      "hot": 373419,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798589720,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8E%E6%AD%A3%E5%90%90%E6%A7%BD%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9B%9B%E5%A4%A7%E7%99%AB%E5%85%AC%23"
+    },
+    {
+      "rank": 18,
       "word": "上海限制网约车后黄包车复生了",
-      "hot": 377120,
+      "hot": 372695,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798591461,
@@ -287,42 +210,108 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E9%99%90%E5%88%B6%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%90%8E%E9%BB%84%E5%8C%85%E8%BD%A6%E5%A4%8D%E7%94%9F%E4%BA%86%23"
     },
     {
-      "rank": 26,
+      "rank": 19,
+      "word": "追梦格林 买断",
+      "hot": 372093,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798587320,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%BD%E6%A2%A6%E6%A0%BC%E6%9E%97%20%E4%B9%B0%E6%96%AD%23"
+    },
+    {
+      "rank": 20,
+      "word": "Gemini代码被盗",
+      "hot": 371582,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798592061,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23Gemini%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97%23"
+    },
+    {
+      "rank": 21,
+      "word": "鸿茅药酒两次组织大V参观",
+      "hot": 370873,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798589601,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%B8%A4%E6%AC%A1%E7%BB%84%E7%BB%87%E5%A4%A7V%E5%8F%82%E8%A7%82%23"
+    },
+    {
+      "rank": 22,
+      "word": "网友疯狂转账致敬谭秦东医生",
+      "hot": 370619,
+      "label": "热",
+      "category": "民生新闻",
+      "onboard_time": 1798586718,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E7%96%AF%E7%8B%82%E8%BD%AC%E8%B4%A6%E8%87%B4%E6%95%AC%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%23"
+    },
+    {
+      "rank": 23,
+      "word": "虞书欣开防火墙了",
+      "hot": 369999,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798589000,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%BC%80%E9%98%B2%E7%81%AB%E5%A2%99%E4%BA%86%23"
+    },
+    {
+      "rank": 24,
+      "word": "袁冰妍赔偿含788元水果费",
+      "hot": 369379,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798587799,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%81%E5%86%B0%E5%A6%8D%E8%B5%94%E5%81%BF%E5%90%AB788%E5%85%83%E6%B0%B4%E6%9E%9C%E8%B4%B9%23"
+    },
+    {
+      "rank": 25,
       "word": "2027燃油车退出国补",
-      "hot": 346567,
+      "hot": 319032,
       "label": "",
       "category": "民生新闻,汽车",
       "onboard_time": 1798555162,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%232027%E7%87%83%E6%B2%B9%E8%BD%A6%E9%80%80%E5%87%BA%E5%9B%BD%E8%A1%A5%23"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "word": "海底捞办婚宴新人称比预制菜好吃",
-      "hot": 344288,
+      "hot": 272349,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798591162,
-      "rank_delta": 2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%8A%9E%E5%A9%9A%E5%AE%B4%E6%96%B0%E4%BA%BA%E7%A7%B0%E6%AF%94%E9%A2%84%E5%88%B6%E8%8F%9C%E5%A5%BD%E5%90%83%23"
     },
     {
-      "rank": 28,
-      "word": "鲁比奥因古巴军事行动被传唤",
-      "hot": 337867,
+      "rank": 27,
+      "word": "王天辰郭晓婷吻戏激烈",
+      "hot": 199339,
       "label": "",
-      "category": "国际时政,体育",
-      "onboard_time": 1798586538,
-      "rank_delta": -18,
+      "category": "剧集",
+      "onboard_time": 1798557382,
+      "rank_delta": -11,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9B%A0%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%A2%AB%E4%BC%A0%E5%94%A4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%A4%A9%E8%BE%B0%E9%83%AD%E6%99%93%E5%A9%B7%E5%90%BB%E6%88%8F%E6%BF%80%E7%83%88%23"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "word": "喜羊羊为何没成春晚吉祥物",
-      "hot": 330237,
+      "hot": 157313,
       "label": "",
       "category": "综艺,动漫",
       "onboard_time": 1798567097,
@@ -331,130 +320,130 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9%23"
     },
     {
+      "rank": 29,
+      "word": "鲁比奥因古巴军事行动被传唤",
+      "hot": 142173,
+      "label": "",
+      "category": "国际时政,体育",
+      "onboard_time": 1798586538,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9B%A0%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E8%A2%AB%E4%BC%A0%E5%94%A4%23"
+    },
+    {
       "rank": 30,
       "word": "AI越来越聪明我们咋越来越忙",
-      "hot": 324935,
+      "hot": 142173,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798570755,
-      "rank_delta": -10,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23AI%E8%B6%8A%E6%9D%A5%E8%B6%8A%E8%81%AA%E6%98%8E%E6%88%91%E4%BB%AC%E5%92%8B%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%BF%99%23"
     },
     {
       "rank": 31,
-      "word": "好多人对李现警校生羡慕嫉妒恨",
-      "hot": 320426,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798585757,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8%23"
-    },
-    {
-      "rank": 32,
-      "word": "被举报吃空饷教师旷工58天",
-      "hot": 311563,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798583114,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%90%83%E7%A9%BA%E9%A5%B7%E6%95%99%E5%B8%88%E6%97%B7%E5%B7%A558%E5%A4%A9%23"
-    },
-    {
-      "rank": 33,
       "word": "于正说的娱乐圈四大颠公是谁",
-      "hot": 286006,
+      "hot": 142062,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798590199,
-      "rank_delta": 3,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BA%8E%E6%AD%A3%E8%AF%B4%E7%9A%84%E5%A8%B1%E4%B9%90%E5%9C%88%E5%9B%9B%E5%A4%A7%E9%A2%A0%E5%85%AC%E6%98%AF%E8%B0%81%23"
     },
     {
+      "rank": 32,
+      "word": "好多人对李现警校生羡慕嫉妒恨",
+      "hot": 141966,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798585757,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8%23"
+    },
+    {
+      "rank": 33,
+      "word": "被举报吃空饷教师旷工58天",
+      "hot": 141869,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798583114,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%90%83%E7%A9%BA%E9%A5%B7%E6%95%99%E5%B8%88%E6%97%B7%E5%B7%A558%E5%A4%A9%23"
+    },
+    {
       "rank": 34,
       "word": "2027年手机国补正式退出",
-      "hot": 276484,
+      "hot": 141803,
       "label": "",
       "category": "民生新闻,数码",
       "onboard_time": 1798554862,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA%23"
     },
     {
       "rank": 35,
-      "word": "长白头发可能是身体在保护你",
-      "hot": 218549,
-      "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798551382,
-      "rank_delta": -1,
+      "word": "美图秀秀借35000还42000",
+      "hot": 141734,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798591641,
+      "rank_delta": 10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000%23"
     },
     {
       "rank": 36,
-      "word": "奇才还在寻求交易波尔津吉斯",
-      "hot": 212942,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798591819,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%87%E6%89%8D%E8%BF%98%E5%9C%A8%E5%AF%BB%E6%B1%82%E4%BA%A4%E6%98%93%E6%B3%A2%E5%B0%94%E6%B4%A5%E5%90%89%E6%96%AF%23"
-    },
-    {
-      "rank": 37,
       "word": "张凌赫跨年舞台唱玻璃",
-      "hot": 204888,
+      "hot": 141623,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798591519,
-      "rank_delta": 2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%94%B1%E7%8E%BB%E7%92%83%23"
     },
     {
-      "rank": 38,
-      "word": "杜兰特称被交易到黄蜂雄鹿就退役",
-      "hot": 195575,
-      "label": "新",
-      "category": "体育",
-      "onboard_time": 1798589419,
-      "rank_delta": -19,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%9C%E5%85%B0%E7%89%B9%E7%A7%B0%E8%A2%AB%E4%BA%A4%E6%98%93%E5%88%B0%E9%BB%84%E8%9C%82%E9%9B%84%E9%B9%BF%E5%B0%B1%E9%80%80%E5%BD%B9%23"
-    },
-    {
-      "rank": 39,
-      "word": "Anthropic工程师致歉",
-      "hot": 194970,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798592301,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%87%B4%E6%AD%89%23"
-    },
-    {
-      "rank": 40,
+      "rank": 37,
       "word": "爷爷被爷爷的爷爷教育了",
-      "hot": 194649,
+      "hot": 141586,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798556422,
-      "rank_delta": -2,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E8%A2%AB%E7%88%B7%E7%88%B7%E7%9A%84%E7%88%B7%E7%88%B7%E6%95%99%E8%82%B2%E4%BA%86%23"
     },
     {
-      "rank": 41,
+      "rank": 38,
+      "word": "长白头发可能是身体在保护你",
+      "hot": 141503,
+      "label": "",
+      "category": "健康医疗",
+      "onboard_time": 1798551382,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%99%BD%E5%A4%B4%E5%8F%91%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E4%BF%9D%E6%8A%A4%E4%BD%A0%23"
+    },
+    {
+      "rank": 39,
+      "word": "奇才还在寻求交易波尔津吉斯",
+      "hot": 141427,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798591819,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%87%E6%89%8D%E8%BF%98%E5%9C%A8%E5%AF%BB%E6%B1%82%E4%BA%A4%E6%98%93%E6%B3%A2%E5%B0%94%E6%B4%A5%E5%90%89%E6%96%AF%23"
+    },
+    {
+      "rank": 40,
       "word": "SK艾特浪花辞树",
-      "hot": 177830,
+      "hot": 141291,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798591581,
@@ -463,102 +452,113 @@
       "url": "https://s.weibo.com/weibo?q=%23SK%E8%89%BE%E7%89%B9%E6%B5%AA%E8%8A%B1%E8%BE%9E%E6%A0%91%23"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "word": "周深四个月把橘猫养成橘猪",
-      "hot": 164905,
+      "hot": 141210,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798558761,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%8A%8A%E6%A9%98%E7%8C%AB%E5%85%BB%E6%88%90%E6%A9%98%E7%8C%AA%23"
     },
     {
+      "rank": 42,
+      "word": "田曦薇陈星旭执金钗班底好强大",
+      "hot": 141191,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798586538,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E9%99%88%E6%98%9F%E6%97%AD%E6%89%A7%E9%87%91%E9%92%97%E7%8F%AD%E5%BA%95%E5%A5%BD%E5%BC%BA%E5%A4%A7%23"
+    },
+    {
       "rank": 43,
       "word": "养猫后发现自己像讨厌的家长",
-      "hot": 134914,
+      "hot": 141121,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798569856,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%85%BB%E7%8C%AB%E5%90%8E%E5%8F%91%E7%8E%B0%E8%87%AA%E5%B7%B1%E5%83%8F%E8%AE%A8%E5%8E%8C%E7%9A%84%E5%AE%B6%E9%95%BF%23"
     },
     {
       "rank": 44,
-      "word": "田曦薇陈星旭执金钗班底好强大",
-      "hot": 130831,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798586538,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E9%99%88%E6%98%9F%E6%97%AD%E6%89%A7%E9%87%91%E9%92%97%E7%8F%AD%E5%BA%95%E5%A5%BD%E5%BC%BA%E5%A4%A7%23"
-    },
-    {
-      "rank": 45,
-      "word": "美图秀秀借35000还42000",
-      "hot": 124763,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798591641,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BE%E7%A7%80%E7%A7%80%E5%80%9F35000%E8%BF%9842000%23"
-    },
-    {
-      "rank": 46,
       "word": "青稚PEL运动会旋转桶游戏",
-      "hot": 120649,
+      "hot": 131767,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798572795,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 2,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9APEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E6%97%8B%E8%BD%AC%E6%A1%B6%E6%B8%B8%E6%88%8F%23"
     },
     {
-      "rank": 47,
-      "word": "美顺与长生4集演了国产剧20集的事",
-      "hot": 111407,
+      "rank": 45,
+      "word": "若格林加盟火箭将与杜兰特重聚",
+      "hot": 127836,
       "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798592000,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F4%E9%9B%86%E6%BC%94%E4%BA%86%E5%9B%BD%E4%BA%A7%E5%89%A720%E9%9B%86%E7%9A%84%E4%BA%8B%23"
+      "category": "体育",
+      "onboard_time": 1798592959,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%A5%E6%A0%BC%E6%9E%97%E5%8A%A0%E7%9B%9F%E7%81%AB%E7%AE%AD%E5%B0%86%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E9%87%8D%E8%81%9A%23"
     },
     {
-      "rank": 48,
-      "word": "嗯哼男版霍思燕",
-      "hot": 109730,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798548920,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%97%AF%E5%93%BC%E7%94%B7%E7%89%88%E9%9C%8D%E6%80%9D%E7%87%95%23"
-    },
-    {
-      "rank": 49,
+      "rank": 46,
       "word": "刺棠",
-      "hot": 107477,
+      "hot": 123816,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798591641,
-      "rank_delta": 1,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%88%BA%E6%A3%A0%23"
     },
     {
+      "rank": 47,
+      "word": "皮尔斯回怼追梦没那么爱你",
+      "hot": 119989,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798591641,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%B0%94%E6%96%AF%E5%9B%9E%E6%80%BC%E8%BF%BD%E6%A2%A6%E6%B2%A1%E9%82%A3%E4%B9%88%E7%88%B1%E4%BD%A0%23"
+    },
+    {
+      "rank": 48,
+      "word": "Anthropic工程师致歉",
+      "hot": 115348,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798592301,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%87%B4%E6%AD%89%23"
+    },
+    {
+      "rank": 49,
+      "word": "美顺与长生4集演了国产剧20集的事",
+      "hot": 114539,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798592000,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F4%E9%9B%86%E6%BC%94%E4%BA%86%E5%9B%BD%E4%BA%A7%E5%89%A720%E9%9B%86%E7%9A%84%E4%BA%8B%23"
+    },
+    {
       "rank": 50,
       "word": "央企增持股票稳市",
-      "hot": 107139,
+      "hot": 114461,
       "label": "",
       "category": "财经",
       "onboard_time": 1798554501,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E4%BC%81%E5%A2%9E%E6%8C%81%E8%82%A1%E7%A5%A8%E7%A8%B3%E5%B8%82%23"
     }
   ],
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "浓眉勇士",
-      "hot": 1145292,
+      "hot": 1122391,
       "label": ""
     },
     {
       "rank": 2,
       "word": "内娱拍不出的上位感AI短剧给了",
-      "hot": 833787,
+      "hot": 814446,
       "label": ""
     },
     {
       "rank": 3,
       "word": "一组数据感知中国经济发展活力",
-      "hot": 648442,
+      "hot": 670608,
       "label": ""
     },
     {
       "rank": 4,
       "word": "上班的尽头是佛系摸鱼",
-      "hot": 645960,
+      "hot": 652851,
       "label": "新"
     },
     {
       "rank": 5,
-      "word": "文科生从月薪6k到年包35万",
-      "hot": 600055,
+      "word": "17岁女孩汤泉馆过夜遭陌生男爬床",
+      "hot": 607900,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "后会友期回门宴开始录制",
-      "hot": 526275,
-      "label": "新"
+      "word": "文科生从月薪6k到年包35万",
+      "hot": 602307,
+      "label": ""
     },
     {
       "rank": 7,
-      "word": "格林明年或重返勇士",
-      "hot": 522883,
+      "word": "后会友期回门宴开始录制",
+      "hot": 509402,
       "label": "新"
     },
     {
       "rank": 8,
       "word": "长生被儿子嫌弃是傻子",
-      "hot": 519580,
+      "hot": 379183,
       "label": "新"
     },
     {
       "rank": 9,
-      "word": "160只个股跌入1元区",
-      "hot": 511867,
+      "word": "格林明年或重返勇士",
+      "hot": 379131,
       "label": "新"
     },
     {
       "rank": 10,
-      "word": "17岁女孩汤泉馆过夜遭陌生男爬床",
-      "hot": 507396,
+      "word": "160只个股跌入1元区",
+      "hot": 378505,
       "label": "新"
     },
     {
       "rank": 11,
-      "word": "网友疯狂转账致敬谭秦东医生",
-      "hot": 503101,
+      "word": "演员袁某某被判赔补拍损失2489万",
+      "hot": 377364,
       "label": "热"
     },
     {
       "rank": 12,
-      "word": "演员袁某某被判赔补拍损失2489万",
-      "hot": 498920,
+      "word": "金晨路人缘",
+      "hot": 377212,
       "label": "热"
     },
     {
       "rank": 13,
-      "word": "金晨路人缘",
-      "hot": 494477,
-      "label": "热"
+      "word": "谭秦东入职两天因舆情被辞退",
+      "hot": 376123,
+      "label": "新"
     },
     {
       "rank": 14,
-      "word": "鸿茅药酒两次组织大V参观",
-      "hot": 489699,
+      "word": "四大癫公",
+      "hot": 375381,
       "label": "新"
     },
     {
       "rank": 15,
-      "word": "四大癫公",
-      "hot": 483402,
-      "label": "新"
+      "word": "国补",
+      "hot": 374609,
+      "label": ""
     },
     {
       "rank": 16,
-      "word": "王天辰郭晓婷吻戏激烈",
-      "hot": 479581,
-      "label": ""
+      "word": "梅婷嫌在网上卖的脆皮捏捏太贵",
+      "hot": 374453,
+      "label": "新"
     },
     {
       "rank": 17,
-      "word": "国补",
-      "hot": 477524,
-      "label": ""
+      "word": "于正吐槽娱乐圈四大癫公",
+      "hot": 373419,
+      "label": "新"
     },
     {
       "rank": 18,
-      "word": "梅婷嫌在网上卖的脆皮捏捏太贵",
-      "hot": 473192,
+      "word": "上海限制网约车后黄包车复生了",
+      "hot": 372695,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "Gemini代码被盗",
-      "hot": 454677,
-      "label": "新"
+      "word": "追梦格林 买断",
+      "hot": 372093,
+      "label": ""
     },
     {
       "rank": 20,
-      "word": "于正吐槽娱乐圈四大癫公",
-      "hot": 454316,
+      "word": "Gemini代码被盗",
+      "hot": 371582,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "谭秦东入职两天因舆情被辞退",
-      "hot": 442058,
+      "word": "鸿茅药酒两次组织大V参观",
+      "hot": 370873,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "袁冰妍赔偿含788元水果费",
-      "hot": 428518,
-      "label": "新"
+      "word": "网友疯狂转账致敬谭秦东医生",
+      "hot": 370619,
+      "label": "热"
     },
     {
       "rank": 23,
       "word": "虞书欣开防火墙了",
-      "hot": 424110,
+      "hot": 369999,
       "label": "新"
     },
     {
       "rank": 24,
-      "word": "追梦格林 买断",
-      "hot": 387610,
+      "word": "袁冰妍赔偿含788元水果费",
+      "hot": 369379,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "上海限制网约车后黄包车复生了",
-      "hot": 377120,
-      "label": "新"
-    },
-    {
-      "rank": 26,
       "word": "2027燃油车退出国补",
-      "hot": 346567,
+      "hot": 319032,
       "label": ""
     },
     {
-      "rank": 27,
+      "rank": 26,
       "word": "海底捞办婚宴新人称比预制菜好吃",
-      "hot": 344288,
+      "hot": 272349,
       "label": "新"
     },
     {
+      "rank": 27,
+      "word": "王天辰郭晓婷吻戏激烈",
+      "hot": 199339,
+      "label": ""
+    },
+    {
       "rank": 28,
-      "word": "鲁比奥因古巴军事行动被传唤",
-      "hot": 337867,
+      "word": "喜羊羊为何没成春晚吉祥物",
+      "hot": 157313,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "喜羊羊为何没成春晚吉祥物",
-      "hot": 330237,
+      "word": "鲁比奥因古巴军事行动被传唤",
+      "hot": 142173,
       "label": ""
     },
     {
       "rank": 30,
       "word": "AI越来越聪明我们咋越来越忙",
-      "hot": 324935,
+      "hot": 142173,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "好多人对李现警校生羡慕嫉妒恨",
-      "hot": 320426,
-      "label": ""
+      "word": "于正说的娱乐圈四大颠公是谁",
+      "hot": 142062,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "被举报吃空饷教师旷工58天",
-      "hot": 311563,
+      "word": "好多人对李现警校生羡慕嫉妒恨",
+      "hot": 141966,
       "label": ""
     },
     {
       "rank": 33,
-      "word": "于正说的娱乐圈四大颠公是谁",
-      "hot": 286006,
-      "label": "新"
+      "word": "被举报吃空饷教师旷工58天",
+      "hot": 141869,
+      "label": ""
     },
     {
       "rank": 34,
       "word": "2027年手机国补正式退出",
-      "hot": 276484,
+      "hot": 141803,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "长白头发可能是身体在保护你",
-      "hot": 218549,
-      "label": ""
+      "word": "美图秀秀借35000还42000",
+      "hot": 141734,
+      "label": "新"
     },
     {
       "rank": 36,
-      "word": "奇才还在寻求交易波尔津吉斯",
-      "hot": 212942,
+      "word": "张凌赫跨年舞台唱玻璃",
+      "hot": 141623,
       "label": "新"
     },
     {
       "rank": 37,
-      "word": "张凌赫跨年舞台唱玻璃",
-      "hot": 204888,
-      "label": "新"
+      "word": "爷爷被爷爷的爷爷教育了",
+      "hot": 141586,
+      "label": ""
     },
     {
       "rank": 38,
-      "word": "杜兰特称被交易到黄蜂雄鹿就退役",
-      "hot": 195575,
-      "label": "新"
+      "word": "长白头发可能是身体在保护你",
+      "hot": 141503,
+      "label": ""
     },
     {
       "rank": 39,
-      "word": "Anthropic工程师致歉",
-      "hot": 194970,
+      "word": "奇才还在寻求交易波尔津吉斯",
+      "hot": 141427,
       "label": "新"
     },
     {
       "rank": 40,
-      "word": "爷爷被爷爷的爷爷教育了",
-      "hot": 194649,
-      "label": ""
-    },
-    {
-      "rank": 41,
       "word": "SK艾特浪花辞树",
-      "hot": 177830,
+      "hot": 141291,
       "label": "新"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "word": "周深四个月把橘猫养成橘猪",
-      "hot": 164905,
+      "hot": 141210,
+      "label": ""
+    },
+    {
+      "rank": 42,
+      "word": "田曦薇陈星旭执金钗班底好强大",
+      "hot": 141191,
       "label": ""
     },
     {
       "rank": 43,
       "word": "养猫后发现自己像讨厌的家长",
-      "hot": 134914,
+      "hot": 141121,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "田曦薇陈星旭执金钗班底好强大",
-      "hot": 130831,
+      "word": "青稚PEL运动会旋转桶游戏",
+      "hot": 131767,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "美图秀秀借35000还42000",
-      "hot": 124763,
+      "word": "若格林加盟火箭将与杜兰特重聚",
+      "hot": 127836,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "青稚PEL运动会旋转桶游戏",
-      "hot": 120649,
-      "label": ""
+      "word": "刺棠",
+      "hot": 123816,
+      "label": "新"
     },
     {
       "rank": 47,
-      "word": "美顺与长生4集演了国产剧20集的事",
-      "hot": 111407,
+      "word": "皮尔斯回怼追梦没那么爱你",
+      "hot": 119989,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "嗯哼男版霍思燕",
-      "hot": 109730,
-      "label": ""
+      "word": "Anthropic工程师致歉",
+      "hot": 115348,
+      "label": "新"
     },
     {
       "rank": 49,
-      "word": "刺棠",
-      "hot": 107477,
+      "word": "美顺与长生4集演了国产剧20集的事",
+      "hot": 114539,
       "label": "新"
     },
     {
       "rank": 50,
       "word": "央企增持股票稳市",
-      "hot": 107139,
+      "hot": 114461,
       "label": ""
     }
   ]
