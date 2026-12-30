@@ -95,24 +95,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --no-tags origin main || echo "latest main 拉取失败，只能对齐 checkout 时的版本"
           align_history
-          git add $DATA_FILES
-          git commit -m "Update public snapshots [skip ci]"
-          for i in 1 2 3 4; do
-            git fetch origin main
-            if ! git merge -X ours --no-edit origin/main; then
-              git merge --abort 2>/dev/null || true
-              sleep 5
-              continue
-            fi
-            # -X ours 冲突时偏向本地，刚并进来的 main 采样点可能又被吃掉，推之前再对齐一次。
-            align_history
-            git add $DATA_FILES
-            if ! git diff --cached --quiet; then
-              git commit -m "Reconcile heatHistory with main [skip ci]" || true
-            fi
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            sleep 5
-          done
-          exit 1
+          # 交给 scripts/commit-data.sh：先 commit，再 fetch + pull --rebase 后 push；
+          # 冲突时列出冲突文件并让作业失败，不再用 -X ours 静默吃掉远端更新的采样点。
+          MSG="Update public snapshots [skip ci]" bash scripts/commit-data.sh $DATA_FILES

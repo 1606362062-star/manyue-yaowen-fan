@@ -962,6 +962,10 @@
     color: var(--site-muted);
   }
   footer p { margin: 0; }
+  /* 后台入口保留但压低视觉权重：页脚小字、默认半透明，不再像一个对外按钮。 */
+  .site-admin { margin-top: 4px; font-size: 11px; opacity: .45; }
+  .site-admin:hover, .site-admin:focus-within { opacity: .9; }
+  .site-admin a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
 
   /* ---------- Responsive ---------- */
   @media (min-width: 620px) {
@@ -5299,6 +5303,19 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
 })();
 </script>
 <script>
+  /* 远端 JSON 与后台可写字段里的链接统一过协议白名单，
+     防止 javascript: / data: 这类协议在点击瞬间被执行；非法值回落成 "#"。 */
+  function safeHref(value, fallback) {
+    var raw = String(value == null ? '' : value).trim();
+    var off = (arguments.length > 1 && fallback != null) ? fallback : '#';
+    if (!raw) return off;
+    if (/^(?:https?:|mailto:|tel:)/i.test(raw)) return raw;
+    if (raw.slice(0, 2) === '//') return off;
+    if (/^[#./]/.test(raw)) return raw;
+    if (/^[A-Za-z][A-Za-z0-9+.-]*:/.test(raw)) return off;
+    return raw;
+  }
+
 (function () {
   'use strict';
 
@@ -8622,7 +8639,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       });
     }
     return Promise.all([
-      readJson(GOALS_URL),
+      /* goals.json 一次 404 不能连带整块看板：失败时沿用上一次的缓存（首屏没有缓存则为 null，只让任务卡空着）。 */
+      readJson(GOALS_URL).catch(function () { return goalsCache; }),
       readJson(IQIYI_METRICS_URL).catch(function () { return null; }),
       readJson(MANGO_METRICS_URL).catch(function () { return null; }),
       readJson(BROADCAST_HEAT_URL).catch(function () { return null; }),
@@ -9323,7 +9341,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     }
     if (url) {
       var link = document.createElement('a');
-      link.href = url;
+      link.href = safeHref(url);
       link.target = '_blank';
       link.rel = 'noopener';
       link.textContent = source;
@@ -9387,7 +9405,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     }
     if (noteEl && item.note) noteEl.textContent = item.note;
     if (linkEl) {
-      if (item.link) linkEl.href = item.link;
+      if (item.link) linkEl.href = safeHref(item.link);
       if (item.link_text) linkEl.textContent = item.link_text;
     }
     if (updatedEl) {
@@ -9399,7 +9417,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           var link = document.createElement('a');
           link.textContent = src.name || '未标注';
           if (src.url) {
-            link.href = src.url;
+            link.href = safeHref(src.url);
             link.target = '_blank';
             link.rel = 'noopener';
           }
@@ -9426,7 +9444,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       textEl.textContent = item.text || '';
       textEl.hidden = !textEl.textContent;
     }
-    if (linkEl && item.link) linkEl.href = item.link;
+    if (linkEl && item.link) linkEl.href = safeHref(item.link);
     row.classList.toggle('is-stale', item.has_update === false);
   }
   /* ---------- Today's variety notice (in-page only) ---------- */
@@ -9537,7 +9555,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       if (item.link) {
         var link = document.createElement('a');
         link.className = 'notice-item-link';
-        link.href = item.link;
+        link.href = safeHref(item.link);
         link.target = '_blank';
         link.rel = 'noopener';
         link.textContent = '单独打开';
@@ -9548,7 +9566,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var firstLink = items.filter(function (item) { return item.link; })[0];
     if (go) {
       if (firstLink) {
-        go.href = firstLink.link;
+        go.href = safeHref(firstLink.link);
         go.hidden = false;
       } else {
         go.hidden = true;
@@ -9589,7 +9607,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           textEl.title = String(account.latest.text || '');
         }
         if (linkEl && account.latest.url) {
-          linkEl.href = account.latest.url;
+          linkEl.href = safeHref(account.latest.url);
           syncWeiboApp(linkEl, account.uid ? 'https://m.weibo.cn/u/' + account.uid : account.latest.url);
         }
         row.classList.remove('is-stale');
@@ -9601,7 +9619,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           textEl.title = String(account.latest.text || '');
         }
         if (linkEl && account.latest.url) {
-          linkEl.href = account.latest.url;
+          linkEl.href = safeHref(account.latest.url);
           syncWeiboApp(linkEl, account.uid ? 'https://m.weibo.cn/u/' + account.uid : account.latest.url);
         }
         row.classList.add('is-stale');
@@ -9669,7 +9687,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         textEl.textContent = hasNew ? ('更新了（作品 ' + count + '）') : '';
         textEl.hidden = !hasNew;
       }
-      if (linkEl && data.meta && data.meta.profile_url) linkEl.href = data.meta.profile_url;
+      if (linkEl && data.meta && data.meta.profile_url) linkEl.href = safeHref(data.meta.profile_url);
       row.classList.remove('is-stale');
     }
     updateLetterNote();
@@ -9758,7 +9776,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
           lag = Date.now() - ts > 90 * 60 * 1000;
         }
       }
-      return '<a class="tp-row" href="' + esc(row.url || '#') + '" target="_blank" rel="noopener">' +
+      return '<a class="tp-row" href="' + esc(safeHref(row.url, '#')) + '" target="_blank" rel="noopener">' +
         '<span class="tp-name">' + esc(row.source || '') + '<i>' + esc(row.board || '') + '</i></span>' +
         '<span class="tp-value' + (value ? '' : ' is-empty') + '">' + (value ? esc(value) : '未上榜') + '</span>' +
         (lag ? '<span class="tp-lag" title="这个来源超过 90 分钟没有新数据，页面保留上一次数值">数据延迟</span>' : '') +
@@ -10200,7 +10218,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         if (authorEl) authorEl.textContent = (post.screen_name || '微博') + ' · 微博';
         if (linkEl) {
           if (post.url) {
-            linkEl.setAttribute('href', post.url);
+            linkEl.setAttribute('href', safeHref(post.url));
             linkEl.hidden = false;
           } else {
             linkEl.hidden = true;
@@ -10543,7 +10561,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (postEl && postMetaEl && postTextEl) {
       if (featured) {
         postEl.hidden = false;
-        if (featured.url) postEl.href = featured.url;
+        if (featured.url) postEl.href = safeHref(featured.url);
         else postEl.removeAttribute('href');
         postMetaEl.textContent = '微博 · ' + featured.account + ' · ' + focusStamp(featured.published) + ' ↗';
         postTextEl.textContent = featured.text;
@@ -10647,7 +10665,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       bodyEl.appendChild(ul);
     }
     if (sourceEl) {
-      if (sourceUrl) sourceEl.href = sourceUrl;
+      if (sourceUrl) sourceEl.href = safeHref(sourceUrl);
       if (sourceName) sourceEl.textContent = sourceName + ' ↗';
     }
     return rows.length;
@@ -10752,7 +10770,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         }
         if (sourceEl) {
           if (/^https?:\/\//i.test(String(topic.url || ''))) {
-            sourceEl.setAttribute('href', String(topic.url));
+            sourceEl.setAttribute('href', safeHref(String(topic.url)));
             sourceEl.setAttribute('target', '_blank');
             sourceEl.setAttribute('rel', 'noopener');
             sourceEl.textContent = '↗';
@@ -10875,7 +10893,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var link = document.createElement('a');
     link.className = 'song-link';
     if (/^https?:\/\//i.test(String(data.url || ''))) {
-      link.href = data.url;
+      link.href = safeHref(data.url);
       link.target = '_blank';
       link.rel = 'noopener';
       link.textContent = '↗';
@@ -11118,7 +11136,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
             var row = document.createElement(eventUrl ? 'a' : 'div');
             row.className = 'mev-topic';
             if (eventUrl) {
-              row.href = eventUrl;
+              row.href = safeHref(eventUrl);
               row.target = '_blank';
               row.rel = 'noopener';
             }
@@ -11208,12 +11226,12 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
 
     if (sourceEl) {
       if (events.length) {
-        sourceEl.href = (eventEntry && eventEntry.meta && eventEntry.meta.source_url) ||
+        sourceEl.href = safeHref((eventEntry && eventEntry.meta && eventEntry.meta.source_url) ||
           SELECTED_HOT_EVENT_URLS[show.id] ||
-          'https://piaofang.maoyan.com/i/tv/1607387/event?barTheme=401D1D';
+          'https://piaofang.maoyan.com/i/tv/1607387/event?barTheme=401D1D');
         sourceEl.textContent = '猫眼专业版 ↗';
       } else {
-        if (maoyan.source_url) sourceEl.href = maoyan.source_url;
+        if (maoyan.source_url) sourceEl.href = safeHref(maoyan.source_url);
         sourceEl.textContent = '猫眼专业版 · 综艺榜 ↗';
       }
     }
@@ -11350,7 +11368,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var link = document.createElement('a');
     link.className = 'hotrise-word';
     link.textContent = item.word;
-    link.href = webUrl;
+    link.href = safeHref(webUrl);
     if (appUrl) {
       link.setAttribute('data-app', appUrl);
     } else {
@@ -11388,7 +11406,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
 
     var jump = document.createElement('a');
     jump.className = 'hotrise-jump';
-    jump.href = webUrl;
+    jump.href = safeHref(webUrl);
     if (appUrl) {
       jump.setAttribute('data-app', appUrl);
     } else {
@@ -12241,7 +12259,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         '<div class="goal-admin-item-top"><strong>' + esc(String(row.title || '未命名任务')) +
           '</strong><span class="goal-admin-state ' + state.kind + '">' + state.label + '</span></div>' +
         '<p class="goal-admin-item-meta">' + esc(meta) + '</p>' +
-        (url ? '<a class="goal-admin-item-link" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a>' : '') +
+        (url ? '<a class="goal-admin-item-link" href="' + esc(safeHref(url)) + '" target="_blank" rel="noopener">' + esc(url) + '</a>' : '') +
         '<div class="goal-admin-item-actions">' +
           '<button type="button" data-goal-edit="' + esc(id) + '">编辑</button>' +
           '<button type="button" data-goal-toggle="' + esc(id) + '">' + (row.active === false ? '上架' : '下架') + '</button>' +
@@ -12958,7 +12976,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       textEl.textContent = '';
       if (href) {
         var a = document.createElement('a');
-        a.href = href;
+        a.href = safeHref(href);
         a.target = '_blank';
         a.rel = 'noopener';
         a.textContent = text;
@@ -13243,7 +13261,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (!images || !images.length) return;
     lastFocus = document.activeElement;
     title.textContent = name || '教程';
-    open.href = images[0].src;
+    open.href = safeHref(images[0].src);
     body.innerHTML = images.map(function (item) {
       var label = item.label ? '<figcaption>' + escHtml(item.label) + '</figcaption>' : '';
       return '<figure class="routine-viewer-item">' +

@@ -44,18 +44,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add topic-plays.json
-          git commit -m "Update topic plays snapshot [skip ci]"
-          for i in 1 2 3 4; do
-            git fetch origin main
-            if ! git merge -X ours --no-edit origin/main; then
-              git merge --abort 2>/dev/null || true
-              sleep 5
-              continue
-            fi
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            sleep 5
-          done
-          exit 1
+          # 交给 scripts/commit-data.sh：先 commit，再 fetch + pull --rebase 后 push；
+          # 冲突时列出冲突文件并让作业失败，不再用 -X ours 静默吃掉远端更新的采样点。
+          MSG="Update topic plays snapshot [skip ci]" bash scripts/commit-data.sh topic-plays.json
