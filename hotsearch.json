@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-30T12:10:25.471Z",
+    "checked_at": "2026-12-30T12:20:24.525Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-30T12:00:26.502Z",
+    "previous_checked_at": "2026-12-30T12:10:25.471Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "女子公筷吃散装区面食超市整盆销毁",
-      "hot": 1123268,
+      "hot": 1123813,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798622243,
@@ -25,18 +25,18 @@
     {
       "rank": 2,
       "word": "小米机器人洗衣叠衣超25分钟",
-      "hot": 788810,
+      "hot": 796326,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798629684,
-      "rank_delta": 6,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F%23"
     },
     {
       "rank": 3,
       "word": "China热词照见开放中国",
-      "hot": 633800,
+      "hot": 665787,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798620262,
@@ -46,85 +46,85 @@
     },
     {
       "rank": 4,
+      "word": "小米",
+      "hot": 654778,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798623501,
+      "rank_delta": 11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%23"
+    },
+    {
+      "rank": 5,
       "word": "美团因拼好饭违规被罚200万",
-      "hot": 400440,
+      "hot": 605073,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798626805,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%A2%E5%9B%A0%E6%8B%BC%E5%A5%BD%E9%A5%AD%E8%BF%9D%E8%A7%84%E8%A2%AB%E7%BD%9A200%E4%B8%87%23"
     },
     {
-      "rank": 5,
-      "word": "白虎宫百万吞咽功能受损",
-      "hot": 395807,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798614981,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23"
-    },
-    {
       "rank": 6,
-      "word": "央视跨年阵容官宣",
-      "hot": 391108,
-      "label": "沸",
-      "category": "综艺",
-      "onboard_time": 1798613782,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23"
-    },
-    {
-      "rank": 7,
       "word": "琉玄说许飞根本就不惨",
-      "hot": 387572,
+      "hot": 585567,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798626504,
-      "rank_delta": 11,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%90%89%E7%8E%84%E8%AF%B4%E8%AE%B8%E9%A3%9E%E6%A0%B9%E6%9C%AC%E5%B0%B1%E4%B8%8D%E6%83%A8%23"
     },
     {
+      "rank": 7,
+      "word": "央视跨年阵容官宣",
+      "hot": 566572,
+      "label": "沸",
+      "category": "综艺",
+      "onboard_time": 1798613782,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23"
+    },
+    {
       "rank": 8,
+      "word": "白虎宫百万吞咽功能受损",
+      "hot": 529711,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798614981,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23"
+    },
+    {
+      "rank": 9,
+      "word": "美顺与长生作者没等到开播",
+      "hot": 488896,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798631663,
+      "rank_delta": 11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD%23"
+    },
+    {
+      "rank": 10,
       "word": "洪磊任外交部副部长",
-      "hot": 382786,
+      "hot": 477824,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798626324,
-      "rank_delta": 1,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%23"
     },
     {
-      "rank": 9,
-      "word": "福建省纪委原书记魏晓奎被查",
-      "hot": 377717,
-      "label": "",
-      "category": "国内时政",
-      "onboard_time": 1798619243,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5%23"
-    },
-    {
-      "rank": 10,
-      "word": "PEL运动会第一名四班",
-      "hot": 374800,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798631183,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%AC%AC%E4%B8%80%E5%90%8D%E5%9B%9B%E7%8F%AD%23"
-    },
-    {
       "rank": 11,
       "word": "爆料人还在锤孙怡",
-      "hot": 16383648,
+      "hot": 17329393,
       "label": "爆",
       "category": "艺人",
       "onboard_time": 1798629262,
@@ -134,217 +134,217 @@
     },
     {
       "rank": 12,
-      "word": "妈妈每月给女儿3000不催婚",
-      "hot": 362428,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798626023,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A%23"
+      "word": "吴宜泽回应",
+      "hot": 412512,
+      "label": "新",
+      "category": "艺人,体育",
+      "onboard_time": 1798632925,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%9B%9E%E5%BA%94%23"
     },
     {
       "rank": 13,
       "word": "张凌赫年年都有妈妈牌毛衣",
-      "hot": 362311,
+      "hot": 389727,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798620561,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%B9%B4%E5%B9%B4%E9%83%BD%E6%9C%89%E5%A6%88%E5%A6%88%E7%89%8C%E6%AF%9B%E8%A1%A3%23"
     },
     {
       "rank": 14,
-      "word": "谭秦东案办案民警处理结果未公开",
-      "hot": 361155,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798630163,
+      "word": "妈妈每月给女儿3000不催婚",
+      "hot": 384777,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798626023,
       "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%A1%88%E5%8A%9E%E6%A1%88%E6%B0%91%E8%AD%A6%E5%A4%84%E7%90%86%E7%BB%93%E6%9E%9C%E6%9C%AA%E5%85%AC%E5%BC%80%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A%23"
     },
     {
       "rank": 15,
-      "word": "小米",
-      "hot": 350627,
+      "word": "福建省纪委原书记魏晓奎被查",
+      "hot": 384762,
       "label": "",
-      "category": "互联网",
-      "onboard_time": 1798623501,
-      "rank_delta": -10,
+      "category": "国内时政",
+      "onboard_time": 1798619243,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5%23"
     },
     {
       "rank": 16,
-      "word": "孙怡回应与吴宜泽的恋情",
-      "hot": 10052195,
-      "label": "爆",
+      "word": "孙怡留痕时间",
+      "hot": 384513,
+      "label": "新",
       "category": "艺人",
-      "onboard_time": 1798625184,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%9A%84%E6%81%8B%E6%83%85%23"
+      "onboard_time": 1798632925,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E7%95%99%E7%97%95%E6%97%B6%E9%97%B4%23"
     },
     {
       "rank": 17,
+      "word": "吴宜泽是谁",
+      "hot": 384051,
+      "label": "新",
+      "category": "艺人,体育",
+      "onboard_time": 1798632502,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%98%AF%E8%B0%81%23"
+    },
+    {
+      "rank": 18,
       "word": "爽全曝青稚机场走V被临时加价2万",
-      "hot": 336991,
+      "hot": 383934,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798629923,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%BD%E5%85%A8%E6%9B%9D%E9%9D%92%E7%A8%9A%E6%9C%BA%E5%9C%BA%E8%B5%B0V%E8%A2%AB%E4%B8%B4%E6%97%B6%E5%8A%A0%E4%BB%B72%E4%B8%87%23"
     },
     {
-      "rank": 18,
+      "rank": 19,
+      "word": "90岁老人把60岁子女熬干了",
+      "hot": 383540,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798616963,
+      "rank_delta": 14,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2390%E5%B2%81%E8%80%81%E4%BA%BA%E6%8A%8A60%E5%B2%81%E5%AD%90%E5%A5%B3%E7%86%AC%E5%B9%B2%E4%BA%86%23"
+    },
+    {
+      "rank": 20,
       "word": "A股反转日",
-      "hot": 336611,
+      "hot": 383413,
       "label": "",
       "category": "财经",
       "onboard_time": 1798619961,
-      "rank_delta": 12,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%8F%8D%E8%BD%AC%E6%97%A5%23"
     },
     {
-      "rank": 19,
-      "word": "陈晓为角色瘦了20斤",
-      "hot": 336537,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798631483,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E6%99%93%E4%B8%BA%E8%A7%92%E8%89%B2%E7%98%A6%E4%BA%8620%E6%96%A4%23"
-    },
-    {
-      "rank": 20,
-      "word": "美顺与长生作者没等到开播",
-      "hot": 336039,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798631663,
-      "rank_delta": 19,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD%23"
-    },
-    {
       "rank": 21,
       "word": "三星堆时间管理中",
-      "hot": 335521,
+      "hot": 383036,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798631062,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E6%98%9F%E5%A0%86%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86%E4%B8%AD%23"
     },
     {
       "rank": 22,
+      "word": "谭秦东案办案民警处理结果未公开",
+      "hot": 382833,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798630163,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%A1%88%E5%8A%9E%E6%A1%88%E6%B0%91%E8%AD%A6%E5%A4%84%E7%90%86%E7%BB%93%E6%9E%9C%E6%9C%AA%E5%85%AC%E5%BC%80%23"
+    },
+    {
+      "rank": 23,
       "word": "李嘉格与男友领证",
-      "hot": 335352,
+      "hot": 382570,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798611201,
-      "rank_delta": 2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%98%89%E6%A0%BC%E4%B8%8E%E7%94%B7%E5%8F%8B%E9%A2%86%E8%AF%81%23"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
-      "hot": 335054,
+      "hot": 382494,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798626923,
-      "rank_delta": -8,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E9%BB%91%E5%B1%8F%E4%BB%85%E5%89%A9%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%B8%96%E6%96%87%23"
     },
     {
-      "rank": 24,
-      "word": "吴宜泽是谁",
-      "hot": 324805,
-      "label": "新",
-      "category": "艺人,体育",
-      "onboard_time": 1798632502,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%98%AF%E8%B0%81%23"
-    },
-    {
       "rank": 25,
-      "word": "沈腾贾冰早就提醒金晨祸从口出",
-      "hot": 299670,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798604842,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23"
-    },
-    {
-      "rank": 26,
-      "word": "明星非正式跨年派对红包雨",
-      "hot": 299047,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798619362,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E9%9D%9E%E6%AD%A3%E5%BC%8F%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%AF%B9%E7%BA%A2%E5%8C%85%E9%9B%A8%23"
-    },
-    {
-      "rank": 27,
-      "word": "上海地震",
-      "hot": 298338,
-      "label": "新",
-      "category": "突发/灾害",
-      "onboard_time": 1798627943,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%9C%87%23"
-    },
-    {
-      "rank": 28,
-      "word": "王一博的新年惊喜",
-      "hot": 297793,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798628903,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E6%96%B0%E5%B9%B4%E6%83%8A%E5%96%9C%23"
-    },
-    {
-      "rank": 29,
       "word": "年度心情 别到时候抓小三抓到我了",
-      "hot": 297296,
+      "hot": 382198,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798630283,
-      "rank_delta": 5,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E5%BF%83%E6%83%85%20%E5%88%AB%E5%88%B0%E6%97%B6%E5%80%99%E6%8A%93%E5%B0%8F%E4%B8%89%E6%8A%93%E5%88%B0%E6%88%91%E4%BA%86%23"
     },
     {
-      "rank": 30,
-      "word": "多国提醒民众备现金",
-      "hot": 296571,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798604601,
-      "rank_delta": -20,
+      "rank": 26,
+      "word": "上海地震",
+      "hot": 381949,
+      "label": "新",
+      "category": "突发/灾害",
+      "onboard_time": 1798627943,
+      "rank_delta": 1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%9C%87%23"
+    },
+    {
+      "rank": 27,
+      "word": "明星非正式跨年派对红包雨",
+      "hot": 381498,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798619362,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E9%9D%9E%E6%AD%A3%E5%BC%8F%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%AF%B9%E7%BA%A2%E5%8C%85%E9%9B%A8%23"
+    },
+    {
+      "rank": 28,
+      "word": "金莎可以原谅我吗",
+      "hot": 381347,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798631603,
+      "rank_delta": 15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E8%8E%8E%E5%8F%AF%E4%BB%A5%E5%8E%9F%E8%B0%85%E6%88%91%E5%90%97%23"
+    },
+    {
+      "rank": 29,
+      "word": "金正恩称日本是和平毒瘤",
+      "hot": 381129,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798627764,
+      "rank_delta": 17,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%98%AF%E5%92%8C%E5%B9%B3%E6%AF%92%E7%98%A4%23"
+    },
+    {
+      "rank": 30,
+      "word": "易烊千玺央视跨年官宣",
+      "hot": 380927,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798624042,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E5%AE%98%E5%AE%A3%23"
     },
     {
       "rank": 31,
       "word": "曝刘浩存王安宇恋情",
-      "hot": 295854,
+      "hot": 380621,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798617322,
@@ -354,513 +354,513 @@
     },
     {
       "rank": 32,
-      "word": "白小纯跨年翻牌CP粉",
-      "hot": 295550,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798632564,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B7%A8%E5%B9%B4%E7%BF%BB%E7%89%8CCP%E7%B2%89%23"
-    },
-    {
-      "rank": 33,
-      "word": "90岁老人把60岁子女熬干了",
-      "hot": 294337,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798616963,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2390%E5%B2%81%E8%80%81%E4%BA%BA%E6%8A%8A60%E5%B2%81%E5%AD%90%E5%A5%B3%E7%86%AC%E5%B9%B2%E4%BA%86%23"
-    },
-    {
-      "rank": 34,
       "word": "国家队出手了",
-      "hot": 293657,
+      "hot": 380348,
       "label": "新",
       "category": "财经",
       "onboard_time": 1798629622,
-      "rank_delta": -2,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E9%98%9F%E5%87%BA%E6%89%8B%E4%BA%86%23"
     },
     {
-      "rank": 35,
-      "word": "九尾宁可被清华北大的喷",
-      "hot": 293526,
+      "rank": 33,
+      "word": "小麦本赛季第一个五杀",
+      "hot": 380057,
       "label": "新",
       "category": "电竞",
-      "onboard_time": 1798628182,
-      "rank_delta": -2,
+      "onboard_time": 1798633045,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E9%BA%A6%E6%9C%AC%E8%B5%9B%E5%AD%A3%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BA%94%E6%9D%80%23"
+    },
+    {
+      "rank": 34,
+      "word": "王一博的新年惊喜",
+      "hot": 379844,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798628903,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%81%E5%8F%AF%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%8C%97%E5%A4%A7%E7%9A%84%E5%96%B7%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E6%96%B0%E5%B9%B4%E6%83%8A%E5%96%9C%23"
+    },
+    {
+      "rank": 35,
+      "word": "野桃 会不会有一天",
+      "hot": 379462,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798632502,
+      "rank_delta": 10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%8E%E6%A1%83%20%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%9C%89%E4%B8%80%E5%A4%A9%23"
     },
     {
       "rank": 36,
+      "word": "沈腾贾冰早就提醒金晨祸从口出",
+      "hot": 379276,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798604842,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23"
+    },
+    {
+      "rank": 37,
       "word": "智能手表的好处被严重低估了",
-      "hot": 292415,
+      "hot": 379070,
       "label": "新",
       "category": "数码",
       "onboard_time": 1798629384,
-      "rank_delta": 5,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E8%83%BD%E6%89%8B%E8%A1%A8%E7%9A%84%E5%A5%BD%E5%A4%84%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
     },
     {
-      "rank": 37,
+      "rank": 38,
+      "word": "九尾宁可被清华北大的喷",
+      "hot": 378767,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798628182,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%81%E5%8F%AF%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%8C%97%E5%A4%A7%E7%9A%84%E5%96%B7%23"
+    },
+    {
+      "rank": 39,
+      "word": "2026年被严重低估的家电",
+      "hot": 378549,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798632925,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E7%9A%84%E5%AE%B6%E7%94%B5%23"
+    },
+    {
+      "rank": 40,
       "word": "纯稚跨年名单像结婚",
-      "hot": 291757,
+      "hot": 378257,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798630523,
-      "rank_delta": -2,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9A%E8%B7%A8%E5%B9%B4%E5%90%8D%E5%8D%95%E5%83%8F%E7%BB%93%E5%A9%9A%23"
     },
     {
-      "rank": 38,
-      "word": "陈晓最长禁食72小时",
-      "hot": 291168,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798630882,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E6%99%93%E6%9C%80%E9%95%BF%E7%A6%81%E9%A3%9F72%E5%B0%8F%E6%97%B6%23"
-    },
-    {
-      "rank": 39,
-      "word": "为什么有的人手机一看就很有活力",
-      "hot": 290535,
-      "label": "新",
-      "category": "数码",
-      "onboard_time": 1798630643,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E7%9A%84%E4%BA%BA%E6%89%8B%E6%9C%BA%E4%B8%80%E7%9C%8B%E5%B0%B1%E5%BE%88%E6%9C%89%E6%B4%BB%E5%8A%9B%23"
-    },
-    {
-      "rank": 40,
+      "rank": 41,
       "word": "跨年红包分组",
-      "hot": 289789,
+      "hot": 377949,
       "label": "",
       "category": "作品衍生",
       "onboard_time": 1798620202,
-      "rank_delta": 2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85%E5%88%86%E7%BB%84%23"
     },
     {
-      "rank": 41,
-      "word": "纯稚cp粉拿到白小纯的大结果了",
-      "hot": 289083,
-      "label": "",
-      "category": "综艺,电竞",
-      "onboard_time": 1798620561,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9Acp%E7%B2%89%E6%8B%BF%E5%88%B0%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86%23"
-    },
-    {
       "rank": 42,
-      "word": "敦煌文旅喊话迪丽热巴",
-      "hot": 288445,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798621222,
-      "rank_delta": -6,
+      "word": "为什么有的人手机一看就很有活力",
+      "hot": 377894,
+      "label": "新",
+      "category": "数码",
+      "onboard_time": 1798630643,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%95%A6%E7%85%8C%E6%96%87%E6%97%85%E5%96%8A%E8%AF%9D%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E7%9A%84%E4%BA%BA%E6%89%8B%E6%9C%BA%E4%B8%80%E7%9C%8B%E5%B0%B1%E5%BE%88%E6%9C%89%E6%B4%BB%E5%8A%9B%23"
     },
     {
       "rank": 43,
-      "word": "金莎可以原谅我吗",
-      "hot": 288112,
+      "word": "陈晓最长禁食72小时",
+      "hot": 377470,
       "label": "新",
       "category": "艺人",
-      "onboard_time": 1798631603,
-      "rank_delta": 3,
+      "onboard_time": 1798630882,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E8%8E%8E%E5%8F%AF%E4%BB%A5%E5%8E%9F%E8%B0%85%E6%88%91%E5%90%97%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E6%99%93%E6%9C%80%E9%95%BF%E7%A6%81%E9%A3%9F72%E5%B0%8F%E6%97%B6%23"
     },
     {
       "rank": 44,
+      "word": "PEL运动会第一名四班",
+      "hot": 377291,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798631183,
+      "rank_delta": -34,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E7%AC%AC%E4%B8%80%E5%90%8D%E5%9B%9B%E7%8F%AD%23"
+    },
+    {
+      "rank": 45,
+      "word": "多国提醒民众备现金",
+      "hot": 377054,
+      "label": "",
+      "category": "财经",
+      "onboard_time": 1798604601,
+      "rank_delta": -15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23"
+    },
+    {
+      "rank": 46,
       "word": "傅园慧wave爆火后真的去学中国舞了",
-      "hot": 287476,
+      "hot": 376683,
       "label": "新",
       "category": "体育",
       "onboard_time": 1798628364,
-      "rank_delta": -1,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7wave%E7%88%86%E7%81%AB%E5%90%8E%E7%9C%9F%E7%9A%84%E5%8E%BB%E5%AD%A6%E4%B8%AD%E5%9B%BD%E8%88%9E%E4%BA%86%23"
     },
     {
-      "rank": 45,
-      "word": "野桃 会不会有一天",
-      "hot": 286664,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798632502,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%8E%E6%A1%83%20%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%9C%89%E4%B8%80%E5%A4%A9%23"
-    },
-    {
-      "rank": 46,
-      "word": "金正恩称日本是和平毒瘤",
-      "hot": 285640,
-      "label": "新",
-      "category": "国际时政",
-      "onboard_time": 1798627764,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%98%AF%E5%92%8C%E5%B9%B3%E6%AF%92%E7%98%A4%23"
-    },
-    {
       "rank": 47,
-      "word": "带状疱疹用药的黄金72小时",
-      "hot": 284965,
+      "word": "敦煌文旅喊话迪丽热巴",
+      "hot": 376469,
       "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798622661,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%8A%B6%E7%96%B1%E7%96%B9%E7%94%A8%E8%8D%AF%E7%9A%84%E9%BB%84%E9%87%9172%E5%B0%8F%E6%97%B6%23"
+      "category": "综艺",
+      "onboard_time": 1798621222,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%95%A6%E7%85%8C%E6%96%87%E6%97%85%E5%96%8A%E8%AF%9D%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%23"
     },
     {
       "rank": 48,
-      "word": "高梓淇成功求婚女友",
-      "hot": 284731,
+      "word": "纯稚cp粉拿到白小纯的大结果了",
+      "hot": 376352,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798617080,
-      "rank_delta": -29,
+      "category": "综艺,电竞",
+      "onboard_time": 1798620561,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%A2%93%E6%B7%87%E6%88%90%E5%8A%9F%E6%B1%82%E5%A9%9A%E5%A5%B3%E5%8F%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9Acp%E7%B2%89%E6%8B%BF%E5%88%B0%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86%23"
     },
     {
       "rank": 49,
-      "word": "AI发展到了可用性极高的程度",
-      "hot": 283755,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798629863,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23AI%E5%8F%91%E5%B1%95%E5%88%B0%E4%BA%86%E5%8F%AF%E7%94%A8%E6%80%A7%E6%9E%81%E9%AB%98%E7%9A%84%E7%A8%8B%E5%BA%A6%23"
-    },
-    {
-      "rank": 50,
       "word": "不是所有沙漠都能长出牛奶",
-      "hot": 283410,
+      "hot": 375983,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798628903,
-      "rank_delta": -13,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E6%B2%99%E6%BC%A0%E9%83%BD%E8%83%BD%E9%95%BF%E5%87%BA%E7%89%9B%E5%A5%B6%23"
+    },
+    {
+      "rank": 50,
+      "word": "AI发展到了可用性极高的程度",
+      "hot": 375722,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798629863,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23AI%E5%8F%91%E5%B1%95%E5%88%B0%E4%BA%86%E5%8F%AF%E7%94%A8%E6%80%A7%E6%9E%81%E9%AB%98%E7%9A%84%E7%A8%8B%E5%BA%A6%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "女子公筷吃散装区面食超市整盆销毁",
-      "hot": 1123268,
+      "hot": 1123813,
       "label": ""
     },
     {
       "rank": 2,
       "word": "小米机器人洗衣叠衣超25分钟",
-      "hot": 788810,
+      "hot": 796326,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "China热词照见开放中国",
-      "hot": 633800,
+      "hot": 665787,
       "label": ""
     },
     {
       "rank": 4,
-      "word": "美团因拼好饭违规被罚200万",
-      "hot": 400440,
+      "word": "小米",
+      "hot": 654778,
       "label": ""
     },
     {
       "rank": 5,
-      "word": "白虎宫百万吞咽功能受损",
-      "hot": 395807,
+      "word": "美团因拼好饭违规被罚200万",
+      "hot": 605073,
       "label": ""
     },
     {
       "rank": 6,
-      "word": "央视跨年阵容官宣",
-      "hot": 391108,
-      "label": "沸"
-    },
-    {
-      "rank": 7,
       "word": "琉玄说许飞根本就不惨",
-      "hot": 387572,
+      "hot": 585567,
       "label": ""
     },
     {
+      "rank": 7,
+      "word": "央视跨年阵容官宣",
+      "hot": 566572,
+      "label": "沸"
+    },
+    {
       "rank": 8,
-      "word": "洪磊任外交部副部长",
-      "hot": 382786,
+      "word": "白虎宫百万吞咽功能受损",
+      "hot": 529711,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "福建省纪委原书记魏晓奎被查",
-      "hot": 377717,
-      "label": ""
+      "word": "美顺与长生作者没等到开播",
+      "hot": 488896,
+      "label": "新"
     },
     {
       "rank": 10,
-      "word": "PEL运动会第一名四班",
-      "hot": 374800,
-      "label": "新"
+      "word": "洪磊任外交部副部长",
+      "hot": 477824,
+      "label": ""
     },
     {
       "rank": 11,
       "word": "爆料人还在锤孙怡",
-      "hot": 16383648,
+      "hot": 17329393,
       "label": "爆"
     },
     {
       "rank": 12,
-      "word": "妈妈每月给女儿3000不催婚",
-      "hot": 362428,
-      "label": ""
+      "word": "吴宜泽回应",
+      "hot": 412512,
+      "label": "新"
     },
     {
       "rank": 13,
       "word": "张凌赫年年都有妈妈牌毛衣",
-      "hot": 362311,
+      "hot": 389727,
       "label": ""
     },
     {
       "rank": 14,
-      "word": "谭秦东案办案民警处理结果未公开",
-      "hot": 361155,
-      "label": "新"
+      "word": "妈妈每月给女儿3000不催婚",
+      "hot": 384777,
+      "label": ""
     },
     {
       "rank": 15,
-      "word": "小米",
-      "hot": 350627,
+      "word": "福建省纪委原书记魏晓奎被查",
+      "hot": 384762,
       "label": ""
     },
     {
       "rank": 16,
-      "word": "孙怡回应与吴宜泽的恋情",
-      "hot": 10052195,
-      "label": "爆"
+      "word": "孙怡留痕时间",
+      "hot": 384513,
+      "label": "新"
     },
     {
       "rank": 17,
-      "word": "爽全曝青稚机场走V被临时加价2万",
-      "hot": 336991,
+      "word": "吴宜泽是谁",
+      "hot": 384051,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "A股反转日",
-      "hot": 336611,
-      "label": ""
+      "word": "爽全曝青稚机场走V被临时加价2万",
+      "hot": 383934,
+      "label": "新"
     },
     {
       "rank": 19,
-      "word": "陈晓为角色瘦了20斤",
-      "hot": 336537,
-      "label": "新"
+      "word": "90岁老人把60岁子女熬干了",
+      "hot": 383540,
+      "label": ""
     },
     {
       "rank": 20,
-      "word": "美顺与长生作者没等到开播",
-      "hot": 336039,
-      "label": "新"
+      "word": "A股反转日",
+      "hot": 383413,
+      "label": ""
     },
     {
       "rank": 21,
       "word": "三星堆时间管理中",
-      "hot": 335521,
+      "hot": 383036,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "李嘉格与男友领证",
-      "hot": 335352,
-      "label": ""
+      "word": "谭秦东案办案民警处理结果未公开",
+      "hot": 382833,
+      "label": "新"
     },
     {
       "rank": 23,
-      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
-      "hot": 335054,
+      "word": "李嘉格与男友领证",
+      "hot": 382570,
       "label": ""
     },
     {
       "rank": 24,
-      "word": "吴宜泽是谁",
-      "hot": 324805,
-      "label": "新"
+      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
+      "hot": 382494,
+      "label": ""
     },
     {
       "rank": 25,
-      "word": "沈腾贾冰早就提醒金晨祸从口出",
-      "hot": 299670,
-      "label": ""
-    },
-    {
-      "rank": 26,
-      "word": "明星非正式跨年派对红包雨",
-      "hot": 299047,
-      "label": ""
-    },
-    {
-      "rank": 27,
-      "word": "上海地震",
-      "hot": 298338,
+      "word": "年度心情 别到时候抓小三抓到我了",
+      "hot": 382198,
       "label": "新"
     },
     {
+      "rank": 26,
+      "word": "上海地震",
+      "hot": 381949,
+      "label": "新"
+    },
+    {
+      "rank": 27,
+      "word": "明星非正式跨年派对红包雨",
+      "hot": 381498,
+      "label": ""
+    },
+    {
       "rank": 28,
-      "word": "王一博的新年惊喜",
-      "hot": 297793,
+      "word": "金莎可以原谅我吗",
+      "hot": 381347,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "年度心情 别到时候抓小三抓到我了",
-      "hot": 297296,
-      "label": "新"
+      "word": "金正恩称日本是和平毒瘤",
+      "hot": 381129,
+      "label": ""
     },
     {
       "rank": 30,
-      "word": "多国提醒民众备现金",
-      "hot": 296571,
+      "word": "易烊千玺央视跨年官宣",
+      "hot": 380927,
       "label": ""
     },
     {
       "rank": 31,
       "word": "曝刘浩存王安宇恋情",
-      "hot": 295854,
+      "hot": 380621,
       "label": ""
     },
     {
       "rank": 32,
-      "word": "白小纯跨年翻牌CP粉",
-      "hot": 295550,
+      "word": "国家队出手了",
+      "hot": 380348,
       "label": "新"
     },
     {
       "rank": 33,
-      "word": "90岁老人把60岁子女熬干了",
-      "hot": 294337,
-      "label": ""
+      "word": "小麦本赛季第一个五杀",
+      "hot": 380057,
+      "label": "新"
     },
     {
       "rank": 34,
-      "word": "国家队出手了",
-      "hot": 293657,
+      "word": "王一博的新年惊喜",
+      "hot": 379844,
       "label": "新"
     },
     {
       "rank": 35,
-      "word": "九尾宁可被清华北大的喷",
-      "hot": 293526,
+      "word": "野桃 会不会有一天",
+      "hot": 379462,
       "label": "新"
     },
     {
       "rank": 36,
-      "word": "智能手表的好处被严重低估了",
-      "hot": 292415,
-      "label": "新"
+      "word": "沈腾贾冰早就提醒金晨祸从口出",
+      "hot": 379276,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "纯稚跨年名单像结婚",
-      "hot": 291757,
+      "word": "智能手表的好处被严重低估了",
+      "hot": 379070,
       "label": "新"
     },
     {
       "rank": 38,
-      "word": "陈晓最长禁食72小时",
-      "hot": 291168,
+      "word": "九尾宁可被清华北大的喷",
+      "hot": 378767,
       "label": "新"
     },
     {
       "rank": 39,
-      "word": "为什么有的人手机一看就很有活力",
-      "hot": 290535,
+      "word": "2026年被严重低估的家电",
+      "hot": 378549,
       "label": "新"
     },
     {
       "rank": 40,
-      "word": "跨年红包分组",
-      "hot": 289789,
-      "label": ""
+      "word": "纯稚跨年名单像结婚",
+      "hot": 378257,
+      "label": "新"
     },
     {
       "rank": 41,
-      "word": "纯稚cp粉拿到白小纯的大结果了",
-      "hot": 289083,
+      "word": "跨年红包分组",
+      "hot": 377949,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "敦煌文旅喊话迪丽热巴",
-      "hot": 288445,
-      "label": ""
+      "word": "为什么有的人手机一看就很有活力",
+      "hot": 377894,
+      "label": "新"
     },
     {
       "rank": 43,
-      "word": "金莎可以原谅我吗",
-      "hot": 288112,
+      "word": "陈晓最长禁食72小时",
+      "hot": 377470,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "傅园慧wave爆火后真的去学中国舞了",
-      "hot": 287476,
+      "word": "PEL运动会第一名四班",
+      "hot": 377291,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "野桃 会不会有一天",
-      "hot": 286664,
-      "label": "新"
+      "word": "多国提醒民众备现金",
+      "hot": 377054,
+      "label": ""
     },
     {
       "rank": 46,
-      "word": "金正恩称日本是和平毒瘤",
-      "hot": 285640,
+      "word": "傅园慧wave爆火后真的去学中国舞了",
+      "hot": 376683,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "带状疱疹用药的黄金72小时",
-      "hot": 284965,
+      "word": "敦煌文旅喊话迪丽热巴",
+      "hot": 376469,
       "label": ""
     },
     {
       "rank": 48,
-      "word": "高梓淇成功求婚女友",
-      "hot": 284731,
+      "word": "纯稚cp粉拿到白小纯的大结果了",
+      "hot": 376352,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "AI发展到了可用性极高的程度",
-      "hot": 283755,
+      "word": "不是所有沙漠都能长出牛奶",
+      "hot": 375983,
       "label": "新"
     },
     {
       "rank": 50,
-      "word": "不是所有沙漠都能长出牛奶",
-      "hot": 283410,
+      "word": "AI发展到了可用性极高的程度",
+      "hot": 375722,
       "label": "新"
     }
   ]
