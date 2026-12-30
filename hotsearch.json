@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-30T11:10:24.050Z",
+    "checked_at": "2026-12-30T11:20:24.039Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-30T11:00:28.630Z",
+    "previous_checked_at": "2026-12-30T11:10:24.050Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "女子公筷吃散装区面食超市整盆销毁",
-      "hot": 1165347,
+      "hot": 1167685,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798622243,
@@ -25,18 +25,18 @@
     {
       "rank": 2,
       "word": "福建省纪委原书记魏晓奎被查",
-      "hot": 871639,
+      "hot": 852989,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798619243,
-      "rank_delta": 23,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5%23"
     },
     {
       "rank": 3,
       "word": "China热词照见开放中国",
-      "hot": 646338,
+      "hot": 671630,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798620262,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "小米",
-      "hot": 645654,
+      "hot": 626494,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798623501,
@@ -58,29 +58,18 @@
     {
       "rank": 5,
       "word": "白虎宫百万吞咽功能受损",
-      "hot": 543311,
+      "hot": 487214,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798614981,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23"
     },
     {
       "rank": 6,
-      "word": "央视跨年阵容官宣",
-      "hot": 372341,
-      "label": "沸",
-      "category": "综艺",
-      "onboard_time": 1798613782,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23"
-    },
-    {
-      "rank": 7,
       "word": "美团因拼好饭违规被罚200万",
-      "hot": 356124,
+      "hot": 408352,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798626805,
@@ -89,42 +78,53 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%A2%E5%9B%A0%E6%8B%BC%E5%A5%BD%E9%A5%AD%E8%BF%9D%E8%A7%84%E8%A2%AB%E7%BD%9A200%E4%B8%87%23"
     },
     {
+      "rank": 7,
+      "word": "央视跨年阵容官宣",
+      "hot": 388071,
+      "label": "沸",
+      "category": "综艺",
+      "onboard_time": 1798613782,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23"
+    },
+    {
       "rank": 8,
       "word": "洪磊任外交部副部长",
-      "hot": 355454,
+      "hot": 387660,
       "label": "新",
       "category": "国内时政",
       "onboard_time": 1798626324,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%23"
     },
     {
       "rank": 9,
       "word": "多国提醒民众备现金",
-      "hot": 355269,
+      "hot": 387206,
       "label": "",
       "category": "财经",
       "onboard_time": 1798604601,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23"
     },
     {
       "rank": 10,
       "word": "轩染说钟意去DYG变心了",
-      "hot": 354076,
+      "hot": 386048,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798624762,
-      "rank_delta": 32,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A9%E6%9F%93%E8%AF%B4%E9%92%9F%E6%84%8F%E5%8E%BBDYG%E5%8F%98%E5%BF%83%E4%BA%86%23"
     },
     {
       "rank": 11,
       "word": "孙怡回应与吴宜泽的恋情",
-      "hot": 11458281,
+      "hot": 11161444,
       "label": "爆",
       "category": "艺人",
       "onboard_time": 1798625184,
@@ -134,30 +134,30 @@
     },
     {
       "rank": 12,
-      "word": "李嘉格与男友领证",
-      "hot": 352932,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798611201,
-      "rank_delta": 0,
+      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
+      "hot": 385153,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798626923,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%98%89%E6%A0%BC%E4%B8%8E%E7%94%B7%E5%8F%8B%E9%A2%86%E8%AF%81%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E9%BB%91%E5%B1%8F%E4%BB%85%E5%89%A9%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%B8%96%E6%96%87%23"
     },
     {
       "rank": 13,
-      "word": "沈腾贾冰早就提醒金晨祸从口出",
-      "hot": 352239,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798604842,
-      "rank_delta": 0,
+      "word": "妈妈每月给女儿3000不催婚",
+      "hot": 384531,
+      "label": "新",
+      "category": "情感",
+      "onboard_time": 1798626023,
+      "rank_delta": 10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A%23"
     },
     {
       "rank": 14,
       "word": "90岁老人把60岁子女熬干了",
-      "hot": 351320,
+      "hot": 383834,
       "label": "",
       "category": "情感",
       "onboard_time": 1798616963,
@@ -167,398 +167,398 @@
     },
     {
       "rank": 15,
-      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
-      "hot": 350862,
+      "word": "爆料人还在锤孙怡",
+      "hot": 355443,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798626923,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E9%BB%91%E5%B1%8F%E4%BB%85%E5%89%A9%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%B8%96%E6%96%87%23"
+      "category": "艺人",
+      "onboard_time": 1798629262,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%88%86%E6%96%99%E4%BA%BA%E8%BF%98%E5%9C%A8%E9%94%A4%E5%AD%99%E6%80%A1%23"
     },
     {
       "rank": 16,
-      "word": "孙怡 别到时候抓小三抓到我了",
-      "hot": 350048,
+      "word": "琉玄说许飞根本就不惨",
+      "hot": 352670,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798625542,
-      "rank_delta": 0,
+      "category": "综艺",
+      "onboard_time": 1798626504,
+      "rank_delta": 12,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%20%E5%88%AB%E5%88%B0%E6%97%B6%E5%80%99%E6%8A%93%E5%B0%8F%E4%B8%89%E6%8A%93%E5%88%B0%E6%88%91%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%90%89%E7%8E%84%E8%AF%B4%E8%AE%B8%E9%A3%9E%E6%A0%B9%E6%9C%AC%E5%B0%B1%E4%B8%8D%E6%83%A8%23"
     },
     {
       "rank": 17,
-      "word": "警方回应鸿茅药酒官网被黑",
-      "hot": 349941,
+      "word": "高梓淇成功求婚女友",
+      "hot": 348549,
       "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798619301,
-      "rank_delta": 2,
+      "category": "综艺",
+      "onboard_time": 1798617080,
+      "rank_delta": 13,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E8%A2%AB%E9%BB%91%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%A2%93%E6%B7%87%E6%88%90%E5%8A%9F%E6%B1%82%E5%A9%9A%E5%A5%B3%E5%8F%8B%23"
     },
     {
       "rank": 18,
       "word": "小米机器人20小时折叠3294个料箱",
-      "hot": 348094,
+      "hot": 347271,
       "label": "",
       "category": "数码",
       "onboard_time": 1798618822,
-      "rank_delta": 2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA20%E5%B0%8F%E6%97%B6%E6%8A%98%E5%8F%A03294%E4%B8%AA%E6%96%99%E7%AE%B1%23"
     },
     {
       "rank": 19,
-      "word": "名山景区赚的钱都去哪了",
-      "hot": 347143,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798628484,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8D%E5%B1%B1%E6%99%AF%E5%8C%BA%E8%B5%9A%E7%9A%84%E9%92%B1%E9%83%BD%E5%8E%BB%E5%93%AA%E4%BA%86%23"
-    },
-    {
-      "rank": 20,
       "word": "婚育奖励部分地区只给女方年龄设门槛",
-      "hot": 344959,
+      "hot": 343343,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798628542,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 1,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A9%9A%E8%82%B2%E5%A5%96%E5%8A%B1%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E5%8F%AA%E7%BB%99%E5%A5%B3%E6%96%B9%E5%B9%B4%E9%BE%84%E8%AE%BE%E9%97%A8%E6%A7%9B%23"
     },
     {
-      "rank": 21,
-      "word": "傅园慧wave爆火后真的去学中国舞了",
-      "hot": 343130,
+      "rank": 20,
+      "word": "名山景区赚的钱都去哪了",
+      "hot": 339941,
       "label": "新",
-      "category": "体育",
-      "onboard_time": 1798628364,
-      "rank_delta": 15,
+      "category": "民生新闻",
+      "onboard_time": 1798628484,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7wave%E7%88%86%E7%81%AB%E5%90%8E%E7%9C%9F%E7%9A%84%E5%8E%BB%E5%AD%A6%E4%B8%AD%E5%9B%BD%E8%88%9E%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8D%E5%B1%B1%E6%99%AF%E5%8C%BA%E8%B5%9A%E7%9A%84%E9%92%B1%E9%83%BD%E5%8E%BB%E5%93%AA%E4%BA%86%23"
+    },
+    {
+      "rank": 21,
+      "word": "警方回应鸿茅药酒官网被黑",
+      "hot": 338055,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798619301,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E8%A2%AB%E9%BB%91%23"
     },
     {
       "rank": 22,
+      "word": "孙怡 别到时候抓小三抓到我了",
+      "hot": 336005,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798625542,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%20%E5%88%AB%E5%88%B0%E6%97%B6%E5%80%99%E6%8A%93%E5%B0%8F%E4%B8%89%E6%8A%93%E5%88%B0%E6%88%91%E4%BA%86%23"
+    },
+    {
+      "rank": 23,
+      "word": "李嘉格与男友领证",
+      "hot": 317349,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798611201,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%98%89%E6%A0%BC%E4%B8%8E%E7%94%B7%E5%8F%8B%E9%A2%86%E8%AF%81%23"
+    },
+    {
+      "rank": 24,
+      "word": "沈腾贾冰早就提醒金晨祸从口出",
+      "hot": 305381,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798604842,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23"
+    },
+    {
+      "rank": 25,
       "word": "张凌赫年年都有妈妈牌毛衣",
-      "hot": 340582,
+      "hot": 294962,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798620561,
-      "rank_delta": -1,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%B9%B4%E5%B9%B4%E9%83%BD%E6%9C%89%E5%A6%88%E5%A6%88%E7%89%8C%E6%AF%9B%E8%A1%A3%23"
     },
     {
-      "rank": 23,
-      "word": "妈妈每月给女儿3000不催婚",
-      "hot": 339886,
+      "rank": 26,
+      "word": "王一博的新年惊喜",
+      "hot": 282727,
       "label": "新",
-      "category": "情感",
-      "onboard_time": 1798626023,
-      "rank_delta": -8,
+      "category": "民生新闻",
+      "onboard_time": 1798628903,
+      "rank_delta": 23,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E6%96%B0%E5%B9%B4%E6%83%8A%E5%96%9C%23"
     },
     {
-      "rank": 24,
+      "rank": 27,
+      "word": "不是所有沙漠都能长出牛奶",
+      "hot": 266235,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798628903,
+      "rank_delta": 21,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E6%B2%99%E6%BC%A0%E9%83%BD%E8%83%BD%E9%95%BF%E5%87%BA%E7%89%9B%E5%A5%B6%23"
+    },
+    {
+      "rank": 28,
       "word": "明星非正式跨年派对红包雨",
-      "hot": 312350,
+      "hot": 251079,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798619362,
-      "rank_delta": -6,
+      "rank_delta": -4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E9%9D%9E%E6%AD%A3%E5%BC%8F%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%AF%B9%E7%BA%A2%E5%8C%85%E9%9B%A8%23"
     },
     {
-      "rank": 25,
-      "word": "上海地震",
-      "hot": 296746,
+      "rank": 29,
+      "word": "傅园慧wave爆火后真的去学中国舞了",
+      "hot": 244298,
       "label": "新",
-      "category": "突发/灾害",
-      "onboard_time": 1798627943,
-      "rank_delta": -20,
+      "category": "体育",
+      "onboard_time": 1798628364,
+      "rank_delta": -8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%9C%87%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%82%85%E5%9B%AD%E6%85%A7wave%E7%88%86%E7%81%AB%E5%90%8E%E7%9C%9F%E7%9A%84%E5%8E%BB%E5%AD%A6%E4%B8%AD%E5%9B%BD%E8%88%9E%E4%BA%86%23"
     },
     {
-      "rank": 26,
-      "word": "嗯哼长相像杜江霍思燕",
-      "hot": 249159,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798627461,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%97%AF%E5%93%BC%E9%95%BF%E7%9B%B8%E5%83%8F%E6%9D%9C%E6%B1%9F%E9%9C%8D%E6%80%9D%E7%87%95%23"
-    },
-    {
-      "rank": 27,
+      "rank": 30,
       "word": "A股反转日",
-      "hot": 215693,
+      "hot": 223654,
       "label": "",
       "category": "财经",
       "onboard_time": 1798619961,
-      "rank_delta": -4,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%8F%8D%E8%BD%AC%E6%97%A5%23"
     },
     {
-      "rank": 28,
-      "word": "琉玄说许飞根本就不惨",
-      "hot": 182033,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798626504,
-      "rank_delta": -19,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%90%89%E7%8E%84%E8%AF%B4%E8%AE%B8%E9%A3%9E%E6%A0%B9%E6%9C%AC%E5%B0%B1%E4%B8%8D%E6%83%A8%23"
-    },
-    {
-      "rank": 29,
-      "word": "白小纯超话回复CP粉",
-      "hot": 171706,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798617381,
-      "rank_delta": 8,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B6%85%E8%AF%9D%E5%9B%9E%E5%A4%8DCP%E7%B2%89%23"
-    },
-    {
-      "rank": 30,
-      "word": "高梓淇成功求婚女友",
-      "hot": 162421,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798617080,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%A2%93%E6%B7%87%E6%88%90%E5%8A%9F%E6%B1%82%E5%A9%9A%E5%A5%B3%E5%8F%8B%23"
-    },
-    {
       "rank": 31,
-      "word": "AG对战TES",
-      "hot": 161868,
+      "word": "上海地震",
+      "hot": 212840,
       "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798624462,
-      "rank_delta": 2,
+      "category": "突发/灾害",
+      "onboard_time": 1798627943,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23AG%E5%AF%B9%E6%88%98TES%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%9C%87%23"
     },
     {
       "rank": 32,
-      "word": "敦煌文旅喊话迪丽热巴",
-      "hot": 160749,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798621222,
-      "rank_delta": 0,
+      "word": "嗯哼长相像杜江霍思燕",
+      "hot": 204821,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798627461,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%95%A6%E7%85%8C%E6%96%87%E6%97%85%E5%96%8A%E8%AF%9D%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%97%AF%E5%93%BC%E9%95%BF%E7%9B%B8%E5%83%8F%E6%9D%9C%E6%B1%9F%E9%9C%8D%E6%80%9D%E7%87%95%23"
     },
     {
       "rank": 33,
-      "word": "Knight亮相央视跨年晚会",
-      "hot": 157800,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798620022,
-      "rank_delta": -9,
+      "word": "吴宜泽 美美隐身了",
+      "hot": 193038,
+      "label": "新",
+      "category": "艺人,体育",
+      "onboard_time": 1798628423,
+      "rank_delta": 6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23Knight%E4%BA%AE%E7%9B%B8%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E7%BE%8E%E7%BE%8E%E9%9A%90%E8%BA%AB%E4%BA%86%23"
     },
     {
       "rank": 34,
       "word": "纯稚cp粉拿到白小纯的大结果了",
-      "hot": 155656,
+      "hot": 175315,
       "label": "",
       "category": "综艺,电竞",
       "onboard_time": 1798620561,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BA%AF%E7%A8%9Acp%E7%B2%89%E6%8B%BF%E5%88%B0%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86%23"
     },
     {
       "rank": 35,
-      "word": "华为称该关闭的关闭",
-      "hot": 151587,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798611921,
-      "rank_delta": -9,
+      "word": "AG对战TES",
+      "hot": 174815,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798624462,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E7%A7%B0%E8%AF%A5%E5%85%B3%E9%97%AD%E7%9A%84%E5%85%B3%E9%97%AD%23"
+      "url": "https://s.weibo.com/weibo?q=%23AG%E5%AF%B9%E6%88%98TES%23"
     },
     {
       "rank": 36,
+      "word": "敦煌文旅喊话迪丽热巴",
+      "hot": 162077,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798621222,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%95%A6%E7%85%8C%E6%96%87%E6%97%85%E5%96%8A%E8%AF%9D%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%23"
+    },
+    {
+      "rank": 37,
+      "word": "九尾宁可被清华北大的喷",
+      "hot": 154589,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798628182,
+      "rank_delta": 6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%81%E5%8F%AF%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%8C%97%E5%A4%A7%E7%9A%84%E5%96%B7%23"
+    },
+    {
+      "rank": 38,
       "word": "EXO",
-      "hot": 149257,
+      "hot": 150351,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798619243,
-      "rank_delta": -9,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23EXO%23"
     },
     {
-      "rank": 37,
-      "word": "带状疱疹用药的黄金72小时",
-      "hot": 135812,
+      "rank": 39,
+      "word": "白小纯超话回复CP粉",
+      "hot": 147543,
       "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798622661,
-      "rank_delta": -9,
+      "category": "艺人",
+      "onboard_time": 1798617381,
+      "rank_delta": -10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%8A%B6%E7%96%B1%E7%96%B9%E7%94%A8%E8%8D%AF%E7%9A%84%E9%BB%84%E9%87%9172%E5%B0%8F%E6%97%B6%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B6%85%E8%AF%9D%E5%9B%9E%E5%A4%8DCP%E7%B2%89%23"
     },
     {
-      "rank": 38,
+      "rank": 40,
+      "word": "Knight亮相央视跨年晚会",
+      "hot": 144080,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798620022,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23Knight%E4%BA%AE%E7%9B%B8%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
+    },
+    {
+      "rank": 41,
       "word": "天霸运动会vlog",
-      "hot": 130909,
+      "hot": 132726,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798624822,
-      "rank_delta": 3,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E8%BF%90%E5%8A%A8%E4%BC%9Avlog%23"
     },
     {
-      "rank": 39,
-      "word": "吴宜泽 美美隐身了",
-      "hot": 129046,
-      "label": "新",
-      "category": "艺人,体育",
-      "onboard_time": 1798628423,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E7%BE%8E%E7%BE%8E%E9%9A%90%E8%BA%AB%E4%BA%86%23"
-    },
-    {
-      "rank": 40,
-      "word": "白岩松被豆包的提问能力惊讶到了",
-      "hot": 127000,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798625184,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%A2%AB%E8%B1%86%E5%8C%85%E7%9A%84%E6%8F%90%E9%97%AE%E8%83%BD%E5%8A%9B%E6%83%8A%E8%AE%B6%E5%88%B0%E4%BA%86%23"
-    },
-    {
-      "rank": 41,
-      "word": "国产剧终于不拍婆媳矛盾了",
-      "hot": 126392,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798628364,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E4%BA%A7%E5%89%A7%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%8B%8D%E5%A9%86%E5%AA%B3%E7%9F%9B%E7%9B%BE%E4%BA%86%23"
-    },
-    {
       "rank": 42,
-      "word": "终极三国把炎亚纶P掉了",
-      "hot": 126283,
+      "word": "带状疱疹用药的黄金72小时",
+      "hot": 131829,
       "label": "",
-      "category": "剧集",
-      "onboard_time": 1798614862,
-      "rank_delta": -12,
+      "category": "健康医疗",
+      "onboard_time": 1798622661,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BB%88%E6%9E%81%E4%B8%89%E5%9B%BD%E6%8A%8A%E7%82%8E%E4%BA%9A%E7%BA%B6P%E6%8E%89%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%8A%B6%E7%96%B1%E7%96%B9%E7%94%A8%E8%8D%AF%E7%9A%84%E9%BB%84%E9%87%9172%E5%B0%8F%E6%97%B6%23"
     },
     {
       "rank": 43,
-      "word": "九尾宁可被清华北大的喷",
-      "hot": 113228,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798628182,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E5%AE%81%E5%8F%AF%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%8C%97%E5%A4%A7%E7%9A%84%E5%96%B7%23"
+      "word": "华为称该关闭的关闭",
+      "hot": 128822,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798611921,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E7%A7%B0%E8%AF%A5%E5%85%B3%E9%97%AD%E7%9A%84%E5%85%B3%E9%97%AD%23"
     },
     {
       "rank": 44,
       "word": "沈腾黄景瑜在现发里教金晨打台球",
-      "hot": 112734,
+      "hot": 117779,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798620141,
-      "rank_delta": -9,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E5%9C%A8%E7%8E%B0%E5%8F%91%E9%87%8C%E6%95%99%E9%87%91%E6%99%A8%E6%89%93%E5%8F%B0%E7%90%83%23"
     },
     {
       "rank": 45,
-      "word": "易烊千玺央视跨年官宣",
-      "hot": 110568,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798624042,
-      "rank_delta": -2,
+      "word": "终极三国把炎亚纶P掉了",
+      "hot": 109001,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798614862,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E5%AE%98%E5%AE%A3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BB%88%E6%9E%81%E4%B8%89%E5%9B%BD%E6%8A%8A%E7%82%8E%E4%BA%9A%E7%BA%B6P%E6%8E%89%E4%BA%86%23"
     },
     {
       "rank": 46,
-      "word": "官方通报女孩住院期间被猥亵",
-      "hot": 110363,
+      "word": "国产剧终于不拍婆媳矛盾了",
+      "hot": 108911,
       "label": "新",
-      "category": "辟谣/通报",
-      "onboard_time": 1798624701,
-      "rank_delta": 1,
+      "category": "剧集",
+      "onboard_time": 1798628364,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%A5%B3%E5%AD%A9%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E8%A2%AB%E7%8C%A5%E4%BA%B5%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E4%BA%A7%E5%89%A7%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%8B%8D%E5%A9%86%E5%AA%B3%E7%9F%9B%E7%9B%BE%E4%BA%86%23"
     },
     {
       "rank": 47,
+      "word": "白岩松被豆包的提问能力惊讶到了",
+      "hot": 108722,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798625184,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%A2%AB%E8%B1%86%E5%8C%85%E7%9A%84%E6%8F%90%E9%97%AE%E8%83%BD%E5%8A%9B%E6%83%8A%E8%AE%B6%E5%88%B0%E4%BA%86%23"
+    },
+    {
+      "rank": 48,
       "word": "跨年这一杯奶只为更好而来",
-      "hot": 110067,
+      "hot": 108498,
       "label": "新",
       "category": "演出",
       "onboard_time": 1798625184,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E8%BF%99%E4%B8%80%E6%9D%AF%E5%A5%B6%E5%8F%AA%E4%B8%BA%E6%9B%B4%E5%A5%BD%E8%80%8C%E6%9D%A5%23"
     },
     {
-      "rank": 48,
-      "word": "不是所有沙漠都能长出牛奶",
-      "hot": 109921,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798628903,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E6%B2%99%E6%BC%A0%E9%83%BD%E8%83%BD%E9%95%BF%E5%87%BA%E7%89%9B%E5%A5%B6%23"
-    },
-    {
       "rank": 49,
-      "word": "王一博的新年惊喜",
-      "hot": 109638,
+      "word": "官方通报女孩住院期间被猥亵",
+      "hot": 108304,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798628903,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E6%96%B0%E5%B9%B4%E6%83%8A%E5%96%9C%23"
+      "category": "辟谣/通报",
+      "onboard_time": 1798624701,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%A5%B3%E5%AD%A9%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E8%A2%AB%E7%8C%A5%E4%BA%B5%23"
     },
     {
       "rank": 50,
       "word": "金正恩称日本是和平毒瘤",
-      "hot": 109080,
+      "hot": 108136,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798627764,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%98%AF%E5%92%8C%E5%B9%B3%E6%AF%92%E7%98%A4%23"
     }
   ],
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "女子公筷吃散装区面食超市整盆销毁",
-      "hot": 1165347,
+      "hot": 1167685,
       "label": "热"
     },
     {
       "rank": 2,
       "word": "福建省纪委原书记魏晓奎被查",
-      "hot": 871639,
+      "hot": 852989,
       "label": ""
     },
     {
       "rank": 3,
       "word": "China热词照见开放中国",
-      "hot": 646338,
+      "hot": 671630,
       "label": ""
     },
     {
       "rank": 4,
       "word": "小米",
-      "hot": 645654,
+      "hot": 626494,
       "label": ""
     },
     {
       "rank": 5,
       "word": "白虎宫百万吞咽功能受损",
-      "hot": 543311,
+      "hot": 487214,
       "label": ""
     },
     {
       "rank": 6,
-      "word": "央视跨年阵容官宣",
-      "hot": 372341,
-      "label": "沸"
+      "word": "美团因拼好饭违规被罚200万",
+      "hot": 408352,
+      "label": "新"
     },
     {
       "rank": 7,
-      "word": "美团因拼好饭违规被罚200万",
-      "hot": 356124,
-      "label": "新"
+      "word": "央视跨年阵容官宣",
+      "hot": 388071,
+      "label": "沸"
     },
     {
       "rank": 8,
       "word": "洪磊任外交部副部长",
-      "hot": 355454,
+      "hot": 387660,
       "label": "新"
     },
     {
       "rank": 9,
       "word": "多国提醒民众备现金",
-      "hot": 355269,
+      "hot": 387206,
       "label": ""
     },
     {
       "rank": 10,
       "word": "轩染说钟意去DYG变心了",
-      "hot": 354076,
+      "hot": 386048,
       "label": "新"
     },
     {
       "rank": 11,
       "word": "孙怡回应与吴宜泽的恋情",
-      "hot": 11458281,
+      "hot": 11161444,
       "label": "爆"
     },
     {
       "rank": 12,
-      "word": "李嘉格与男友领证",
-      "hot": 352932,
-      "label": "热"
+      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
+      "hot": 385153,
+      "label": "新"
     },
     {
       "rank": 13,
-      "word": "沈腾贾冰早就提醒金晨祸从口出",
-      "hot": 352239,
-      "label": "热"
+      "word": "妈妈每月给女儿3000不催婚",
+      "hot": 384531,
+      "label": "新"
     },
     {
       "rank": 14,
       "word": "90岁老人把60岁子女熬干了",
-      "hot": 351320,
+      "hot": 383834,
       "label": ""
     },
     {
       "rank": 15,
-      "word": "鸿茅药酒官网黑屏仅剩谭秦东帖文",
-      "hot": 350862,
+      "word": "爆料人还在锤孙怡",
+      "hot": 355443,
       "label": "新"
     },
     {
       "rank": 16,
-      "word": "孙怡 别到时候抓小三抓到我了",
-      "hot": 350048,
+      "word": "琉玄说许飞根本就不惨",
+      "hot": 352670,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "警方回应鸿茅药酒官网被黑",
-      "hot": 349941,
+      "word": "高梓淇成功求婚女友",
+      "hot": 348549,
       "label": ""
     },
     {
       "rank": 18,
       "word": "小米机器人20小时折叠3294个料箱",
-      "hot": 348094,
+      "hot": 347271,
       "label": ""
     },
     {
       "rank": 19,
-      "word": "名山景区赚的钱都去哪了",
-      "hot": 347143,
+      "word": "婚育奖励部分地区只给女方年龄设门槛",
+      "hot": 343343,
       "label": "新"
     },
     {
       "rank": 20,
-      "word": "婚育奖励部分地区只给女方年龄设门槛",
-      "hot": 344959,
+      "word": "名山景区赚的钱都去哪了",
+      "hot": 339941,
       "label": "新"
     },
     {
       "rank": 21,
-      "word": "傅园慧wave爆火后真的去学中国舞了",
-      "hot": 343130,
-      "label": "新"
+      "word": "警方回应鸿茅药酒官网被黑",
+      "hot": 338055,
+      "label": ""
     },
     {
       "rank": 22,
-      "word": "张凌赫年年都有妈妈牌毛衣",
-      "hot": 340582,
-      "label": ""
+      "word": "孙怡 别到时候抓小三抓到我了",
+      "hot": 336005,
+      "label": "新"
     },
     {
       "rank": 23,
-      "word": "妈妈每月给女儿3000不催婚",
-      "hot": 339886,
-      "label": "新"
+      "word": "李嘉格与男友领证",
+      "hot": 317349,
+      "label": "热"
     },
     {
       "rank": 24,
-      "word": "明星非正式跨年派对红包雨",
-      "hot": 312350,
-      "label": ""
+      "word": "沈腾贾冰早就提醒金晨祸从口出",
+      "hot": 305381,
+      "label": "热"
     },
     {
       "rank": 25,
-      "word": "上海地震",
-      "hot": 296746,
-      "label": "新"
+      "word": "张凌赫年年都有妈妈牌毛衣",
+      "hot": 294962,
+      "label": ""
     },
     {
       "rank": 26,
-      "word": "嗯哼长相像杜江霍思燕",
-      "hot": 249159,
+      "word": "王一博的新年惊喜",
+      "hot": 282727,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "A股反转日",
-      "hot": 215693,
-      "label": ""
-    },
-    {
-      "rank": 28,
-      "word": "琉玄说许飞根本就不惨",
-      "hot": 182033,
+      "word": "不是所有沙漠都能长出牛奶",
+      "hot": 266235,
       "label": "新"
     },
     {
-      "rank": 29,
-      "word": "白小纯超话回复CP粉",
-      "hot": 171706,
+      "rank": 28,
+      "word": "明星非正式跨年派对红包雨",
+      "hot": 251079,
       "label": ""
     },
     {
+      "rank": 29,
+      "word": "傅园慧wave爆火后真的去学中国舞了",
+      "hot": 244298,
+      "label": "新"
+    },
+    {
       "rank": 30,
-      "word": "高梓淇成功求婚女友",
-      "hot": 162421,
+      "word": "A股反转日",
+      "hot": 223654,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "AG对战TES",
-      "hot": 161868,
+      "word": "上海地震",
+      "hot": 212840,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "敦煌文旅喊话迪丽热巴",
-      "hot": 160749,
-      "label": ""
+      "word": "嗯哼长相像杜江霍思燕",
+      "hot": 204821,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "Knight亮相央视跨年晚会",
-      "hot": 157800,
-      "label": ""
+      "word": "吴宜泽 美美隐身了",
+      "hot": 193038,
+      "label": "新"
     },
     {
       "rank": 34,
       "word": "纯稚cp粉拿到白小纯的大结果了",
-      "hot": 155656,
+      "hot": 175315,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "华为称该关闭的关闭",
-      "hot": 151587,
-      "label": ""
+      "word": "AG对战TES",
+      "hot": 174815,
+      "label": "新"
     },
     {
       "rank": 36,
-      "word": "EXO",
-      "hot": 149257,
+      "word": "敦煌文旅喊话迪丽热巴",
+      "hot": 162077,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "带状疱疹用药的黄金72小时",
-      "hot": 135812,
-      "label": ""
+      "word": "九尾宁可被清华北大的喷",
+      "hot": 154589,
+      "label": "新"
     },
     {
       "rank": 38,
-      "word": "天霸运动会vlog",
-      "hot": 130909,
-      "label": "新"
+      "word": "EXO",
+      "hot": 150351,
+      "label": ""
     },
     {
       "rank": 39,
-      "word": "吴宜泽 美美隐身了",
-      "hot": 129046,
-      "label": "新"
+      "word": "白小纯超话回复CP粉",
+      "hot": 147543,
+      "label": ""
     },
     {
       "rank": 40,
-      "word": "白岩松被豆包的提问能力惊讶到了",
-      "hot": 127000,
-      "label": "新"
+      "word": "Knight亮相央视跨年晚会",
+      "hot": 144080,
+      "label": ""
     },
     {
       "rank": 41,
-      "word": "国产剧终于不拍婆媳矛盾了",
-      "hot": 126392,
+      "word": "天霸运动会vlog",
+      "hot": 132726,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "终极三国把炎亚纶P掉了",
-      "hot": 126283,
+      "word": "带状疱疹用药的黄金72小时",
+      "hot": 131829,
       "label": ""
     },
     {
       "rank": 43,
-      "word": "九尾宁可被清华北大的喷",
-      "hot": 113228,
-      "label": "新"
+      "word": "华为称该关闭的关闭",
+      "hot": 128822,
+      "label": ""
     },
     {
       "rank": 44,
       "word": "沈腾黄景瑜在现发里教金晨打台球",
-      "hot": 112734,
+      "hot": 117779,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "易烊千玺央视跨年官宣",
-      "hot": 110568,
-      "label": "新"
+      "word": "终极三国把炎亚纶P掉了",
+      "hot": 109001,
+      "label": ""
     },
     {
       "rank": 46,
-      "word": "官方通报女孩住院期间被猥亵",
-      "hot": 110363,
+      "word": "国产剧终于不拍婆媳矛盾了",
+      "hot": 108911,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "跨年这一杯奶只为更好而来",
-      "hot": 110067,
+      "word": "白岩松被豆包的提问能力惊讶到了",
+      "hot": 108722,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "不是所有沙漠都能长出牛奶",
-      "hot": 109921,
+      "word": "跨年这一杯奶只为更好而来",
+      "hot": 108498,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "王一博的新年惊喜",
-      "hot": 109638,
+      "word": "官方通报女孩住院期间被猥亵",
+      "hot": 108304,
       "label": "新"
     },
     {
       "rank": 50,
       "word": "金正恩称日本是和平毒瘤",
-      "hot": 109080,
+      "hot": 108136,
       "label": "新"
     }
   ]
