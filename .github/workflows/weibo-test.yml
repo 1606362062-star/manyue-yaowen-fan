@@ -14,6 +14,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Fetch collectors from private src
+        env:
+          SRC_TOKEN: ${{ secrets.SRC_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${SRC_TOKEN}@github.com/1606362062-star/manyue-yaowen-src.git" "$RUNNER_TEMP/src"
+          rm -rf ./scripts
+          cp -r "$RUNNER_TEMP/src/scripts" ./scripts
+          echo "collectors: $(ls ./scripts | wc -l) entries from manyue-yaowen-src"
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
