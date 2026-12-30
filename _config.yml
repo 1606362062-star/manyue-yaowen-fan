@@ -1,0 +1,10 @@
+# GitHub Pages 的 legacy Jekyll 构建配置（只影响 github.io 这个镜像，不影响仓库内容，
+# 也不影响 Cloudflare Pages —— 那边由 scripts/build-static.mjs 的白名单控制）。
+# 仓库根目录的 SQL 与采集脚本不该能被一条 URL 直接下载走。
+exclude:
+  - "*.sql"
+  - admin-modules.sql
+  - guard-report-type.sql
+  - guard-rls-fix.sql
+  - root-account.sql
+  - scripts
