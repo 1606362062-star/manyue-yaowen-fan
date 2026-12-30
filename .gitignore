@@ -6,3 +6,7 @@ artifacts/
 # 少了这两行，commit-data.sh 的 `git add -A -- .` 会把 runner 里拷回来的 scripts 重新提交进公开仓库。
 scripts/
 .src/
+
+# 守护清单的兜底副本不进公开仓库：里面是被举报对象的链接，仓库留在 GitHub 上有被举报下架的风险。
+# 需要兜底就同步到 Netlify 侧的 guard-snapshot.json，脚本仍在私有仓库 scripts/antiblack-snapshot.mjs。
+antiblack.json
