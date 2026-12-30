@@ -1,3 +1,8 @@
 dist/
 .collect-status/
 artifacts/
+
+# 采集脚本与私有仓库快照由 workflow 从 manyue-yaowen-src 取回，不进公开仓库。
+# 少了这两行，commit-data.sh 的 `git add -A -- .` 会把 runner 里拷回来的 scripts 重新提交进公开仓库。
+scripts/
+.src/
