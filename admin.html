@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
 <script>
-/* 正式域名启用后，旧入口（github.io / pages.dev）自动跳到规范域名，路径与参数原样保留。
-   CANONICAL_HOST 留空 = 整段不生效；本地 file:// 与 localhost 永不跳转。 */
+/* æ­£å¼ååå¯ç¨åï¼æ§å¥å£ï¼github.io / pages.devï¼èªå¨è·³å°è§èååï¼è·¯å¾ä¸åæ°åæ ·ä¿çã
+   CANONICAL_HOST çç©º = æ´æ®µä¸çæï¼æ¬å° file:// ä¸ localhost æ°¸ä¸è·³è½¬ã */
 (function () {
   var CANONICAL_HOST = '';
   if (!CANONICAL_HOST) return;
@@ -18,7 +18,7 @@
 <meta name="robots" content="noindex,nofollow" />
 <link rel="icon" href="data:," />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'self'" />
-<title>管理 · 满月陪耀文记录站</title>
+<title>ç®¡ç Â· æ»¡æéªèæè®°å½ç«</title>
 <style>
   :root {
     --ink: #2a2c30;
@@ -251,7 +251,7 @@
   .mi-history-row span { color: var(--muted); font-size: 10.5px; }
   .mi-history-row button { margin: 0; }
 
-  /* 站点配置：二级分段 + 按页面分组 */
+  /* ç«ç¹éç½®ï¼äºçº§åæ®µ + æé¡µé¢åç» */
   .cfg-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
   .cfg-tab { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--muted); font-size: 12.5px; }
   .cfg-tab.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
@@ -285,7 +285,7 @@
   .mi-page-body[hidden] { display: none; }
   .mi-page-body .mi-list { margin: 0; }
   .mi-page-body .pc-config { margin-top: 8px; }
-  /* 数据页 */
+  /* æ°æ®é¡µ */
   #sourcesBody button, #manualBody button { padding: 4px 9px; font-size: 11.5px; margin: 0; }
   .src-fail { color: var(--err); overflow-wrap: anywhere; }
   .manual-table td, .manual-table th { vertical-align: middle; }
@@ -359,168 +359,168 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="back" href="./index.html">← 返回首页</a>
-    <div class="top-title">管理</div>
-    <div class="who" id="who">未登录</div>
+    <a class="back" href="./index.html">â è¿åé¦é¡µ</a>
+    <div class="top-title">ç®¡ç</div>
+    <div class="who" id="who">æªç»å½</div>
   </header>
 
   <div class="notice" id="notice" hidden></div>
 
   <section class="card login" id="loginCard">
-    <h1>管理员登录</h1>
-    <p class="hint">账号由站长在后台创建；本页只保存登录令牌，不保存密码。</p>
+    <h1>ç®¡çåç»å½</h1>
+    <p class="hint">è´¦å·ç±ç«é¿å¨åå°åå»ºï¼æ¬é¡µåªä¿å­ç»å½ä»¤çï¼ä¸ä¿å­å¯ç ã</p>
     <form id="loginForm" novalidate>
-      <label>用户名 / 邮箱
+      <label>ç¨æ·å / é®ç®±
         <input type="text" id="email" autocomplete="username" required />
       </label>
-      <label>密码
+      <label>å¯ç 
         <input type="password" id="password" autocomplete="current-password" required />
       </label>
-      <button type="submit" id="loginBtn">登录</button>
+      <button type="submit" id="loginBtn">ç»å½</button>
     </form>
     <p class="msg" id="loginMsg" role="status"></p>
-    <p class="hint small">忘记密码：请在后台 Authentication → Users 里重置，或按运维手册处理。</p>
+    <p class="hint small">å¿è®°å¯ç ï¼è¯·å¨åå° Authentication â Users ééç½®ï¼ææè¿ç»´æåå¤çã</p>
   </section>
 
   <section class="card identity" id="identityCard" hidden>
     <div class="grow">
-      <div class="email" id="whoEmail">—</div>
-      <div class="sub" id="whoRole">正在校验权限…</div>
+      <div class="email" id="whoEmail">â</div>
+      <div class="sub" id="whoRole">æ­£å¨æ ¡éªæéâ¦</div>
     </div>
-    <button type="button" class="ghost" id="logoutBtn">退出登录</button>
+    <button type="button" class="ghost" id="logoutBtn">éåºç»å½</button>
   </section>
 
   <section id="adminShell" hidden>
-    <nav class="tabs" id="tabs" role="tablist" aria-label="管理板块">
-      <button type="button" role="tab" data-tab="overview" class="is-active" aria-selected="true" aria-controls="tab-overview">概览</button>
-      <button type="button" role="tab" data-tab="tasks" aria-selected="false" aria-controls="tab-tasks">任务</button>
-      <button type="button" role="tab" data-tab="anti" aria-selected="false" aria-controls="tab-anti">守护</button>
-        <button type="button" role="tab" data-tab="config" aria-selected="false" aria-controls="tab-config">站点配置</button>
-        <button type="button" role="tab" data-tab="data" aria-selected="false" aria-controls="tab-data">数据</button>
-        <button type="button" role="tab" data-tab="permissions" aria-selected="false" aria-controls="tab-permissions">权限管理</button>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="ç®¡çæ¿å">
+      <button type="button" role="tab" data-tab="overview" class="is-active" aria-selected="true" aria-controls="tab-overview">æ¦è§</button>
+      <button type="button" role="tab" data-tab="tasks" aria-selected="false" aria-controls="tab-tasks">ä»»å¡</button>
+      <button type="button" role="tab" data-tab="anti" aria-selected="false" aria-controls="tab-anti">å®æ¤</button>
+        <button type="button" role="tab" data-tab="config" aria-selected="false" aria-controls="tab-config">ç«ç¹éç½®</button>
+        <button type="button" role="tab" data-tab="data" aria-selected="false" aria-controls="tab-data">æ°æ®</button>
+        <button type="button" role="tab" data-tab="permissions" aria-selected="false" aria-controls="tab-permissions">æéç®¡ç</button>
     </nav>
 
-    <section class="tab-panel" id="tab-overview" role="tabpanel" aria-label="概览">
+    <section class="tab-panel" id="tab-overview" role="tabpanel" aria-label="æ¦è§">
       <div class="stat-grid">
-        <article class="card stat-card"><span>今日打卡人数</span><strong id="ovCheckinPeople">—</strong><small>按浏览器去重，同一浏览器只算 1 人</small><small class="stat-hint" id="ovCheckinHint" hidden>需先执行最新 SQL</small></article>
-        <article class="card stat-card"><span>今日打卡人次</span><strong id="ovCheckinTimes">—</strong><small>同一浏览器每个任务各计 1 次</small></article>
-        <article class="card stat-card"><span>任务总数</span><strong id="ovTasks">—</strong><small id="ovTasksSub">上架中 0</small></article>
-        <article class="card stat-card"><span>已过期任务</span><strong id="ovExpired">—</strong><small>可在任务页重新触发</small></article>
-        <article class="card stat-card"><span>守护条目</span><strong id="ovAnti">—</strong><small>公开可见</small></article>
-        <article class="card stat-card"><span>近 14 天 PV</span><strong id="ovPv">—</strong><small>自建口径</small></article>
+        <article class="card stat-card"><span>ä»æ¥æå¡äººæ°</span><strong id="ovCheckinPeople">â</strong><small>ææµè§å¨å»éï¼åä¸æµè§å¨åªç® 1 äºº</small><small class="stat-hint" id="ovCheckinHint" hidden>éåæ§è¡ææ° SQL</small></article>
+        <article class="card stat-card"><span>ä»æ¥æå¡äººæ¬¡</span><strong id="ovCheckinTimes">â</strong><small>åä¸æµè§å¨æ¯ä¸ªä»»å¡åè®¡ 1 æ¬¡</small></article>
+        <article class="card stat-card"><span>ä»»å¡æ»æ°</span><strong id="ovTasks">â</strong><small id="ovTasksSub">ä¸æ¶ä¸­ 0</small></article>
+        <article class="card stat-card"><span>å·²è¿æä»»å¡</span><strong id="ovExpired">â</strong><small>å¯å¨ä»»å¡é¡µéæ°è§¦å</small></article>
+        <article class="card stat-card"><span>å®æ¤æ¡ç®</span><strong id="ovAnti">â</strong><small>å¬å¼å¯è§</small></article>
+        <article class="card stat-card"><span>è¿ 14 å¤© PV</span><strong id="ovPv">â</strong><small>èªå»ºå£å¾</small></article>
       </div>
       <p class="msg" id="ovMsg" role="status"></p>
 
       <div class="grid" style="margin-top:14px">
         <article class="card span-all">
-          <div class="panel-head"><h2>快捷入口</h2><span class="tag">常用</span></div>
-          <p class="panel-note">任务与守护都可以在管理页直接增删改，不必再回首页。</p>
+          <div class="panel-head"><h2>å¿«æ·å¥å£</h2><span class="tag">å¸¸ç¨</span></div>
+          <p class="panel-note">ä»»å¡ä¸å®æ¤é½å¯ä»¥å¨ç®¡çé¡µç´æ¥å¢å æ¹ï¼ä¸å¿ååé¦é¡µã</p>
           <div class="tools">
-            <button type="button" data-go-to="tasks">管理任务</button>
-            <button type="button" class="ghost" data-go-to="anti">管理守护</button>
-            <button type="button" class="ghost" data-go-to="config">站点配置</button>
-            <button type="button" class="ghost" data-go-to="data">数据与新鲜度</button>
-            <button type="button" class="ghost" id="ovRefresh">刷新概览</button>
+            <button type="button" data-go-to="tasks">ç®¡çä»»å¡</button>
+            <button type="button" class="ghost" data-go-to="anti">ç®¡çå®æ¤</button>
+            <button type="button" class="ghost" data-go-to="config">ç«ç¹éç½®</button>
+            <button type="button" class="ghost" data-go-to="data">æ°æ®ä¸æ°é²åº¦</button>
+            <button type="button" class="ghost" id="ovRefresh">å·æ°æ¦è§</button>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="tab-panel" id="tab-tasks" role="tabpanel" aria-label="任务" hidden>
+    <section class="tab-panel" id="tab-tasks" role="tabpanel" aria-label="ä»»å¡" hidden>
       <article class="card">
-        <div class="panel-head"><h2>任务管理</h2><span class="tag" id="taskTag">—</span></div>
-        <p class="panel-note">按上下架和时间窗控制前台显示；过期任务可以重新触发，顺延结束时间并重新上架。</p>
+        <div class="panel-head"><h2>ä»»å¡ç®¡ç</h2><span class="tag" id="taskTag">â</span></div>
+        <p class="panel-note">æä¸ä¸æ¶åæ¶é´çªæ§å¶åå°æ¾ç¤ºï¼è¿æä»»å¡å¯ä»¥éæ°è§¦åï¼é¡ºå»¶ç»ææ¶é´å¹¶éæ°ä¸æ¶ã</p>
         <div class="tools">
-          <button type="button" id="taskNew">新建任务</button>
-          <label>状态
+          <button type="button" id="taskNew">æ°å»ºä»»å¡</button>
+          <label>ç¶æ
             <select id="taskFilter">
-              <option value="all">全部</option>
-              <option value="live">上架中</option>
-              <option value="expired">已过期</option>
-              <option value="wait">未开始</option>
-              <option value="off">已下架</option>
+              <option value="all">å¨é¨</option>
+              <option value="live">ä¸æ¶ä¸­</option>
+              <option value="expired">å·²è¿æ</option>
+              <option value="wait">æªå¼å§</option>
+              <option value="off">å·²ä¸æ¶</option>
             </select>
           </label>
-          <label>分组
+          <label>åç»
             <select id="taskGroupFilter">
-              <option value="all">全部分组</option>
+              <option value="all">å¨é¨åç»</option>
             </select>
           </label>
-          <button type="button" class="ghost" id="taskFilterReset" hidden>重置筛选</button>
-          <button type="button" class="ghost" id="taskRefresh">刷新</button>
+          <button type="button" class="ghost" id="taskFilterReset" hidden>éç½®ç­é</button>
+          <button type="button" class="ghost" id="taskRefresh">å·æ°</button>
         </div>
 
         <form class="form-grid" id="taskForm" hidden>
-          <div class="form-head span2"><h2 id="taskFormTitle">新建任务</h2><span class="sub-note">留空的字段不会覆盖已有值</span></div>
-          <label class="span2">标题<input type="text" id="taskTitle" maxlength="120" required /></label>
-          <label>分组
+          <div class="form-head span2"><h2 id="taskFormTitle">æ°å»ºä»»å¡</h2><span class="sub-note">çç©ºçå­æ®µä¸ä¼è¦çå·²æå¼</span></div>
+          <label class="span2">æ é¢<input type="text" id="taskTitle" maxlength="120" required /></label>
+          <label>åç»
             <select id="taskGoal">
-              <option value="ssbx">声生不息</option>
-              <option value="ys2">宇宙闪烁请注意2</option>
-              <option value="routine">常规任务（临时）</option>
+              <option value="ssbx">å£°çä¸æ¯</option>
+              <option value="ys2">å®å®éªçè¯·æ³¨æ2</option>
+              <option value="routine">å¸¸è§ä»»å¡ï¼ä¸´æ¶ï¼</option>
             </select>
           </label>
-          <label>类别
+          <label>ç±»å«
             <select id="taskType">
-              <option value="">普通任务</option>
-              <option value="ssbx_ep">声生不息·评论和弹幕量</option>
-              <option value="ys2_ep">宇宙闪烁请注意2·弹幕和评论量</option>
+              <option value="">æ®éä»»å¡</option>
+              <option value="ssbx_ep">å£°çä¸æ¯Â·è¯è®ºåå¼¹å¹é</option>
+              <option value="ys2_ep">å®å®éªçè¯·æ³¨æ2Â·å¼¹å¹åè¯è®ºé</option>
             </select>
           </label>
-          <label>期数标识（选填）<input type="text" id="taskEpisode" maxlength="80" placeholder="平台 tvId" /></label>
-          <label>排序（小在前）<input type="number" id="taskSort" value="100" step="1" /></label>
-          <label class="span2">链接<input type="url" id="taskUrl" placeholder="https://（可留空）" /></label>
+          <label>ææ°æ è¯ï¼éå¡«ï¼<input type="text" id="taskEpisode" maxlength="80" placeholder="å¹³å° tvId" /></label>
+          <label>æåºï¼å°å¨åï¼<input type="number" id="taskSort" value="100" step="1" /></label>
+          <label class="span2">é¾æ¥<input type="url" id="taskUrl" placeholder="https://ï¼å¯çç©ºï¼" /></label>
           <div class="span2 progress-box" id="taskProgressBox" hidden>
-            <div class="progress-head"><span>数据进度（选填）</span><span class="detect" id="taskProgressDetect"></span></div>
+            <div class="progress-head"><span>æ°æ®è¿åº¦ï¼éå¡«ï¼</span><span class="detect" id="taskProgressDetect"></span></div>
             <p class="panel-note" id="taskProgressHint" style="margin:0"></p>
             <div class="progress-list" id="taskProgressFields" hidden></div>
           </div>
-          <label>按钮文字<input type="text" id="taskAction" maxlength="16" /></label>
-          <label>开始时间<input type="datetime-local" id="taskStart" /></label>
-          <label>结束时间<input type="datetime-local" id="taskEnd" /></label>
-          <label>重置方式
+          <label>æé®æå­<input type="text" id="taskAction" maxlength="16" /></label>
+          <label>å¼å§æ¶é´<input type="datetime-local" id="taskStart" /></label>
+          <label>ç»ææ¶é´<input type="datetime-local" id="taskEnd" /></label>
+          <label>éç½®æ¹å¼
             <select id="taskResetMode">
-              <option value="daily">每天重置</option>
-              <option value="range">指定日期内每天重置</option>
-              <option value="none">不重置</option>
+              <option value="daily">æ¯å¤©éç½®</option>
+              <option value="range">æå®æ¥æåæ¯å¤©éç½®</option>
+              <option value="none">ä¸éç½®</option>
             </select>
           </label>
           <div class="span2 cfg-two" id="taskResetRange" hidden>
-            <label>重置开始日期<input type="date" id="taskResetStart" /></label>
-            <label>重置结束日期<input type="date" id="taskResetEnd" /></label>
+            <label>éç½®å¼å§æ¥æ<input type="date" id="taskResetStart" /></label>
+            <label>éç½®ç»ææ¥æ<input type="date" id="taskResetEnd" /></label>
           </div>
-          <label class="span2">怎么做（一行一步）<textarea id="taskSteps" rows="3" maxlength="800"></textarea></label>
-          <label class="span2">任务说明<textarea id="taskNote" rows="2" maxlength="300"></textarea></label>
-          <label class="span2">教程图片（可多选，单张 ≤5MB）<input type="file" id="taskImageFiles" accept="image/jpeg,image/png,image/webp,image/gif" multiple /></label>
+          <label class="span2">æä¹åï¼ä¸è¡ä¸æ­¥ï¼<textarea id="taskSteps" rows="3" maxlength="800"></textarea></label>
+          <label class="span2">ä»»å¡è¯´æ<textarea id="taskNote" rows="2" maxlength="300"></textarea></label>
+          <label class="span2">æç¨å¾çï¼å¯å¤éï¼åå¼  â¤5MBï¼<input type="file" id="taskImageFiles" accept="image/jpeg,image/png,image/webp,image/gif" multiple /></label>
           <div class="span2 thumbs" id="taskThumbs"></div>
-          <label class="span2">已有图片链接（一行一个，可选）<textarea id="taskImages" rows="2" placeholder="https://..."></textarea></label>
-          <label class="check"><input type="checkbox" id="taskBold" /> 标题加粗</label>
-          <label class="check"><input type="checkbox" id="taskRed" /> 标题标红</label>
-          <label class="check"><input type="checkbox" id="taskCheckin" checked /> 可打卡</label>
-          <label class="check"><input type="checkbox" id="taskActive" checked /> 立即上架</label>
+          <label class="span2">å·²æå¾çé¾æ¥ï¼ä¸è¡ä¸ä¸ªï¼å¯éï¼<textarea id="taskImages" rows="2" placeholder="https://..."></textarea></label>
+          <label class="check"><input type="checkbox" id="taskBold" /> æ é¢å ç²</label>
+          <label class="check"><input type="checkbox" id="taskRed" /> æ é¢æ çº¢</label>
+          <label class="check"><input type="checkbox" id="taskCheckin" checked /> å¯æå¡</label>
+          <label class="check"><input type="checkbox" id="taskActive" checked /> ç«å³ä¸æ¶</label>
           <div class="form-actions span2">
-            <button type="submit" id="taskSave">保存任务</button>
-            <button type="button" class="ghost" id="taskCancel" hidden>取消编辑</button>
+            <button type="submit" id="taskSave">ä¿å­ä»»å¡</button>
+            <button type="button" class="ghost" id="taskCancel" hidden>åæ¶ç¼è¾</button>
           </div>
         </form>
 
         <article class="episode-box" id="episodeBox" hidden>
-          <div class="form-head"><h2 id="episodeTitle">按期目标</h2><span class="sub-note">切换期数就能改这一期的目标，保存后前台生效</span></div>
+          <div class="form-head"><h2 id="episodeTitle">ææç®æ </h2><span class="sub-note">åæ¢ææ°å°±è½æ¹è¿ä¸æçç®æ ï¼ä¿å­ååå°çæ</span></div>
           <div class="form-grid">
-            <label class="span2">期数<select id="episodePick"></select></label>
-            <label>评论目标<input type="number" id="episodeComments" min="1" step="1" inputmode="numeric" placeholder="例如 1000" /></label>
-            <label>弹幕目标<input type="number" id="episodeDanmaku" min="1" step="1" inputmode="numeric" placeholder="例如 5000" /></label>
+            <label class="span2">ææ°<select id="episodePick"></select></label>
+            <label>è¯è®ºç®æ <input type="number" id="episodeComments" min="1" step="1" inputmode="numeric" placeholder="ä¾å¦ 1000" /></label>
+            <label>å¼¹å¹ç®æ <input type="number" id="episodeDanmaku" min="1" step="1" inputmode="numeric" placeholder="ä¾å¦ 5000" /></label>
           </div>
-          <div class="form-actions"><button type="button" id="episodeSave">保存这一期目标</button></div>
+          <div class="form-actions"><button type="button" id="episodeSave">ä¿å­è¿ä¸æç®æ </button></div>
           <p class="msg" id="episodeMsg" role="status"></p>
         </article>
 
         <p class="msg" id="taskMsg" role="status"></p>
-        <div id="taskList"><p class="empty">登录后加载。</p></div>
+        <div id="taskList"><p class="empty">ç»å½åå è½½ã</p></div>
       </article>
     </section>
 
-<section class="tab-panel" id="tab-anti" role="tabpanel" aria-label="守护" hidden>
+<section class="tab-panel" id="tab-anti" role="tabpanel" aria-label="å®æ¤" hidden>
 <style>
   #tab-anti .tools,
   #tab-anti #antiList,
@@ -529,144 +529,144 @@
   #tab-anti #antiTag { display: none !important; }
 </style>
 <article class="card">
-<div class="panel-head"><h2>守护管理</h2><span class="tag" id="antiTag">—</span></div>
-<p class="panel-note">守护已升级为批次 / 条目 / 处理状态模式，旧版单条管理已停用。</p>
-<p class="panel-note"><a href="guard-admin.html" style="font-weight:700">进入新版守护管理 →</a></p>
+<div class="panel-head"><h2>å®æ¤ç®¡ç</h2><span class="tag" id="antiTag">â</span></div>
+<p class="panel-note">å®æ¤å·²åçº§ä¸ºæ¹æ¬¡ / æ¡ç® / å¤çç¶ææ¨¡å¼ï¼æ§çåæ¡ç®¡çå·²åç¨ã</p>
+<p class="panel-note"><a href="https://cute-nasturtium-b9094b.netlify.app/guard-admin.html" style="font-weight:700">è¿å¥æ°çå®æ¤ç®¡ç â</a></p>
         <div class="tools">
-          <button type="button" id="antiNew">新建条目</button>
-          <button type="button" class="ghost" id="antiRefresh">刷新</button>
+          <button type="button" id="antiNew">æ°å»ºæ¡ç®</button>
+          <button type="button" class="ghost" id="antiRefresh">å·æ°</button>
         </div>
 
         <form class="form-grid" id="antiForm" hidden>
-          <div class="form-head span2"><h2 id="antiFormTitle">新建条目</h2><span class="sub-note">标题必填，其余可留空</span></div>
-          <label class="span2">标题<input type="text" id="antiTitle" maxlength="120" required /></label>
-      <label>平台<input type="text" id="antiPlatform" maxlength="40" placeholder="小红书 / 抖音 / 豆瓣 / 微博 / b站" /></label>
-          <label>链接<input type="url" id="antiUrl" placeholder="https://" /></label>
-          <label class="span2">说明<textarea id="antiNote" rows="3" maxlength="500"></textarea></label>
-          <label>时间<input type="datetime-local" id="antiTime" /></label>
-          <label>配图文件（≤5MB）<input type="file" id="antiImage" accept="image/jpeg,image/png,image/webp,image/gif" /></label>
-          <label class="span2">图片链接<input type="url" id="antiImageUrl" placeholder="https://…（没有上传空间时可直接贴图片地址）" /></label>
+          <div class="form-head span2"><h2 id="antiFormTitle">æ°å»ºæ¡ç®</h2><span class="sub-note">æ é¢å¿å¡«ï¼å¶ä½å¯çç©º</span></div>
+          <label class="span2">æ é¢<input type="text" id="antiTitle" maxlength="120" required /></label>
+      <label>å¹³å°<input type="text" id="antiPlatform" maxlength="40" placeholder="å°çº¢ä¹¦ / æé³ / è±ç£ / å¾®å / bç«" /></label>
+          <label>é¾æ¥<input type="url" id="antiUrl" placeholder="https://" /></label>
+          <label class="span2">è¯´æ<textarea id="antiNote" rows="3" maxlength="500"></textarea></label>
+          <label>æ¶é´<input type="datetime-local" id="antiTime" /></label>
+          <label>éå¾æä»¶ï¼â¤5MBï¼<input type="file" id="antiImage" accept="image/jpeg,image/png,image/webp,image/gif" /></label>
+          <label class="span2">å¾çé¾æ¥<input type="url" id="antiImageUrl" placeholder="https://â¦ï¼æ²¡æä¸ä¼ ç©ºé´æ¶å¯ç´æ¥è´´å¾çå°åï¼" /></label>
           <div class="span2 preview-wrap" id="antiPreviewWrap" hidden>
-            <img id="antiPreview" alt="配图预览" referrerpolicy="no-referrer" />
-            <button type="button" class="ghost" id="antiClearImage">移除配图</button>
+            <img id="antiPreview" alt="éå¾é¢è§" referrerpolicy="no-referrer" />
+            <button type="button" class="ghost" id="antiClearImage">ç§»é¤éå¾</button>
           </div>
           <div class="form-actions span2">
-            <button type="submit" id="antiSave">发布条目</button>
-            <button type="button" class="ghost" id="antiCancel" hidden>取消编辑</button>
+            <button type="submit" id="antiSave">åå¸æ¡ç®</button>
+            <button type="button" class="ghost" id="antiCancel" hidden>åæ¶ç¼è¾</button>
           </div>
         </form>
 
         <p class="msg" id="antiMsg" role="status"></p>
-        <div id="antiList"><p class="empty">登录后加载。</p></div>
+        <div id="antiList"><p class="empty">ç»å½åå è½½ã</p></div>
       </article>
     </section>
 
-    <section class="tab-panel" id="tab-config" role="tabpanel" aria-label="站点配置" hidden>
+    <section class="tab-panel" id="tab-config" role="tabpanel" aria-label="ç«ç¹éç½®" hidden>
       <article class="card">
-        <div class="panel-head"><h2>站点配置</h2><span class="tag" id="configTag">—</span></div>
-        <p class="panel-note">控制底部模块的显隐、顺序与导航名称，顶部公告，以及首页标题和页脚文案；保存后访客刷新即生效。</p>
-        <div id="configBody"><p class="empty">登录后加载。</p></div>
+        <div class="panel-head"><h2>ç«ç¹éç½®</h2><span class="tag" id="configTag">â</span></div>
+        <p class="panel-note">æ§å¶åºé¨æ¨¡åçæ¾éãé¡ºåºä¸å¯¼èªåç§°ï¼é¡¶é¨å¬åï¼ä»¥åé¦é¡µæ é¢åé¡µèææ¡ï¼ä¿å­åè®¿å®¢å·æ°å³çæã</p>
+        <div id="configBody"><p class="empty">ç»å½åå è½½ã</p></div>
       </article>
     </section>
 
-    <section class="tab-panel" id="tab-data" role="tabpanel" aria-label="数据" hidden>
-      <div class="cfg-tabs" role="tablist" aria-label="数据分组">
-        <button type="button" class="cfg-tab is-active" data-data-tab="sources" role="tab" aria-selected="true">数据源</button>
-        <button type="button" class="cfg-tab" data-data-tab="stats" role="tab" aria-selected="false">统计</button>
-        <button type="button" class="cfg-tab" data-data-tab="manual" role="tab" aria-selected="false">手动补录</button>
-        <button type="button" class="cfg-tab" data-data-tab="modules" role="tab" aria-selected="false">模块检查</button>
+    <section class="tab-panel" id="tab-data" role="tabpanel" aria-label="æ°æ®" hidden>
+      <div class="cfg-tabs" role="tablist" aria-label="æ°æ®åç»">
+        <button type="button" class="cfg-tab is-active" data-data-tab="sources" role="tab" aria-selected="true">æ°æ®æº</button>
+        <button type="button" class="cfg-tab" data-data-tab="stats" role="tab" aria-selected="false">ç»è®¡</button>
+        <button type="button" class="cfg-tab" data-data-tab="manual" role="tab" aria-selected="false">æå¨è¡¥å½</button>
+        <button type="button" class="cfg-tab" data-data-tab="modules" role="tab" aria-selected="false">æ¨¡åæ£æ¥</button>
       </div>
 
       <div data-data-pane="sources">
         <article class="card panel" id="panel-sources">
-          <div class="panel-head"><h2>抓取时间与新鲜度</h2><span class="tag" id="sourcesTag">—</span></div>
-          <p class="panel-note">“最后成功”取自文件时间；失败/延迟会带上采集日志里的错误，超过阈值可点「立即执行」。手动触发由后台同步任务每 5 分钟处理一次。</p>
+          <div class="panel-head"><h2>æåæ¶é´ä¸æ°é²åº¦</h2><span class="tag" id="sourcesTag">â</span></div>
+          <p class="panel-note">âæåæåâåèªæä»¶æ¶é´ï¼å¤±è´¥/å»¶è¿ä¼å¸¦ä¸ééæ¥å¿éçéè¯¯ï¼è¶è¿éå¼å¯ç¹ãç«å³æ§è¡ããæå¨è§¦åç±åå°åæ­¥ä»»å¡æ¯ 5 åéå¤çä¸æ¬¡ã</p>
           <div class="tools">
-            <button type="button" class="ghost" id="sourcesReload">刷新</button>
-            <button type="button" class="ghost" id="sourcesTriggerAll">全部立即采集</button>
+            <button type="button" class="ghost" id="sourcesReload">å·æ°</button>
+            <button type="button" class="ghost" id="sourcesTriggerAll">å¨é¨ç«å³éé</button>
           </div>
           <p class="msg" id="triggerMsg" role="status"></p>
           <p class="sub-note" id="triggerState"></p>
-          <div id="sourcesBody"><p class="empty">登录后加载。</p></div>
+          <div id="sourcesBody"><p class="empty">ç»å½åå è½½ã</p></div>
         </article>
       </div>
 
       <div data-data-pane="stats" hidden>
         <div class="grid">
           <article class="card panel" id="panel-checkin">
-            <div class="panel-head"><h2>任务打卡人次</h2><span class="tag" id="checkinTag">—</span></div>
-            <p class="panel-note">按浏览器去重；只统计上报过的设备，不代表真实人数。</p>
+            <div class="panel-head"><h2>ä»»å¡æå¡äººæ¬¡</h2><span class="tag" id="checkinTag">â</span></div>
+            <p class="panel-note">ææµè§å¨å»éï¼åªç»è®¡ä¸æ¥è¿çè®¾å¤ï¼ä¸ä»£è¡¨çå®äººæ°ã</p>
             <div class="tools">
-              <label>统计日（北京时间）<input type="date" id="checkinDay" /></label>
-              <button type="button" class="ghost" id="checkinReload">刷新</button>
+              <label>ç»è®¡æ¥ï¼åäº¬æ¶é´ï¼<input type="date" id="checkinDay" /></label>
+              <button type="button" class="ghost" id="checkinReload">å·æ°</button>
             </div>
-            <div id="checkinBody"><p class="empty">登录后加载。</p></div>
+            <div id="checkinBody"><p class="empty">ç»å½åå è½½ã</p></div>
           </article>
 
           <article class="card panel" id="panel-visits">
-            <div class="panel-head"><h2>页面访问量</h2><span class="tag" id="visitsTag">自建口径</span></div>
-            <p class="panel-note">PV = 每次加载一行；UV ≈ 按浏览器匿名哈希去重；不采集 IP / UA。</p>
+            <div class="panel-head"><h2>é¡µé¢è®¿é®é</h2><span class="tag" id="visitsTag">èªå»ºå£å¾</span></div>
+            <p class="panel-note">PV = æ¯æ¬¡å è½½ä¸è¡ï¼UV â ææµè§å¨å¿ååå¸å»éï¼ä¸éé IP / UAã</p>
             <div class="tools">
-              <button type="button" class="ghost" id="visitsReload">刷新最近 14 天</button>
+              <button type="button" class="ghost" id="visitsReload">å·æ°æè¿ 14 å¤©</button>
             </div>
-            <div id="visitsBody"><p class="empty">登录后加载。</p></div>
+            <div id="visitsBody"><p class="empty">ç»å½åå è½½ã</p></div>
           </article>
         </div>
       </div>
 
       <div data-data-pane="manual" hidden>
         <article class="card panel" id="panel-manual">
-          <div class="panel-head"><h2>手动补录榜单</h2><span class="tag" id="manualTag">—</span></div>
-          <p class="panel-note">补录没有公开数据或需要修正的指标（云合 / 灯塔 / 猫眼热度、上星收视）。数据存到后台，前台立即读取，不用改代码重新部署。</p>
-          <div id="manualBody"><p class="empty">登录后加载。</p></div>
+          <div class="panel-head"><h2>æå¨è¡¥å½æ¦å</h2><span class="tag" id="manualTag">â</span></div>
+          <p class="panel-note">è¡¥å½æ²¡æå¬å¼æ°æ®æéè¦ä¿®æ­£çææ ï¼äºå / ç¯å¡ / ç«ç¼ç­åº¦ãä¸ææ¶è§ï¼ãæ°æ®å­å°åå°ï¼åå°ç«å³è¯»åï¼ä¸ç¨æ¹ä»£ç éæ°é¨ç½²ã</p>
+          <div id="manualBody"><p class="empty">ç»å½åå è½½ã</p></div>
         </article>
       </div>
 
       <div data-data-pane="modules" hidden>
         <article class="card panel" id="panel-modules">
-          <div class="panel-head"><h2>模块静态检查</h2><span class="tag" id="modulesTag">静态检查</span></div>
-          <p class="panel-note">检查线上 index.html 结构；实际显隐以「站点配置」为准。</p>
+          <div class="panel-head"><h2>æ¨¡åéææ£æ¥</h2><span class="tag" id="modulesTag">éææ£æ¥</span></div>
+          <p class="panel-note">æ£æ¥çº¿ä¸ index.html ç»æï¼å®éæ¾éä»¥ãç«ç¹éç½®ãä¸ºåã</p>
           <div class="tools">
-            <button type="button" class="ghost" id="modulesReload">重新检查</button>
+            <button type="button" class="ghost" id="modulesReload">éæ°æ£æ¥</button>
           </div>
-          <div id="modulesBody"><p class="empty">登录后加载。</p></div>
+          <div id="modulesBody"><p class="empty">ç»å½åå è½½ã</p></div>
         </article>
       </div>
     </section>
 
-    <section class="tab-panel" id="tab-permissions" role="tabpanel" aria-label="权限管理" hidden>
+    <section class="tab-panel" id="tab-permissions" role="tabpanel" aria-label="æéç®¡ç" hidden>
       <article class="card">
-        <div class="panel-head"><h2>账号与模块权限</h2><span class="tag">主管理员</span></div>
-        <p class="panel-note">创建管理员账号，或调整已有账号可使用的管理模块。角色和模块都可以后续修改。</p>
+        <div class="panel-head"><h2>è´¦å·ä¸æ¨¡åæé</h2><span class="tag">ä¸»ç®¡çå</span></div>
+        <p class="panel-note">åå»ºç®¡çåè´¦å·ï¼æè°æ´å·²æè´¦å·å¯ä½¿ç¨çç®¡çæ¨¡åãè§è²åæ¨¡åé½å¯ä»¥åç»­ä¿®æ¹ã</p>
         <div class="perm-create">
-          <h3>新建管理员账号</h3>
+          <h3>æ°å»ºç®¡çåè´¦å·</h3>
           <form id="permCreateForm" class="form-grid">
-            <label>邮箱<input id="permEmail" type="email" autocomplete="off" required /></label>
-            <label>初始密码<input id="permPassword" type="password" minlength="6" autocomplete="new-password" required /></label>
-            <label>角色<select id="permRole"><option value="antiblack">受限管理员</option><option value="admin">主管理员</option></select></label>
-            <label>备注<input id="permNote" type="text" maxlength="120" placeholder="可选" /></label>
+            <label>é®ç®±<input id="permEmail" type="email" autocomplete="off" required /></label>
+            <label>åå§å¯ç <input id="permPassword" type="password" minlength="6" autocomplete="new-password" required /></label>
+            <label>è§è²<select id="permRole"><option value="antiblack">åéç®¡çå</option><option value="admin">ä¸»ç®¡çå</option></select></label>
+            <label>å¤æ³¨<input id="permNote" type="text" maxlength="120" placeholder="å¯é" /></label>
             <div class="span2">
-              <div class="sub-note">可分配模块</div>
+              <div class="sub-note">å¯åéæ¨¡å</div>
               <div class="perm-modules" id="permCreateModules"></div>
             </div>
-            <div class="form-actions span2"><button type="submit" id="permCreateBtn">创建账号</button></div>
+            <div class="form-actions span2"><button type="submit" id="permCreateBtn">åå»ºè´¦å·</button></div>
           </form>
           <p class="msg" id="permCreateMsg" role="status"></p>
-          <p class="sub-note">新账号使用邮箱登录；如果开启了邮箱确认，需要先点确认邮件再登录。</p>
+          <p class="sub-note">æ°è´¦å·ä½¿ç¨é®ç®±ç»å½ï¼å¦æå¼å¯äºé®ç®±ç¡®è®¤ï¼éè¦åç¹ç¡®è®¤é®ä»¶åç»å½ã</p>
         </div>
         <div class="panel-head" style="margin-top:20px">
-          <h2>现有管理员账号</h2>
-          <button type="button" class="ghost" id="permRefresh">刷新</button>
+          <h2>ç°æç®¡çåè´¦å·</h2>
+          <button type="button" class="ghost" id="permRefresh">å·æ°</button>
         </div>
-        <div id="permList"><p class="empty">登录后加载。</p></div>
+        <div id="permList"><p class="empty">ç»å½åå è½½ã</p></div>
         <p class="msg" id="permMsg" role="status"></p>
       </article>
     </section>
   </section>
 
   <footer class="page-foot">
-    <span>管理页 · P1.2</span>
-    <span><a href="./index.html">返回首页</a></span>
+    <span>ç®¡çé¡µ Â· P1.2</span>
+    <span><a href="./index.html">è¿åé¦é¡µ</a></span>
   </footer>
 </div>
 
@@ -682,57 +682,57 @@
   var SESSION_KEY = 'manyue.anti.session.v1';
   var TAB_KEYS = ['overview', 'tasks', 'anti', 'config', 'data', 'permissions'];
   var ADMIN_MODULE_LABELS = {
-    overview: '概览',
-    tasks: '任务',
-    anti: '守护',
-    config: '站点配置',
-    data: '数据',
-    permissions: '权限管理'
+    overview: 'æ¦è§',
+    tasks: 'ä»»å¡',
+    anti: 'å®æ¤',
+    config: 'ç«ç¹éç½®',
+    data: 'æ°æ®',
+    permissions: 'æéç®¡ç'
   };
   var ALL_ADMIN_MODULES = ['overview', 'tasks', 'anti', 'config', 'data', 'permissions'];
-  var ADMIN_ROLE_LABELS = { admin: '主管理员', antiblack: '受限管理员', editor: '编辑' };
-  var TASK_GROUPS = { ssbx: '声生不息', ys2: '宇宙闪烁请注意2', routine: '常规任务（临时）' };
-  var TASK_TYPES = { '': '普通任务', ssbx_ep: '声生不息·评论和弹幕量', ys2_ep: '宇宙闪烁请注意2·弹幕和评论量' };
-  /* 按期目标：与首页共用 goal_targets 表；source 对应下面指标里的期数来源 */
+  var ADMIN_ROLE_LABELS = { admin: 'ä¸»ç®¡çå', antiblack: 'åéç®¡çå', editor: 'ç¼è¾' };
+  var TASK_GROUPS = { ssbx: 'å£°çä¸æ¯', ys2: 'å®å®éªçè¯·æ³¨æ2', routine: 'å¸¸è§ä»»å¡ï¼ä¸´æ¶ï¼' };
+  var TASK_TYPES = { '': 'æ®éä»»å¡', ssbx_ep: 'å£°çä¸æ¯Â·è¯è®ºåå¼¹å¹é', ys2_ep: 'å®å®éªçè¯·æ³¨æ2Â·å¼¹å¹åè¯è®ºé' };
+  /* ææç®æ ï¼ä¸é¦é¡µå±ç¨ goal_targets è¡¨ï¼source å¯¹åºä¸é¢ææ éçææ°æ¥æº */
   var TASK_EPISODE_TYPES = {
-    ssbx_ep: { label: '声生不息·评论和弹幕量', goalId: 'ssbx', source: 'ssbx' },
-    ys2_ep: { label: '宇宙闪烁请注意2·弹幕和评论量', goalId: 'ys2', source: 'ys2' }
+    ssbx_ep: { label: 'å£°çä¸æ¯Â·è¯è®ºåå¼¹å¹é', goalId: 'ssbx', source: 'ssbx' },
+    ys2_ep: { label: 'å®å®éªçè¯·æ³¨æ2Â·å¼¹å¹åè¯è®ºé', goalId: 'ys2', source: 'ys2' }
   };
   var TASK_PROGRESS_METRICS = {
-    'mango.dynamic.comments': { label: '评论', unit: '条' },
-    'mango.dynamic.likes': { label: '点赞', unit: '个' },
-    'mango.dynamic.shares': { label: '转发', unit: '次' },
-    'mango.video.comments': { label: '评论', unit: '条' },
-    'mango.video.danmaku': { label: '弹幕', unit: '条' },
-    'iqiyi.video.comments': { label: '评论', unit: '条' },
-    'iqiyi.video.danmaku': { label: '弹幕', unit: '条' },
-    'iqiyi.album.heat': { label: '热度', unit: '' },
-    'douyin.topic.plays': { label: '播放', unit: '次' }
+    'mango.dynamic.comments': { label: 'è¯è®º', unit: 'æ¡' },
+    'mango.dynamic.likes': { label: 'ç¹èµ', unit: 'ä¸ª' },
+    'mango.dynamic.shares': { label: 'è½¬å', unit: 'æ¬¡' },
+    'mango.video.comments': { label: 'è¯è®º', unit: 'æ¡' },
+    'mango.video.danmaku': { label: 'å¼¹å¹', unit: 'æ¡' },
+    'iqiyi.video.comments': { label: 'è¯è®º', unit: 'æ¡' },
+    'iqiyi.video.danmaku': { label: 'å¼¹å¹', unit: 'æ¡' },
+    'iqiyi.album.heat': { label: 'ç­åº¦', unit: '' },
+    'douyin.topic.plays': { label: 'æ­æ¾', unit: 'æ¬¡' }
   };
   var TASK_PROGRESS_LINKS = [
-    { kind: 'mango.dynamic', label: '芒果TV动态', metrics: ['mango.dynamic.comments', 'mango.dynamic.likes', 'mango.dynamic.shares'],
+    { kind: 'mango.dynamic', label: 'èæTVå¨æ', metrics: ['mango.dynamic.comments', 'mango.dynamic.likes', 'mango.dynamic.shares'],
       detect: function (url) { var m = url.match(/[?&]dynamicId=(\d+)/); return /mgtv\.com\//.test(url) && m ? { id: m[1] } : null; } },
-    { kind: 'mango.video', label: '芒果TV视频', metrics: ['mango.video.comments', 'mango.video.danmaku'],
+    { kind: 'mango.video', label: 'èæTVè§é¢', metrics: ['mango.video.comments', 'mango.video.danmaku'],
       detect: function (url) { var m = url.match(/mgtv\.com\/b\/(\d+)\/(\d+)\.html/i); return m ? { cid: m[1], id: m[2] } : null; } },
-    { kind: 'iqiyi.album', label: '爱奇艺节目', metrics: ['iqiyi.album.heat'],
+    { kind: 'iqiyi.album', label: 'ç±å¥èºèç®', metrics: ['iqiyi.album.heat'],
       detect: function (url) { return /iqiyi\.com\/a_[a-z0-9]+\.html/i.test(url) ? {} : null; } },
-    { kind: 'douyin.topic', label: '抖音话题', metrics: ['douyin.topic.plays'],
+    { kind: 'douyin.topic', label: 'æé³è¯é¢', metrics: ['douyin.topic.plays'],
       detect: function (url) { var m = url.match(/douyin\.com\/hashtag\/(\d+)/i); return m ? { id: m[1] } : null; } }
   ];
   var METRIC_GROUPS = ['main', 'pure', 'unreleased', 'extra', 'press', 'promo', 'special', 'companion', 'tidbits', 'material'];
   var EPISODE_IMG_BUCKET = 'goal-task-images';
   var PAGE_DEFAULT = {
-    eyebrow: '满月 · 记录站',
-    titleTop: '满月陪耀文',
-    titleBottom: '做你想做的',
-    footerNote: '满月陪耀文 · 个人记录站，与官方无关。'
+    eyebrow: 'æ»¡æ Â· è®°å½ç«',
+    titleTop: 'æ»¡æéªèæ',
+    titleBottom: 'åä½ æ³åç',
+    footerNote: 'æ»¡æéªèæ Â· ä¸ªäººè®°å½ç«ï¼ä¸å®æ¹æ å³ã'
   };
   var CONFIG_MODULES = [
-    { id: 'calendar', name: '行程', order: 10, label: '行程' },
-    { id: 'outbound', name: '数据页', order: 20, label: '数据' },
-    { id: 'tasks', name: '任务打卡', order: 30, label: '任务' },
-    { id: 'variety', name: '守护公示', order: 40, label: '守护' },
-    { id: 'records', name: '我的', order: 50, label: '我的' }
+    { id: 'calendar', name: 'è¡ç¨', order: 10, label: 'è¡ç¨' },
+    { id: 'outbound', name: 'æ°æ®é¡µ', order: 20, label: 'æ°æ®' },
+    { id: 'tasks', name: 'ä»»å¡æå¡', order: 30, label: 'ä»»å¡' },
+    { id: 'variety', name: 'å®æ¤å¬ç¤º', order: 40, label: 'å®æ¤' },
+    { id: 'records', name: 'æç', order: 50, label: 'æç' }
   ];
   var state = {
     session: null,
@@ -785,23 +785,23 @@
   var $ = function (id) { return document.getElementById(id); };
 
   var SOURCES = [
-    { name: '爱奇艺热度', file: 'iqiyi-metrics.json', fields: ['updatedAt'], expectMin: 10 },
-    { name: '热搜', file: 'hotsearch.json', fields: ['meta.checked_at'], expectMin: 15 },
-    { name: '上升热搜', file: 'rising-hot.json', fields: ['meta.checked_at'], expectMin: 15 },
-    { name: '微博', file: 'weibo.json', fields: ['meta.checked_at'], expectMin: 30 },
-    { name: '抖音热榜', file: 'douyin-hot.json', fields: ['meta.checked_at'], expectMin: 30 },
-    { name: '第三方指数', file: 'third-party.json', fields: ['updatedAt'], expectMin: 60 },
-    { name: '猫眼热度', file: 'maoyan-heat.json', fields: ['meta.checked_at'], expectMin: 30 },
-    { name: '猫眼综艺', file: 'maoyan-variety.json', fields: ['meta.checked_at'], expectMin: 360 },
-    { name: '芒果指标', file: 'mango-metrics.json', fields: ['updatedAt'], expectMin: 60 },
-    { name: '主题播放', file: 'topic-plays.json', fields: ['meta.updated_at', 'meta.last_ok_at'], expectMin: 60 },
-    { name: '宇闪播出热度', file: 'ys2-broadcast-heat.json', fields: ['updatedAt'], expectMin: 30 },
-    { name: '音乐平台', file: 'music-platforms.json', fields: ['meta.updated_at'], expectMin: 1440 },
-    { name: '每日记录', file: 'daily-record.json', fields: ['updatedAt'], expectMin: 1440 },
-    { name: '精选热搜', file: 'selected-hotsearch.json', fields: ['meta.generated_at'], expectMin: 1440 },
-    { name: '小红书', file: 'xhs-rank.json', fields: ['meta.checked_at'], expectMin: 1440 }
+    { name: 'ç±å¥èºç­åº¦', file: 'iqiyi-metrics.json', fields: ['updatedAt'], expectMin: 10 },
+    { name: 'ç­æ', file: 'hotsearch.json', fields: ['meta.checked_at'], expectMin: 15 },
+    { name: 'ä¸åç­æ', file: 'rising-hot.json', fields: ['meta.checked_at'], expectMin: 15 },
+    { name: 'å¾®å', file: 'weibo.json', fields: ['meta.checked_at'], expectMin: 30 },
+    { name: 'æé³ç­æ¦', file: 'douyin-hot.json', fields: ['meta.checked_at'], expectMin: 30 },
+    { name: 'ç¬¬ä¸æ¹ææ°', file: 'third-party.json', fields: ['updatedAt'], expectMin: 60 },
+    { name: 'ç«ç¼ç­åº¦', file: 'maoyan-heat.json', fields: ['meta.checked_at'], expectMin: 30 },
+    { name: 'ç«ç¼ç»¼èº', file: 'maoyan-variety.json', fields: ['meta.checked_at'], expectMin: 360 },
+    { name: 'èæææ ', file: 'mango-metrics.json', fields: ['updatedAt'], expectMin: 60 },
+    { name: 'ä¸»é¢æ­æ¾', file: 'topic-plays.json', fields: ['meta.updated_at', 'meta.last_ok_at'], expectMin: 60 },
+    { name: 'å®éªæ­åºç­åº¦', file: 'ys2-broadcast-heat.json', fields: ['updatedAt'], expectMin: 30 },
+    { name: 'é³ä¹å¹³å°', file: 'music-platforms.json', fields: ['meta.updated_at'], expectMin: 1440 },
+    { name: 'æ¯æ¥è®°å½', file: 'daily-record.json', fields: ['updatedAt'], expectMin: 1440 },
+    { name: 'ç²¾éç­æ', file: 'selected-hotsearch.json', fields: ['meta.generated_at'], expectMin: 1440 },
+    { name: 'å°çº¢ä¹¦', file: 'xhs-rank.json', fields: ['meta.checked_at'], expectMin: 1440 }
   ];
-  /* 数据源 → collect-health.json 里的采集日志来源；用于失败/连续失败检测。 */
+  /* æ°æ®æº â collect-health.json éçééæ¥å¿æ¥æºï¼ç¨äºå¤±è´¥/è¿ç»­å¤±è´¥æ£æµã */
   var SOURCE_HEALTH = {
     'iqiyi-metrics.json': ['heat', 'iqiyi-metrics'],
     'hotsearch.json': ['hotsearch'],
@@ -819,38 +819,38 @@
     'selected-hotsearch.json': ['selected-hot'],
     'xhs-rank.json': []
   };
-  /* 数据源 → 手动触发时派发的 GitHub Actions 工作流。 */
+  /* æ°æ®æº â æå¨è§¦åæ¶æ´¾åç GitHub Actions å·¥ä½æµã */
   var SOURCE_TRIGGERS = {
-    'iqiyi-metrics.json': { workflow: 'collect-now.yml', inputs: { group: 'iqiyi' }, label: '爱奇艺指标' },
-    'hotsearch.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: '热搜' },
-    'rising-hot.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: '上升热搜' },
-    'weibo.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: '微博' },
-    'douyin-hot.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: '抖音热榜' },
-    'third-party.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: '第三方指数' },
-    'maoyan-heat.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: '猫眼热度' },
-    'maoyan-variety.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: '猫眼综艺' },
-    'mango-metrics.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: '芒果指标' },
-    'topic-plays.json': { workflow: 'topic-plays.yml', label: '抖音话题' },
-    'ys2-broadcast-heat.json': { workflow: 'broadcast-heat.yml', label: '宇闪播出热度' },
-    'music-platforms.json': { workflow: 'music-platforms.yml', label: '音乐平台' },
-    'daily-record.json': { workflow: 'daily-record.yml', label: '每日记录' },
-    'selected-hotsearch.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: '精选热搜' },
-    'xhs-rank.json': { workflow: 'xhs-rank.yml', inputs: {}, label: '小红书' }
+    'iqiyi-metrics.json': { workflow: 'collect-now.yml', inputs: { group: 'iqiyi' }, label: 'ç±å¥èºææ ' },
+    'hotsearch.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: 'ç­æ' },
+    'rising-hot.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: 'ä¸åç­æ' },
+    'weibo.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: 'å¾®å' },
+    'douyin-hot.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: 'æé³ç­æ¦' },
+    'third-party.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: 'ç¬¬ä¸æ¹ææ°' },
+    'maoyan-heat.json': { workflow: 'collect-now.yml', inputs: { group: 'weibo' }, label: 'ç«ç¼ç­åº¦' },
+    'maoyan-variety.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: 'ç«ç¼ç»¼èº' },
+    'mango-metrics.json': { workflow: 'collect-now.yml', inputs: { group: 'mango' }, label: 'èæææ ' },
+    'topic-plays.json': { workflow: 'topic-plays.yml', label: 'æé³è¯é¢' },
+    'ys2-broadcast-heat.json': { workflow: 'broadcast-heat.yml', label: 'å®éªæ­åºç­åº¦' },
+    'music-platforms.json': { workflow: 'music-platforms.yml', label: 'é³ä¹å¹³å°' },
+    'daily-record.json': { workflow: 'daily-record.yml', label: 'æ¯æ¥è®°å½' },
+    'selected-hotsearch.json': { workflow: 'collect-now.yml', inputs: { group: 'hot' }, label: 'ç²¾éç­æ' },
+    'xhs-rank.json': { workflow: 'xhs-rank.yml', inputs: {}, label: 'å°çº¢ä¹¦' }
   };
-  /* 这些来源的“文件时间”不等于任务健康度：任务在跑，但文件只在特定条件重写。 */
+  /* è¿äºæ¥æºçâæä»¶æ¶é´âä¸ç­äºä»»å¡å¥åº·åº¦ï¼ä»»å¡å¨è·ï¼ä½æä»¶åªå¨ç¹å®æ¡ä»¶éåã */
   var SOURCE_NOTES = {
-    'ys2-broadcast-heat.json': '仅节目播出时段采样；非播出时段任务正常，但文件不会更新。',
-    'xhs-rank.json': '每天两次从公开表格导出；表格没更新时文件保持不变。'
+    'ys2-broadcast-heat.json': 'ä»èç®æ­åºæ¶æ®µéæ ·ï¼éæ­åºæ¶æ®µä»»å¡æ­£å¸¸ï¼ä½æä»¶ä¸ä¼æ´æ°ã',
+    'xhs-rank.json': 'æ¯å¤©ä¸¤æ¬¡ä»å¬å¼è¡¨æ ¼å¯¼åºï¼è¡¨æ ¼æ²¡æ´æ°æ¶æä»¶ä¿æä¸åã'
   };
 
   var MODULES = [
-    { name: '行程', sel: '#view-calendar', mode: '底部 tab 切换' },
-    { name: '任务打卡', sel: '#view-tasks', mode: '底部 tab 切换' },
-    { name: '数据页', sel: '#view-outbound', mode: '底部 tab 切换' },
-    { name: '我的', sel: '#view-records', mode: '底部 tab 切换' },
-    { name: '站内热度看板', sel: '#xhBoard', mode: '数据驱动（默认 hidden）' },
-    { name: '上星收视', sel: '#ssRatingTable', mode: '静态隐藏' },
-    { name: '任务管理入口', sel: '#goalAdminBtn', mode: '首页保留入口' }
+    { name: 'è¡ç¨', sel: '#view-calendar', mode: 'åºé¨ tab åæ¢' },
+    { name: 'ä»»å¡æå¡', sel: '#view-tasks', mode: 'åºé¨ tab åæ¢' },
+    { name: 'æ°æ®é¡µ', sel: '#view-outbound', mode: 'åºé¨ tab åæ¢' },
+    { name: 'æç', sel: '#view-records', mode: 'åºé¨ tab åæ¢' },
+    { name: 'ç«åç­åº¦çæ¿', sel: '#xhBoard', mode: 'æ°æ®é©±å¨ï¼é»è®¤ hiddenï¼' },
+    { name: 'ä¸ææ¶è§', sel: '#ssRatingTable', mode: 'éæéè' },
+    { name: 'ä»»å¡ç®¡çå¥å£', sel: '#goalAdminBtn', mode: 'é¦é¡µä¿çå¥å£' }
   ];
 
   function esc(value) {
@@ -868,7 +868,7 @@
   }
 
   function fmtTime(value) {
-    if (!value) return '—';
+    if (!value) return 'â';
     var d = new Date(value);
     if (isNaN(d.getTime())) return String(value);
     try {
@@ -950,24 +950,24 @@
   }
 
   function errorText(err) {
-    if (!err) return '读取失败。';
+    if (!err) return 'è¯»åå¤±è´¥ã';
     if (err.friendly) return err.message;
-    if (err.status === 401) return '登录已过期，请重新登录。';
+    if (err.status === 401) return 'ç»å½å·²è¿æï¼è¯·éæ°ç»å½ã';
     if (err.status === 403 || (err.data && err.data.code === '42501')) {
-      return '当前账号没有管理权限（403），请让站长把账号加入 admin_users。';
+      return 'å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ï¼è¯·è®©ç«é¿æè´¦å·å å¥ admin_usersã';
     }
     if (err.status === 404 || (err.data && String(err.data.code || '').indexOf('PGRST205') === 0)) {
-      return '数据表或函数还没创建，请先按运维手册执行迁移 SQL。';
+      return 'æ°æ®è¡¨æå½æ°è¿æ²¡åå»ºï¼è¯·åæè¿ç»´æåæ§è¡è¿ç§» SQLã';
     }
-    if (err.status === 429) return '请求太频繁，请稍后再试。';
+    if (err.status === 429) return 'è¯·æ±å¤ªé¢ç¹ï¼è¯·ç¨ååè¯ã';
     var detail = err.data && (err.data.message || err.data.details || err.data.hint);
     if (detail) return String(detail).slice(0, 300);
-    return '读取失败：' + (err.message || '网络错误');
+    return 'è¯»åå¤±è´¥ï¼' + (err.message || 'ç½ç»éè¯¯');
   }
 
   function ensureFresh() {
     var session = state.session;
-    if (!session) return Promise.reject(authError('未登录', 401));
+    if (!session) return Promise.reject(authError('æªç»å½', 401));
     if (Number(session.expires_at) - Date.now() > 60000) return Promise.resolve(session);
     return refreshSession();
   }
@@ -975,7 +975,7 @@
   function refreshSession() {
     var session = state.session;
     if (!session || !session.refresh_token) {
-      return Promise.reject(authError('登录已过期，请重新登录。', 401));
+      return Promise.reject(authError('ç»å½å·²è¿æï¼è¯·éæ°ç»å½ã', 401));
     }
     return fetch(CFG.url + '/auth/v1/token?grant_type=refresh_token', {
       method: 'POST',
@@ -983,7 +983,7 @@
       body: JSON.stringify({ refresh_token: session.refresh_token })
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
-        if (!res.ok || !data.access_token) throw authError('登录已过期，请重新登录。', 401);
+        if (!res.ok || !data.access_token) throw authError('ç»å½å·²è¿æï¼è¯·éæ°ç»å½ã', 401);
         saveSession({
           access_token: data.access_token,
           refresh_token: data.refresh_token || session.refresh_token,
@@ -1034,7 +1034,7 @@
 
   function fetchSelf() {
     return api('/auth/v1/user').then(function (user) {
-      if (!user || !user.id) throw authError('无法读取账号信息，请重新登录。', 401);
+      if (!user || !user.id) throw authError('æ æ³è¯»åè´¦å·ä¿¡æ¯ï¼è¯·éæ°ç»å½ã', 401);
       var session = state.session;
       saveSession({
         access_token: session.access_token,
@@ -1092,28 +1092,28 @@
       loginCard.hidden = false;
       identity.hidden = true;
       shell.hidden = true;
-      $('who').textContent = '未登录';
+      $('who').textContent = 'æªç»å½';
       return;
     }
     loginCard.hidden = true;
     identity.hidden = false;
-    $('whoEmail').textContent = session.email || '（未知邮箱）';
-    $('who').textContent = session.email || '已登录';
+    $('whoEmail').textContent = session.email || 'ï¼æªç¥é®ç®±ï¼';
+    $('who').textContent = session.email || 'å·²ç»å½';
     if (state.role === 'admin') {
-      $('whoRole').textContent = '角色：主管理员 · 模块：' + state.modules.map(function (m) { return ADMIN_MODULE_LABELS[m] || m; }).join(' / ') +
-        ' · 令牌到期 ' + fmtTime(new Date(Number(session.expires_at) + 60000).toISOString());
+      $('whoRole').textContent = 'è§è²ï¼ä¸»ç®¡çå Â· æ¨¡åï¼' + state.modules.map(function (m) { return ADMIN_MODULE_LABELS[m] || m; }).join(' / ') +
+        ' Â· ä»¤çå°æ ' + fmtTime(new Date(Number(session.expires_at) + 60000).toISOString());
       shell.hidden = false;
       applyModuleTabs();
     } else if (state.role === 'antiblack') {
       $('whoRole').textContent = '';
       shell.hidden = true;
-      location.replace('guard-admin.html');
+      location.replace('https://cute-nasturtium-b9094b.netlify.app/guard-admin.html');
       return;
     } else if (state.role) {
-      $('whoRole').textContent = '角色：' + (ADMIN_ROLE_LABELS[state.role] || state.role) + '（只有主管理员能读管理数据）';
+      $('whoRole').textContent = 'è§è²ï¼' + (ADMIN_ROLE_LABELS[state.role] || state.role) + 'ï¼åªæä¸»ç®¡çåè½è¯»ç®¡çæ°æ®ï¼';
       shell.hidden = true;
     } else {
-      $('whoRole').textContent = '角色：未授权（账号未加入 admin_users）';
+      $('whoRole').textContent = 'è§è²ï¼æªææï¼è´¦å·æªå å¥ admin_usersï¼';
       shell.hidden = true;
     }
   }
@@ -1129,7 +1129,7 @@
     state.config = null; state.configLoaded = false;
     state.goalMetrics = null; state.goalTargets = {}; state.episodeLoaded = false;
     renderAuth();
-    setNotice('warn', '登录已过期，请重新登录。');
+    setNotice('warn', 'ç»å½å·²è¿æï¼è¯·éæ°ç»å½ã');
   }
 
   function guard(err) {
@@ -1140,7 +1140,7 @@
     return false;
   }
 
-  /* ---------- 通用数据 ---------- */
+  /* ---------- éç¨æ°æ® ---------- */
 
   function ensureTasks(force) {
     if (state.tasksLoaded && !force) {
@@ -1209,10 +1209,10 @@
     if (start && isNaN(start.getTime())) start = null;
     if (end && isNaN(end.getTime())) end = null;
     var parts = [];
-    if (start && end) parts.push(fmtShort(start) + ' – ' + fmtShort(end));
-    else if (start) parts.push(fmtShort(start) + ' 起');
-    else if (end) parts.push('到 ' + fmtShort(end));
-    else parts.push('长期');
+    if (start && end) parts.push(fmtShort(start) + ' â ' + fmtShort(end));
+    else if (start) parts.push(fmtShort(start) + ' èµ·');
+    else if (end) parts.push('å° ' + fmtShort(end));
+    else parts.push('é¿æ');
     return { start: start, end: end, label: parts.join('') };
   }
 
@@ -1222,23 +1222,23 @@
   }
 
   function taskStatus(row) {
-    if (row.active === false) return { key: 'off', label: '已下架' };
+    if (row.active === false) return { key: 'off', label: 'å·²ä¸æ¶' };
     var win = taskWindow(row);
     var now = Date.now();
-    if (win.start && now < win.start.getTime()) return { key: 'wait', label: '未开始' };
-    if (win.end && now > win.end.getTime()) return { key: 'expired', label: '已过期' };
-    return { key: 'live', label: '上架中' };
+    if (win.start && now < win.start.getTime()) return { key: 'wait', label: 'æªå¼å§' };
+    if (win.end && now > win.end.getTime()) return { key: 'expired', label: 'å·²è¿æ' };
+    return { key: 'live', label: 'ä¸æ¶ä¸­' };
   }
 
   var TASK_FILTERS = [
-    { key: 'all', label: '全部' },
-    { key: 'live', label: '上架中' },
-    { key: 'expired', label: '已过期' },
-    { key: 'wait', label: '未开始' },
-    { key: 'off', label: '已下架' }
+    { key: 'all', label: 'å¨é¨' },
+    { key: 'live', label: 'ä¸æ¶ä¸­' },
+    { key: 'expired', label: 'å·²è¿æ' },
+    { key: 'wait', label: 'æªå¼å§' },
+    { key: 'off', label: 'å·²ä¸æ¶' }
   ];
 
-  // 计数与筛选列表共用 taskStatus，保证「全部」= 总数，其余 = 切到该筛选后可见条数。
+  // è®¡æ°ä¸ç­éåè¡¨å±ç¨ taskStatusï¼ä¿è¯ãå¨é¨ã= æ»æ°ï¼å¶ä½ = åå°è¯¥ç­éåå¯è§æ¡æ°ã
   function taskStatusCounts(rows) {
     var counts = { all: 0, live: 0, expired: 0, wait: 0, off: 0 };
     (rows || []).forEach(function (row) {
@@ -1257,7 +1257,7 @@
       var meta = null;
       TASK_FILTERS.forEach(function (item) { if (item.key === key) meta = item; });
       if (!meta) return;
-      option.textContent = meta.label + '（' + (counts && counts[key] ? counts[key] : 0) + '）';
+      option.textContent = meta.label + 'ï¼' + (counts && counts[key] ? counts[key] : 0) + 'ï¼';
     });
   }
 
@@ -1265,13 +1265,13 @@
     return status === 'all' || taskStatus(row).key === status;
   }
 
-  /* 分组与首页「放在哪里」同源（goal_id）：ssbx / ys2 / routine */
+  /* åç»ä¸é¦é¡µãæ¾å¨åªéãåæºï¼goal_idï¼ï¼ssbx / ys2 / routine */
   function taskGroupKey(row) {
     return String((row && row.goal_id) || '');
   }
 
   function taskGroupLabel(goalId) {
-    return TASK_GROUPS[goalId] || (goalId || '未分组');
+    return TASK_GROUPS[goalId] || (goalId || 'æªåç»');
   }
 
   function taskMatchesGroup(row, group) {
@@ -1343,7 +1343,7 @@
     var signature = groups.length + ':' + groups.join('\u0001');
     if (state.taskGroupSignature !== signature) {
       state.taskGroupSignature = signature;
-      var options = ['<option value="all">全部分组</option>'];
+      var options = ['<option value="all">å¨é¨åç»</option>'];
       groups.forEach(function (group) {
         options.push('<option value="' + esc(group) + '">' + esc(taskGroupLabel(group)) + '</option>');
       });
@@ -1351,9 +1351,9 @@
     }
     Array.prototype.forEach.call(sel.options, function (option) {
       var value = option.value;
-      var label = value === 'all' ? '全部分组' : taskGroupLabel(value);
+      var label = value === 'all' ? 'å¨é¨åç»' : taskGroupLabel(value);
       var count = value === 'all' ? statusRows.length : (counts[value] || 0);
-      option.textContent = label + '（' + count + '）';
+      option.textContent = label + 'ï¼' + count + 'ï¼';
     });
     sel.value = groupFilter;
     var reset = $('taskFilterReset');
@@ -1362,22 +1362,22 @@
 
   function taskMeta(row) {
     var bits = [];
-    bits.push(TASK_GROUPS[row.goal_id] || row.goal_id || '未分组');
+    bits.push(TASK_GROUPS[row.goal_id] || row.goal_id || 'æªåç»');
     if (row.task_type && TASK_TYPES[row.task_type]) bits.push(TASK_TYPES[row.task_type]);
-    if (row.episode_key) bits.push('期数 ' + row.episode_key);
-    bits.push('排序 ' + (Number(row.sort_order) || 0));
+    if (row.episode_key) bits.push('ææ° ' + row.episode_key);
+    bits.push('æåº ' + (Number(row.sort_order) || 0));
     bits.push(taskWindow(row).label);
-    if (row.is_bold === true) bits.push('加粗');
-    if (row.is_red === true) bits.push('标红');
-    if (row.is_checkin === false) bits.push('不打卡');
+    if (row.is_bold === true) bits.push('å ç²');
+    if (row.is_red === true) bits.push('æ çº¢');
+    if (row.is_checkin === false) bits.push('ä¸æå¡');
     var images = Array.isArray(row.images) ? row.images : [];
-    if (images.length) bits.push('教程 ' + images.length + ' 张');
+    if (images.length) bits.push('æç¨ ' + images.length + ' å¼ ');
     var progress = taskProgressParse(row.progress_metrics);
-    if (progress.length) bits.push('进度 ' + progress.length + ' 项');
-    return bits.join(' · ');
+    if (progress.length) bits.push('è¿åº¦ ' + progress.length + ' é¡¹');
+    return bits.join(' Â· ');
   }
 
-  /* ---------- 任务进度 ---------- */
+  /* ---------- ä»»å¡è¿åº¦ ---------- */
 
   function taskProgressDetect(url) {
     var text = String(url || '').trim();
@@ -1431,7 +1431,7 @@
     if (!box || !list) return;
     var text = typeof url === 'string' ? url : String(($('taskUrl') || {}).value || '');
     var detected = taskProgressDetect(text);
-    if (detectEl) detectEl.textContent = detected ? '已识别：' + detected.label : '';
+    if (detectEl) detectEl.textContent = detected ? 'å·²è¯å«ï¼' + detected.label : '';
     if (!detected) {
       box.hidden = true;
       list.hidden = true;
@@ -1449,16 +1449,16 @@
         '<input type="checkbox" data-metric="' + esc(metric.key) + '"' + (on ? ' checked' : '') + ' />' +
         '<span class="grow">' + esc(metric.label) + '</span>' +
         '<input type="number" min="1" step="1" inputmode="numeric" data-target="' + esc(metric.key) + '"' +
-          ' value="' + (on ? esc(String(sel.target)) : '') + '" placeholder="目标"' +
-          ' aria-label="' + esc(metric.label) + '目标"' + (on ? '' : ' disabled') + ' />' +
+          ' value="' + (on ? esc(String(sel.target)) : '') + '" placeholder="ç®æ "' +
+          ' aria-label="' + esc(metric.label) + 'ç®æ "' + (on ? '' : ' disabled') + ' />' +
       '</label>';
     }).join('');
     box.hidden = false;
     list.hidden = false;
-    if (hint) hint.textContent = '勾选后填写目标值；保存后前台每 15 分钟自动更新，数字来自平台公开数据。';
+    if (hint) hint.textContent = 'å¾éåå¡«åç®æ å¼ï¼ä¿å­ååå°æ¯ 15 åéèªå¨æ´æ°ï¼æ°å­æ¥èªå¹³å°å¬å¼æ°æ®ã';
   }
 
-  /* ---------- 教程图片 ---------- */
+  /* ---------- æç¨å¾ç ---------- */
 
   function taskUrlImages() {
     return String(($('taskImages') || {}).value || '').split(/\r?\n/).map(function (line) {
@@ -1477,14 +1477,14 @@
     var box = $('taskThumbs');
     if (!box) return;
     var html = taskUrlImages().map(function (src, index) {
-      return '<figure><img src="' + esc(src) + '" alt="教程图 ' + (index + 1) + '" />' +
-        '<button type="button" data-img-kind="url" data-img-index="' + index + '" aria-label="移除这张教程图">×</button></figure>';
+      return '<figure><img src="' + esc(src) + '" alt="æç¨å¾ ' + (index + 1) + '" />' +
+        '<button type="button" data-img-kind="url" data-img-index="' + index + '" aria-label="ç§»é¤è¿å¼ æç¨å¾">Ã</button></figure>';
     }).join('');
     html += state.taskFiles.map(function (item, index) {
-      return '<figure><img src="' + esc(item.src) + '" alt="新教程图 ' + (index + 1) + '" />' +
-        '<button type="button" data-img-kind="file" data-img-index="' + index + '" aria-label="移除这张教程图">×</button></figure>';
+      return '<figure><img src="' + esc(item.src) + '" alt="æ°æç¨å¾ ' + (index + 1) + '" />' +
+        '<button type="button" data-img-kind="file" data-img-index="' + index + '" aria-label="ç§»é¤è¿å¼ æç¨å¾">Ã</button></figure>';
     }).join('');
-    box.innerHTML = html || '<p class="empty">还没有教程图片。</p>';
+    box.innerHTML = html || '<p class="empty">è¿æ²¡ææç¨å¾çã</p>';
   }
 
   function removeTaskImage(kind, index) {
@@ -1504,7 +1504,7 @@
     var urls = taskUrlImages();
     for (var i = 0; i < urls.length; i += 1) {
       if (!/^https?:\/\//i.test(urls[i])) {
-        throw new Error('教程图片第 ' + (i + 1) + ' 行不是 http/https 地址。');
+        throw new Error('æç¨å¾çç¬¬ ' + (i + 1) + ' è¡ä¸æ¯ http/https å°åã');
       }
     }
     if (!state.taskFiles.length) return Promise.resolve(urls);
@@ -1515,7 +1515,7 @@
     });
   }
 
-  /* ---------- 按期目标 ---------- */
+  /* ---------- ææç®æ  ---------- */
 
   function metricGroup(ep) {
     if (!ep) return 'material';
@@ -1531,11 +1531,11 @@
     if (ep.kind === 'episode') return 'main';
     var label = String(ep.label || '').trim();
     var text = label + ' ' + String(ep.title || '');
-    if (/^第\s*\d+\s*期预告/.test(label) || /第\s*\d+\s*期预告/.test(text)) return 'unreleased';
-    if (/^抢先看/.test(label) || /抢先看/.test(text)) return 'unreleased';
-    if (/^(高能回顾|高光回顾)/.test(label) || /(高能回顾|高光回顾)/.test(text)) return 'extra';
-    if (/^发布会/.test(label) || /发布会/.test(text)) return 'press';
-    if (/^宣传片/.test(label) || /宣传片/.test(text)) return 'promo';
+    if (/^ç¬¬\s*\d+\s*æé¢å/.test(label) || /ç¬¬\s*\d+\s*æé¢å/.test(text)) return 'unreleased';
+    if (/^æ¢åç/.test(label) || /æ¢åç/.test(text)) return 'unreleased';
+    if (/^(é«è½åé¡¾|é«ååé¡¾)/.test(label) || /(é«è½åé¡¾|é«ååé¡¾)/.test(text)) return 'extra';
+    if (/^åå¸ä¼/.test(label) || /åå¸ä¼/.test(text)) return 'press';
+    if (/^å®£ä¼ ç/.test(label) || /å®£ä¼ ç/.test(text)) return 'promo';
     return 'material';
   }
 
@@ -1551,7 +1551,7 @@
     }
     eps = eps.filter(function (ep) {
       if (metricGroup(ep) !== 'pure') return true;
-      return /刘耀文/.test([ep.title, ep.label, ep.note, ep.performers].join(' '));
+      return /åèæ/.test([ep.title, ep.label, ep.note, ep.performers].join(' '));
     });
     var focus = String(metric.focus || '').trim();
     if (focus) {
@@ -1585,15 +1585,15 @@
         : ep.danmaku;
       return {
         key: String(ep.tvId || ep.key || ('ep-' + index)),
-        label: String(ep.label || ep.title || ('第 ' + (index + 1) + ' 条')),
+        label: String(ep.label || ep.title || ('ç¬¬ ' + (index + 1) + ' æ¡')),
         comments: ep.comments,
         danmaku: danmaku
       };
     });
   }
 
-  /* 后台显示当前值时要跟前台一致：只有爱奇艺节目（ys2）区分有效/累计弹幕口径，
-     取的是已发布的 module_items['program-cards'].yushan.danmakuMode。 */
+  /* åå°æ¾ç¤ºå½åå¼æ¶è¦è·åå°ä¸è´ï¼åªæç±å¥èºèç®ï¼ys2ï¼åºåææ/ç´¯è®¡å¼¹å¹å£å¾ï¼
+     åçæ¯å·²åå¸ç module_items['program-cards'].yushan.danmakuModeã */
   function adminDanmakuMode(goalId) {
     if (String(goalId || '') !== 'ys2') return 'valid';
     var items = state.publishedModuleItems ||
@@ -1633,12 +1633,12 @@
       if (configured.length) current = configured[0];
     }
     pick.innerHTML = list.length
-      ? '<option value="">请选择期数</option>' + list.map(function (item) {
+      ? '<option value="">è¯·éæ©ææ°</option>' + list.map(function (item) {
           var stat = (typeof item.comments === 'number' || typeof item.danmaku === 'number')
-            ? '（评论 ' + fmtNum(item.comments) + ' / 弹幕 ' + fmtNum(item.danmaku) + '）' : '';
+            ? 'ï¼è¯è®º ' + fmtNum(item.comments) + ' / å¼¹å¹ ' + fmtNum(item.danmaku) + 'ï¼' : '';
           return '<option value="' + esc(item.key) + '">' + esc(item.label + stat) + '</option>';
         }).join('')
-      : '<option value="">' + (state.goalMetrics ? '期数还没加载出来' : '正在读取期数…') + '</option>';
+      : '<option value="">' + (state.goalMetrics ? 'ææ°è¿æ²¡å è½½åºæ¥' : 'æ­£å¨è¯»åææ°â¦') + '</option>';
     if (current && list.some(function (item) { return item.key === current; })) pick.value = current;
     fillEpisodeTargets();
   }
@@ -1706,9 +1706,9 @@
   function saveEpisodeTargets() {
     if (!isAdmin()) return;
     var def = episodeTypeDef();
-    if (!def) { setMsg('episodeMsg', 'err', '先在上面的「类别」里选一个带目标的类型。'); return; }
+    if (!def) { setMsg('episodeMsg', 'err', 'åå¨ä¸é¢çãç±»å«ãééä¸ä¸ªå¸¦ç®æ çç±»åã'); return; }
     var epKey = String(($('episodePick') || {}).value || '');
-    if (!epKey) { setMsg('episodeMsg', 'err', '先选期数。'); return; }
+    if (!epKey) { setMsg('episodeMsg', 'err', 'åéææ°ã'); return; }
     var values = {
       comments: Number(($('episodeComments') || {}).value),
       danmaku: Number(($('episodeDanmaku') || {}).value)
@@ -1719,14 +1719,14 @@
       if (!n) return;
       if (!isFinite(n) || n < 0 || Math.floor(n) !== n) bad = true;
     });
-    if (bad) { setMsg('episodeMsg', 'err', '目标要填正整数。'); return; }
+    if (bad) { setMsg('episodeMsg', 'err', 'ç®æ è¦å¡«æ­£æ´æ°ã'); return; }
     if (!(values.comments > 0) && !(values.danmaku > 0)) {
-      setMsg('episodeMsg', 'err', '评论和弹幕目标至少要填一个。');
+      setMsg('episodeMsg', 'err', 'è¯è®ºåå¼¹å¹ç®æ è³å°è¦å¡«ä¸ä¸ªã');
       return;
     }
     var button = $('episodeSave');
-    if (button) { button.disabled = true; button.textContent = '保存中…'; }
-    setMsg('episodeMsg', '', '正在保存这一期的目标…');
+    if (button) { button.disabled = true; button.textContent = 'ä¿å­ä¸­â¦'; }
+    setMsg('episodeMsg', '', 'æ­£å¨ä¿å­è¿ä¸æçç®æ â¦');
     var jobs = ['comments', 'danmaku'].map(function (metric) {
       var n = values[metric];
       if (n > 0) {
@@ -1748,21 +1748,21 @@
       });
     });
     Promise.all(jobs).then(function () {
-      setMsg('episodeMsg', 'ok', '已保存这一期的目标，前台刷新后生效。');
+      setMsg('episodeMsg', 'ok', 'å·²ä¿å­è¿ä¸æçç®æ ï¼åå°å·æ°åçæã');
       return ensureEpisodeData(true);
     }).catch(function (err) {
       if (guard(err)) return;
       var text = errorText(err);
       if (/PGRST205|Could not find the table/i.test(text)) {
-        text = '目标表还没建好，请先执行 migrations/20261211130000_goal_targets.sql。';
+        text = 'ç®æ è¡¨è¿æ²¡å»ºå¥½ï¼è¯·åæ§è¡ migrations/20261211130000_goal_targets.sqlã';
       }
       setMsg('episodeMsg', 'err', text);
     }).then(function () {
-      if (button) { button.disabled = false; button.textContent = '保存这一期目标'; }
+      if (button) { button.disabled = false; button.textContent = 'ä¿å­è¿ä¸æç®æ '; }
     });
   }
 
-  /* ---------- 标签页 ---------- */
+  /* ---------- æ ç­¾é¡µ ---------- */
 
   function tabFromHash() {
     var raw = '';
@@ -1815,7 +1815,7 @@
     setTab(name);
   }
 
-  /* ---------- 权限管理 ---------- */
+  /* ---------- æéç®¡ç ---------- */
 
   function permModuleHtml(attr, selected, disabledFor) {
     selected = selected || [];
@@ -1862,28 +1862,28 @@
       var email = member.email || member.user_id || '';
       return '<article class="perm-member" data-perm-user="' + esc(member.user_id) + '">' +
         '<div class="perm-member-head"><div><strong>' + esc(email) + '</strong>' +
-        (self ? ' <span class="tag">当前账号</span>' : '') +
-        '</div><div class="perm-member-meta">创建于 ' + fmtTime(member.created_at) +
-        (member.note ? ' · ' + esc(member.note) : '') + '</div></div>' +
+        (self ? ' <span class="tag">å½åè´¦å·</span>' : '') +
+        '</div><div class="perm-member-meta">åå»ºäº ' + fmtTime(member.created_at) +
+        (member.note ? ' Â· ' + esc(member.note) : '') + '</div></div>' +
         '<div class="perm-member-row">' +
-        '<label>角色<select data-perm-role' + (self ? ' disabled' : '') + '>' +
+        '<label>è§è²<select data-perm-role' + (self ? ' disabled' : '') + '>' +
         permRoleOptions(role, self) + '</select></label>' +
-        '<label>备注<input data-perm-note type="text" maxlength="120" value="' + esc(member.note || '') + '"' +
+        '<label>å¤æ³¨<input data-perm-note type="text" maxlength="120" value="' + esc(member.note || '') + '"' +
         (self ? ' disabled' : '') + '></label></div>' +
         '<div class="perm-modules">' + permModuleHtml('data-perm-module', modules, function (key) {
           return self || (role === 'antiblack' && key !== 'anti');
         }) + '</div>' +
         '<div class="perm-member-actions"><button type="button" class="ghost" data-save-perm="' +
-        esc(member.user_id) + '"' + (self ? ' disabled' : '') + '>保存模块</button></div>' +
+        esc(member.user_id) + '"' + (self ? ' disabled' : '') + '>ä¿å­æ¨¡å</button></div>' +
         '</article>';
     }).join('');
-    $('permList').innerHTML = html || '<p class="empty">还没有管理员账号。</p>';
+    $('permList').innerHTML = html || '<p class="empty">è¿æ²¡æç®¡çåè´¦å·ã</p>';
   }
 
   function loadPermissions(force) {
     if (!hasModule('permissions')) return;
     if (state.permissionsLoaded && !force) { renderPermissions(); return; }
-    setMsg('permMsg', '', '读取账号…');
+    setMsg('permMsg', '', 'è¯»åè´¦å·â¦');
     api('/rest/v1/admin_users?select=*&order=created_at.asc').then(function (rows) {
       state.members = Array.isArray(rows) ? rows : [];
       state.permissionsLoaded = true;
@@ -1920,7 +1920,7 @@
     if (!row) return;
     var role = row.querySelector('[data-perm-role]').value;
     var modules = role === 'antiblack' ? ['anti'] : memberModules(row);
-    if (role === 'admin' && !modules.length) { setMsg('permMsg', 'err', '主管理员至少要保留一个模块。'); return; }
+    if (role === 'admin' && !modules.length) { setMsg('permMsg', 'err', 'ä¸»ç®¡çåè³å°è¦ä¿çä¸ä¸ªæ¨¡åã'); return; }
     var note = row.querySelector('[data-perm-note]').value.trim();
     button.disabled = true;
     api('/rest/v1/admin_users?user_id=eq.' + encodeURIComponent(userId), {
@@ -1928,7 +1928,7 @@
       body: { role: role, modules: modules, note: note || null },
       prefer: 'return=representation'
     }).then(function () {
-      setMsg('permMsg', 'ok', '模块权限已保存。');
+      setMsg('permMsg', 'ok', 'æ¨¡åæéå·²ä¿å­ã');
       state.permissionsLoaded = false;
       return loadPermissions(true);
     }).catch(function (err) {
@@ -1943,13 +1943,13 @@
     var password = $('permPassword').value;
     var role = $('permRole').value;
     var note = $('permNote').value.trim();
-    if (!email || !password) { setMsg('permCreateMsg', 'err', '邮箱和初始密码都要填。'); return; }
+    if (!email || !password) { setMsg('permCreateMsg', 'err', 'é®ç®±ååå§å¯ç é½è¦å¡«ã'); return; }
     var modules = role === 'antiblack' ? ['anti'] : Array.prototype.slice.call(
       $('permCreateModules').querySelectorAll('[data-perm-create-module]:checked')
     ).map(function (input) { return input.getAttribute('data-perm-create-module'); });
-    if (role === 'admin' && !modules.length) { setMsg('permCreateMsg', 'err', '主管理员至少要选择一个模块。'); return; }
+    if (role === 'admin' && !modules.length) { setMsg('permCreateMsg', 'err', 'ä¸»ç®¡çåè³å°è¦éæ©ä¸ä¸ªæ¨¡åã'); return; }
     $('permCreateBtn').disabled = true;
-    setMsg('permCreateMsg', '', '正在创建账号…');
+    setMsg('permCreateMsg', '', 'æ­£å¨åå»ºè´¦å·â¦');
     fetch(CFG.url + '/auth/v1/signup', {
       method: 'POST',
       headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
@@ -1959,10 +1959,10 @@
         var data = null;
         try { data = text ? JSON.parse(text) : null; } catch (e) {}
         if (!res.ok) {
-          throw new Error((data && (data.msg || data.message || data.error_description)) || '创建账号失败。');
+          throw new Error((data && (data.msg || data.message || data.error_description)) || 'åå»ºè´¦å·å¤±è´¥ã');
         }
         var user = (data && (data.user || data)) || {};
-        if (!user.id) throw new Error('账号创建成功但没有返回用户 ID，请刷新后重试。');
+        if (!user.id) throw new Error('è´¦å·åå»ºæåä½æ²¡æè¿åç¨æ· IDï¼è¯·å·æ°åéè¯ã');
         return user;
       });
     }).then(function (user) {
@@ -1979,15 +1979,15 @@
       });
     }).then(function () {
       $('permPassword').value = '';
-      setMsg('permCreateMsg', 'ok', '账号已创建并分配模块。如项目开启邮箱确认，请先让对方点确认邮件再登录。');
+      setMsg('permCreateMsg', 'ok', 'è´¦å·å·²åå»ºå¹¶åéæ¨¡åãå¦é¡¹ç®å¼å¯é®ç®±ç¡®è®¤ï¼è¯·åè®©å¯¹æ¹ç¹ç¡®è®¤é®ä»¶åç»å½ã');
       state.permissionsLoaded = false;
       return loadPermissions(true);
     }).catch(function (err) {
-      setMsg('permCreateMsg', 'err', (err && err.message) || '创建账号失败。');
+      setMsg('permCreateMsg', 'err', (err && err.message) || 'åå»ºè´¦å·å¤±è´¥ã');
     }).then(function () { $('permCreateBtn').disabled = false; });
   }
 
-  /* ---------- 概览 ---------- */
+  /* ---------- æ¦è§ ---------- */
 
   function loadOverview(force) {
     if (!isAdmin()) return;
@@ -1997,19 +1997,19 @@
     ensureTasks().then(function (rows) {
       var counts = taskStatusCounts(rows);
       $('ovTasks').textContent = String(counts.all);
-      $('ovTasksSub').textContent = '上架中 ' + counts.live;
+      $('ovTasksSub').textContent = 'ä¸æ¶ä¸­ ' + counts.live;
       $('ovExpired').textContent = String(counts.expired);
       syncTaskFilter(counts);
     }).catch(function (err) {
-      $('ovTasks').textContent = '—';
-      $('ovExpired').textContent = '—';
+      $('ovTasks').textContent = 'â';
+      $('ovExpired').textContent = 'â';
       setMsg('ovMsg', 'err', errorText(err));
     });
 
     ensureAnti().then(function (rows) {
       $('ovAnti').textContent = String(rows.length);
     }).catch(function (err) {
-      $('ovAnti').textContent = '—';
+      $('ovAnti').textContent = 'â';
       if (!guard(err)) setMsg('ovMsg', 'err', errorText(err));
     });
 
@@ -2030,28 +2030,28 @@
         code === '42501' || code.indexOf('PGRST202') === 0 || code.indexOf('PGRST205') === 0);
     }
     showHint(false);
-    // 单次请求同时取人数与人次，避免两次查询落在不同的时间点。
+    // åæ¬¡è¯·æ±åæ¶åäººæ°ä¸äººæ¬¡ï¼é¿åä¸¤æ¬¡æ¥è¯¢è½å¨ä¸åçæ¶é´ç¹ã
     api('/rest/v1/rpc/goal_task_checkin_day_overview', { method: 'POST', body: { p_day: day } })
       .then(function (rows) {
         var row = (Array.isArray(rows) ? rows[0] : rows) || {};
         var clients = Number(row.distinct_clients);
         var checkins = Number(row.checkin_rows);
-        setPeople(isFinite(clients) ? String(clients) : '—');
-        setTimes(isFinite(checkins) ? String(checkins) : '—');
+        setPeople(isFinite(clients) ? String(clients) : 'â');
+        setTimes(isFinite(checkins) ? String(checkins) : 'â');
       }).catch(function (err) {
         if (guard(err)) return;
         var missing = missingOverviewFn(err);
-        setPeople('—');
+        setPeople('â');
         showHint(missing);
         if (!missing) setMsg('ovMsg', 'err', errorText(err));
-        // 新函数未执行时，人次回退到旧 RPC 求和，人数保持“—”。
+        // æ°å½æ°æªæ§è¡æ¶ï¼äººæ¬¡åéå°æ§ RPC æ±åï¼äººæ°ä¿æâââã
         return api('/rest/v1/rpc/goal_task_checkin_day_counts', { method: 'POST', body: { p_day: day } })
           .then(function (rows) {
             var total = 0;
             (rows || []).forEach(function (row) { total += Number(row.total) || 0; });
             setTimes(String(total));
           }).catch(function (fallbackErr) {
-            setTimes('—');
+            setTimes('â');
             if (!guard(fallbackErr)) setMsg('ovMsg', 'err', errorText(fallbackErr));
           });
       });
@@ -2062,12 +2062,12 @@
         (rows || []).forEach(function (row) { pv += Number(row.pv) || 0; });
         $('ovPv').textContent = String(pv);
       }).catch(function (err) {
-        $('ovPv').textContent = '—';
+        $('ovPv').textContent = 'â';
         if (!guard(err)) setMsg('ovMsg', 'err', errorText(err));
       });
   }
 
-  /* ---------- 任务 ---------- */
+  /* ---------- ä»»å¡ ---------- */
 
   function resetTaskForm() {
     state.editingTask = '';
@@ -2087,8 +2087,8 @@
     renderTaskProgress([]);
     renderEpisodeBox();
     setMsg('episodeMsg', '', '');
-    $('taskFormTitle').textContent = '新建任务';
-    $('taskSave').textContent = '保存任务';
+    $('taskFormTitle').textContent = 'æ°å»ºä»»å¡';
+    $('taskSave').textContent = 'ä¿å­ä»»å¡';
     $('taskCancel').hidden = true;
     $('taskForm').hidden = true;
     setMsg('taskMsg', '', '');
@@ -2102,7 +2102,7 @@
   function openTaskForm() {
     resetTaskForm();
     $('taskForm').hidden = false;
-    $('taskFormTitle').textContent = '新建任务';
+    $('taskFormTitle').textContent = 'æ°å»ºä»»å¡';
     $('taskTitle').focus();
   }
 
@@ -2112,8 +2112,8 @@
     resetTaskForm();
     state.editingTask = String(row.id);
     $('taskForm').hidden = false;
-    $('taskFormTitle').textContent = '编辑任务';
-    $('taskSave').textContent = '保存修改';
+    $('taskFormTitle').textContent = 'ç¼è¾ä»»å¡';
+    $('taskSave').textContent = 'ä¿å­ä¿®æ¹';
     $('taskCancel').hidden = false;
     $('taskGoal').value = row.goal_id || 'ssbx';
     $('taskType').value = row.task_type || '';
@@ -2160,20 +2160,20 @@
 
   function taskPayload() {
     var title = String($('taskTitle').value || '').trim();
-    if (!title) throw new Error('任务标题不能为空。');
+    if (!title) throw new Error('ä»»å¡æ é¢ä¸è½ä¸ºç©ºã');
     var url = String($('taskUrl').value || '').trim();
-    if (url && !/^https?:\/\//i.test(url)) throw new Error('链接要以 http:// 或 https:// 开头。');
+    if (url && !/^https?:\/\//i.test(url)) throw new Error('é¾æ¥è¦ä»¥ http:// æ https:// å¼å¤´ã');
     var startIso = fromLocalInput($('taskStart').value);
     var endIso = fromLocalInput($('taskEnd').value);
-    if (startIso === '' || endIso === '') throw new Error('时间格式不对。');
-    if (startIso && endIso && new Date(endIso) <= new Date(startIso)) throw new Error('结束时间要晚于开始时间。');
+    if (startIso === '' || endIso === '') throw new Error('æ¶é´æ ¼å¼ä¸å¯¹ã');
+    if (startIso && endIso && new Date(endIso) <= new Date(startIso)) throw new Error('ç»ææ¶é´è¦æäºå¼å§æ¶é´ã');
     var mode = $('taskResetMode').value || 'daily';
     var resetStart = null, resetEnd = null;
     if (mode === 'range') {
       resetStart = String($('taskResetStart').value || '');
       resetEnd = String($('taskResetEnd').value || '');
-      if (!resetStart || !resetEnd) throw new Error('选「指定日期内每天重置」后，开始和结束日期都要填。');
-      if (resetEnd < resetStart) throw new Error('重置结束日期不能早于开始日期。');
+      if (!resetStart || !resetEnd) throw new Error('éãæå®æ¥æåæ¯å¤©éç½®ãåï¼å¼å§åç»ææ¥æé½è¦å¡«ã');
+      if (resetEnd < resetStart) throw new Error('éç½®ç»ææ¥æä¸è½æ©äºå¼å§æ¥æã');
     } else if (mode === 'none') {
       resetStart = '1970-01-01';
       resetEnd = '1970-01-01';
@@ -2187,7 +2187,7 @@
       var input = document.querySelector('#taskProgressFields [data-target="' + metric + '"]');
       var target = Number((input || {}).value);
       if (!metric || !isFinite(target) || target <= 0 || Math.floor(target) !== target) {
-        progressError = '任务进度目标要填正整数。';
+        progressError = 'ä»»å¡è¿åº¦ç®æ è¦å¡«æ­£æ´æ°ã';
         return;
       }
       progressMetrics.push({ metric: metric, target: target });
@@ -2226,9 +2226,9 @@
     var id = state.editingTask;
     var button = $('taskSave');
     button.disabled = true;
-    button.textContent = id ? '保存中…' : '发布中…';
+    button.textContent = id ? 'ä¿å­ä¸­â¦' : 'åå¸ä¸­â¦';
     setMsg('taskMsg', '', '');
-    if (state.taskFiles.length) setMsg('taskMsg', '', '正在上传教程图片…');
+    if (state.taskFiles.length) setMsg('taskMsg', '', 'æ­£å¨ä¸ä¼ æç¨å¾çâ¦');
     var path = '/rest/v1/goal_tasks' + (id ? '?id=eq.' + encodeURIComponent(id) : '');
     Promise.resolve().then(resolveTaskImages).then(function (images) {
       payload.images = images;
@@ -2239,18 +2239,18 @@
       });
     }).then(function () {
       resetTaskForm();
-      setMsg('taskMsg', 'ok', id ? '修改已保存，前台刷新后生效。' : '任务已发布，前台刷新后生效。');
+      setMsg('taskMsg', 'ok', id ? 'ä¿®æ¹å·²ä¿å­ï¼åå°å·æ°åçæã' : 'ä»»å¡å·²åå¸ï¼åå°å·æ°åçæã');
       return reloadTasks();
     }).catch(function (err) {
       if (guard(err)) return;
       var text = err && !err.status && err.message ? err.message : errorText(err);
       if (/column .* does not exist|PGRST204/i.test(text)) {
-        text = '有任务数据还没建好，请先执行 migrations 里最新的任务相关脚本。';
+        text = 'æä»»å¡æ°æ®è¿æ²¡å»ºå¥½ï¼è¯·åæ§è¡ migrations éææ°çä»»å¡ç¸å³èæ¬ã';
       }
       setMsg('taskMsg', 'err', text);
     }).then(function () {
       button.disabled = false;
-      button.textContent = id ? '保存修改' : '保存任务';
+      button.textContent = id ? 'ä¿å­ä¿®æ¹' : 'ä¿å­ä»»å¡';
     });
   }
 
@@ -2267,12 +2267,12 @@
     var row = taskById(id);
     if (!row) return;
     var nextActive = row.active === false;
-    setMsg('taskMsg', '', '上架中…');
+    setMsg('taskMsg', '', 'ä¸æ¶ä¸­â¦');
     api('/rest/v1/goal_tasks?id=eq.' + encodeURIComponent(id), {
       method: 'PATCH',
       body: { active: nextActive, updated_at: new Date().toISOString() }
     }).then(function () {
-      setMsg('taskMsg', 'ok', nextActive ? '已上架。' : '已下架，访客刷新后隐藏。');
+      setMsg('taskMsg', 'ok', nextActive ? 'å·²ä¸æ¶ã' : 'å·²ä¸æ¶ï¼è®¿å®¢å·æ°åéèã');
       return reloadTasks();
     }).catch(function (err) {
       if (!guard(err)) setMsg('taskMsg', 'err', errorText(err));
@@ -2282,12 +2282,12 @@
   function deleteTask(id) {
     var row = taskById(id);
     if (!row) return;
-    if (!window.confirm('确定删除「' + (row.title || '这条任务') + '」？删除后无法恢复。')) return;
-    setMsg('taskMsg', '', '正在删除…');
+    if (!window.confirm('ç¡®å®å é¤ã' + (row.title || 'è¿æ¡ä»»å¡') + 'ãï¼å é¤åæ æ³æ¢å¤ã')) return;
+    setMsg('taskMsg', '', 'æ­£å¨å é¤â¦');
     api('/rest/v1/goal_tasks?id=eq.' + encodeURIComponent(id), { method: 'DELETE' })
       .then(function () {
         if (state.editingTask === String(id)) resetTaskForm();
-        setMsg('taskMsg', 'ok', '已删除。');
+        setMsg('taskMsg', 'ok', 'å·²å é¤ã');
         return reloadTasks();
       }).catch(function (err) {
         if (!guard(err)) setMsg('taskMsg', 'err', errorText(err));
@@ -2300,7 +2300,7 @@
     var longTerm = panel.querySelector('.rt-long').checked;
     var days = Number(panel.querySelector('.rt-days').value);
     if (!longTerm && (!isFinite(days) || days < 1 || days > 365)) {
-      setMsg('taskMsg', 'err', '顺延天数要填 1–365；或勾选「长期有效」。');
+      setMsg('taskMsg', 'err', 'é¡ºå»¶å¤©æ°è¦å¡« 1â365ï¼æå¾éãé¿æææãã');
       return;
     }
     var now = new Date();
@@ -2313,13 +2313,13 @@
     };
     var buttons = panel.querySelectorAll('button');
     Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
-    setMsg('taskMsg', '', '正在重新触发…');
+    setMsg('taskMsg', '', 'æ­£å¨éæ°è§¦åâ¦');
     api('/rest/v1/goal_tasks?id=eq.' + encodeURIComponent(id), {
       method: 'PATCH',
       body: body,
       prefer: 'return=representation'
     }).then(function () {
-      setMsg('taskMsg', 'ok', '已重新触发：' + (end ? '结束时间顺延到 ' + fmtTime(end.toISOString()) : '设为长期有效') + '。');
+      setMsg('taskMsg', 'ok', 'å·²éæ°è§¦åï¼' + (end ? 'ç»ææ¶é´é¡ºå»¶å° ' + fmtTime(end.toISOString()) : 'è®¾ä¸ºé¿æææ') + 'ã');
       return reloadTasks();
     }).catch(function (err) {
       if (!guard(err)) setMsg('taskMsg', 'err', errorText(err));
@@ -2340,8 +2340,8 @@
     }
     var groupRows = allRows.filter(function (row) { return taskMatchesGroup(row, groupFilter); });
     var counts = taskStatusCounts(groupRows);
-    if (tag && (!state.tasksLoaded || state.tasksError)) tag.textContent = '—';
-    if (!state.tasksLoaded) { list.innerHTML = '<p class="empty">读取任务…</p>'; return; }
+    if (tag && (!state.tasksLoaded || state.tasksError)) tag.textContent = 'â';
+    if (!state.tasksLoaded) { list.innerHTML = '<p class="empty">è¯»åä»»å¡â¦</p>'; return; }
     if (state.tasksError) {
       list.innerHTML = '<p class="empty blocked">' + esc(state.tasksError) + '</p>';
       return;
@@ -2350,9 +2350,9 @@
     syncTaskGroupFilter(allRows);
     var filter = state.taskFilter || 'all';
     var rows = groupRows.filter(function (row) { return taskMatchesStatus(row, filter); });
-    if (tag) tag.textContent = rows.length + ' 条';
+    if (tag) tag.textContent = rows.length + ' æ¡';
     if (!rows.length) {
-      list.innerHTML = '<p class="empty">' + (filter === 'all' ? '还没有任务，点「新建任务」添加。' : '这个筛选下没有任务。') + '</p>';
+      list.innerHTML = '<p class="empty">' + (filter === 'all' ? 'è¿æ²¡æä»»å¡ï¼ç¹ãæ°å»ºä»»å¡ãæ·»å ã' : 'è¿ä¸ªç­éä¸æ²¡æä»»å¡ã') + '</p>';
       return;
     }
     list.innerHTML = rows.map(function (row) {
@@ -2361,24 +2361,24 @@
       var url = /^https?:\/\//i.test(String(row.url || '')) ? String(row.url) : '';
       var expired = taskIsExpired(row);
       return '<article class="item" data-task="' + esc(id) + '">' +
-        '<div class="item-head"><div><strong>' + esc(row.title || '未命名任务') + '</strong>' +
+        '<div class="item-head"><div><strong>' + esc(row.title || 'æªå½åä»»å¡') + '</strong>' +
           '<p class="item-meta">' + esc(taskMeta(row)) + '</p>' +
           (url ? '<a class="item-link" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a>' : '') +
         '</div><span class="pill ' + st.key + '">' + st.label + '</span></div>' +
         '<div class="item-actions">' +
-          '<button type="button" data-act="task-edit">编辑</button>' +
-          '<button type="button" class="ghost" data-act="task-toggle">' + (row.active === false ? '上架' : '下架') + '</button>' +
-          (expired ? '<button type="button" data-act="task-retrigger">重新触发</button>' : '') +
-          '<button type="button" class="danger" data-act="task-del">删除</button>' +
+          '<button type="button" data-act="task-edit">ç¼è¾</button>' +
+          '<button type="button" class="ghost" data-act="task-toggle">' + (row.active === false ? 'ä¸æ¶' : 'ä¸æ¶') + '</button>' +
+          (expired ? '<button type="button" data-act="task-retrigger">éæ°è§¦å</button>' : '') +
+          '<button type="button" class="danger" data-act="task-del">å é¤</button>' +
         '</div>' +
         '<div class="retrigger" data-retrigger hidden>' +
           '<div class="retrigger-row">' +
-            '<label>顺延天数<input type="number" class="rt-days" min="1" max="365" step="1" value="7" /></label>' +
-            '<label class="check"><input type="checkbox" class="rt-long" /> 长期有效</label>' +
-            '<button type="button" data-act="retrigger-ok">确认重新触发</button>' +
-            '<button type="button" class="ghost" data-act="retrigger-cancel">取消</button>' +
+            '<label>é¡ºå»¶å¤©æ°<input type="number" class="rt-days" min="1" max="365" step="1" value="7" /></label>' +
+            '<label class="check"><input type="checkbox" class="rt-long" /> é¿æææ</label>' +
+            '<button type="button" data-act="retrigger-ok">ç¡®è®¤éæ°è§¦å</button>' +
+            '<button type="button" class="ghost" data-act="retrigger-cancel">åæ¶</button>' +
           '</div>' +
-          '<p>会从此刻开始重新计时，同时重新上架；勾选「长期有效」会清除结束时间。</p>' +
+          '<p>ä¼ä»æ­¤å»å¼å§éæ°è®¡æ¶ï¼åæ¶éæ°ä¸æ¶ï¼å¾éãé¿æææãä¼æ¸é¤ç»ææ¶é´ã</p>' +
         '</div>' +
       '</article>';
     }).join('');
@@ -2395,7 +2395,7 @@
     });
   }
 
-  /* ---------- 守护 ---------- */
+  /* ---------- å®æ¤ ---------- */
 
   function resetAntiForm() {
     state.editingAnti = '';
@@ -2406,8 +2406,8 @@
     }
     var form = $('antiForm');
     if (form) form.reset();
-    $('antiFormTitle').textContent = '新建条目';
-    $('antiSave').textContent = '发布条目';
+    $('antiFormTitle').textContent = 'æ°å»ºæ¡ç®';
+    $('antiSave').textContent = 'åå¸æ¡ç®';
     $('antiCancel').hidden = true;
     $('antiForm').hidden = true;
     setPreview('');
@@ -2417,7 +2417,7 @@
   function openAntiForm() {
     resetAntiForm();
     $('antiForm').hidden = false;
-    $('antiFormTitle').textContent = '新建条目';
+    $('antiFormTitle').textContent = 'æ°å»ºæ¡ç®';
     $('antiTitle').focus();
   }
 
@@ -2440,8 +2440,8 @@
     resetAntiForm();
     state.editingAnti = String(row.id);
     $('antiForm').hidden = false;
-    $('antiFormTitle').textContent = '编辑条目';
-    $('antiSave').textContent = '保存修改';
+    $('antiFormTitle').textContent = 'ç¼è¾æ¡ç®';
+    $('antiSave').textContent = 'ä¿å­ä¿®æ¹';
     $('antiCancel').hidden = false;
     $('antiTitle').value = row.title || '';
     $('antiPlatform').value = row.platform || '';
@@ -2474,11 +2474,11 @@
         var message = text;
         try { message = JSON.parse(text).message || text; } catch (e) {}
         if (/bucket not found/i.test(message)) {
-          throw new Error('图片存储桶还没建好，请先执行对应迁移，或改用图片链接。');
+          throw new Error('å¾çå­å¨æ¡¶è¿æ²¡å»ºå¥½ï¼è¯·åæ§è¡å¯¹åºè¿ç§»ï¼ææ¹ç¨å¾çé¾æ¥ã');
         }
-        if (res.status === 413) throw new Error('图片太大，请压缩到 5MB 以内。');
-        if (res.status === 401 || res.status === 403) throw new Error('登录失效或没有上传权限，请重新登录。');
-        throw new Error('上传失败（HTTP ' + res.status + '）。');
+        if (res.status === 413) throw new Error('å¾çå¤ªå¤§ï¼è¯·åç¼©å° 5MB ä»¥åã');
+        if (res.status === 401 || res.status === 403) throw new Error('ç»å½å¤±æææ²¡æä¸ä¼ æéï¼è¯·éæ°ç»å½ã');
+        throw new Error('ä¸ä¼ å¤±è´¥ï¼HTTP ' + res.status + 'ï¼ã');
       });
     });
   }
@@ -2487,17 +2487,17 @@
     if (event) event.preventDefault();
     if (!isAdmin()) return;
     var title = String($('antiTitle').value || '').trim();
-    if (!title) { setMsg('antiMsg', 'err', '标题不能为空。'); return; }
+    if (!title) { setMsg('antiMsg', 'err', 'æ é¢ä¸è½ä¸ºç©ºã'); return; }
     var url = String($('antiUrl').value || '').trim();
     var imageUrl = String($('antiImageUrl').value || '').trim();
-    if (url && !/^https?:\/\//i.test(url)) { setMsg('antiMsg', 'err', '链接要以 http:// 或 https:// 开头。'); return; }
-    if (imageUrl && !/^https?:\/\//i.test(imageUrl)) { setMsg('antiMsg', 'err', '图片链接要以 http:// 或 https:// 开头。'); return; }
+    if (url && !/^https?:\/\//i.test(url)) { setMsg('antiMsg', 'err', 'é¾æ¥è¦ä»¥ http:// æ https:// å¼å¤´ã'); return; }
+    if (imageUrl && !/^https?:\/\//i.test(imageUrl)) { setMsg('antiMsg', 'err', 'å¾çé¾æ¥è¦ä»¥ http:// æ https:// å¼å¤´ã'); return; }
     var timeIso = fromLocalInput($('antiTime').value);
-    if (timeIso === '') { setMsg('antiMsg', 'err', '时间格式不对。'); return; }
+    if (timeIso === '') { setMsg('antiMsg', 'err', 'æ¶é´æ ¼å¼ä¸å¯¹ã'); return; }
     var id = state.editingAnti;
     var button = $('antiSave');
     button.disabled = true;
-    button.textContent = '保存中…';
+    button.textContent = 'ä¿å­ä¸­â¦';
     setMsg('antiMsg', '', '');
     var job = (state.antiFile && !imageUrl) ? uploadImage(state.antiFile) : Promise.resolve(imageUrl || null);
     job.then(function (finalImage) {
@@ -2517,14 +2517,14 @@
       });
     }).then(function () {
       resetAntiForm();
-      setMsg('antiMsg', 'ok', id ? '修改已保存。' : '条目已发布。');
+      setMsg('antiMsg', 'ok', id ? 'ä¿®æ¹å·²ä¿å­ã' : 'æ¡ç®å·²åå¸ã');
       return reloadAnti();
     }).catch(function (err) {
       if (guard(err)) return;
       setMsg('antiMsg', 'err', errorText(err));
     }).then(function () {
       button.disabled = false;
-      button.textContent = id ? '保存修改' : '发布条目';
+      button.textContent = id ? 'ä¿å­ä¿®æ¹' : 'åå¸æ¡ç®';
     });
   }
 
@@ -2540,12 +2540,12 @@
   function deleteAnti(id) {
     var row = (state.anti || []).filter(function (item) { return String(item.id) === String(id); })[0];
     if (!row) return;
-    if (!window.confirm('确定删除「' + (row.title || '这条内容') + '」？删除后无法恢复。')) return;
-    setMsg('antiMsg', '', '正在删除…');
+    if (!window.confirm('ç¡®å®å é¤ã' + (row.title || 'è¿æ¡åå®¹') + 'ãï¼å é¤åæ æ³æ¢å¤ã')) return;
+    setMsg('antiMsg', '', 'æ­£å¨å é¤â¦');
     api('/rest/v1/antiblack_tasks?id=eq.' + encodeURIComponent(id), { method: 'DELETE' })
       .then(function () {
         if (state.editingAnti === String(id)) resetAntiForm();
-        setMsg('antiMsg', 'ok', '已删除。');
+        setMsg('antiMsg', 'ok', 'å·²å é¤ã');
         return reloadAnti();
       }).catch(function (err) {
         if (!guard(err)) setMsg('antiMsg', 'err', errorText(err));
@@ -2555,15 +2555,15 @@
   function renderAnti() {
     var list = $('antiList');
     var tag = $('antiTag');
-    if (tag) tag.textContent = state.antiLoaded && !state.antiError ? (state.anti || []).length + ' 条' : '—';
-    if (!state.antiLoaded) { list.innerHTML = '<p class="empty">读取条目…</p>'; return; }
+    if (tag) tag.textContent = state.antiLoaded && !state.antiError ? (state.anti || []).length + ' æ¡' : 'â';
+    if (!state.antiLoaded) { list.innerHTML = '<p class="empty">è¯»åæ¡ç®â¦</p>'; return; }
     if (state.antiError) {
       list.innerHTML = '<p class="empty blocked">' + esc(state.antiError) + '</p>';
       return;
     }
     var rows = state.anti || [];
     if (!rows.length) {
-      list.innerHTML = '<p class="empty">还没有守护条目，点「新建条目」发布。</p>';
+      list.innerHTML = '<p class="empty">è¿æ²¡æå®æ¤æ¡ç®ï¼ç¹ãæ°å»ºæ¡ç®ãåå¸ã</p>';
       return;
     }
     list.innerHTML = rows.map(function (row) {
@@ -2573,15 +2573,15 @@
       return '<article class="item" data-anti="' + esc(id) + '">' +
         '<div class="anti-item">' +
           (image ? '<img class="anti-thumb" src="' + esc(image) + '" alt="" referrerpolicy="no-referrer" />' : '') +
-          '<div class="grow"><div class="item-head"><strong>' + esc(row.title || '（无标题）') + '</strong>' +
-            '<span class="pill">' + esc(row.platform || '未标平台') + '</span></div>' +
-            '<p class="item-meta">' + esc(fmtTime(row.created_at)) + (row.note ? ' · ' + esc(String(row.note).slice(0, 60)) : '') + '</p>' +
+          '<div class="grow"><div class="item-head"><strong>' + esc(row.title || 'ï¼æ æ é¢ï¼') + '</strong>' +
+            '<span class="pill">' + esc(row.platform || 'æªæ å¹³å°') + '</span></div>' +
+            '<p class="item-meta">' + esc(fmtTime(row.created_at)) + (row.note ? ' Â· ' + esc(String(row.note).slice(0, 60)) : '') + '</p>' +
             (url ? '<a class="item-link" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a>' : '') +
           '</div>' +
         '</div>' +
         '<div class="item-actions">' +
-          '<button type="button" data-act="anti-edit">编辑</button>' +
-          '<button type="button" class="danger" data-act="anti-del">删除</button>' +
+          '<button type="button" data-act="anti-edit">ç¼è¾</button>' +
+          '<button type="button" class="danger" data-act="anti-del">å é¤</button>' +
         '</div>' +
       '</article>';
     }).join('');
@@ -2597,7 +2597,7 @@
     });
   }
 
-  /* ---------- 站点配置 ---------- */
+  /* ---------- ç«ç¹éç½® ---------- */
 
   function configModuleList(value) {
     var items = value && Array.isArray(value.items) ? value.items : [];
@@ -2669,7 +2669,7 @@
   }
 
   function appearanceStamp(row) {
-    return row && row.updated_at ? '最后保存 ' + fmtTime(row.updated_at) : '最后保存 —（暂无记录）';
+    return row && row.updated_at ? 'æåä¿å­ ' + fmtTime(row.updated_at) : 'æåä¿å­ âï¼ææ è®°å½ï¼';
   }
 
   function refreshAppearanceStamps() {
@@ -2689,46 +2689,46 @@
       var label = esc(item.name) + ' ' + esc(item.id);
       return '<div class="cfg-module" data-module="' + esc(item.id) + '">' +
         '<label class="check"><input type="checkbox" class="cfg-enabled"' + (item.enabled ? ' checked' : '') +
-          ' aria-label="显示 ' + label + '" /></label>' +
+          ' aria-label="æ¾ç¤º ' + label + '" /></label>' +
         '<input type="number" class="cfg-order" min="0" max="999" step="10" value="' + item.order +
-          '" aria-label="' + label + ' 顺序" />' +
+          '" aria-label="' + label + ' é¡ºåº" />' +
         '<input type="text" class="cfg-label" maxlength="6" value="' + esc(item.label) +
-          '" aria-label="' + label + ' 导航名称" />' +
-        '<div class="cfg-meta">' + esc(item.name) + ' · ' + esc(item.id) + '</div>' +
+          '" aria-label="' + label + ' å¯¼èªåç§°" />' +
+        '<div class="cfg-meta">' + esc(item.name) + ' Â· ' + esc(item.id) + '</div>' +
       '</div>';
     }).join('');
     return '' +
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>底部导航</h3><span class="cfg-stamp" id="cfgModulesStamp">' + esc(appearanceStamp(state.config.modules)) + '</span></div>' +
-        '<p class="sub-note">取消勾选会同时隐藏该入口；顺序数字越小越靠前；名称最多 6 个字，留空用默认。</p>' +
-        '<div class="cfg-module-head" aria-hidden="true"><span>显示</span><span>顺序</span><span>导航名称</span></div>' +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>åºé¨å¯¼èª</h3><span class="cfg-stamp" id="cfgModulesStamp">' + esc(appearanceStamp(state.config.modules)) + '</span></div>' +
+        '<p class="sub-note">åæ¶å¾éä¼åæ¶éèè¯¥å¥å£ï¼é¡ºåºæ°å­è¶å°è¶é åï¼åç§°æå¤ 6 ä¸ªå­ï¼çç©ºç¨é»è®¤ã</p>' +
+        '<div class="cfg-module-head" aria-hidden="true"><span>æ¾ç¤º</span><span>é¡ºåº</span><span>å¯¼èªåç§°</span></div>' +
         '<div class="cfg-modules">' + rows + '</div>' +
         '<div class="cfg-preview" id="cfgNavPreview"></div>' +
       '</div>' +
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>顶部公告</h3><span class="cfg-stamp" id="cfgAnnStamp">' + esc(appearanceStamp(state.config.announcement)) + '</span></div>' +
-        '<label class="check"><input type="checkbox" id="cfgAnnEnabled"' + (ann.enabled ? ' checked' : '') + ' /> 启用公告</label>' +
-        '<label class="check"><input type="checkbox" id="cfgAnnCloseable"' + (ann.closeable === false ? '' : ' checked') + ' /> 允许访客关闭（关闭后按内容记住）</label>' +
-        '<label>文案<textarea id="cfgAnnText" maxlength="300" rows="2">' + esc(ann.text || '') + '</textarea></label>' +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>é¡¶é¨å¬å</h3><span class="cfg-stamp" id="cfgAnnStamp">' + esc(appearanceStamp(state.config.announcement)) + '</span></div>' +
+        '<label class="check"><input type="checkbox" id="cfgAnnEnabled"' + (ann.enabled ? ' checked' : '') + ' /> å¯ç¨å¬å</label>' +
+        '<label class="check"><input type="checkbox" id="cfgAnnCloseable"' + (ann.closeable === false ? '' : ' checked') + ' /> åè®¸è®¿å®¢å³é­ï¼å³é­åæåå®¹è®°ä½ï¼</label>' +
+        '<label>ææ¡<textarea id="cfgAnnText" maxlength="300" rows="2">' + esc(ann.text || '') + '</textarea></label>' +
         '<div class="cfg-two">' +
-          '<label>链接（可空）<input type="url" id="cfgAnnLink" maxlength="500" value="' + esc(ann.link || '') + '" placeholder="https://..." /></label>' +
-          '<label>级别<select id="cfgAnnLevel">' +
-            '<option value="info"' + (level === 'info' ? ' selected' : '') + '>信息</option>' +
-            '<option value="warn"' + (level === 'warn' ? ' selected' : '') + '>提醒</option>' +
+          '<label>é¾æ¥ï¼å¯ç©ºï¼<input type="url" id="cfgAnnLink" maxlength="500" value="' + esc(ann.link || '') + '" placeholder="https://..." /></label>' +
+          '<label>çº§å«<select id="cfgAnnLevel">' +
+            '<option value="info"' + (level === 'info' ? ' selected' : '') + '>ä¿¡æ¯</option>' +
+            '<option value="warn"' + (level === 'warn' ? ' selected' : '') + '>æé</option>' +
           '</select></label>' +
         '</div>' +
         '<div class="cfg-preview" id="cfgAnnPreview"></div>' +
       '</div>' +
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>首页文案</h3><span class="cfg-stamp" id="cfgPageStamp">' + esc(appearanceStamp(state.config.page)) + '</span></div>' +
-        '<p class="sub-note">留空使用默认文案；标题两部分会分两行显示。</p>' +
-        '<label>小标题<input type="text" id="cfgPageEyebrow" maxlength="30" value="' + esc(page.eyebrow || PAGE_DEFAULT.eyebrow) + '" /></label>' +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>é¦é¡µææ¡</h3><span class="cfg-stamp" id="cfgPageStamp">' + esc(appearanceStamp(state.config.page)) + '</span></div>' +
+        '<p class="sub-note">çç©ºä½¿ç¨é»è®¤ææ¡ï¼æ é¢ä¸¤é¨åä¼åä¸¤è¡æ¾ç¤ºã</p>' +
+        '<label>å°æ é¢<input type="text" id="cfgPageEyebrow" maxlength="30" value="' + esc(page.eyebrow || PAGE_DEFAULT.eyebrow) + '" /></label>' +
         '<div class="cfg-two">' +
-          '<label>标题第一行<input type="text" id="cfgPageTitleTop" maxlength="20" value="' + esc(page.titleTop || PAGE_DEFAULT.titleTop) + '" /></label>' +
-          '<label>标题第二行<input type="text" id="cfgPageTitleBottom" maxlength="20" value="' + esc(page.titleBottom || PAGE_DEFAULT.titleBottom) + '" /></label>' +
+          '<label>æ é¢ç¬¬ä¸è¡<input type="text" id="cfgPageTitleTop" maxlength="20" value="' + esc(page.titleTop || PAGE_DEFAULT.titleTop) + '" /></label>' +
+          '<label>æ é¢ç¬¬äºè¡<input type="text" id="cfgPageTitleBottom" maxlength="20" value="' + esc(page.titleBottom || PAGE_DEFAULT.titleBottom) + '" /></label>' +
         '</div>' +
-        '<label>页脚文案<input type="text" id="cfgPageFooter" maxlength="80" value="' + esc(page.footerNote || PAGE_DEFAULT.footerNote) + '" /></label>' +
+        '<label>é¡µèææ¡<input type="text" id="cfgPageFooter" maxlength="80" value="' + esc(page.footerNote || PAGE_DEFAULT.footerNote) + '" /></label>' +
       '</div>' +
-      '<div class="cfg-savebar"><span class="cfg-savestate" id="cfgAppearanceState">已保存</span>' +
-        '<button type="button" class="ghost" id="cfgReload" disabled>放弃修改</button>' +
-        '<button type="button" id="cfgSave" disabled>保存并生效</button>' +
+      '<div class="cfg-savebar"><span class="cfg-savestate" id="cfgAppearanceState">å·²ä¿å­</span>' +
+        '<button type="button" class="ghost" id="cfgReload" disabled>æ¾å¼ä¿®æ¹</button>' +
+        '<button type="button" id="cfgSave" disabled>ä¿å­å¹¶çæ</button>' +
       '</div>' +
       '<p class="msg" id="configMsg" role="status"></p>';
   }
@@ -2737,12 +2737,12 @@
     if (!state.config) return [];
     var changed = [];
     try {
-      if (!miSame(collectModules(), modulesValueNorm(state.config.modules && state.config.modules.value))) changed.push('导航');
-    } catch (e) { changed.push('导航'); }
+      if (!miSame(collectModules(), modulesValueNorm(state.config.modules && state.config.modules.value))) changed.push('å¯¼èª');
+    } catch (e) { changed.push('å¯¼èª'); }
     try {
-      if (!miSame(collectAnnouncement(), announcementValueNorm(state.config.announcement && state.config.announcement.value))) changed.push('公告');
-    } catch (e) { changed.push('公告'); }
-    if (!miSame(collectPage(), pageValueNorm(state.config.page && state.config.page.value))) changed.push('文案');
+      if (!miSame(collectAnnouncement(), announcementValueNorm(state.config.announcement && state.config.announcement.value))) changed.push('å¬å');
+    } catch (e) { changed.push('å¬å'); }
+    if (!miSame(collectPage(), pageValueNorm(state.config.page && state.config.page.value))) changed.push('ææ¡');
     return changed;
   }
 
@@ -2752,8 +2752,8 @@
       try {
         var items = collectModules().items.filter(function (item) { return item.enabled; });
         nav.innerHTML = items.length
-          ? '<span>访客看到的导航：</span>' + items.map(function (item) { return '<b>' + esc(item.label) + '</b>'; }).join('<span class="cfg-sep">·</span>')
-          : '<span>至少保留一个导航项。</span>';
+          ? '<span>è®¿å®¢çå°çå¯¼èªï¼</span>' + items.map(function (item) { return '<b>' + esc(item.label) + '</b>'; }).join('<span class="cfg-sep">Â·</span>')
+          : '<span>è³å°ä¿çä¸ä¸ªå¯¼èªé¡¹ã</span>';
       } catch (e) {
         nav.textContent = e.message;
       }
@@ -2764,9 +2764,9 @@
         var a = collectAnnouncement();
         ann.innerHTML = a.enabled
           ? '<span class="cfg-ann-i">' + (a.level === 'warn' ? '!' : 'i') + '</span><span>' + esc(a.text) + '</span>' +
-            (a.link ? '<span class="cfg-sep">·</span><span class="cfg-ann-link">带链接</span>' : '') +
-            '<span class="cfg-sep">·</span><span>允许关闭：' + (a.closeable ? '是' : '否') + '</span>'
-          : '<span class="cfg-ann-i">i</span><span>公告未启用，访客看不到这段内容。</span>';
+            (a.link ? '<span class="cfg-sep">Â·</span><span class="cfg-ann-link">å¸¦é¾æ¥</span>' : '') +
+            '<span class="cfg-sep">Â·</span><span>åè®¸å³é­ï¼' + (a.closeable ? 'æ¯' : 'å¦') + '</span>'
+          : '<span class="cfg-ann-i">i</span><span>å¬åæªå¯ç¨ï¼è®¿å®¢çä¸å°è¿æ®µåå®¹ã</span>';
       } catch (e) {
         ann.textContent = e.message;
       }
@@ -2779,8 +2779,8 @@
     var stateEl = $('cfgAppearanceState');
     if (stateEl) {
       stateEl.innerHTML = changed.length
-        ? '<b>' + changed.length + ' 项未保存</b> · ' + esc(changed.join('、'))
-        : '已保存，访客刷新后生效';
+        ? '<b>' + changed.length + ' é¡¹æªä¿å­</b> Â· ' + esc(changed.join('ã'))
+        : 'å·²ä¿å­ï¼è®¿å®¢å·æ°åçæ';
     }
     var dot = document.querySelector('[data-cfg-dot="appearance"]');
     if (dot) dot.hidden = !changed.length;
@@ -2796,7 +2796,7 @@
     if (!box || !state.config) return;
     box.innerHTML = appearanceFieldsHtml();
     updateAppearanceState();
-    setMsg('configMsg', '', '已放弃未保存的修改。');
+    setMsg('configMsg', '', 'å·²æ¾å¼æªä¿å­çä¿®æ¹ã');
   }
 
   function setConfigPane(name) {
@@ -2818,29 +2818,29 @@
     state.cfgPane = state.cfgPane === 'content' ? 'content' : 'appearance';
     $('configBody').innerHTML =
       '<div class="cfg-form">' +
-        '<div class="cfg-tabs" role="tablist" aria-label="站点配置分组">' +
-          '<button type="button" class="cfg-tab" role="tab" data-cfg-tab="appearance">站点外观 <span class="cfg-tab-note">导航 · 公告 · 文案</span><span class="cfg-dot" data-cfg-dot="appearance" hidden></span></button>' +
-          '<button type="button" class="cfg-tab" role="tab" data-cfg-tab="content">内容编排 <span class="cfg-tab-note">数据页</span><span class="cfg-dot" data-cfg-dot="content" hidden></span></button>' +
+        '<div class="cfg-tabs" role="tablist" aria-label="ç«ç¹éç½®åç»">' +
+          '<button type="button" class="cfg-tab" role="tab" data-cfg-tab="appearance">ç«ç¹å¤è§ <span class="cfg-tab-note">å¯¼èª Â· å¬å Â· ææ¡</span><span class="cfg-dot" data-cfg-dot="appearance" hidden></span></button>' +
+          '<button type="button" class="cfg-tab" role="tab" data-cfg-tab="content">åå®¹ç¼æ <span class="cfg-tab-note">æ°æ®é¡µ</span><span class="cfg-dot" data-cfg-dot="content" hidden></span></button>' +
         '</div>' +
-        '<div class="cfg-pane" data-cfg-pane-body="appearance" role="tabpanel" aria-label="站点外观"><div id="cfgAppearance">' + appearanceFieldsHtml() + '</div></div>' +
-        '<div class="cfg-pane" data-cfg-pane-body="content" role="tabpanel" aria-label="内容编排" hidden>' +
-          '<p class="panel-note">按页面归属分组；改动先存草稿，预览确认后统一发布。只影响前台展示，不影响任务和打卡数据。</p>' +
-          '<div id="miSections"><p class="empty">读取页面结构…</p></div>' +
-          '<p class="sub-note cfg-task-note">任务卡不再在这里排序/隐藏，顺序由「任务」页的「排序」字段统一控制。<button type="button" class="cfg-link" data-cfg-goto="tasks">去任务页</button></p>' +
+        '<div class="cfg-pane" data-cfg-pane-body="appearance" role="tabpanel" aria-label="ç«ç¹å¤è§"><div id="cfgAppearance">' + appearanceFieldsHtml() + '</div></div>' +
+        '<div class="cfg-pane" data-cfg-pane-body="content" role="tabpanel" aria-label="åå®¹ç¼æ" hidden>' +
+          '<p class="panel-note">æé¡µé¢å½å±åç»ï¼æ¹å¨åå­èç¨¿ï¼é¢è§ç¡®è®¤åç»ä¸åå¸ãåªå½±ååå°å±ç¤ºï¼ä¸å½±åä»»å¡åæå¡æ°æ®ã</p>' +
+          '<div id="miSections"><p class="empty">è¯»åé¡µé¢ç»æâ¦</p></div>' +
+          '<p class="sub-note cfg-task-note">ä»»å¡å¡ä¸åå¨è¿éæåº/éèï¼é¡ºåºç±ãä»»å¡ãé¡µçãæåºãå­æ®µç»ä¸æ§å¶ã<button type="button" class="cfg-link" data-cfg-goto="tasks">å»ä»»å¡é¡µ</button></p>' +
           '<div id="miSummary" class="mi-summary"></div>' +
-          '<details class="cfg-history"><summary>发布历史 · 最近 10 版（回滚会写回旧内容配置）</summary>' +
-            '<div id="miHistory"><p class="empty">读取中…</p></div>' +
+          '<details class="cfg-history"><summary>åå¸åå² Â· æè¿ 10 çï¼åæ»ä¼ååæ§åå®¹éç½®ï¼</summary>' +
+            '<div id="miHistory"><p class="empty">è¯»åä¸­â¦</p></div>' +
           '</details>' +
           '<div class="mi-bar" id="miBar">' +
-            '<span class="mi-draft" id="miDraftState">已发布</span>' +
+            '<span class="mi-draft" id="miDraftState">å·²åå¸</span>' +
             '<span class="msg" id="miBarMsg" role="status"></span>' +
-            '<button type="button" class="ghost" id="miDiscard">放弃草稿</button>' +
-            '<button type="button" class="ghost" id="miPreview">预览</button>' +
-            '<button type="button" id="miPublish">发布</button>' +
+            '<button type="button" class="ghost" id="miDiscard">æ¾å¼èç¨¿</button>' +
+            '<button type="button" class="ghost" id="miPreview">é¢è§</button>' +
+            '<button type="button" id="miPublish">åå¸</button>' +
           '</div>' +
         '</div>' +
       '</div>';
-    $('configTag').textContent = '已载入';
+    $('configTag').textContent = 'å·²è½½å¥';
     setConfigPane(state.cfgPane);
     updateAppearanceState();
     bootContentConfig();
@@ -2850,15 +2850,15 @@
     if (!isAdmin()) return;
     var body = $('configBody');
     if (state.configLoaded && !force && state.config) return;
-    $('configTag').textContent = '读取中…';
-    body.innerHTML = '<p class="empty">读取配置…</p>';
+    $('configTag').textContent = 'è¯»åä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»åéç½®â¦</p>';
     api('/rest/v1/site_config?select=key,value,updated_at&key=in.(modules,announcement,page,module_items)').then(function (rows) {
       var map = {};
       (rows || []).forEach(function (row) { if (row && row.key) map[row.key] = row; });
       if (!map.modules || !map.announcement) {
         state.configLoaded = true;
-        $('configTag').textContent = '缺少配置行';
-        body.innerHTML = '<p class="empty blocked">站点配置缺少默认行，请先执行 migrations/20261214130000_site_config.sql。</p>';
+        $('configTag').textContent = 'ç¼ºå°éç½®è¡';
+        body.innerHTML = '<p class="empty blocked">ç«ç¹éç½®ç¼ºå°é»è®¤è¡ï¼è¯·åæ§è¡ migrations/20261214130000_site_config.sqlã</p>';
         return;
       }
       state.config = {
@@ -2874,7 +2874,7 @@
       renderConfig();
     }).catch(function (err) {
       if (guard(err)) return;
-      $('configTag').textContent = '读取失败';
+      $('configTag').textContent = 'è¯»åå¤±è´¥';
       body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
@@ -2900,7 +2900,7 @@
       if (enabled) enabledCount += 1;
       items.push({ id: id, enabled: enabled, order: order, label: label });
     });
-    if (!enabledCount) throw new Error('至少要保留一个模块。');
+    if (!enabledCount) throw new Error('è³å°è¦ä¿çä¸ä¸ªæ¨¡åã');
     items.sort(function (a, b) {
       return a.order - b.order || defaultOrder(a.id) - defaultOrder(b.id);
     });
@@ -2913,14 +2913,14 @@
     var text = String(($('cfgAnnText') || {}).value || '').trim();
     var link = String(($('cfgAnnLink') || {}).value || '').trim();
     var level = ($('cfgAnnLevel') || {}).value === 'warn' ? 'warn' : 'info';
-    if (enabled && !text) throw new Error('启用公告时文案不能为空。');
+    if (enabled && !text) throw new Error('å¯ç¨å¬åæ¶ææ¡ä¸è½ä¸ºç©ºã');
     if (link) {
       var ok = false;
       try {
         var url = new URL(link, location.href);
         ok = url.protocol === 'http:' || url.protocol === 'https:';
       } catch (e) {}
-      if (!ok) throw new Error('公告链接只支持 http/https 地址。');
+      if (!ok) throw new Error('å¬åé¾æ¥åªæ¯æ http/https å°åã');
     }
     return { enabled: enabled, text: text, link: link, level: level, closeable: closeable };
   }
@@ -3009,76 +3009,76 @@
     }
     var button = $('cfgSave');
     var saved = [];
-    if (button) { button.disabled = true; button.textContent = '保存中…'; }
+    if (button) { button.disabled = true; button.textContent = 'ä¿å­ä¸­â¦'; }
     setMsg('configMsg', '', '');
     var pageRow = state.config.page;
-    saveConfigKey('modules', modulesValue, state.config.modules.updated_at, '模块配置', false).then(function (row) {
+    saveConfigKey('modules', modulesValue, state.config.modules.updated_at, 'æ¨¡åéç½®', false).then(function (row) {
       state.config.modules = { key: 'modules', value: modulesValue, updated_at: row.updated_at };
-      saved.push('模块');
-      return saveConfigKey('announcement', announcementValue, state.config.announcement.updated_at, '公告配置', false);
+      saved.push('æ¨¡å');
+      return saveConfigKey('announcement', announcementValue, state.config.announcement.updated_at, 'å¬åéç½®', false);
     }).then(function (row) {
       state.config.announcement = { key: 'announcement', value: announcementValue, updated_at: row.updated_at };
-      saved.push('公告');
-      return saveConfigKey('page', pageValue, pageRow ? pageRow.updated_at : '', '首页文案', !pageRow);
+      saved.push('å¬å');
+      return saveConfigKey('page', pageValue, pageRow ? pageRow.updated_at : '', 'é¦é¡µææ¡', !pageRow);
     }).then(function (row) {
       state.config.page = { key: 'page', value: pageValue, updated_at: row.updated_at };
-      saved.push('首页文案');
-      $('configTag').textContent = '已保存';
-      setMsg('configMsg', 'ok', '已保存，前台刷新后生效。');
+      saved.push('é¦é¡µææ¡');
+      $('configTag').textContent = 'å·²ä¿å­';
+      setMsg('configMsg', 'ok', 'å·²ä¿å­ï¼åå°å·æ°åçæã');
     }).catch(function (err) {
-      var prefix = saved.length ? saved.join('、') + '已保存；' : '';
+      var prefix = saved.length ? saved.join('ã') + 'å·²ä¿å­ï¼' : '';
       if (err && err.conflict) {
-        setMsg('configMsg', 'err', prefix + (err.label || '配置') + '已被别处修改，请刷新后重试。');
+        setMsg('configMsg', 'err', prefix + (err.label || 'éç½®') + 'å·²è¢«å«å¤ä¿®æ¹ï¼è¯·å·æ°åéè¯ã');
       } else if (!guard(err)) {
         setMsg('configMsg', 'err', prefix + errorText(err));
       }
     }).then(function () {
       refreshAppearanceStamps();
       updateAppearanceState();
-      if (button) button.textContent = '保存并生效';
+      if (button) button.textContent = 'ä¿å­å¹¶çæ';
     });
   }
 
-  /* ---------- 内容配置：榜单分区 / 节目卡展示 ---------- */
+  /* ---------- åå®¹éç½®ï¼æ¦åååº / èç®å¡å±ç¤º ---------- */
 
   var MI_FALLBACK_SECTIONS = [
-    { key: 'lyw-today', label: '今日关注', group: '数据' },
-    { key: 'hotrise', label: '微博热搜榜', group: '数据' },
-    { key: 'ys-board', label: '爱奇艺风云榜', group: '宇宙闪烁请注意2' },
-    { key: 'ys-focus', label: '节目焦点', group: '宇宙闪烁请注意2' },
-    { key: 'ys-social', label: '社媒话题', group: '宇宙闪烁请注意2' },
-    { key: 'ys-third', label: '第三方指数', group: '宇宙闪烁请注意2' },
-    { key: 'ss-focus', label: '节目热点', group: '声生不息' },
-    { key: 'ss-third', label: '第三方指数', group: '声生不息' },
-    { key: 'ss-record', label: '每日记录', group: '声生不息' },
-    { key: 'selected-hot', label: '精选热搜', group: '跨节目' }
+    { key: 'lyw-today', label: 'ä»æ¥å³æ³¨', group: 'æ°æ®' },
+    { key: 'hotrise', label: 'å¾®åç­ææ¦', group: 'æ°æ®' },
+    { key: 'ys-board', label: 'ç±å¥èºé£äºæ¦', group: 'å®å®éªçè¯·æ³¨æ2' },
+    { key: 'ys-focus', label: 'èç®ç¦ç¹', group: 'å®å®éªçè¯·æ³¨æ2' },
+    { key: 'ys-social', label: 'ç¤¾åªè¯é¢', group: 'å®å®éªçè¯·æ³¨æ2' },
+    { key: 'ys-third', label: 'ç¬¬ä¸æ¹ææ°', group: 'å®å®éªçè¯·æ³¨æ2' },
+    { key: 'ss-focus', label: 'èç®ç­ç¹', group: 'å£°çä¸æ¯' },
+    { key: 'ss-third', label: 'ç¬¬ä¸æ¹ææ°', group: 'å£°çä¸æ¯' },
+    { key: 'ss-record', label: 'æ¯æ¥è®°å½', group: 'å£°çä¸æ¯' },
+    { key: 'selected-hot', label: 'ç²¾éç­æ', group: 'è·¨èç®' }
   ];
 
-  /* 节目卡展示配置：与榜单/任务同一条 module_items 发布、预览、回滚链路。 */
+  /* èç®å¡å±ç¤ºéç½®ï¼ä¸æ¦å/ä»»å¡åä¸æ¡ module_items åå¸ãé¢è§ãåæ»é¾è·¯ã */
   var PC_PROGRAM_LIST = [
-    { key: 'yushan', label: '宇宙闪烁请注意2', platform: '爱奇艺', danmakuMode: true },
-    { key: 'shengsheng', label: '声生不息', platform: '芒果TV · 湖南卫视' }
+    { key: 'yushan', label: 'å®å®éªçè¯·æ³¨æ2', platform: 'ç±å¥èº', danmakuMode: true },
+    { key: 'shengsheng', label: 'å£°çä¸æ¯', platform: 'èæTV Â· æ¹åå«è§' }
   ];
   var PC_COLOR_OPTIONS = [
-    ['default', '默认'], ['rose', '玫瑰'], ['amber', '琥珀'],
-    ['emerald', '翡翠'], ['indigo', '靛蓝'], ['graphite', '石墨']
+    ['default', 'é»è®¤'], ['rose', 'ç«ç°'], ['amber', 'ç¥ç'],
+    ['emerald', 'ç¿¡ç¿ '], ['indigo', 'éè'], ['graphite', 'ç³å¢¨']
   ];
   var PC_ORDER_OPTIONS = [
-    ['default', '保持现状'], ['asc', '正序（第 1 期在前）'], ['desc', '倒序（最新一期在前）']
+    ['default', 'ä¿æç°ç¶'], ['asc', 'æ­£åºï¼ç¬¬ 1 æå¨åï¼'], ['desc', 'ååºï¼ææ°ä¸æå¨åï¼']
   ];
-  var PC_DELTA_OPTIONS = [['5m', '5 分钟'], ['15m', '15 分钟'], ['1h', '1 小时'], ['24h', '24 小时']];
-  var PC_SCOPE_OPTIONS = [['current', '仅本期'], ['both', '本期 + 往期累计（前台可切换）']];
-  var PC_DANMAKU_OPTIONS = [['valid', '有效（valid）'], ['sum', '累计（sum）']];
+  var PC_DELTA_OPTIONS = [['5m', '5 åé'], ['15m', '15 åé'], ['1h', '1 å°æ¶'], ['24h', '24 å°æ¶']];
+  var PC_SCOPE_OPTIONS = [['current', 'ä»æ¬æ'], ['both', 'æ¬æ + å¾æç´¯è®¡ï¼åå°å¯åæ¢ï¼']];
+  var PC_DANMAKU_OPTIONS = [['valid', 'ææï¼validï¼'], ['sum', 'ç´¯è®¡ï¼sumï¼']];
   var PC_BG_PRESETS = [
-    ['', '不使用预设'],
-    ['./assets/heat/1.jpg', '热度图 1'],
-    ['./assets/heat/2.jpg', '热度图 2'],
-    ['./assets/heat/3.jpg', '热度图 3'],
-    ['./assets/heat/4.jpg', '热度图 4'],
-    ['./assets/heat/5.jpg', '热度图 5'],
-    ['./assets/heat/6.jpg', '热度图 6'],
-    ['./assets/heat/7.jpg', '热度图 7'],
-    ['./assets/moon.jpg', '月亮']
+    ['', 'ä¸ä½¿ç¨é¢è®¾'],
+    ['./assets/heat/1.jpg', 'ç­åº¦å¾ 1'],
+    ['./assets/heat/2.jpg', 'ç­åº¦å¾ 2'],
+    ['./assets/heat/3.jpg', 'ç­åº¦å¾ 3'],
+    ['./assets/heat/4.jpg', 'ç­åº¦å¾ 4'],
+    ['./assets/heat/5.jpg', 'ç­åº¦å¾ 5'],
+    ['./assets/heat/6.jpg', 'ç­åº¦å¾ 6'],
+    ['./assets/heat/7.jpg', 'ç­åº¦å¾ 7'],
+    ['./assets/moon.jpg', 'æäº®']
   ];
 
   function pcDefaults() {
@@ -3137,10 +3137,10 @@
         list.push({
           key: key,
           label: node.getAttribute('data-mi-label') || key,
-          group: node.getAttribute('data-mi-group') || '跨节目'
+          group: node.getAttribute('data-mi-group') || 'è·¨èç®'
         });
       });
-      if (!list.length) throw new Error('index.html 里没有 data-mi-section');
+      if (!list.length) throw new Error('index.html éæ²¡æ data-mi-section');
       return list;
     }).catch(function () {
       return miFallbackSections();
@@ -3183,7 +3183,7 @@
   }
 
   function miMerge(base, stored) {
-    /* 保留 module_items 里其它未识别的键，避免发布时误删未来配置。 */
+    /* ä¿ç module_items éå¶å®æªè¯å«çé®ï¼é¿ååå¸æ¶è¯¯å æªæ¥éç½®ã */
     var out = stored && typeof stored === 'object' ? miClone(stored) : {};
     delete out['goal-tasks'];
     out['data-sections'] = miPart(stored && stored['data-sections'], base['data-sections'].order);
@@ -3199,12 +3199,12 @@
     return out;
   }
 
-  var MI_GROUP_PROGRAMS = { '宇宙闪烁请注意2': 'yushan', '声生不息': 'shengsheng' };
+  var MI_GROUP_PROGRAMS = { 'å®å®éªçè¯·æ³¨æ2': 'yushan', 'å£°çä¸æ¯': 'shengsheng' };
 
   function miSectionGroups() {
     var groups = [];
     (state.mi.sections || []).forEach(function (item) {
-      var group = item.group || '跨节目';
+      var group = item.group || 'è·¨èç®';
       if (groups.indexOf(group) < 0) groups.push(group);
     });
     return groups;
@@ -3212,7 +3212,7 @@
 
   function miGroupKeys(group) {
     return (state.mi.sections || []).filter(function (item) {
-      return (item.group || '跨节目') === group;
+      return (item.group || 'è·¨èç®') === group;
     }).map(function (item) { return item.key; });
   }
 
@@ -3250,21 +3250,21 @@
     var discard = $('miDiscard');
     var hasRow = !!(state.config && state.config.module_items);
     if (badge) {
-      badge.textContent = state.mi.dirty ? '草稿未发布' : '已发布';
+      badge.textContent = state.mi.dirty ? 'èç¨¿æªåå¸' : 'å·²åå¸';
       badge.classList.toggle('is-dirty', !!state.mi.dirty);
     }
     if (publish) publish.disabled = state.mi.busy || !state.mi.dirty || !hasRow;
     if (preview) preview.disabled = state.mi.busy;
     if (discard) discard.disabled = state.mi.busy || !state.mi.dirty;
-    if (!hasRow && $('miBarMsg')) setMsg('miBarMsg', 'err', '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。');
+    if (!hasRow && $('miBarMsg')) setMsg('miBarMsg', 'err', 'æ¨¡åéç½®è¿æ²¡åå§åï¼è¯·åæ§è¡ migrations/20261214160000_module_items.sqlã');
     var dot = document.querySelector('[data-cfg-dot="content"]');
     if (dot) dot.hidden = !state.mi.dirty;
     var tabNote = document.querySelector('[data-cfg-tab="content"] .cfg-tab-note');
-    if (tabNote) tabNote.textContent = state.mi.dirty ? '有草稿未发布' : '数据页';
+    if (tabNote) tabNote.textContent = state.mi.dirty ? 'æèç¨¿æªåå¸' : 'æ°æ®é¡µ';
     Array.prototype.forEach.call(document.querySelectorAll('[data-mi-group-badge]'), function (el) {
       var group = el.getAttribute('data-mi-group-badge');
       var dirty = !!(state.mi.loaded && state.mi.dirty && miGroupDirty(group));
-      el.textContent = dirty ? '草稿未发布' : '已发布';
+      el.textContent = dirty ? 'èç¨¿æªåå¸' : 'å·²åå¸';
       el.classList.toggle('is-dirty', dirty);
     });
   }
@@ -3282,7 +3282,7 @@
     if (!draft || !base) return '';
     var parts = [];
     [
-      ['榜单', 'data-sections']
+      ['æ¦å', 'data-sections']
     ].forEach(function (pair) {
       var label = pair[0];
       var key = pair[1];
@@ -3292,10 +3292,10 @@
       var added = d.hidden.filter(function (item) { return b.hidden.indexOf(item) < 0; });
       var removed = b.hidden.filter(function (item) { return d.hidden.indexOf(item) < 0; });
       var bits = [];
-      if (orderDiff) bits.push('顺序 ' + orderDiff + ' 处变化');
-      if (added.length) bits.push('新增隐藏 ' + added.length + ' 项');
-      if (removed.length) bits.push('取消隐藏 ' + removed.length + ' 项');
-      parts.push(label + '：' + (bits.length ? bits.join('，') : '无变化'));
+      if (orderDiff) bits.push('é¡ºåº ' + orderDiff + ' å¤åå');
+      if (added.length) bits.push('æ°å¢éè ' + added.length + ' é¡¹');
+      if (removed.length) bits.push('åæ¶éè ' + removed.length + ' é¡¹');
+      parts.push(label + 'ï¼' + (bits.length ? bits.join('ï¼') : 'æ åå'));
     });
     var pcDraft = draft['program-cards'] || {};
     var pcBase = base['program-cards'] || {};
@@ -3303,15 +3303,15 @@
     PC_PROGRAM_LIST.forEach(function (program) {
       if (!miSame(pcNormAdmin(pcDraft[program.key]), pcNormAdmin(pcBase[program.key]))) pcChanged += 1;
     });
-    parts.push('节目卡：' + (pcChanged ? pcChanged + ' 个节目有调整' : '无变化'));
-    return parts.join('；');
+    parts.push('èç®å¡ï¼' + (pcChanged ? pcChanged + ' ä¸ªèç®æè°æ´' : 'æ åå'));
+    return parts.join('ï¼');
   }
 
   function renderMiSummary() {
     var box = $('miSummary');
     if (!box) return;
     if (!state.mi.loaded) { box.textContent = ''; return; }
-    box.textContent = (state.mi.dirty ? '变更摘要 — ' : '当前状态 — ') + miSummaryText();
+    box.textContent = (state.mi.dirty ? 'åæ´æè¦ â ' : 'å½åç¶æ â ') + miSummaryText();
   }
 
   function pcDraftCard(key) {
@@ -3343,24 +3343,24 @@
       host.innerHTML = '<div class="pc-card" data-pc-program="' + esc(program.key) + '">' +
         '<div class="pc-head"><b>' + esc(program.label) + '</b><span>' + esc(program.platform) + '</span></div>' +
         '<div class="pc-grid">' +
-          '<label>tab 配色<select data-pc-field="tabColor">' + pcOptions(PC_COLOR_OPTIONS, cfg.tabColor) + '</select></label>' +
-          '<label>期数排序<select data-pc-field="episodeOrder">' + pcOptions(PC_ORDER_OPTIONS, cfg.episodeOrder) + '</select></label>' +
-          '<label>增量周期<select data-pc-field="deltaPeriod">' + pcOptions(PC_DELTA_OPTIONS, cfg.deltaPeriod) + '</select></label>' +
-          '<label>统计口径<select data-pc-field="statScope">' + pcOptions(PC_SCOPE_OPTIONS, cfg.statScope) + '</select></label>' +
-          (program.danmakuMode ? '<label>弹幕口径<select data-pc-field="danmakuMode">' + pcOptions(PC_DANMAKU_OPTIONS, cfg.danmakuMode) + '</select></label>' : '') +
+          '<label>tab éè²<select data-pc-field="tabColor">' + pcOptions(PC_COLOR_OPTIONS, cfg.tabColor) + '</select></label>' +
+          '<label>ææ°æåº<select data-pc-field="episodeOrder">' + pcOptions(PC_ORDER_OPTIONS, cfg.episodeOrder) + '</select></label>' +
+          '<label>å¢éå¨æ<select data-pc-field="deltaPeriod">' + pcOptions(PC_DELTA_OPTIONS, cfg.deltaPeriod) + '</select></label>' +
+          '<label>ç»è®¡å£å¾<select data-pc-field="statScope">' + pcOptions(PC_SCOPE_OPTIONS, cfg.statScope) + '</select></label>' +
+          (program.danmakuMode ? '<label>å¼¹å¹å£å¾<select data-pc-field="danmakuMode">' + pcOptions(PC_DANMAKU_OPTIONS, cfg.danmakuMode) + '</select></label>' : '') +
         '</div>' +
-        (program.danmakuMode ? '<p class="sub-note" style="margin:6px 0 0">弹幕口径同步影响首页进度条、今日涨幅、周期增量、各期合计与任务进度；切换后增量按新口径从头累计。评论不受影响。</p>' : '') +
-        '<label class="pc-bg-url">卡片背景 URL' +
-          '<input type="text" data-pc-field="background" value="' + esc(cfg.background) + '" placeholder="https://... 或 ./assets/heat/1.jpg" />' +
+        (program.danmakuMode ? '<p class="sub-note" style="margin:6px 0 0">å¼¹å¹å£å¾åæ­¥å½±åé¦é¡µè¿åº¦æ¡ãä»æ¥æ¶¨å¹ãå¨æå¢éãåæåè®¡ä¸ä»»å¡è¿åº¦ï¼åæ¢åå¢éææ°å£å¾ä»å¤´ç´¯è®¡ãè¯è®ºä¸åå½±åã</p>' : '') +
+        '<label class="pc-bg-url">å¡çèæ¯ URL' +
+          '<input type="text" data-pc-field="background" value="' + esc(cfg.background) + '" placeholder="https://... æ ./assets/heat/1.jpg" />' +
         '</label>' +
         '<div class="pc-bg-tools">' +
           '<input type="file" accept="image/*" data-pc-upload hidden />' +
-          '<button type="button" class="ghost" data-pc-upload-btn>上传图片</button>' +
+          '<button type="button" class="ghost" data-pc-upload-btn>ä¸ä¼ å¾ç</button>' +
           '<select data-pc-preset>' + pcOptions(PC_BG_PRESETS, preset) + '</select>' +
-          '<button type="button" class="ghost" data-pc-clear>清除背景</button>' +
-          '<span class="pc-bg-name">' + esc(cfg.background || '未设置') + '</span>' +
+          '<button type="button" class="ghost" data-pc-clear>æ¸é¤èæ¯</button>' +
+          '<span class="pc-bg-name">' + esc(cfg.background || 'æªè®¾ç½®') + '</span>' +
         '</div>' +
-        (cfg.background ? '<div class="pc-preview"><img src="' + esc(cfg.background) + '" alt="背景预览" loading="lazy" /></div>' : '') +
+        (cfg.background ? '<div class="pc-preview"><img src="' + esc(cfg.background) + '" alt="èæ¯é¢è§" loading="lazy" /></div>' : '') +
       '</div>';
     });
     bindProgramCards(box);
@@ -3379,13 +3379,13 @@
       if (urlInput) urlInput.addEventListener('change', function () {
         var value = String(urlInput.value || '').trim();
         if (value && !/^(https?:\/\/|\.?\/?assets\/)/i.test(value)) {
-          setMsg('miBarMsg', 'err', '背景地址要以 http://、https:// 或 ./assets/ 开头。');
+          setMsg('miBarMsg', 'err', 'èæ¯å°åè¦ä»¥ http://ãhttps:// æ ./assets/ å¼å¤´ã');
           renderProgramCards();
           return;
         }
         pcSetField(key, 'background', value);
         renderProgramCards();
-        setMsg('miBarMsg', 'ok', '背景已更新，记得发布。');
+        setMsg('miBarMsg', 'ok', 'èæ¯å·²æ´æ°ï¼è®°å¾åå¸ã');
       });
       var file = card.querySelector('[data-pc-upload]');
       var uploadBtn = card.querySelector('[data-pc-upload-btn]');
@@ -3393,13 +3393,13 @@
       if (file) file.addEventListener('change', function () {
         var picked = file.files && file.files[0];
         if (!picked) return;
-        setMsg('miBarMsg', '', '正在上传背景…');
+        setMsg('miBarMsg', '', 'æ­£å¨ä¸ä¼ èæ¯â¦');
         uploadImage(picked, 'antiblack-images', 'program-bg').then(function (url) {
           pcSetField(key, 'background', url);
           renderProgramCards();
-          setMsg('miBarMsg', 'ok', '背景已上传，记得发布。');
+          setMsg('miBarMsg', 'ok', 'èæ¯å·²ä¸ä¼ ï¼è®°å¾åå¸ã');
         }).catch(function (err) {
-          setMsg('miBarMsg', 'err', (err && err.message) || '上传失败。');
+          setMsg('miBarMsg', 'err', (err && err.message) || 'ä¸ä¼ å¤±è´¥ã');
         });
       });
       var preset = card.querySelector('[data-pc-preset]');
@@ -3407,7 +3407,7 @@
         if (!preset.value) return;
         pcSetField(key, 'background', preset.value);
         renderProgramCards();
-        setMsg('miBarMsg', 'ok', '背景已更新，记得发布。');
+        setMsg('miBarMsg', 'ok', 'èæ¯å·²æ´æ°ï¼è®°å¾åå¸ã');
       });
       var clear = card.querySelector('[data-pc-clear]');
       if (clear) clear.addEventListener('click', function () {
@@ -3432,14 +3432,14 @@
     box.innerHTML = groups.map(function (group) {
       var keys = order.filter(function (key) {
         var item = sectionMap[key];
-        return item && (item.group || '跨节目') === group;
+        return item && (item.group || 'è·¨èç®') === group;
       });
       var rows = keys.map(function (key) {
         var item = sectionMap[key];
         return '<div class="mi-row" data-mi-row data-key="' + esc(key) + '">' +
-          '<span class="mi-grip" data-mi-handle role="button" tabindex="0" aria-label="拖拽调整 ' + esc(item.label) + ' 的顺序" title="拖拽排序">⋮⋮</span>' +
+          '<span class="mi-grip" data-mi-handle role="button" tabindex="0" aria-label="ææ½è°æ´ ' + esc(item.label) + ' çé¡ºåº" title="ææ½æåº">â®â®</span>' +
           '<span class="mi-name">' + esc(item.label) + '<i>' + esc(key) + '</i></span>' +
-          '<label class="check"><input type="checkbox" data-mi-hide' + (hidden[key] ? '' : ' checked') + ' /> 显示</label>' +
+          '<label class="check"><input type="checkbox" data-mi-hide' + (hidden[key] ? '' : ' checked') + ' /> æ¾ç¤º</label>' +
           '</div>';
       }).join('');
       var program = MI_GROUP_PROGRAMS[group];
@@ -3447,14 +3447,14 @@
       return '<div class="mi-page" data-mi-page>' +
         '<div class="mi-page-head">' +
           '<button type="button" class="mi-page-toggle" data-mi-group-toggle="' + esc(group) + '" aria-expanded="' + (collapsed ? 'false' : 'true') + '">' +
-            '<span class="mi-caret">' + (collapsed ? '▸' : '▾') + '</span>' +
+            '<span class="mi-caret">' + (collapsed ? 'â¸' : 'â¾') + '</span>' +
             '<span class="mi-page-name">' + esc(group) + '</span>' +
-            '<span class="mi-page-count">' + keys.length + ' 个分区' + (program ? ' · 节目卡' : '') + '</span>' +
+            '<span class="mi-page-count">' + keys.length + ' ä¸ªååº' + (program ? ' Â· èç®å¡' : '') + '</span>' +
           '</button>' +
-          '<span class="mi-page-badge" data-mi-group-badge="' + esc(group) + '">已发布</span>' +
+          '<span class="mi-page-badge" data-mi-group-badge="' + esc(group) + '">å·²åå¸</span>' +
         '</div>' +
         '<div class="mi-page-body" data-mi-group-body="' + esc(group) + '"' + (collapsed ? ' hidden' : '') + '>' +
-          '<div class="mi-list" data-mi-list>' + (rows || '<p class="empty">没有可配置的区块。</p>') + '</div>' +
+          '<div class="mi-list" data-mi-list>' + (rows || '<p class="empty">æ²¡æå¯éç½®çåºåã</p>') + '</div>' +
           (program ? '<div class="pc-config" data-pc-host="' + program + '"></div>' : '') +
         '</div>' +
       '</div>';
@@ -3550,16 +3550,16 @@
       body.hidden = collapsed;
       toggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
       var caret = toggle.querySelector('.mi-caret');
-      if (caret) caret.textContent = collapsed ? '▸' : '▾';
+      if (caret) caret.textContent = collapsed ? 'â¸' : 'â¾';
     });
   }
 
   function bootContentConfig() {
     var sectionBox = $('miSections');
     if (!sectionBox) return;
-    sectionBox.innerHTML = '<p class="empty">读取页面结构…</p>';
+    sectionBox.innerHTML = '<p class="empty">è¯»åé¡µé¢ç»æâ¦</p>';
     var historyBox = $('miHistory');
-    if (historyBox) historyBox.innerHTML = '<p class="empty">读取中…</p>';
+    if (historyBox) historyBox.innerHTML = '<p class="empty">è¯»åä¸­â¦</p>';
     bindMiSections();
     loadMiSections().then(function (list) {
       state.mi.sections = list || [];
@@ -3578,7 +3578,7 @@
           if (!state.mi.baseline || state.mi.busy) return;
           state.mi.draft = miClone(state.mi.baseline);
           renderMi();
-          setMsg('miBarMsg', '', '已放弃未发布的草稿。');
+          setMsg('miBarMsg', '', 'å·²æ¾å¼æªåå¸çèç¨¿ã');
         });
       }
       var preview = $('miPreview');
@@ -3622,18 +3622,18 @@
     var code = String(data.code || '');
     var detail = String(data.message || data.details || '');
     if (/column reference .*key.* is ambiguous/i.test(detail)) {
-      return '发布/回滚函数还是旧版本：请重新执行 migrations/20261214160000_module_items.sql 后再试。';
+      return 'åå¸/åæ»å½æ°è¿æ¯æ§çæ¬ï¼è¯·éæ°æ§è¡ migrations/20261214160000_module_items.sql ååè¯ã';
     }
-    if (code === '40001' || /已被其他标签页修改|conflict/i.test(detail)) {
-      return '内容配置已被其他标签页更新，请刷新后重试；本次没有覆盖对方改动。';
+    if (code === '40001' || /å·²è¢«å¶ä»æ ç­¾é¡µä¿®æ¹|conflict/i.test(detail)) {
+      return 'åå®¹éç½®å·²è¢«å¶ä»æ ç­¾é¡µæ´æ°ï¼è¯·å·æ°åéè¯ï¼æ¬æ¬¡æ²¡æè¦çå¯¹æ¹æ¹å¨ã';
     }
-    if (code === '42501') return '当前账号没有发布权限。';
-    if (code === 'P0002') return '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。';
+    if (code === '42501') return 'å½åè´¦å·æ²¡æåå¸æéã';
+    if (code === 'P0002') return 'æ¨¡åéç½®è¿æ²¡åå§åï¼è¯·åæ§è¡ migrations/20261214160000_module_items.sqlã';
     if (code === 'PGRST202' || /function .*publish_module_items/i.test(detail)) {
-      return '发布功能还没建好，请先执行 migrations/20261214160000_module_items.sql。';
+      return 'åå¸åè½è¿æ²¡å»ºå¥½ï¼è¯·åæ§è¡ migrations/20261214160000_module_items.sqlã';
     }
     if (err && err.status >= 500) {
-      return '发布失败（HTTP ' + err.status + '），配置没有写入，请稍后重试。';
+      return 'åå¸å¤±è´¥ï¼HTTP ' + err.status + 'ï¼ï¼éç½®æ²¡æåå¥ï¼è¯·ç¨åéè¯ã';
     }
     return errorText(err);
   }
@@ -3642,13 +3642,13 @@
     if (!isAdmin() || !state.mi.draft || state.mi.busy) return;
     var row = state.config && state.config.module_items;
     if (!row) {
-      setMsg('miBarMsg', 'err', '模块配置还没初始化，请先执行 migrations/20261214160000_module_items.sql。');
+      setMsg('miBarMsg', 'err', 'æ¨¡åéç½®è¿æ²¡åå§åï¼è¯·åæ§è¡ migrations/20261214160000_module_items.sqlã');
       return;
     }
     if (!state.mi.dirty) return;
     state.mi.busy = true;
     updateMiBar();
-    setMsg('miBarMsg', '', '正在发布…');
+    setMsg('miBarMsg', '', 'æ­£å¨åå¸â¦');
     var payload = miClone(state.mi.draft);
     api('/rest/v1/rpc/publish_module_items', {
       method: 'POST',
@@ -3658,12 +3658,12 @@
       }
     }).then(function (rows) {
       var result = Array.isArray(rows) ? rows[0] : rows;
-      if (!result || !result.updated_at) throw new Error('发布没有返回版本号');
+      if (!result || !result.updated_at) throw new Error('åå¸æ²¡æè¿åçæ¬å·');
       state.config.module_items = { key: 'module_items', value: payload, updated_at: result.updated_at };
       state.mi.updatedAt = result.updated_at;
       state.mi.baseline = miClone(state.mi.draft);
       state.mi.dirty = false;
-      setMsg('miBarMsg', 'ok', '已发布；前台刷新后生效。');
+      setMsg('miBarMsg', 'ok', 'å·²åå¸ï¼åå°å·æ°åçæã');
       renderMiSummary();
       loadMiHistory();
     }).catch(function (err) {
@@ -3685,7 +3685,7 @@
       var data = err && err.data || {};
       var detail = String(data.message || data.details || '');
       if (data.code === 'PGRST202' || /function .*module_items_history/i.test(detail)) {
-        box.innerHTML = '<p class="empty blocked">发布历史还没建好，请先执行 migrations/20261214160000_module_items.sql。</p>';
+        box.innerHTML = '<p class="empty blocked">åå¸åå²è¿æ²¡å»ºå¥½ï¼è¯·åæ§è¡ migrations/20261214160000_module_items.sqlã</p>';
       } else {
         box.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
       }
@@ -3702,7 +3702,7 @@
       var cfg = pcNormAdmin(cards[program.key]);
       if (!miSame(cfg, pcDefaults())) cardCount += 1;
     });
-    return '榜单 ' + dataOrder + ' 项 / 隐藏 ' + dataHidden + '；节目卡 ' + cardCount + ' 个已配置';
+    return 'æ¦å ' + dataOrder + ' é¡¹ / éè ' + dataHidden + 'ï¼èç®å¡ ' + cardCount + ' ä¸ªå·²éç½®';
   }
 
   function renderMiHistory() {
@@ -3710,35 +3710,35 @@
     if (!box) return;
     var rows = state.mi.history || [];
     if (!rows.length) {
-      box.innerHTML = '<p class="empty">还没有发布记录。发布或回滚后会出现在这里。</p>';
+      box.innerHTML = '<p class="empty">è¿æ²¡æåå¸è®°å½ãåå¸æåæ»åä¼åºç°å¨è¿éã</p>';
       return;
     }
     box.innerHTML = rows.map(function (row) {
       var when = fmtTime(row.created_at);
-      var who = row.editor_email || (row.created_by ? String(row.created_by).slice(0, 8) : '未知');
+      var who = row.editor_email || (row.created_by ? String(row.created_by).slice(0, 8) : 'æªç¥');
       return '<div class="mi-history-row">' +
         '<div><b>' + esc(miValueSummary(row.value)) + '</b>' +
-          '<span>' + esc(when) + ' · ' + esc(who) + '</span></div>' +
-        '<button type="button" class="ghost" data-mi-rollback="' + esc(row.id) + '">回滚</button>' +
+          '<span>' + esc(when) + ' Â· ' + esc(who) + '</span></div>' +
+        '<button type="button" class="ghost" data-mi-rollback="' + esc(row.id) + '">åæ»</button>' +
       '</div>';
     }).join('');
   }
 
   function rollbackMi(id) {
     if (!isAdmin() || state.mi.busy) return;
-    if (!window.confirm('回滚到这一版？当前配置会先写入历史，回滚本身也会留一条记录。')) return;
+    if (!window.confirm('åæ»å°è¿ä¸çï¼å½åéç½®ä¼ååå¥åå²ï¼åæ»æ¬èº«ä¹ä¼çä¸æ¡è®°å½ã')) return;
     state.mi.busy = true;
     updateMiBar();
-    setMsg('miBarMsg', '', '正在回滚…');
+    setMsg('miBarMsg', '', 'æ­£å¨åæ»â¦');
     api('/rest/v1/rpc/rollback_module_items', { method: 'POST', body: { p_history_id: Number(id) } }).then(function (rows) {
       var result = Array.isArray(rows) ? rows[0] : rows;
-      if (!result || !result.updated_at) throw new Error('回滚没有返回版本号');
+      if (!result || !result.updated_at) throw new Error('åæ»æ²¡æè¿åçæ¬å·');
       state.config.module_items = { key: 'module_items', value: result.value, updated_at: result.updated_at };
       state.mi.updatedAt = result.updated_at;
       state.mi.baseline = miMerge(miBaseValue(), result.value);
       state.mi.draft = miClone(state.mi.baseline);
       state.mi.dirty = false;
-      setMsg('miBarMsg', 'ok', '已回滚；前台刷新后恢复旧顺序。');
+      setMsg('miBarMsg', 'ok', 'å·²åæ»ï¼åå°å·æ°åæ¢å¤æ§é¡ºåºã');
       renderMi();
       loadMiHistory();
     }).catch(function (err) {
@@ -3749,7 +3749,7 @@
     });
   }
 
-  /* ---------- 数据 ---------- */
+  /* ---------- æ°æ® ---------- */
 
   function loadData(force) {
     if (!isAdmin()) return;
@@ -3778,10 +3778,10 @@
 
   function loadCheckin(force) {
     var body = $('checkinBody');
-    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
+    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ã</p>'; return; }
     var day = $('checkinDay').value || todayCN();
-    $('checkinTag').textContent = '读取中…';
-    body.innerHTML = '<p class="empty">读取中…</p>';
+    $('checkinTag').textContent = 'è¯»åä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»åä¸­â¦</p>';
     var tasksPromise = ensureTasks(force).catch(function () { return []; });
     var countsPromise = api('/rest/v1/rpc/goal_task_checkin_day_counts', {
       method: 'POST',
@@ -3795,37 +3795,37 @@
       var active = tasks.filter(function (row) { return row.active !== false; });
       var total = 0;
       active.forEach(function (row) { total += countMap[row.id] || 0; });
-      $('checkinTag').textContent = total + ' 人次';
+      $('checkinTag').textContent = total + ' äººæ¬¡';
       if (!active.length) {
-        body.innerHTML = '<p class="empty">这一天没有上架任务，或任务表为空。</p>';
+        body.innerHTML = '<p class="empty">è¿ä¸å¤©æ²¡æä¸æ¶ä»»å¡ï¼æä»»å¡è¡¨ä¸ºç©ºã</p>';
         return;
       }
       var rows = active.map(function (row) {
-        return '<tr><td>' + esc(row.title || '（无标题）') + '</td>' +
+        return '<tr><td>' + esc(row.title || 'ï¼æ æ é¢ï¼') + '</td>' +
           '<td class="num">' + (countMap[row.id] || 0) + '</td></tr>';
       }).join('');
-      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>任务</th><th class="num">打卡人次</th></tr></thead>' +
+      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>ä»»å¡</th><th class="num">æå¡äººæ¬¡</th></tr></thead>' +
         '<tbody>' + rows + '</tbody>' +
-        '<tfoot><tr><th>合计</th><th class="num">' + total + '</th></tr></tfoot></table></div>' +
-        '<p class="sub-note">统计日：' + esc(day) + '（北京时间）；每行是该任务当天的去重浏览器数，合计为各任务相加。</p>';
+        '<tfoot><tr><th>åè®¡</th><th class="num">' + total + '</th></tr></tfoot></table></div>' +
+        '<p class="sub-note">ç»è®¡æ¥ï¼' + esc(day) + 'ï¼åäº¬æ¶é´ï¼ï¼æ¯è¡æ¯è¯¥ä»»å¡å½å¤©çå»éæµè§å¨æ°ï¼åè®¡ä¸ºåä»»å¡ç¸å ã</p>';
     }).catch(function (err) {
-      $('checkinTag').textContent = '读取失败';
+      $('checkinTag').textContent = 'è¯»åå¤±è´¥';
       if (!guard(err)) body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
 
   function loadVisits(force) {
     var body = $('visitsBody');
-    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
-    $('visitsTag').textContent = '读取中…';
-    body.innerHTML = '<p class="empty">读取中…</p>';
+    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ã</p>'; return; }
+    $('visitsTag').textContent = 'è¯»åä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»åä¸­â¦</p>';
     api('/rest/v1/rpc/site_visit_stats', { method: 'POST', body: { p_days: 14 } }).then(function (rows) {
       rows = rows || [];
       if (!rows.length) {
-        body.innerHTML = '<p class="empty">最近 14 天还没有访问汇总。迁移刚上线时属正常现象。</p>' +
-          '<p class="sub-note">第三方：Umami ' + (analyticsFilled('umami') ? '已配置' : '未配置') +
-          ' · 百度统计 ' + (analyticsFilled('baidu') ? '已配置' : '未配置') + '</p>';
-        $('visitsTag').textContent = '0 天';
+        body.innerHTML = '<p class="empty">æè¿ 14 å¤©è¿æ²¡æè®¿é®æ±æ»ãè¿ç§»åä¸çº¿æ¶å±æ­£å¸¸ç°è±¡ã</p>' +
+          '<p class="sub-note">ç¬¬ä¸æ¹ï¼Umami ' + (analyticsFilled('umami') ? 'å·²éç½®' : 'æªéç½®') +
+          ' Â· ç¾åº¦ç»è®¡ ' + (analyticsFilled('baidu') ? 'å·²éç½®' : 'æªéç½®') + '</p>';
+        $('visitsTag').textContent = '0 å¤©';
         return;
       }
       var totalPv = 0;
@@ -3836,12 +3836,12 @@
           '<td class="num">' + (Number(row.uv) || 0) + '</td></tr>';
       }).join('');
       $('visitsTag').textContent = 'PV ' + totalPv;
-      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>日期</th><th class="num">PV</th><th class="num">UV≈</th></tr></thead>' +
+      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>æ¥æ</th><th class="num">PV</th><th class="num">UVâ</th></tr></thead>' +
         '<tbody>' + rowsHtml + '</tbody></table></div>' +
-        '<p class="sub-note">自建口径（后台统计）。第三方：Umami ' + (analyticsFilled('umami') ? '已配置' : '未配置') +
-        ' · 百度统计 ' + (analyticsFilled('baidu') ? '已配置' : '未配置') + '；数值与自建必然有差异。</p>';
+        '<p class="sub-note">èªå»ºå£å¾ï¼åå°ç»è®¡ï¼ãç¬¬ä¸æ¹ï¼Umami ' + (analyticsFilled('umami') ? 'å·²éç½®' : 'æªéç½®') +
+        ' Â· ç¾åº¦ç»è®¡ ' + (analyticsFilled('baidu') ? 'å·²éç½®' : 'æªéç½®') + 'ï¼æ°å¼ä¸èªå»ºå¿ç¶æå·®å¼ã</p>';
     }).catch(function (err) {
-      $('visitsTag').textContent = '读取失败';
+      $('visitsTag').textContent = 'è¯»åå¤±è´¥';
       if (!guard(err)) body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
@@ -3854,18 +3854,18 @@
   }
 
   function hiddenState(el) {
-    if (el.hasAttribute('hidden')) return { kind: 'self', label: 'hidden 属性' };
+    if (el.hasAttribute('hidden')) return { kind: 'self', label: 'hidden å±æ§' };
     if (/display\s*:\s*none/i.test(el.getAttribute('style') || '')) {
-      return { kind: 'self', label: '内联 display:none' };
+      return { kind: 'self', label: 'åè display:none' };
     }
     var node = el.parentElement;
     while (node && node.nodeType === 1 && node.tagName !== 'BODY') {
       if (/^view-/.test(node.id || '') && node.hasAttribute('hidden')) {
         return { kind: 'view' };
       }
-      if (node.hasAttribute('hidden')) return { kind: 'ancestor', label: 'hidden 属性' };
+      if (node.hasAttribute('hidden')) return { kind: 'ancestor', label: 'hidden å±æ§' };
       if (/display\s*:\s*none/i.test(node.getAttribute('style') || '')) {
-        return { kind: 'ancestor', label: '内联 display:none' };
+        return { kind: 'ancestor', label: 'åè display:none' };
       }
       node = node.parentElement;
     }
@@ -3874,9 +3874,9 @@
 
   function loadModules() {
     var body = $('modulesBody');
-    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
-    $('modulesTag').textContent = '检查中…';
-    body.innerHTML = '<p class="empty">读取 index.html…</p>';
+    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ã</p>'; return; }
+    $('modulesTag').textContent = 'æ£æ¥ä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»å index.htmlâ¦</p>';
     fetch('./index.html', { cache: 'no-store' }).then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.text();
@@ -3887,23 +3887,23 @@
         var kind = '';
         if (item.sel) {
           var el = doc.querySelector(item.sel);
-          if (!el) { status = '未找到'; kind = 'err'; }
+          if (!el) { status = 'æªæ¾å°'; kind = 'err'; }
           else {
             var hiddenInfo = hiddenState(el);
-            if (!hiddenInfo) { status = '存在，默认可见'; kind = 'ok'; }
-            else if (hiddenInfo.kind === 'view') { status = '存在，随底部 tab 显示'; kind = 'ok'; }
-            else { status = '默认隐藏（' + hiddenInfo.label + '）'; kind = 'warn'; }
+            if (!hiddenInfo) { status = 'å­å¨ï¼é»è®¤å¯è§'; kind = 'ok'; }
+            else if (hiddenInfo.kind === 'view') { status = 'å­å¨ï¼éåºé¨ tab æ¾ç¤º'; kind = 'ok'; }
+            else { status = 'é»è®¤éèï¼' + hiddenInfo.label + 'ï¼'; kind = 'warn'; }
           }
         }
         return '<tr><td>' + esc(item.name) + '<div class="sub-note">' + esc(item.mode) + '</div></td>' +
           '<td class="state-' + (kind === 'ok' ? 'ok' : kind === 'err' ? 'err' : 'warn') + '">' + esc(status) + '</td></tr>';
       }).join('');
-      $('modulesTag').textContent = MODULES.length + ' 项';
-      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>模块</th><th>静态检查结果</th></tr></thead><tbody>' +
+      $('modulesTag').textContent = MODULES.length + ' é¡¹';
+      body.innerHTML = '<div class="table-wrap"><table><thead><tr><th>æ¨¡å</th><th>éææ£æ¥ç»æ</th></tr></thead><tbody>' +
         rows + '</tbody></table></div>' +
-        '<p class="sub-note">只读检查：tab 视图默认只有一个显示，其余隐藏属正常；运行时还会按数据为空隐藏。</p>';
+        '<p class="sub-note">åªè¯»æ£æ¥ï¼tab è§å¾é»è®¤åªæä¸ä¸ªæ¾ç¤ºï¼å¶ä½éèå±æ­£å¸¸ï¼è¿è¡æ¶è¿ä¼ææ°æ®ä¸ºç©ºéèã</p>';
     }).catch(function (err) {
-      $('modulesTag').textContent = '检查失败';
+      $('modulesTag').textContent = 'æ£æ¥å¤±è´¥';
       if (!guard(err)) body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
@@ -3966,11 +3966,11 @@
     var el = $('triggerState');
     if (!el) return;
     var parts = [];
-    parts.push(pending && pending.length ? '队列中 ' + pending.length + ' 个请求待派发' : '队列空闲');
+    parts.push(pending && pending.length ? 'éåä¸­ ' + pending.length + ' ä¸ªè¯·æ±å¾æ´¾å' : 'éåç©ºé²');
     if (triggerState && triggerState.handled_at) {
-      parts.push('最近派发：' + (triggerState.label || triggerState.workflow || '') + ' · ' + fmtTime(triggerState.handled_at));
+      parts.push('æè¿æ´¾åï¼' + (triggerState.label || triggerState.workflow || '') + ' Â· ' + fmtTime(triggerState.handled_at));
     }
-    el.textContent = parts.join(' · ');
+    el.textContent = parts.join(' Â· ');
   }
 
   function requestCollection(trigger, button) {
@@ -3986,9 +3986,9 @@
     var originalText = button ? button.textContent : '';
     if (button) {
       button.disabled = true;
-      button.textContent = '已排队…';
+      button.textContent = 'å·²æéâ¦';
     }
-    setMsg('triggerMsg', '', '正在提交：' + (request.label || request.workflow) + '…');
+    setMsg('triggerMsg', '', 'æ­£å¨æäº¤ï¼' + (request.label || request.workflow) + 'â¦');
     function write(attempt) {
       return api('/rest/v1/site_config?select=key,value,updated_at&key=eq.data_trigger').then(function (rows) {
         var row = rows && rows[0];
@@ -4002,7 +4002,7 @@
         });
         if (!queue.some(function (item) { return String(item.id) === request.id; })) queue.push(request);
         queue = queue.slice(-20);
-        return saveConfigKey('data_trigger', { requests: queue }, row ? row.updated_at : '', '采集触发', !row);
+        return saveConfigKey('data_trigger', { requests: queue }, row ? row.updated_at : '', 'ééè§¦å', !row);
       }).catch(function (err) {
         if (err && err.conflict && attempt < 2) return write(attempt + 1);
         throw err;
@@ -4013,21 +4013,21 @@
         state.recentTriggers[request.source] = { id: request.id, at: request.at, label: request.label };
         saveRecentTriggers();
       }
-      if (button) button.textContent = '执行中…';
-      setMsg('triggerMsg', 'ok', '已排队：' + (request.label || request.workflow) + '。后台每 5 分钟派发一次，通常 5~10 分钟执行；数据更新后按钮会恢复。');
+      if (button) button.textContent = 'æ§è¡ä¸­â¦';
+      setMsg('triggerMsg', 'ok', 'å·²æéï¼' + (request.label || request.workflow) + 'ãåå°æ¯ 5 åéæ´¾åä¸æ¬¡ï¼éå¸¸ 5~10 åéæ§è¡ï¼æ°æ®æ´æ°åæé®ä¼æ¢å¤ã');
       pollTrigger(request.id, button);
       if (button && !request.source) {
         setTimeout(function () {
           button.disabled = false;
-          button.textContent = originalText || '全部立即采集';
+          button.textContent = originalText || 'å¨é¨ç«å³éé';
         }, 10000);
       }
     }).catch(function (err) {
       if (button) {
         button.disabled = false;
-        button.textContent = originalText || '立即执行';
+        button.textContent = originalText || 'ç«å³æ§è¡';
       }
-      if (err && err.conflict) setMsg('triggerMsg', 'err', '触发队列刚被别处修改，请稍后重试。');
+      if (err && err.conflict) setMsg('triggerMsg', 'err', 'è§¦åéååè¢«å«å¤ä¿®æ¹ï¼è¯·ç¨åéè¯ã');
       else if (!guard(err)) setMsg('triggerMsg', 'err', errorText(err));
     });
   }
@@ -4039,8 +4039,8 @@
       loadTriggerState().then(function (data) {
         var handled = data && Array.isArray(data.handled_ids) ? data.handled_ids.map(String) : [];
         if (handled.indexOf(String(id)) >= 0 || (data && String(data.last_id) === String(id))) {
-          if (button) button.textContent = '执行中…';
-          setMsg('triggerMsg', 'ok', '已派发：' + (data.label || data.workflow || '') + '，正在采集；数据更新后按钮会恢复。');
+          if (button) button.textContent = 'æ§è¡ä¸­â¦';
+          setMsg('triggerMsg', 'ok', 'å·²æ´¾åï¼' + (data.label || data.workflow || '') + 'ï¼æ­£å¨ééï¼æ°æ®æ´æ°åæé®ä¼æ¢å¤ã');
           var refreshes = 0;
           function refresh() {
             refreshes += 1;
@@ -4054,8 +4054,8 @@
           setTimeout(tick, 10000);
         } else if (button) {
           button.disabled = false;
-          button.textContent = '等待超时，可重试';
-          setMsg('triggerMsg', 'err', '请求已提交，但 10 分钟内没有看到派发记录；后台同步可能延迟，请稍后刷新。');
+          button.textContent = 'ç­å¾è¶æ¶ï¼å¯éè¯';
+          setMsg('triggerMsg', 'err', 'è¯·æ±å·²æäº¤ï¼ä½ 10 åéåæ²¡æçå°æ´¾åè®°å½ï¼åå°åæ­¥å¯è½å»¶è¿ï¼è¯·ç¨åå·æ°ã');
         }
       });
     }
@@ -4064,9 +4064,9 @@
 
   function loadSources() {
     var body = $('sourcesBody');
-    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
-    $('sourcesTag').textContent = '读取中…';
-    body.innerHTML = '<p class="empty">读取 ' + SOURCES.length + ' 个数据文件…</p>';
+    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ã</p>'; return; }
+    $('sourcesTag').textContent = 'è¯»åä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»å ' + SOURCES.length + ' ä¸ªæ°æ®æä»¶â¦</p>';
     var healthPromise = fetch('./collect-health.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (res) { return res.ok ? res.json() : null; })
       .catch(function () { return null; });
@@ -4111,36 +4111,36 @@
         var info = sourceHealthInfo(source, health);
         var dataStamp = item.stamp;
         var taskStamp = info.hasHealth ? (info.lastSuccess || dataStamp) : dataStamp;
-        var status = '读取失败';
+        var status = 'è¯»åå¤±è´¥';
         var kind = 'err';
-        var ageText = '—';
+        var ageText = 'â';
         var dataAgeText = '';
         if (dataStamp) {
           var dataTime = new Date(dataStamp);
           if (!isNaN(dataTime.getTime())) {
             var dataAgeMin = Math.max(0, Math.round((Date.now() - dataTime.getTime()) / 60000));
-            dataAgeText = dataAgeMin < 60 ? dataAgeMin + ' 分钟前'
-              : (dataAgeMin < 1440 ? (dataAgeMin / 60).toFixed(1) + ' 小时前' : (dataAgeMin / 1440).toFixed(1) + ' 天前');
+            dataAgeText = dataAgeMin < 60 ? dataAgeMin + ' åéå'
+              : (dataAgeMin < 1440 ? (dataAgeMin / 60).toFixed(1) + ' å°æ¶å' : (dataAgeMin / 1440).toFixed(1) + ' å¤©å');
           }
         }
         if (taskStamp) {
           var time = new Date(taskStamp);
           if (isNaN(time.getTime())) {
-            status = '时间格式无法解析';
+            status = 'æ¶é´æ ¼å¼æ æ³è§£æ';
             kind = 'warn';
           } else {
             var ageMin = Math.max(0, Math.round((Date.now() - time.getTime()) / 60000));
-            ageText = ageMin < 60 ? ageMin + ' 分钟' : (ageMin < 1440 ? (ageMin / 60).toFixed(1) + ' 小时' : (ageMin / 1440).toFixed(1) + ' 天');
-            if (ageMin <= source.expectMin * 1.5) { status = '正常'; kind = 'ok'; }
-            else if (ageMin <= source.expectMin * 3) { status = '延迟'; kind = 'warn'; }
-            else { status = '过期'; kind = 'err'; }
+            ageText = ageMin < 60 ? ageMin + ' åé' : (ageMin < 1440 ? (ageMin / 60).toFixed(1) + ' å°æ¶' : (ageMin / 1440).toFixed(1) + ' å¤©');
+            if (ageMin <= source.expectMin * 1.5) { status = 'æ­£å¸¸'; kind = 'ok'; }
+            else if (ageMin <= source.expectMin * 3) { status = 'å»¶è¿'; kind = 'warn'; }
+            else { status = 'è¿æ'; kind = 'err'; }
           }
         } else if (item.ok) {
-          status = '无时间字段';
+          status = 'æ æ¶é´å­æ®µ';
           kind = 'warn';
         }
         if (info.fails > 0) {
-          status = '失败 ×' + info.fails;
+          status = 'å¤±è´¥ Ã' + info.fails;
           kind = 'err';
         }
         if (kind === 'ok') okCount += 1;
@@ -4169,38 +4169,38 @@
           ? '<button type="button" class="ghost" data-trigger-source data-trigger-workflow="' + esc(trigger.workflow) +
             '" data-trigger-file="' + esc(source.file) +
             '" data-trigger-label="' + esc(source.name) + '" data-trigger-inputs="' + esc(JSON.stringify(trigger.inputs || {})) +
-            '"' + (busy ? ' disabled' : '') + '>' + (busy ? '执行中…' : '立即执行') + '</button>'
+            '"' + (busy ? ' disabled' : '') + '>' + (busy ? 'æ§è¡ä¸­â¦' : 'ç«å³æ§è¡') + '</button>'
           : '';
         var extra = '';
-        if (!item.ok) extra += '<div class="sub-note src-fail">文件读取失败</div>';
+        if (!item.ok) extra += '<div class="sub-note src-fail">æä»¶è¯»åå¤±è´¥</div>';
         if (info.lastError) extra += '<div class="sub-note src-fail">' + esc(String(info.lastError).slice(0, 120)) + '</div>';
-        if (info.fails > 0 && info.lastAttempt) extra += '<div class="sub-note">最近尝试：' + esc(fmtTime(info.lastAttempt)) + '</div>';
+        if (info.fails > 0 && info.lastAttempt) extra += '<div class="sub-note">æè¿å°è¯ï¼' + esc(fmtTime(info.lastAttempt)) + '</div>';
         if (SOURCE_NOTES[source.file]) extra += '<div class="sub-note">' + esc(SOURCE_NOTES[source.file]) + '</div>';
-        if (pendingReq) extra += '<div class="sub-note">已入队，等待后台派发（每 5 分钟）</div>';
-        else if (recentBusy) extra += '<div class="sub-note">已请求，等待数据更新</div>';
-        var dataLine = dataStamp ? '<div class="sub-note">数据：' + esc(fmtTime(dataStamp)) + (dataAgeText ? '（' + esc(dataAgeText) + '）' : '') + '</div>' : '';
+        if (pendingReq) extra += '<div class="sub-note">å·²å¥éï¼ç­å¾åå°æ´¾åï¼æ¯ 5 åéï¼</div>';
+        else if (recentBusy) extra += '<div class="sub-note">å·²è¯·æ±ï¼ç­å¾æ°æ®æ´æ°</div>';
+        var dataLine = dataStamp ? '<div class="sub-note">æ°æ®ï¼' + esc(fmtTime(dataStamp)) + (dataAgeText ? 'ï¼' + esc(dataAgeText) + 'ï¼' : '') + '</div>' : '';
         return '<tr><td>' + esc(source.name) + '<div class="sub-note">' + esc(source.file) + '</div>' + dataLine + extra + '</td>' +
-          '<td>' + esc(taskStamp ? fmtTime(taskStamp) : '—') + '</td>' +
+          '<td>' + esc(taskStamp ? fmtTime(taskStamp) : 'â') + '</td>' +
           '<td class="num">' + esc(ageText) + '</td>' +
-          '<td class="num">' + (source.expectMin >= 60 ? (source.expectMin / 60) + ' 小时' : source.expectMin + ' 分钟') + '</td>' +
+          '<td class="num">' + (source.expectMin >= 60 ? (source.expectMin / 60) + ' å°æ¶' : source.expectMin + ' åé') + '</td>' +
           '<td class="state-' + (kind === 'ok' ? 'ok' : kind === 'err' ? 'err' : 'warn') + '">' + esc(status) + '</td>' +
           '<td>' + action + '</td></tr>';
       }).join('');
-      $('sourcesTag').textContent = okCount + ' 正常' + (failCount ? ' / ' + failCount + ' 异常' : '') + ' / ' + results.length + ' 项';
-      body.innerHTML = '<div class="table-wrap"><table class="src-table"><thead><tr><th>来源</th><th>最后成功（任务）</th><th class="num">任务距今</th><th class="num">期望</th><th>状态</th><th>操作</th></tr></thead><tbody>' +
+      $('sourcesTag').textContent = okCount + ' æ­£å¸¸' + (failCount ? ' / ' + failCount + ' å¼å¸¸' : '') + ' / ' + results.length + ' é¡¹';
+      body.innerHTML = '<div class="table-wrap"><table class="src-table"><thead><tr><th>æ¥æº</th><th>æåæåï¼ä»»å¡ï¼</th><th class="num">ä»»å¡è·ä»</th><th class="num">ææ</th><th>ç¶æ</th><th>æä½</th></tr></thead><tbody>' +
         rows + '</tbody></table></div>' +
-        '<p class="sub-note">「最后成功」和状态取采集任务本身（collect-health.json），「数据」行才是文件里最后一条数据。任务正常但数据旧，通常是因为该来源只在特定时段/有新条目时才写文件；「立即执行」会写入后台任务队列，由同步任务在下次轮询时派发，通常 5~10 分钟。</p>';
+        '<p class="sub-note">ãæåæåãåç¶æåééä»»å¡æ¬èº«ï¼collect-health.jsonï¼ï¼ãæ°æ®ãè¡ææ¯æä»¶éæåä¸æ¡æ°æ®ãä»»å¡æ­£å¸¸ä½æ°æ®æ§ï¼éå¸¸æ¯å ä¸ºè¯¥æ¥æºåªå¨ç¹å®æ¶æ®µ/ææ°æ¡ç®æ¶æåæä»¶ï¼ãç«å³æ§è¡ãä¼åå¥åå°ä»»å¡éåï¼ç±åæ­¥ä»»å¡å¨ä¸æ¬¡è½®è¯¢æ¶æ´¾åï¼éå¸¸ 5~10 åéã</p>';
       renderTriggerState(pending, triggerState);
     }).catch(function (err) {
-      $('sourcesTag').textContent = '读取失败';
+      $('sourcesTag').textContent = 'è¯»åå¤±è´¥';
       body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
 
-  /* ---------- 手动补录（存 Supabase site_config.manual_record） ---------- */
+  /* ---------- æå¨è¡¥å½ï¼å­ Supabase site_config.manual_recordï¼ ---------- */
 
   function emptyManual() {
-    return { meta: { note: '管理页手动补录', updated_at: '' }, programs: { ys2: {}, ssbx: {} }, ratings: { ssbx: {} }, topics: {} };
+    return { meta: { note: 'ç®¡çé¡µæå¨è¡¥å½', updated_at: '' }, programs: { ys2: {}, ssbx: {} }, ratings: { ssbx: {} }, topics: {} };
   }
 
   function normalizeManual(raw) {
@@ -4221,9 +4221,9 @@
   function loadManual() {
     var body = $('manualBody');
     if (!body) return;
-    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
-    $('manualTag').textContent = '读取中…';
-    body.innerHTML = '<p class="empty">读取手动补录…</p>';
+    if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">å½åè´¦å·æ²¡æç®¡çæéï¼403ï¼ã</p>'; return; }
+    $('manualTag').textContent = 'è¯»åä¸­â¦';
+    body.innerHTML = '<p class="empty">è¯»åæå¨è¡¥å½â¦</p>';
     api('/rest/v1/site_config?select=key,value,updated_at&key=eq.manual_record').then(function (rows) {
       var row = rows && rows[0];
       state.manualRow = row || null;
@@ -4231,7 +4231,7 @@
       renderManual();
     }).catch(function (err) {
       if (guard(err)) return;
-      $('manualTag').textContent = '读取失败';
+      $('manualTag').textContent = 'è¯»åå¤±è´¥';
       body.innerHTML = '<p class="empty blocked">' + esc(errorText(err)) + '</p>';
     });
   }
@@ -4240,56 +4240,56 @@
     var body = $('manualBody');
     if (!body || !state.manual) return;
     var m = state.manual;
-    $('manualTag').textContent = state.manualRow ? '已保存 · ' + fmtTime(state.manualRow.updated_at) : '尚未保存';
-    var programNames = { ys2: '宇宙闪烁请注意2', ssbx: '声生不息' };
+    $('manualTag').textContent = state.manualRow ? 'å·²ä¿å­ Â· ' + fmtTime(state.manualRow.updated_at) : 'å°æªä¿å­';
+    var programNames = { ys2: 'å®å®éªçè¯·æ³¨æ2', ssbx: 'å£°çä¸æ¯' };
     var dailyRows = [];
     ['ys2', 'ssbx'].forEach(function (key) {
       var days = Object.keys(m.programs[key] || {}).sort().reverse();
       days.forEach(function (day) {
         var v = m.programs[key][day] || {};
         dailyRows.push('<tr><td>' + esc(programNames[key]) + '</td><td>' + esc(day) + '</td>' +
-          '<td>' + esc(v.yunhe_rank != null && v.yunhe_rank !== '' ? v.yunhe_rank : '—') + '</td>' +
-          '<td>' + esc(v.dengta_rank != null && v.dengta_rank !== '' ? v.dengta_rank : '—') + '</td>' +
-          '<td>' + esc(v.maoyan_heat != null && v.maoyan_heat !== '' ? v.maoyan_heat : '—') + '</td>' +
-          '<td><button type="button" class="danger" data-manual-del-daily="' + esc(key + '|' + day) + '">删除</button></td></tr>');
+          '<td>' + esc(v.yunhe_rank != null && v.yunhe_rank !== '' ? v.yunhe_rank : 'â') + '</td>' +
+          '<td>' + esc(v.dengta_rank != null && v.dengta_rank !== '' ? v.dengta_rank : 'â') + '</td>' +
+          '<td>' + esc(v.maoyan_heat != null && v.maoyan_heat !== '' ? v.maoyan_heat : 'â') + '</td>' +
+          '<td><button type="button" class="danger" data-manual-del-daily="' + esc(key + '|' + day) + '">å é¤</button></td></tr>');
       });
     });
     var ratings = (m.ratings && m.ratings.ssbx) || {};
     var ratingRows = Object.keys(ratings).sort().map(function (ep) {
       var r = ratings[ep] || {};
-      return '<tr><td>' + esc(ep) + '</td><td>' + esc(r.date || '—') + '</td>' +
-        '<td>' + esc(r.kuyun != null && r.kuyun !== '' ? r.kuyun : '—') + '</td>' +
-        '<td>' + esc(r.peak_min != null && r.peak_min !== '' ? r.peak_min : '—') + '</td>' +
-        '<td>' + esc(r.peak_sec != null && r.peak_sec !== '' ? r.peak_sec : '—') + '</td>' +
-        '<td><button type="button" class="danger" data-manual-del-rating="' + esc(ep) + '">删除</button></td></tr>';
+      return '<tr><td>' + esc(ep) + '</td><td>' + esc(r.date || 'â') + '</td>' +
+        '<td>' + esc(r.kuyun != null && r.kuyun !== '' ? r.kuyun : 'â') + '</td>' +
+        '<td>' + esc(r.peak_min != null && r.peak_min !== '' ? r.peak_min : 'â') + '</td>' +
+        '<td>' + esc(r.peak_sec != null && r.peak_sec !== '' ? r.peak_sec : 'â') + '</td>' +
+        '<td><button type="button" class="danger" data-manual-del-rating="' + esc(ep) + '">å é¤</button></td></tr>';
     });
     var episodeList = '';
-    for (var i = 1; i <= 40; i += 1) episodeList += '<option value="第' + i + '期"></option>';
+    for (var i = 1; i <= 40; i += 1) episodeList += '<option value="ç¬¬' + i + 'æ"></option>';
     body.innerHTML =
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>每日榜单补录</h3><span class="cfg-stamp">写入每日记录的 云合 / 灯塔 / 猫眼热度</span></div>' +
-        '<p class="sub-note">日期按北京时间；排名填数字，「非前10」也可以直接填文字。留空表示不覆盖该字段。</p>' +
-        '<div class="cfg-two"><label>节目<select id="manualProgram"><option value="ys2">宇宙闪烁请注意2</option><option value="ssbx">声生不息</option></select></label>' +
-        '<label>日期<input type="date" id="manualDate" /></label></div>' +
-        '<div class="cfg-two"><label>云合排名<input type="text" id="manualYunhe" placeholder="例如 6 或 非前10" /></label>' +
-        '<label>灯塔排名<input type="number" id="manualDengta" min="1" step="1" /></label></div>' +
-        '<div class="cfg-two"><label>猫眼热度<input type="number" id="manualMaoyan" step="0.01" /></label>' +
-        '<label>&nbsp;<button type="button" id="manualSaveDaily">保存这一天</button></label></div>' +
-        (dailyRows.length ? '<div class="table-wrap"><table class="manual-table"><thead><tr><th>节目</th><th>日期</th><th>云合</th><th>灯塔</th><th>猫眼热度</th><th></th></tr></thead><tbody>' + dailyRows.join('') + '</tbody></table></div>' : '<p class="sub-note">还没有补录的每日榜单。</p>') +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>æ¯æ¥æ¦åè¡¥å½</h3><span class="cfg-stamp">åå¥æ¯æ¥è®°å½ç äºå / ç¯å¡ / ç«ç¼ç­åº¦</span></div>' +
+        '<p class="sub-note">æ¥ææåäº¬æ¶é´ï¼æåå¡«æ°å­ï¼ãéå10ãä¹å¯ä»¥ç´æ¥å¡«æå­ãçç©ºè¡¨ç¤ºä¸è¦çè¯¥å­æ®µã</p>' +
+        '<div class="cfg-two"><label>èç®<select id="manualProgram"><option value="ys2">å®å®éªçè¯·æ³¨æ2</option><option value="ssbx">å£°çä¸æ¯</option></select></label>' +
+        '<label>æ¥æ<input type="date" id="manualDate" /></label></div>' +
+        '<div class="cfg-two"><label>äºåæå<input type="text" id="manualYunhe" placeholder="ä¾å¦ 6 æ éå10" /></label>' +
+        '<label>ç¯å¡æå<input type="number" id="manualDengta" min="1" step="1" /></label></div>' +
+        '<div class="cfg-two"><label>ç«ç¼ç­åº¦<input type="number" id="manualMaoyan" step="0.01" /></label>' +
+        '<label>&nbsp;<button type="button" id="manualSaveDaily">ä¿å­è¿ä¸å¤©</button></label></div>' +
+        (dailyRows.length ? '<div class="table-wrap"><table class="manual-table"><thead><tr><th>èç®</th><th>æ¥æ</th><th>äºå</th><th>ç¯å¡</th><th>ç«ç¼ç­åº¦</th><th></th></tr></thead><tbody>' + dailyRows.join('') + '</tbody></table></div>' : '<p class="sub-note">è¿æ²¡æè¡¥å½çæ¯æ¥æ¦åã</p>') +
       '</div>' +
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>上星收视（声生不息）</h3></div>' +
-        '<div class="cfg-two"><label>期数<input type="text" id="manualEpisode" list="manualEpisodeList" placeholder="第4期" /></label>' +
-        '<label>播出日期<input type="date" id="manualRatingDate" /></label></div>' +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>ä¸ææ¶è§ï¼å£°çä¸æ¯ï¼</h3></div>' +
+        '<div class="cfg-two"><label>ææ°<input type="text" id="manualEpisode" list="manualEpisodeList" placeholder="ç¬¬4æ" /></label>' +
+        '<label>æ­åºæ¥æ<input type="date" id="manualRatingDate" /></label></div>' +
         '<datalist id="manualEpisodeList">' + episodeList + '</datalist>' +
-        '<div class="cfg-two"><label>直播收视（小数，如 0.3885）<input type="number" id="manualKuyun" step="0.0001" /></label>' +
-        '<label>峰值/分<input type="number" id="manualPeakMin" step="0.0001" /></label></div>' +
-        '<div class="cfg-two"><label>峰值/秒<input type="number" id="manualPeakSec" step="0.0001" /></label>' +
-        '<label>&nbsp;<button type="button" id="manualSaveRating">保存这一期</button></label></div>' +
-        (ratingRows.length ? '<div class="table-wrap"><table class="manual-table"><thead><tr><th>期数</th><th>播出</th><th>直播收视</th><th>峰值/分</th><th>峰值/秒</th><th></th></tr></thead><tbody>' + ratingRows.join('') + '</tbody></table></div>' : '<p class="sub-note">还没有补录的上星收视。</p>') +
+        '<div class="cfg-two"><label>ç´æ­æ¶è§ï¼å°æ°ï¼å¦ 0.3885ï¼<input type="number" id="manualKuyun" step="0.0001" /></label>' +
+        '<label>å³°å¼/å<input type="number" id="manualPeakMin" step="0.0001" /></label></div>' +
+        '<div class="cfg-two"><label>å³°å¼/ç§<input type="number" id="manualPeakSec" step="0.0001" /></label>' +
+        '<label>&nbsp;<button type="button" id="manualSaveRating">ä¿å­è¿ä¸æ</button></label></div>' +
+        (ratingRows.length ? '<div class="table-wrap"><table class="manual-table"><thead><tr><th>ææ°</th><th>æ­åº</th><th>ç´æ­æ¶è§</th><th>å³°å¼/å</th><th>å³°å¼/ç§</th><th></th></tr></thead><tbody>' + ratingRows.join('') + '</tbody></table></div>' : '<p class="sub-note">è¿æ²¡æè¡¥å½çä¸ææ¶è§ã</p>') +
       '</div>' +
-      '<div class="cfg-block"><div class="cfg-block-head"><h3>文件导入</h3></div>' +
-        '<p class="sub-note">支持 JSON（与 manual-record.json 同结构）或 CSV。每日榜单 CSV 表头：<code>program,date,yunhe_rank,dengta_rank,maoyan_heat</code>；上星收视 CSV 表头：<code>episode,date,kuyun,peak_min,peak_sec</code>。导入与现有数据合并，同日期/同期号覆盖。</p>' +
+      '<div class="cfg-block"><div class="cfg-block-head"><h3>æä»¶å¯¼å¥</h3></div>' +
+        '<p class="sub-note">æ¯æ JSONï¼ä¸ manual-record.json åç»æï¼æ CSVãæ¯æ¥æ¦å CSV è¡¨å¤´ï¼<code>program,date,yunhe_rank,dengta_rank,maoyan_heat</code>ï¼ä¸ææ¶è§ CSV è¡¨å¤´ï¼<code>episode,date,kuyun,peak_min,peak_sec</code>ãå¯¼å¥ä¸ç°ææ°æ®åå¹¶ï¼åæ¥æ/åæå·è¦çã</p>' +
         '<input type="file" id="manualFile" accept=".json,.csv,text/csv,application/json" />' +
-        '<div class="tools" style="margin-top:8px"><button type="button" id="manualImport">导入并保存</button></div>' +
+        '<div class="tools" style="margin-top:8px"><button type="button" id="manualImport">å¯¼å¥å¹¶ä¿å­</button></div>' +
       '</div>' +
       '<p class="msg" id="manualMsg" role="status"></p>';
   }
@@ -4300,17 +4300,17 @@
     value.meta = value.meta && typeof value.meta === 'object' ? value.meta : {};
     value.meta.updated_at = new Date().toISOString();
     var row = state.manualRow;
-    $('manualTag').textContent = '保存中…';
-    saveConfigKey('manual_record', value, row ? row.updated_at : '', '手动补录', !row).then(function (saved) {
+    $('manualTag').textContent = 'ä¿å­ä¸­â¦';
+    saveConfigKey('manual_record', value, row ? row.updated_at : '', 'æå¨è¡¥å½', !row).then(function (saved) {
       state.manualRow = { key: 'manual_record', value: value, updated_at: saved.updated_at };
       renderManual();
-      setMsg('manualMsg', 'ok', '已保存，前台刷新后立即生效。');
+      setMsg('manualMsg', 'ok', 'å·²ä¿å­ï¼åå°å·æ°åç«å³çæã');
     }).catch(function (err) {
       if (err && err.conflict) {
-        $('manualTag').textContent = '有冲突';
-        setMsg('manualMsg', 'err', '手动数据刚被别处修改，请刷新后重试。');
+        $('manualTag').textContent = 'æå²çª';
+        setMsg('manualMsg', 'err', 'æå¨æ°æ®åè¢«å«å¤ä¿®æ¹ï¼è¯·å·æ°åéè¯ã');
       } else if (!guard(err)) {
-        $('manualTag').textContent = '保存失败';
+        $('manualTag').textContent = 'ä¿å­å¤±è´¥';
         setMsg('manualMsg', 'err', errorText(err));
       }
     });
@@ -4320,23 +4320,23 @@
     if (!state.manual) return;
     var program = ($('manualProgram') || {}).value === 'ys2' ? 'ys2' : 'ssbx';
     var day = String(($('manualDate') || {}).value || '');
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) { setMsg('manualMsg', 'err', '先选日期（YYYY-MM-DD）。'); return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) { setMsg('manualMsg', 'err', 'åéæ¥æï¼YYYY-MM-DDï¼ã'); return; }
     var values = {};
     var yunhe = String(($('manualYunhe') || {}).value || '').trim();
     if (yunhe) values.yunhe_rank = /^\d+$/.test(yunhe) ? Number(yunhe) : yunhe;
     var dengta = String(($('manualDengta') || {}).value || '').trim();
     if (dengta) {
       var dn = Number(dengta);
-      if (!isFinite(dn) || dn <= 0 || Math.floor(dn) !== dn) { setMsg('manualMsg', 'err', '灯塔排名要填正整数。'); return; }
+      if (!isFinite(dn) || dn <= 0 || Math.floor(dn) !== dn) { setMsg('manualMsg', 'err', 'ç¯å¡æåè¦å¡«æ­£æ´æ°ã'); return; }
       values.dengta_rank = dn;
     }
     var maoyan = String(($('manualMaoyan') || {}).value || '').trim();
     if (maoyan) {
       var mn = Number(maoyan);
-      if (!isFinite(mn) || mn < 0) { setMsg('manualMsg', 'err', '猫眼热度要填数字。'); return; }
+      if (!isFinite(mn) || mn < 0) { setMsg('manualMsg', 'err', 'ç«ç¼ç­åº¦è¦å¡«æ°å­ã'); return; }
       values.maoyan_heat = mn;
     }
-    if (!Object.keys(values).length) { setMsg('manualMsg', 'err', '至少填一项。'); return; }
+    if (!Object.keys(values).length) { setMsg('manualMsg', 'err', 'è³å°å¡«ä¸é¡¹ã'); return; }
     state.manual.programs[program] = state.manual.programs[program] || {};
     state.manual.programs[program][day] = Object.assign({}, state.manual.programs[program][day] || {}, values);
     saveManual();
@@ -4345,7 +4345,7 @@
   function saveManualRating() {
     if (!state.manual) return;
     var ep = String(($('manualEpisode') || {}).value || '').trim();
-    if (!ep) { setMsg('manualMsg', 'err', '先填期数，例如 第4期。'); return; }
+    if (!ep) { setMsg('manualMsg', 'err', 'åå¡«ææ°ï¼ä¾å¦ ç¬¬4æã'); return; }
     var item = {};
     var date = String(($('manualRatingDate') || {}).value || '');
     if (date) item.date = date;
@@ -4356,7 +4356,7 @@
         if (isFinite(n)) item[pair[0]] = n;
       }
     });
-    if (!Object.keys(item).length) { setMsg('manualMsg', 'err', '至少填一项（播出日期或收视之一）。'); return; }
+    if (!Object.keys(item).length) { setMsg('manualMsg', 'err', 'è³å°å¡«ä¸é¡¹ï¼æ­åºæ¥æææ¶è§ä¹ä¸ï¼ã'); return; }
     state.manual.ratings.ssbx = state.manual.ratings.ssbx || {};
     state.manual.ratings.ssbx[ep] = Object.assign({}, state.manual.ratings.ssbx[ep] || {}, item);
     saveManual();
@@ -4366,7 +4366,7 @@
     if (!state.manual) return;
     var parts = String(key || '').split('|');
     if (parts.length !== 2) return;
-    if (!window.confirm('删除 ' + parts[1] + ' 的这条手动补录？')) return;
+    if (!window.confirm('å é¤ ' + parts[1] + ' çè¿æ¡æå¨è¡¥å½ï¼')) return;
     var bucket = state.manual.programs[parts[0]];
     if (bucket) delete bucket[parts[1]];
     saveManual();
@@ -4374,7 +4374,7 @@
 
   function deleteManualRating(ep) {
     if (!state.manual) return;
-    if (!window.confirm('删除 ' + ep + ' 的手动收视？')) return;
+    if (!window.confirm('å é¤ ' + ep + ' çæå¨æ¶è§ï¼')) return;
     var bucket = state.manual.ratings.ssbx;
     if (bucket) delete bucket[ep];
     saveManual();
@@ -4428,7 +4428,7 @@
 
   function importManualCsv(text) {
     var rows = parseCsv(text);
-    if (!rows.length) throw new Error('CSV 没有数据行');
+    if (!rows.length) throw new Error('CSV æ²¡ææ°æ®è¡');
     var keys = Object.keys(rows[0]).map(function (k) { return String(k).trim().toLowerCase(); });
     var has = function (k) { return keys.indexOf(k) >= 0; };
     var count = 0;
@@ -4454,7 +4454,7 @@
         var day = String(row.date || '').trim();
         if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
         var progRaw = String(row.program || 'ssbx').trim();
-        var prog = /^(ys2|宇宙)/.test(progRaw) ? 'ys2' : 'ssbx';
+        var prog = /^(ys2|å®å®)/.test(progRaw) ? 'ys2' : 'ssbx';
         var values = {};
         if (row.yunhe_rank !== undefined && row.yunhe_rank !== '') {
           var yr = String(row.yunhe_rank).trim();
@@ -4474,7 +4474,7 @@
         count += 1;
       });
     } else {
-      throw new Error('CSV 表头无法识别：需要 program,date,... 或 episode,date,...');
+      throw new Error('CSV è¡¨å¤´æ æ³è¯å«ï¼éè¦ program,date,... æ episode,date,...');
     }
     return count;
   }
@@ -4483,8 +4483,8 @@
     if (!state.manual) return;
     var input = $('manualFile');
     var file = input && input.files && input.files[0];
-    if (!file) { setMsg('manualMsg', 'err', '先选择一个 JSON 或 CSV 文件。'); return; }
-    if (file.size > 2 * 1024 * 1024) { setMsg('manualMsg', 'err', '文件太大（上限 2MB）。'); return; }
+    if (!file) { setMsg('manualMsg', 'err', 'åéæ©ä¸ä¸ª JSON æ CSV æä»¶ã'); return; }
+    if (file.size > 2 * 1024 * 1024) { setMsg('manualMsg', 'err', 'æä»¶å¤ªå¤§ï¼ä¸é 2MBï¼ã'); return; }
     var name = String(file.name || '').toLowerCase();
     file.text().then(function (text) {
       var count = 0;
@@ -4494,16 +4494,16 @@
       } else if (/\.csv$/.test(name)) {
         count = importManualCsv(text);
       } else {
-        throw new Error('只支持 .json / .csv 文件。');
+        throw new Error('åªæ¯æ .json / .csv æä»¶ã');
       }
-      if (!count) throw new Error('文件里没有可导入的数据。');
+      if (!count) throw new Error('æä»¶éæ²¡æå¯å¯¼å¥çæ°æ®ã');
       saveManual();
     }).catch(function (err) {
-      setMsg('manualMsg', 'err', (err && err.message) || '导入失败');
+      setMsg('manualMsg', 'err', (err && err.message) || 'å¯¼å¥å¤±è´¥');
     });
   }
 
-  /* ---------- 事件 ---------- */
+  /* ---------- äºä»¶ ---------- */
 
   function bind() {
     $('loginForm').addEventListener('submit', function (event) {
@@ -4513,10 +4513,10 @@
       ? login
       : ((login === 'moon' || login === 'root') ? '1606362062+moon@qq.com' : login + '@manyue.local');
       var password = String($('password').value || '');
-    if (!email || !password) { setMsg('loginMsg', 'err', '用户名/邮箱和密码都要填。'); return; }
+    if (!email || !password) { setMsg('loginMsg', 'err', 'ç¨æ·å/é®ç®±åå¯ç é½è¦å¡«ã'); return; }
       var btn = $('loginBtn');
       btn.disabled = true;
-      btn.textContent = '登录中…';
+      btn.textContent = 'ç»å½ä¸­â¦';
       setMsg('loginMsg', '', '');
       fetch(CFG.url + '/auth/v1/token?grant_type=password', {
         method: 'POST',
@@ -4525,7 +4525,7 @@
       }).then(function (res) {
         return res.json().catch(function () { return {}; }).then(function (data) {
           if (!res.ok || !data.access_token) {
-            setMsg('loginMsg', 'err', '邮箱或密码不正确，或账号未开通。');
+            setMsg('loginMsg', 'err', 'é®ç®±æå¯ç ä¸æ­£ç¡®ï¼æè´¦å·æªå¼éã');
             return null;
           }
           saveSession({
@@ -4539,18 +4539,18 @@
           return verifyRole().then(function () {
             renderAuth();
             if (isAdmin()) {
-              setNotice('ok', '登录成功。');
+              setNotice('ok', 'ç»å½æåã');
               setTab(tabFromHash() || 'overview');
             } else if (state.role !== 'antiblack') {
-              setNotice('warn', '登录成功，但该账号不在 admin_users 里，无法读取管理数据（403）。');
+              setNotice('warn', 'ç»å½æåï¼ä½è¯¥è´¦å·ä¸å¨ admin_users éï¼æ æ³è¯»åç®¡çæ°æ®ï¼403ï¼ã');
             }
           });
         });
       }).catch(function (err) {
-        setMsg('loginMsg', 'err', err && err.status ? errorText(err) : '网络连接失败，请稍后再试。');
+        setMsg('loginMsg', 'err', err && err.status ? errorText(err) : 'ç½ç»è¿æ¥å¤±è´¥ï¼è¯·ç¨ååè¯ã');
       }).then(function () {
         btn.disabled = false;
-        btn.textContent = '登录';
+        btn.textContent = 'ç»å½';
       });
     });
 
@@ -4646,11 +4646,11 @@
     $('taskImageFiles').addEventListener('change', function () {
       Array.prototype.forEach.call($('taskImageFiles').files || [], function (file) {
         if (!/^image\/(jpeg|png|webp|gif)$/i.test(file.type)) {
-          setMsg('taskMsg', 'err', '只支持 JPG / PNG / WebP / GIF 图片。');
+          setMsg('taskMsg', 'err', 'åªæ¯æ JPG / PNG / WebP / GIF å¾çã');
           return;
         }
         if (file.size > 5 * 1024 * 1024) {
-          setMsg('taskMsg', 'err', '「' + file.name + '」超过 5MB，压缩后再传。');
+          setMsg('taskMsg', 'err', 'ã' + file.name + 'ãè¶è¿ 5MBï¼åç¼©ååä¼ ã');
           return;
         }
         state.taskFiles.push({ file: file, src: URL.createObjectURL(file) });
@@ -4698,13 +4698,13 @@
     $('antiImage').addEventListener('change', function () {
       var file = ($('antiImage').files || [])[0];
       if (file && !/^image\/(jpeg|png|webp|gif)$/i.test(file.type)) {
-        setMsg('antiMsg', 'err', '只支持 JPG / PNG / WebP / GIF 图片。');
+        setMsg('antiMsg', 'err', 'åªæ¯æ JPG / PNG / WebP / GIF å¾çã');
         $('antiImage').value = '';
         state.antiFile = null;
         return;
       }
       if (file && file.size > 5 * 1024 * 1024) {
-        setMsg('antiMsg', 'err', '图片超过 5MB，请压缩后再传。');
+        setMsg('antiMsg', 'err', 'å¾çè¶è¿ 5MBï¼è¯·åç¼©ååä¼ ã');
         $('antiImage').value = '';
         state.antiFile = null;
         return;
@@ -4779,7 +4779,7 @@
     $('modulesReload').addEventListener('click', loadModules);
     $('sourcesReload').addEventListener('click', loadSources);
     $('sourcesTriggerAll').addEventListener('click', function () {
-      requestCollection({ workflow: 'sync-collect.yml', inputs: { force: 'true' }, label: '全部数据' }, $('sourcesTriggerAll'));
+      requestCollection({ workflow: 'sync-collect.yml', inputs: { force: 'true' }, label: 'å¨é¨æ°æ®' }, $('sourcesTriggerAll'));
     });
 
     var dataRoot = $('tab-data');
@@ -4821,7 +4821,7 @@
 
   function boot() {
     if (!CFG.url || !CFG.key) {
-      setNotice('err', '后台连接还没配置（supabase-config.js），管理页无法读取数据。');
+      setNotice('err', 'åå°è¿æ¥è¿æ²¡éç½®ï¼supabase-config.jsï¼ï¼ç®¡çé¡µæ æ³è¯»åæ°æ®ã');
       return;
     }
     loadRecentTriggers();
@@ -4841,7 +4841,7 @@
         setNotice('', '');
         setTab(tabFromHash() || 'overview');
       } else if (state.role !== 'antiblack') {
-        setNotice('warn', '该账号不在 admin_users 里，无法读取管理数据（403）。');
+        setNotice('warn', 'è¯¥è´¦å·ä¸å¨ admin_users éï¼æ æ³è¯»åç®¡çæ°æ®ï¼403ï¼ã');
       }
     }).catch(function (err) {
       if (err && err.status === 401) handleAuthFailure();
@@ -4853,7 +4853,7 @@
   }
 
   try { boot(); } catch (e) {
-    setNotice('err', '页面初始化失败：' + (e && e.message ? e.message : '未知错误'));
+    setNotice('err', 'é¡µé¢åå§åå¤±è´¥ï¼' + (e && e.message ? e.message : 'æªç¥éè¯¯'));
   }
 })();
 </script>
