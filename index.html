@@ -8633,7 +8633,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
       return Promise.resolve();
     }
     function readJson(url) {
-      return fetch(bustUrl(url), { cache: 'no-store' }).then(function (response) {
+      return jsonFetch(url).then(function (response) {
         if (!response.ok) throw new Error('unavailable');
         return response.json();
       });
@@ -8678,7 +8678,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   function refreshGoalDataSilently() {
     if (!window.fetch || location.protocol === 'file:' || !goalMetrics) return;
     function readMetrics(url) {
-      return fetch(bustUrl(url), { cache: 'no-store' })
+      return jsonFetch(url)
         .then(function (response) { return response.ok ? response.json() : null; })
         .catch(function () { return null; });
     }
@@ -9304,8 +9304,14 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   /* ---------- Optional external data: ./data.json ---------- */
   var DATA_URL = './data.json';
   /* GitHub Pages 的静态文件会走 CDN 缓存，统一加时间戳，刷新页面即取最新快照。 */
-  function bustUrl(url) {
-    return url + (url.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now();
+  /* 数据 JSON 都是同源静态文件，Pages 两端实测都带 ETag 且支持条件请求：
+     Cloudflare Pages 是 `cache-control: public, max-age=0, must-revalidate`，GitHub Pages 是 `max-age=600`。
+     以前这里给每个 URL 加 `?t=<时间戳>` 再配 `cache:'no-store'`，等于每 60 秒把 1.3 MB 的 iqiyi-metrics.json、
+     0.6 MB 的 mango-metrics.json 整份重拉一遍（实测每开一个标签页约 138 KB/分钟）。
+     `no-cache` 是「每次都问服务器，但内容没变就吃 304」：新鲜度和原来完全一致，
+     一轮无变化的轮询从 ~138 KB 降到 <0.5 KB。 */
+  function jsonFetch(url) {
+    return fetch(url, { cache: 'no-cache' });
   }
   var BADGE_META = {
     connected: { label: '已接入', cls: 'badge-ok' },
@@ -9694,7 +9700,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     renderLetters();
   }
   function fetchLiveJson(url, apply) {
-    return fetch(url, { cache: 'no-store' })
+    return jsonFetch(url)
       .then(function (response) {
         if (!response.ok) throw new Error(url + ' unavailable');
         return response.json();
@@ -9846,7 +9852,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
   function loadThirdParty() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
-    var third = fetch(bustUrl(THIRD_PARTY_URL), { cache: 'no-store' })
+    var third = jsonFetch(THIRD_PARTY_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('third-party ' + response.status);
         return response.json();
@@ -10098,13 +10104,13 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
 
   function loadDailyRecord() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
-    var daily = fetch(bustUrl(DAILY_RECORD_URL), { cache: 'no-store' })
+    var daily = jsonFetch(DAILY_RECORD_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('daily-record ' + response.status);
         return response.json();
       })
       .catch(function () { return null; });
-    var manual = fetch(bustUrl('./manual-record.json'), { cache: 'no-store' })
+    var manual = jsonFetch('./manual-record.json')
       .then(function (response) { return response.ok ? response.json() : null; })
       .catch(function () { return null; });
     return Promise.all([daily, manual, loadCloudManual()]).then(function (res) {
@@ -10261,7 +10267,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   function loadSpotlights() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
     function readJson(url) {
-      return fetch(bustUrl(url), { cache: 'no-store' }).then(function (response) {
+      return jsonFetch(url).then(function (response) {
         if (!response.ok) throw new Error(url + ' ' + response.status);
         return response.json();
       }).catch(function () { return null; });
@@ -10437,7 +10443,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
   function loadIqiyiRank() {
     if (!window.fetch) return Promise.resolve();
-    return fetch(bustUrl(IQIYI_RANK_URL), { cache: 'no-store' })
+    return jsonFetch(IQIYI_RANK_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('rank ' + response.status);
         return response.json();
@@ -10575,7 +10581,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   function loadYsFocus() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
     function get(url) {
-      return fetch(bustUrl(url), { cache: 'no-store' })
+      return jsonFetch(url)
         .then(function (response) { return response.ok ? response.json() : null; })
         .catch(function () { return null; });
     }
@@ -10591,7 +10597,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
 
   function loadExternalData() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
-    return fetch(bustUrl(DATA_URL), { cache: 'no-store' })
+    return jsonFetch(DATA_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('data.json unavailable');
         return response.json();
@@ -10789,7 +10795,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
   function loadTopics() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
-    return fetch(bustUrl(TOPIC_PLAYS_URL), { cache: 'no-store' })
+    return jsonFetch(TOPIC_PLAYS_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('topics ' + response.status);
         return response.json();
@@ -10980,7 +10986,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
   function loadMusic() {
     if (!window.fetch || location.protocol === 'file:') return Promise.resolve();
-    return fetch(bustUrl(MUSIC_PLATFORMS_URL), { cache: 'no-store' })
+    return jsonFetch(MUSIC_PLATFORMS_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('music ' + response.status);
         return response.json();
@@ -11029,7 +11035,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     if (!window.fetch || location.protocol === 'file:') {
       return Promise.resolve();
     }
-    return fetch(bustUrl(LYW_METRICS_URL), { cache: 'no-store' })
+    return jsonFetch(LYW_METRICS_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('metrics unavailable');
         return response.json();
@@ -11263,12 +11269,12 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       renderSelectedHotUnavailable();
       return Promise.resolve();
     }
-    var selected = fetch(bustUrl(SELECTED_HOT_URL), { cache: 'no-store' })
+    var selected = jsonFetch(SELECTED_HOT_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('selected hot unavailable');
         return response.json();
       });
-    var events = fetch(bustUrl(MAOYAN_EVENTS_URL), { cache: 'no-store' })
+    var events = jsonFetch(MAOYAN_EVENTS_URL)
       .then(function (response) {
         if (!response.ok) throw new Error('maoyan events unavailable');
         return response.json();
@@ -11333,7 +11339,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
 
   function hotFetchJson(url) {
-    return fetch(bustUrl(url), { cache: 'no-store' }).then(function (response) {
+    return jsonFetch(url).then(function (response) {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     });
@@ -12460,7 +12466,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   function goalTaskEpisodesRefresh() {
     if (!window.fetch) return;
     function readJson(url) {
-      return fetch(bustUrl(url), { cache: 'no-store' }).then(function (response) {
+      return jsonFetch(url).then(function (response) {
         return response.ok ? response.json() : null;
       }).catch(function () { return null; });
     }

@@ -1663,7 +1663,7 @@
   }
 
   function readLocalJson(url) {
-    return fetch(url, { cache: 'no-store' }).then(function (res) {
+    return fetch(url, { cache: 'no-cache' }).then(function (res) {
       return res.ok ? res.json() : null;
     }).catch(function () { return null; });
   }
@@ -3122,7 +3122,7 @@
 
   function loadMiSections() {
     if (miSectionsPromise) return miSectionsPromise;
-    miSectionsPromise = fetch('./index.html', { cache: 'no-store' }).then(function (res) {
+    miSectionsPromise = fetch('./index.html', { cache: 'no-cache' }).then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.text();
     }).then(function (text) {
@@ -3877,7 +3877,7 @@
     if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
     $('modulesTag').textContent = '检查中…';
     body.innerHTML = '<p class="empty">读取 index.html…</p>';
-    fetch('./index.html', { cache: 'no-store' }).then(function (res) {
+    fetch('./index.html', { cache: 'no-cache' }).then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.text();
     }).then(function (html) {
@@ -3935,7 +3935,7 @@
   }
 
   function loadTriggerState() {
-    return fetch('./data-trigger-state.json?t=' + Date.now(), { cache: 'no-store' })
+    return fetch('./data-trigger-state.json', { cache: 'no-cache' })
       .then(function (res) { return res.ok ? res.json() : null; })
       .catch(function () { return null; });
   }
@@ -4067,7 +4067,7 @@
     if (!isAdmin()) { body.innerHTML = '<p class="empty blocked">当前账号没有管理权限（403）。</p>'; return; }
     $('sourcesTag').textContent = '读取中…';
     body.innerHTML = '<p class="empty">读取 ' + SOURCES.length + ' 个数据文件…</p>';
-    var healthPromise = fetch('./collect-health.json?t=' + Date.now(), { cache: 'no-store' })
+    var healthPromise = fetch('./collect-health.json', { cache: 'no-cache' })
       .then(function (res) { return res.ok ? res.json() : null; })
       .catch(function () { return null; });
     var queuePromise = api('/rest/v1/site_config?select=key,value,updated_at&key=eq.data_trigger')
@@ -4075,7 +4075,7 @@
       .catch(function () { return []; });
     var triggerStatePromise = loadTriggerState();
     var tasks = SOURCES.map(function (source) {
-      return fetch('./' + source.file + '?t=' + Date.now(), { cache: 'no-store' })
+      return fetch('./' + source.file, { cache: 'no-cache' })
         .then(function (res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.text();
