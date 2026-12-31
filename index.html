@@ -13759,7 +13759,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   window.addEventListener('pageshow', function (event) {
     if (event.persisted) check();
   });
-  setInterval(check, 10 * 60 * 1000);
+  setInterval(function () { if (!document.hidden) check(); }, 10 * 60 * 1000);
   setTimeout(check, 2000);
 })();
 </script>
@@ -13982,23 +13982,31 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   function clearLast() {
     try { localStorage.removeItem(LAST_KEY); } catch (e) {}
   }
-  function fetchJson(url) {
-    return fetch(url + (url.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' })
+  function pollFetch() {
+    /* 条件请求：URL 不带时间戳，服务端 ETag 命中就回 304（0 字节）。
+       评论文件没更新时不重复下载整份内容，有新结果仍然立刻读到。 */
+    return fetch('./weibo-comments.json', { cache: 'no-cache' })
       .then(function (res) { return res.ok ? res.json() : null; })
       .catch(function () { return null; });
   }
+  var pollWake = null;
   function poll(request) {
     clearTimeout(pollTimer);
     var startedAt = Date.now();
+    var pausedMs = 0;
+    var hiddenAt = 0;
     function tick() {
-      fetchJson('./weibo-comments.json').then(function (file) {
+      if (document.hidden) { hold(); return; }
+      pollFetch().then(function (file) {
         var result = file && file.results && file.results[request.id];
         if (result) {
+          pollWake = null;
           renderResult(result);
           return;
         }
-        var waited = Math.round((Date.now() - startedAt) / 1000);
+        var waited = Math.round((Date.now() - startedAt - pausedMs) / 1000);
         if (waited > 12 * 60) {
+          pollWake = null;
           setStatus('专用任务 12 分钟内没有返回结果，请稍后刷新页面或重新提交。', 'err');
           return;
         }
@@ -14006,8 +14014,20 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         pollTimer = setTimeout(tick, 2000);
       });
     }
+    /* 标签页切到后台：停掉定时器和请求，隐藏时长不计进 12 分钟预算 */
+    function hold() {
+      if (!hiddenAt) hiddenAt = Date.now();
+      clearTimeout(pollTimer);
+      pollTimer = null;
+    }
+    pollWake = function () {
+      if (document.hidden) { hold(); return; }
+      if (hiddenAt) { pausedMs += Date.now() - hiddenAt; hiddenAt = 0; }
+      if (!pollTimer) tick();
+    };
     tick();
   }
+  document.addEventListener('visibilitychange', function () { if (pollWake) pollWake(); });
   function commentWebUrl(post, item) {
     var postMid = post && post.mid;
     if (!postMid) return (item && item.link) || '';
