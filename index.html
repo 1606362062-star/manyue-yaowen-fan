@@ -3293,25 +3293,30 @@
     cursor: pointer;
   }
   .goal-tasks-done[aria-pressed="true"] { color: #2f3135; border-color: #9aa1a9; }
-  /* 微博日程候选条：只有任务后台登录状态才会渲染出来，访客看不到 */
-  .wb-cand { margin: 4px 0 10px; display: flex; flex-direction: column; gap: 6px; }
-  .wb-cand[hidden] { display: none; }
-  .wb-cand-head { color: #5d6064; font-size: 11px; letter-spacing: .04em; }
-  .wb-cand-item {
-    display: flex; align-items: center; gap: 9px; padding: 8px 10px;
-    border: 1px solid rgba(198, 200, 204, .7); border-radius: 12px; background: rgba(255, 255, 255, .7);
-  }
-  .wb-cand-thumb { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(198, 200, 204, .6); flex: none; }
-  .wb-cand-main { min-width: 0; flex: 1; }
-  .wb-cand-title { font-size: 13px; color: #2f3135; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .wb-cand-meta { margin-top: 2px; font-size: 11px; color: #8a8d92; }
-  .wb-cand-act { display: flex; gap: 6px; flex: none; }
-  .wb-cand-act .btn { min-height: 28px; padding: 4px 9px; font-size: 11px; }
-  .wb-cand-status { margin: 2px 0 0; font-size: 11px; color: #6b6e73; }
-  @media (max-width: 420px) {
-    .wb-cand-item { flex-wrap: wrap; }
-    .wb-cand-act { width: 100%; justify-content: flex-end; }
-  }
+  /* 任务管理里的「微博日程」面板：列贴文 + 贴文字拆任务 */
+  .gs-box { margin: 10px 0; padding: 10px 12px; border: 1px solid rgba(198, 200, 204, .7); border-radius: 14px; background: rgba(255, 255, 255, .55); }
+  .gs-box[hidden] { display: none; }
+  .gs-head { display: flex; align-items: baseline; gap: 8px; font-size: 13px; color: #2f3135; }
+  .gs-meta { font-size: 11px; color: #8a8d92; }
+  .gs-posts { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+  .gs-post { display: flex; align-items: center; gap: 9px; padding: 7px 8px; border-radius: 11px; background: rgba(255, 255, 255, .8); border: 1px solid rgba(198, 200, 204, .55); }
+  .gs-img { width: 46px; height: 62px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(198, 200, 204, .6); flex: none; }
+  .gs-post-main { min-width: 0; flex: 1; }
+  .gs-post-text { font-size: 12.5px; color: #2f3135; }
+  .gs-post-meta { margin-top: 2px; font-size: 11px; color: #8a8d92; }
+  .gs-link { font-size: 11px; color: #6b6e73; flex: none; text-decoration: none; }
+  .gs-paste { display: block; font-size: 11px; color: #5d6064; }
+  .gs-paste textarea { margin-top: 4px; min-height: 78px; }
+  .gs-act { display: flex; gap: 8px; margin-top: 8px; }
+  .gs-preview-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; font-size: 12px; color: #2f3135; }
+  .gs-attach { display: flex; align-items: center; gap: 5px; font-size: 11px; color: #5d6064; }
+  .gs-list { margin: 6px 0 10px; padding-left: 20px; font-size: 12.5px; color: #2f3135; }
+  .gs-list li { margin: 2px 0; }
+  .gs-list b { margin-right: 6px; font-size: 11px; color: #6b6e73; }
+  .gs-empty { margin: 8px 0 0; font-size: 11.5px; color: #8a8d92; }
+  .gs-status { margin: 8px 0 0; font-size: 11.5px; color: #6b6e73; }
+  .gs-status.is-err { color: #a1554f; }
+  .gs-status.is-ok { color: #4d7a55; }
   body.theme-b .anti-form input:focus,
   body.theme-b .anti-form textarea:focus { outline: 2px solid rgba(34, 36, 39, .25); outline-offset: 1px; }
   body.theme-b .anti-form .btn { margin-top: 2px; }
@@ -4576,7 +4581,6 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
               <button type="button" class="pg-tab is-active" data-goal-tab="ys2" aria-pressed="true">宇宙闪烁请注意2</button>
               <button type="button" class="pg-tab" data-goal-tab="ssbx" aria-pressed="false">声生不息</button>
             </div>
-            <div class="wb-cand" id="wbCandBar" hidden></div>
             <div class="goal-list" id="goalList">
               <p class="goal-empty">读取中…</p>
             </div>
@@ -5121,6 +5125,20 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
         <p>已登录：<strong id="goalAdminUserEmail">-</strong></p>
         <button class="btn btn-ghost" type="button" id="goalAdminLogoutBtn">退出登录</button>
       </div>
+
+      <section class="gs-box" id="goalSchedBox" hidden>
+        <div class="gs-head"><strong>微博日程</strong><span class="gs-meta" id="goalSchedMeta"></span></div>
+        <div class="gs-posts" id="goalSchedPosts"></div>
+        <label class="gs-paste">把日程表图里的文字贴进来（手机长按图片选字复制），一行一条
+          <textarea id="goalSchedText" rows="5" placeholder="9:00-10:00 宇闪2EP03 弹幕+讨论团建"></textarea>
+        </label>
+        <div class="gs-act">
+          <button class="btn" type="button" id="goalSchedParse">拆成任务</button>
+          <button class="btn btn-ghost" type="button" id="goalSchedClear">清空</button>
+        </div>
+        <div class="gs-preview" id="goalSchedPreview"></div>
+        <p class="gs-status" id="goalSchedStatus"></p>
+      </section>
 
       <form class="anti-form" id="goalTaskForm" hidden>
         <div class="goal-admin-grid">
@@ -12567,6 +12585,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     document.body.classList.add('goal-admin-open');
     goalAdminSync();
     loadGoalDbTasks();
+    loadWeiboTaskCandidates();
     goalTaskEpisodesRefresh();
     setTimeout(function () {
       var target = antiSession ? goalAdminEl('goalTaskTitle') : goalAdminEl('goalAdminEmail');
@@ -12968,6 +12987,8 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
         var goals = WB_CAND_GOALS.filter(function (item) { return item.re.test(text); });
         if (!goals.length) goals = [{ goal: 'routine', label: '常规任务' }];
         var win = wbCandWindow(text, post.published_iso);
+        /* 日程日期已经过去就别再挂着了：过期即从候选里消失 */
+        if (win.endsAt && Date.parse(win.endsAt) < Date.now()) return;
         goals.forEach(function (goal) {
           out.push({
             key: mid + ':' + goal.goal,
@@ -12988,118 +13009,218 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     });
     return out.slice(0, 4);
   }
-  function wbCandHtml(c) {
-    var thumb = c.pics.length ? '<img class="wb-cand-thumb" src="' + esc(c.pics[0]) + '" alt="" loading="lazy" decoding="async">' : '';
-    return '<div class="wb-cand-item" data-wb-cand="' + esc(c.key) + '">' + thumb +
-      '<div class="wb-cand-main"><div class="wb-cand-title">' + esc(c.title) + '</div>' +
-      '<div class="wb-cand-meta">' + esc(c.goalLabel) + (c.dayLabel ? ' · ' + esc(c.dayLabel) : '') +
-      ' · ' + esc(c.account) + ' ' + esc(c.published) + (c.pics.length ? ' · ' + c.pics.length + ' 张图' : '') + '</div></div>' +
-      '<div class="wb-cand-act">' +
-      '<button type="button" class="btn btn-ghost" data-wb-accept>加入任务</button>' +
-      '<button type="button" class="btn btn-ghost" data-wb-ignore>忽略</button>' +
-      '</div></div>';
+  /* 任务管理里的「微博日程」面板：先列出抓到的日程表贴文（带图），
+     再把图里的文字（手机长按图片→选字→复制）拆成一条条任务，一次批量入库。
+     不自动写库的原因：OCR 实测不可用（tesseract chi_sim 把 9:00-10:00 整列丢了、
+     宇闪认成「宇内」、EP03 认成「EPOS」），所以拆条这一步交给人贴文字，
+     站点负责解析时间行、判断放哪个节目、算北京时间窗口。 */
+  function gsEl(id) { return document.getElementById(id); }
+  function gsGoalOf(text, fallback) {
+    if (/(宇闪|宇宙闪烁)/.test(text)) return 'ys2';
+    if (/(声生不息)/.test(text)) return 'ssbx';
+    return fallback || 'routine';
   }
-  function renderWeiboTaskBar() {
-    var bar = document.getElementById('wbCandBar');
-    if (!bar) return;
+  function gsDayFromText(text) {
+    var m = /(20\d{2})[\/.-](\d{1,2})[\/.-](\d{1,2})/.exec(String(text || ''));
+    if (!m) m = /(20\d{2})年(\d{1,2})月(\d{1,2})日/.exec(String(text || ''));
+    if (m) return { year: Number(m[1]), month: Number(m[2]) - 1, day: Number(m[3]) };
+    return null;
+  }
+  /* 一行「9:00-10:00 宇闪2EP03 弹幕+讨论团建」→ 一条任务 */
+  function gsParseLines(text, fallbackGoal, fallbackDay) {
+    var rows = [];
+    String(text || '').split(/\r?\n/).forEach(function (line) {
+      var s = line.replace(/\s+/g, ' ').trim();
+      if (!s) return;
+      if (/^(时间|团建内容|日程表)/.test(s) || /^@/.test(s)) return;
+      var m = /^(\d{1,2})\s*[:：.]\s*(\d{2})\s*[^\d]{1,4}(\d{1,2})\s*[:：.]\s*(\d{2})\s*(.+)$/.exec(s);
+      var day = gsDayFromText(s) || fallbackDay;
+      /* 「刘耀文·声生不息+宇闪2 2026-12-31」这种表头：带完整日期又没有时间段，不是任务 */
+      if (!m && /\d{4}\s*[-/.年]\s*\d{1,2}\s*[-/.月]\s*\d{1,2}/.test(s)) return;
+      if (m) {
+        var from = m[1] + ':' + m[2];
+        var to = m[3] + ':' + m[4];
+        var body = m[5].trim();
+        rows.push({ time: from + '–' + to, title: from + '–' + to + ' ' + body, goal: gsGoalOf(s, fallbackGoal), day: day });
+        return;
+      }
+      if (/^\d/.test(s)) return;
+      rows.push({ time: '', title: s.slice(0, 120), goal: gsGoalOf(s, fallbackGoal), day: day });
+    });
+    return rows;
+  }
+  function gsWindow(day) {
+    if (!day) return { startsAt: null, endsAt: null };
+    var start = new Date(Date.UTC(day.year, day.month, day.day) - 8 * 3600 * 1000);
+    var end = new Date(Date.UTC(day.year, day.month, day.day) + 24 * 3600 * 1000 - 1000 - 8 * 3600 * 1000);
+    if (isNaN(start.getTime())) return { startsAt: null, endsAt: null };
+    return { startsAt: start.toISOString(), endsAt: end.toISOString() };
+  }
+  function gsStatus(message, kind) {
+    var el = gsEl('goalSchedStatus');
+    if (!el) return;
+    el.textContent = message || '';
+    el.className = 'gs-status' + (kind ? ' is-' + kind : '');
+  }
+  function gsPostHtml(c) {
+    var img = c.pics.length
+      ? '<img class="gs-img" src="' + esc(c.pics[0]) + '" alt="日程表原图" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+      : '';
+    return '<div class="gs-post">' + img +
+      '<div class="gs-post-main"><div class="gs-post-text">' + esc(c.title) + '</div>' +
+      '<div class="gs-post-meta">' + esc(c.account) + ' · ' + esc(c.published) +
+      (c.pics.length ? ' · ' + c.pics.length + ' 张图' : ' · 无图') +
+      (c.dayLabel ? ' · 日程 ' + esc(c.dayLabel) : '') + '</div></div>' +
+      (c.url ? '<a class="gs-link" href="' + esc(c.url) + '" target="_blank" rel="noopener">原博 ↗</a>' : '') +
+      '</div>';
+  }
+  function renderWeiboScheduleBox() {
+    var box = gsEl('goalSchedBox');
+    if (!box) return;
     var session = antiLoadSession();
-    if (!session || !session.access_token || !wbCandData) {
-      bar.hidden = true;
-      bar.innerHTML = '';
+    var seenMid = {};
+    var list = (wbCandData ? wbCandList(wbCandData) : []).filter(function (c) {
+      if (seenMid[c.mid]) return false;
+      seenMid[c.mid] = 1;
+      return true;
+    });
+    if (!session || !session.access_token || !list.length) {
+      box.hidden = true;
       return;
     }
-    var list = wbCandList(wbCandData);
-    if (!list.length) {
-      bar.hidden = true;
-      bar.innerHTML = '';
-      return;
-    }
-    bar.hidden = false;
-    bar.innerHTML = '<div class="wb-cand-head">微博刚发的日程（还没变成任务）</div>' + list.map(wbCandHtml).join('');
+    box.hidden = false;
+    var posts = gsEl('goalSchedPosts');
+    var meta = gsEl('goalSchedMeta');
+    if (meta) meta.textContent = list.length + ' 条待处理 · 只在本机记录忽略';
+    if (posts) posts.innerHTML = list.map(gsPostHtml).join('');
   }
   function loadWeiboTaskCandidates() {
     if (!window.fetch || location.protocol === 'file:') return;
     if (!antiLoadSession()) return;
     jsonFetch('./weibo.json')
       .then(function (res) { return res.ok ? res.json() : null; })
-      .then(function (data) { if (data) { wbCandData = data; renderWeiboTaskBar(); } })
+      .then(function (data) { if (data) { wbCandData = data; renderWeiboScheduleBox(); } })
       .catch(function () {});
   }
-  function wbCandAdd(c, btn) {
-    var session = antiLoadSession();
-    if (!session || !session.access_token) { wbCandStatus('请先在任务后台登录一次。'); return; }
-    var payload = {
-      goal_id: c.goal,
-      title: c.title,
-      url: c.url || null,
-      action_label: '看原博',
-      note: '来自微博 ' + c.account + ' · ' + c.published + (c.dayLabel ? ' · 日程日期 ' + c.dayLabel : '') + ' · mid=' + c.mid,
-      images: c.pics,
-      starts_at: c.startsAt,
-      ends_at: c.endsAt,
-      reset_start: '1970-01-01',
-      reset_end: '1970-01-01',
-      sort_order: 50,
-      active: true,
-      is_checkin: true,
-      updated_at: new Date().toISOString()
-    };
-    if (btn) { btn.disabled = true; btn.textContent = '加入中…'; }
-    fetch(GOAL_TASKS_URL, {
-      method: 'POST',
-      headers: {
-        apikey: SUPABASE_CONFIG.key,
-        Authorization: 'Bearer ' + session.access_token,
-        'Content-Type': 'application/json',
-        Prefer: 'return=representation'
-      },
-      body: JSON.stringify(payload)
-    }).then(function (response) {
-      if (!response.ok) return goalAdminErrorText(response, '这条任务没有加进去');
-      return response.json().catch(function () { return null; });
-    }).then(function () {
-      return Promise.resolve(loadGoalDbTasks()).then(function () {
-        loadWeiboTaskCandidates();
-        renderGoals(goalsCache);
-        wbCandStatus('已加入「' + c.title + '」。');
-      });
-    }).catch(function (error) {
-      wbCandStatus(error && error.message ? error.message : '加入失败，请稍后再试。');
-    }).then(function () {
-      if (btn) { btn.disabled = false; btn.textContent = '加入任务'; }
+  /* 预览 + 批量入库：一次 POST 数组，PostgREST 会全部插入 */
+  function gsPreview(rows, src) {
+    var box = gsEl('goalSchedPreview');
+    if (!box) return;
+    if (!rows.length) {
+      box.innerHTML = '<p class="gs-empty">没认出带时间的行。一行一条，形如「9:00-10:00 宇闪2EP03 弹幕+讨论团建」。</p>';
+      return;
+    }
+    var win = gsWindow(rows[0].day);
+    box.innerHTML = '<div class="gs-preview-head">拆出 ' + rows.length + ' 条' +
+      (rows[0].day ? ' · 日程日期 ' + pad(rows[0].day.month + 1) + '/' + pad(rows[0].day.day) : ' · 用今天') +
+      '<label class="gs-attach"><input type="checkbox" id="goalSchedAttach"' + (src && src.pics.length ? ' checked' : '') + '>把日程图挂到每条任务</label></div>' +
+      '<ol class="gs-list">' + rows.map(function (r) {
+        return '<li><b>' + esc((GOAL_GOAL_LABELS[r.goal] || r.goal)) + '</b>' + esc(r.title) + '</li>';
+      }).join('') + '</ol>' +
+      '<button class="btn btn-primary" type="button" id="goalSchedCommit" data-win="' + esc(JSON.stringify(win)) + '">加入这 ' + rows.length + ' 条任务</button>';
+    var commit = gsEl('goalSchedCommit');
+    if (commit) commit.addEventListener('click', function () {
+      var attach = gsEl('goalSchedAttach');
+      gsCommit(rows, win, src, !!(attach && attach.checked), commit);
     });
   }
-  function wbCandStatus(message) {
-    var bar = document.getElementById('wbCandBar');
-    var tip = bar ? bar.querySelector('.wb-cand-status') : null;
-    if (!tip && bar) {
-      tip = document.createElement('p');
-      tip.className = 'wb-cand-status';
-      bar.appendChild(tip);
-    }
-    if (tip) tip.textContent = message || '';
+  function gsRowsFrom(rows, win, src, attach) {
+    var nowIso = new Date().toISOString();
+    return rows.map(function (r, i) {
+      var note = '微博日程表拆条';
+      if (src) note += ' · ' + src.account + ' ' + src.published + ' · mid=' + src.mid;
+      return {
+        goal_id: r.goal,
+        title: r.title.slice(0, 120),
+        url: src && src.url ? src.url : null,
+        action_label: src && src.url ? '看原博' : null,
+        note: note,
+        images: attach && src && src.pics.length ? src.pics : [],
+        starts_at: win.startsAt,
+        ends_at: win.endsAt,
+        reset_start: '1970-01-01',
+        reset_end: '1970-01-01',
+        sort_order: 50 + i * 5,
+        active: true,
+        is_checkin: true,
+        updated_at: nowIso
+      };
+    });
   }
-  (function initWeiboTaskBar() {
-    var bar = document.getElementById('wbCandBar');
-    if (!bar) return;
-    bar.addEventListener('click', function (event) {
-      var button = event.target.closest ? event.target.closest('button') : null;
-      if (!button) return;
-      var item = button.closest('.wb-cand-item');
-      var key = item ? item.getAttribute('data-wb-cand') : '';
-      var c = wbCandList(wbCandData || {}).filter(function (row) { return row.key === key; })[0];
-      if (!c) return;
-      if (button.hasAttribute('data-wb-ignore')) {
-        wbCandIgnore(c.mid);
-        renderWeiboTaskBar();
-        wbCandStatus('已忽略，这条不再出现在候选里（只影响本机）。');
-        return;
-      }
-      if (button.hasAttribute('data-wb-accept')) wbCandAdd(c, button);
+  function gsCommit(rows, win, src, attach, btn) {
+    var session = antiLoadSession();
+    if (!session || !session.access_token) { gsStatus('请先登录任务后台。', 'err'); return; }
+    var body = gsRowsFrom(rows, win, src, attach);
+    if (btn) { btn.disabled = true; btn.textContent = '写入中…'; }
+    function attempt(list, depth) {
+      return fetch(GOAL_TASKS_URL, {
+        method: 'POST',
+        headers: {
+          apikey: SUPABASE_CONFIG.key,
+          Authorization: 'Bearer ' + session.access_token,
+          'Content-Type': 'application/json',
+          Prefer: 'return=representation'
+        },
+        body: JSON.stringify(list)
+      }).then(function (response) {
+        if (!response.ok) return goalAdminErrorText(response, '任务没有写进去');
+        return response.json().catch(function () { return null; });
+      }).catch(function (error) {
+        var message = String(error && error.message || '');
+        var match = message.match(/Could not find the '([a-z0-9_]+)' column/i);
+        var field = match ? match[1] : '';
+        if (!field || depth > 6) throw error;
+        list = list.map(function (row) {
+          var next = Object.assign({}, row);
+          delete next[field];
+          return next;
+        });
+        return attempt(list, depth + 1);
+      });
+    }
+    attempt(body, 0).then(function () {
+      return Promise.resolve(loadGoalDbTasks()).then(function () {
+        renderGoals(goalsCache);
+        if (typeof renderRoutineTasks === 'function') renderRoutineTasks();
+        gsStatus('已加入 ' + body.length + ' 条任务。', 'ok');
+        var preview = gsEl('goalSchedPreview');
+        if (preview) preview.innerHTML = '';
+        var paste = gsEl('goalSchedText');
+        if (paste) paste.value = '';
+      });
+    }).catch(function (error) {
+      gsStatus(error && error.message ? error.message : '写入失败，请稍后再试。', 'err');
+    }).then(function () {
+      if (btn) { btn.disabled = false; btn.textContent = '加入这 ' + rows.length + ' 条任务'; }
+    });
+  }
+  (function initWeiboScheduleBox() {
+    var parse = gsEl('goalSchedParse');
+    var clear = gsEl('goalSchedClear');
+    var paste = gsEl('goalSchedText');
+    if (parse && paste) {
+      parse.addEventListener('click', function () {
+        var first = wbCandList(wbCandData || {})[0] || null;
+        var fallbackGoal = first ? first.goal : null;
+        var fallbackDay = first && first.startsAt ? (function () {
+          var d = new Date(new Date(first.startsAt).getTime() + 8 * 3600 * 1000);
+          return { year: d.getUTCFullYear(), month: d.getUTCMonth(), day: d.getUTCDate() };
+        })() : null;
+        var rows = gsParseLines(paste.value, fallbackGoal, fallbackDay);
+        gsPreview(rows, first);
+        gsStatus(rows.length ? '认到 ' + rows.length + ' 条，确认无误再点下面的按钮。' : '没认到带时间的行。', rows.length ? 'ok' : 'err');
+      });
+    }
+    if (clear) clear.addEventListener('click', function () {
+      if (paste) paste.value = '';
+      var preview = gsEl('goalSchedPreview');
+      if (preview) preview.innerHTML = '';
+      gsStatus('');
     });
     loadWeiboTaskCandidates();
     setInterval(function () { if (!document.hidden) loadWeiboTaskCandidates(); }, 60 * 1000);
   })();
+
   initGoalAdmin();
   loadGoalFlowerCounts();
 
