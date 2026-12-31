@@ -79,6 +79,12 @@
     font-size: 12.5px; min-width: 0;
   }
   textarea { resize: vertical; }
+  /* 手机端坑：控件字号小于 16px 时，聚焦输入框会把整页放大（「新增老是自动放大」）。
+     窄屏统一提到 16px，桌面端密度不变；勾选/滑块/文件控件不受影响。 */
+  @media (max-width: 820px) {
+    input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    textarea, select { font-size: 16px !important; }
+  }
   input:focus, textarea:focus, select:focus { outline: 2px solid rgba(42, 44, 48, .18); outline-offset: 1px; }
   button {
     border: 1px solid var(--ink); border-radius: 9px; padding: 8px 14px;

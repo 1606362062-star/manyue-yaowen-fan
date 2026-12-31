@@ -3266,6 +3266,31 @@
   }
   body.theme-b .anti-form textarea { resize: vertical; min-height: 66px; }
   body.theme-b .anti-form textarea#goalTaskNote { min-height: 34px; height: 34px; overflow-y: hidden; resize: none; }
+  /* 手机端坑：表单控件字号小于 16px 时，iOS/安卓聚焦会把整页放大（新增任务时
+     「老是自动放大」就是这个）。窄屏把控件提到 16px，桌面端密度不动；
+     file 控件不参与放大逻辑，保持小字。 */
+  @media (max-width: 820px) {
+    .anti-form input,
+    .anti-form textarea,
+    .anti-form select,
+    body.theme-b .anti-form input,
+    body.theme-b .anti-form textarea,
+    body.theme-b .anti-form select { font-size: 16px; }
+    .anti-form input[type="file"],
+    body.theme-b .anti-form input[type="file"] { font-size: 13px; }
+  }
+  /* 「已完成 N」：把收起的一次性任务找回来 */
+  .goal-tasks-done {
+    border: 1px solid rgba(198, 200, 204, .7);
+    background: rgba(255, 255, 255, .6);
+    color: #5d6064;
+    border-radius: 999px;
+    padding: 2px 9px;
+    min-height: 22px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  .goal-tasks-done[aria-pressed="true"] { color: #2f3135; border-color: #9aa1a9; }
   body.theme-b .anti-form input:focus,
   body.theme-b .anti-form textarea:focus { outline: 2px solid rgba(34, 36, 39, .25); outline-offset: 1px; }
   body.theme-b .anti-form .btn { margin-top: 2px; }
@@ -7626,6 +7651,14 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   }
   var GOAL_TASK_KEY = 'manyue.goal.tasks.v1';
   var GOAL_TASK_DAY_KEY = GOAL_TASK_KEY + '.date';
+  /* 一次性任务打卡后默认收起；这个开关决定「已完成」要不要显示出来，只存本机。 */
+  var GOAL_DONE_KEY = 'manyue.goal.showDone.v1';
+  function goalShowDoneTasks() {
+    try { return localStorage.getItem(GOAL_DONE_KEY) === '1'; } catch (e) { return false; }
+  }
+  function setGoalShowDoneTasks(on) {
+    try { localStorage.setItem(GOAL_DONE_KEY, on ? '1' : '0'); } catch (e) {}
+  }
   function goalTodayKey() {
     return bjKey(bjDate(0));
   }
@@ -7823,6 +7856,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     var map = loadGoalTasks();
     var done = 0;
     var checkinTotal = 0;
+    var showDone = goalShowDoneTasks();
+    var hiddenDone = 0;
     var items = tasks.map(function (task) {
       var key = goalTaskKey(goal, task.id);
       var checkin = task.checkin !== false;
@@ -7831,8 +7866,11 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         checkinTotal++;
         if (checked) done++;
       }
-      /* 一次性任务做完就收起来，不再占位置；进度数字照常计入。 */
-      if (checkin && checked && goalTaskOnce(task.resetStart, task.resetEnd)) return '';
+      /* 一次性任务做完就收起来，不再占位置；进度数字照常计入。
+         点任务区的「已完成 N」可以把它们找回来。 */
+      if (checkin && checked && goalTaskOnce(task.resetStart, task.resetEnd)) {
+        if (!showDone) { hiddenDone++; return ''; }
+      }
       var actions = '';
       var jumpUrl = String(task.jump || '');
       if (/^https?:\/\//i.test(jumpUrl)) {
@@ -7877,11 +7915,15 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         '</li>';
     }).filter(Boolean).join('');
     var count = checkinTotal ? '<span class="goal-tasks-count">' + done + ' / ' + checkinTotal + '</span>' : '';
+    var doneToggle = (hiddenDone || showDone)
+      ? '<button type="button" class="goal-tasks-done" data-goal-showdone aria-pressed="' + (showDone ? 'true' : 'false') + '">' +
+        (showDone ? '收起已完成' : '已完成 ' + hiddenDone) + '</button>'
+      : '';
     var list = !tasks.length
       ? '<p class="goal-task-empty">任务还在整理，先看看最新内容。</p>'
-      : (items ? '<ul class="goal-task-list">' + items + '</ul>' : '<p class="goal-task-empty">这里的任务都完成啦。</p>');
+      : (items ? '<ul class="goal-task-list">' + items + '</ul>' : '<p class="goal-task-empty">' + (showDone ? '这里还没有任务。' : '这里的任务都完成啦。') + '</p>');
     return '<section class="goal-tasks" aria-label="需要完成的任务">' +
-      '<div class="goal-tasks-head"><h5>需要完成的任务</h5>' + count + '</div>' +
+      '<div class="goal-tasks-head"><h5>需要完成的任务</h5>' + count + doneToggle + '</div>' +
       list +
       '</section>';
   }
@@ -8565,6 +8607,13 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     });
+    Array.prototype.forEach.call(list.querySelectorAll('[data-goal-showdone]'), function (btn) {
+      btn.addEventListener('click', function () {
+        setGoalShowDoneTasks(btn.getAttribute('aria-pressed') !== 'true');
+        if (typeof goalsCache !== 'undefined' && goalsCache) renderGoals(goalsCache);
+        if (typeof renderRoutineTasks === 'function') renderRoutineTasks();
+      });
+    });
     initGoalTutorial();
     flowerSyncDom();
   }
@@ -8589,9 +8638,12 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
     });
     var rows = goalDbForGoal('routine').filter(function (row) { return String(row.title || '').trim(); });
     var routineDone = loadRoutineChecks();
-    rows = rows.filter(function (row) {
-      return !(goalTaskOnce(row.reset_start, row.reset_end) && routineDone['db:' + String(row.id || '')]);
-    });
+    /* 和任务卡同一套规则：一次性任务打完卡就收起，「已完成」开关打开时保留 */
+    if (!goalShowDoneTasks()) {
+      rows = rows.filter(function (row) {
+        return !(goalTaskOnce(row.reset_start, row.reset_end) && routineDone['db:' + String(row.id || '')]);
+      });
+    }
     if (rows.length) {
       list.insertAdjacentHTML('beforeend', rows.map(function (row) {
         var url = /^https?:\/\//i.test(String(row.url || '')) ? String(row.url) : '';
