@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T02:10:26.930Z",
+    "checked_at": "2026-12-31T02:20:21.815Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-31T02:00:41.692Z",
+    "previous_checked_at": "2026-12-31T02:10:26.930Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "策划小米SU7对撞测试博主获刑",
-      "hot": 1197949,
+      "hot": 1185735,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798675580,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "金价700多专柜1000多的原因",
-      "hot": 864580,
+      "hot": 833344,
       "label": "",
       "category": "财经",
       "onboard_time": 1798643783,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "节前市场供应丰富消费持续升温",
-      "hot": 659936,
+      "hot": 707843,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798633464,
@@ -46,63 +46,74 @@
     },
     {
       "rank": 4,
-      "word": "医生谈小羊蹄美甲健康风险",
-      "hot": 659785,
-      "label": "",
-      "category": "美妆",
-      "onboard_time": 1798673479,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9%23"
-    },
-    {
-      "rank": 5,
       "word": "华为Mate90系列降价",
-      "hot": 659006,
+      "hot": 529494,
       "label": "新",
       "category": "数码",
       "onboard_time": 1798681161,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7%23"
     },
     {
+      "rank": 5,
+      "word": "医生谈小羊蹄美甲健康风险",
+      "hot": 414422,
+      "label": "",
+      "category": "美妆",
+      "onboard_time": 1798673479,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9%23"
+    },
+    {
       "rank": 6,
       "word": "吴宜泽成为世界第一后的采访",
-      "hot": 657993,
+      "hot": 385272,
       "label": "新",
       "category": "体育",
       "onboard_time": 1798682841,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF%23"
     },
     {
       "rank": 7,
-      "word": "孙子不顾反对抱起弥留奶奶",
-      "hot": 657630,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798673057,
-      "rank_delta": 0,
+      "word": "2027江苏卫视跨年节目单官宣",
+      "hot": 384773,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798682542,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%AD%90%E4%B8%8D%E9%A1%BE%E5%8F%8D%E5%AF%B9%E6%8A%B1%E8%B5%B7%E5%BC%A5%E7%95%99%E5%A5%B6%E5%A5%B6%23"
+      "url": "https://s.weibo.com/weibo?q=%232027%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%E5%AE%98%E5%AE%A3%23"
     },
     {
       "rank": 8,
       "word": "湖南跨年彩排节目单",
-      "hot": 656369,
+      "hot": 383839,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798680561,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BD%A9%E6%8E%92%E8%8A%82%E7%9B%AE%E5%8D%95%23"
     },
     {
       "rank": 9,
+      "word": "孙子不顾反对抱起弥留奶奶",
+      "hot": 382413,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798673057,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%AD%90%E4%B8%8D%E9%A1%BE%E5%8F%8D%E5%AF%B9%E6%8A%B1%E8%B5%B7%E5%BC%A5%E7%95%99%E5%A5%B6%E5%A5%B6%23"
+    },
+    {
+      "rank": 10,
       "word": "这种后背痛不是肩周炎是心梗",
-      "hot": 655708,
+      "hot": 381918,
       "label": "",
       "category": "健康医疗",
       "onboard_time": 1798648581,
@@ -111,20 +122,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23"
     },
     {
-      "rank": 10,
-      "word": "2027江苏卫视跨年节目单官宣",
-      "hot": 655551,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798682542,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%232027%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%E5%AE%98%E5%AE%A3%23"
-    },
-    {
       "rank": 11,
       "word": "董子健评论区现状",
-      "hot": 654245,
+      "hot": 381003,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798643184,
@@ -134,283 +134,294 @@
     },
     {
       "rank": 12,
-      "word": "跨年红包",
-      "hot": 654066,
+      "word": "刘宇红包",
+      "hot": 379077,
       "label": "新",
       "category": "艺人",
+      "onboard_time": 1798683323,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%AE%87%E7%BA%A2%E5%8C%85%23"
+    },
+    {
+      "rank": 13,
+      "word": "跨年红包",
+      "hot": 377914,
+      "label": "热",
+      "category": "艺人",
       "onboard_time": 1798677801,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85%23"
     },
     {
-      "rank": 13,
-      "word": "孙怡曾说李小冉只能找二婚带孩子的",
-      "hot": 653034,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798674138,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E6%9B%BE%E8%AF%B4%E6%9D%8E%E5%B0%8F%E5%86%89%E5%8F%AA%E8%83%BD%E6%89%BE%E4%BA%8C%E5%A9%9A%E5%B8%A6%E5%AD%A9%E5%AD%90%E7%9A%84%23"
-    },
-    {
       "rank": 14,
-      "word": "19年那晚的朋友全失联了",
-      "hot": 652425,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798674438,
-      "rank_delta": 7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2319%E5%B9%B4%E9%82%A3%E6%99%9A%E7%9A%84%E6%9C%8B%E5%8F%8B%E5%85%A8%E5%A4%B1%E8%81%94%E4%BA%86%23"
-    },
-    {
-      "rank": 15,
       "word": "田曦薇告别2026",
-      "hot": 651778,
+      "hot": 377300,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798673898,
-      "rank_delta": 17,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E5%91%8A%E5%88%AB2026%23"
     },
     {
-      "rank": 16,
-      "word": "宣萱 正常人是不会嫁给傻子",
-      "hot": 651146,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798680320,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%A3%E8%90%B1%20%E6%AD%A3%E5%B8%B8%E4%BA%BA%E6%98%AF%E4%B8%8D%E4%BC%9A%E5%AB%81%E7%BB%99%E5%82%BB%E5%AD%90%23"
-    },
-    {
-      "rank": 17,
-      "word": "白鹿红包",
-      "hot": 650115,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798680982,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E7%BA%A2%E5%8C%85%23"
-    },
-    {
-      "rank": 18,
+      "rank": 15,
       "word": "吴宜泽将举行粉丝见面会",
-      "hot": 649817,
+      "hot": 376860,
       "label": "",
       "category": "体育,艺人",
       "onboard_time": 1798653617,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 3,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%B0%86%E4%B8%BE%E8%A1%8C%E7%B2%89%E4%B8%9D%E8%A7%81%E9%9D%A2%E4%BC%9A%23"
     },
     {
-      "rank": 19,
-      "word": "科技巨头承认破坏性扫描纸质书训练AI",
-      "hot": 649041,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798647141,
-      "rank_delta": -1,
+      "rank": 16,
+      "word": "古巴民众庆祝美国行动实为AI",
+      "hot": 376046,
+      "label": "新",
+      "category": "海外新闻",
+      "onboard_time": 1798683323,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E6%B0%91%E4%BC%97%E5%BA%86%E7%A5%9D%E7%BE%8E%E5%9B%BD%E8%A1%8C%E5%8A%A8%E5%AE%9E%E4%B8%BAAI%23"
+    },
+    {
+      "rank": 17,
+      "word": "孙怡之前发的手机壳写着远离男人",
+      "hot": 372233,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798681821,
+      "rank_delta": 4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E4%B9%8B%E5%89%8D%E5%8F%91%E7%9A%84%E6%89%8B%E6%9C%BA%E5%A3%B3%E5%86%99%E7%9D%80%E8%BF%9C%E7%A6%BB%E7%94%B7%E4%BA%BA%23"
+    },
+    {
+      "rank": 18,
+      "word": "双手做羊蹄美甲要800元",
+      "hot": 367410,
+      "label": "新",
+      "category": "美妆",
+      "onboard_time": 1798681220,
+      "rank_delta": 17,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8C%E6%89%8B%E5%81%9A%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%A6%81800%E5%85%83%23"
+    },
+    {
+      "rank": 19,
+      "word": "两京对比带火朱亚文朱瞻基",
+      "hot": 363907,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798675221,
+      "rank_delta": 14,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%AF%B9%E6%AF%94%E5%B8%A6%E7%81%AB%E6%9C%B1%E4%BA%9A%E6%96%87%E6%9C%B1%E7%9E%BB%E5%9F%BA%23"
     },
     {
       "rank": 20,
       "word": "正规黄金回收不会完全烧化别被忽悠",
-      "hot": 648127,
+      "hot": 358931,
       "label": "",
       "category": "财经",
       "onboard_time": 1798672577,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A3%E8%A7%84%E9%BB%84%E9%87%91%E5%9B%9E%E6%94%B6%E4%B8%8D%E4%BC%9A%E5%AE%8C%E5%85%A8%E7%83%A7%E5%8C%96%E5%88%AB%E8%A2%AB%E5%BF%BD%E6%82%A0%23"
     },
     {
       "rank": 21,
-      "word": "孙怡之前发的手机壳写着远离男人",
-      "hot": 647626,
+      "word": "宣萱 正常人是不会嫁给傻子",
+      "hot": 355085,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798681821,
-      "rank_delta": 1,
+      "category": "剧集",
+      "onboard_time": 1798680320,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E4%B9%8B%E5%89%8D%E5%8F%91%E7%9A%84%E6%89%8B%E6%9C%BA%E5%A3%B3%E5%86%99%E7%9D%80%E8%BF%9C%E7%A6%BB%E7%94%B7%E4%BA%BA%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%A3%E8%90%B1%20%E6%AD%A3%E5%B8%B8%E4%BA%BA%E6%98%AF%E4%B8%8D%E4%BC%9A%E5%AB%81%E7%BB%99%E5%82%BB%E5%AD%90%23"
     },
     {
       "rank": 22,
+      "word": "孙怡曾说李小冉只能找二婚带孩子的",
+      "hot": 351801,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798674138,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E6%80%A1%E6%9B%BE%E8%AF%B4%E6%9D%8E%E5%B0%8F%E5%86%89%E5%8F%AA%E8%83%BD%E6%89%BE%E4%BA%8C%E5%A9%9A%E5%B8%A6%E5%AD%A9%E5%AD%90%E7%9A%84%23"
+    },
+    {
+      "rank": 23,
+      "word": "行程图",
+      "hot": 347806,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798682482,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%A1%8C%E7%A8%8B%E5%9B%BE%23"
+    },
+    {
+      "rank": 24,
+      "word": "科技巨头承认破坏性扫描纸质书训练AI",
+      "hot": 344956,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798647141,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23"
+    },
+    {
+      "rank": 25,
+      "word": "19年那晚的朋友全失联了",
+      "hot": 342348,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798674438,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2319%E5%B9%B4%E9%82%A3%E6%99%9A%E7%9A%84%E6%9C%8B%E5%8F%8B%E5%85%A8%E5%A4%B1%E8%81%94%E4%BA%86%23"
+    },
+    {
+      "rank": 26,
       "word": "许晴快58岁了",
-      "hot": 646666,
+      "hot": 338703,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798640364,
-      "rank_delta": 2,
+      "rank_delta": -4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E6%99%B4%E5%BF%AB58%E5%B2%81%E4%BA%86%23"
     },
     {
-      "rank": 23,
-      "word": "三毛扮演者消失近三十年后近况",
-      "hot": 645757,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798680561,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E6%AF%9B%E6%89%AE%E6%BC%94%E8%80%85%E6%B6%88%E5%A4%B1%E8%BF%91%E4%B8%89%E5%8D%81%E5%B9%B4%E5%90%8E%E8%BF%91%E5%86%B5%23"
-    },
-    {
-      "rank": 24,
-      "word": "鸿茅药酒",
-      "hot": 645419,
+      "rank": 27,
+      "word": "桂海潮论文被拒11次差点放弃科研",
+      "hot": 309555,
       "label": "新",
       "category": "民生新闻",
-      "onboard_time": 1798678701,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%23"
-    },
-    {
-      "rank": 25,
-      "word": "发朋友圈忘记屏蔽房东",
-      "hot": 644608,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798646424,
-      "rank_delta": 8,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%BF%98%E8%AE%B0%E5%B1%8F%E8%94%BD%E6%88%BF%E4%B8%9C%23"
-    },
-    {
-      "rank": 26,
-      "word": "原来不是178不高",
-      "hot": 644191,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798672457,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E4%B8%8D%E6%98%AF178%E4%B8%8D%E9%AB%98%23"
-    },
-    {
-      "rank": 27,
-      "word": "行程图",
-      "hot": 643227,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798682482,
+      "onboard_time": 1798683442,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A1%8C%E7%A8%8B%E5%9B%BE%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A1%82%E6%B5%B7%E6%BD%AE%E8%AE%BA%E6%96%87%E8%A2%AB%E6%8B%9211%E6%AC%A1%E5%B7%AE%E7%82%B9%E6%94%BE%E5%BC%83%E7%A7%91%E7%A0%94%23"
     },
     {
       "rank": 28,
-      "word": "多地临时叫停跨年活动",
-      "hot": 642236,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798678761,
-      "rank_delta": -13,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E4%B8%B4%E6%97%B6%E5%8F%AB%E5%81%9C%E8%B7%A8%E5%B9%B4%E6%B4%BB%E5%8A%A8%23"
-    },
-    {
-      "rank": 29,
-      "word": "宫百万已玩上新玩具活泼不少",
-      "hot": 641664,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798648161,
-      "rank_delta": -9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AB%E7%99%BE%E4%B8%87%E5%B7%B2%E7%8E%A9%E4%B8%8A%E6%96%B0%E7%8E%A9%E5%85%B7%E6%B4%BB%E6%B3%BC%E4%B8%8D%E5%B0%91%23"
-    },
-    {
-      "rank": 30,
-      "word": "台湾女生用AI成为中国烹饪大师了",
-      "hot": 640889,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798682001,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E6%B9%BE%E5%A5%B3%E7%94%9F%E7%94%A8AI%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%83%B9%E9%A5%AA%E5%A4%A7%E5%B8%88%E4%BA%86%23"
-    },
-    {
-      "rank": 31,
-      "word": "TFING红包",
-      "hot": 640565,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798682780,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23TFING%E7%BA%A2%E5%8C%85%23"
-    },
-    {
-      "rank": 32,
-      "word": "红包分组",
-      "hot": 639916,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798680860,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E5%8C%85%E5%88%86%E7%BB%84%23"
-    },
-    {
-      "rank": 33,
-      "word": "两京对比带火朱亚文朱瞻基",
-      "hot": 637549,
-      "label": "",
-      "category": "剧集",
-      "onboard_time": 1798675221,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%AF%B9%E6%AF%94%E5%B8%A6%E7%81%AB%E6%9C%B1%E4%BA%9A%E6%96%87%E6%9C%B1%E7%9E%BB%E5%9F%BA%23"
-    },
-    {
-      "rank": 34,
       "word": "孙丞潇长期腹泻查出癌变风险",
-      "hot": 634051,
+      "hot": 294053,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798680680,
-      "rank_delta": 3,
+      "rank_delta": 6,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E4%B8%9E%E6%BD%87%E9%95%BF%E6%9C%9F%E8%85%B9%E6%B3%BB%E6%9F%A5%E5%87%BA%E7%99%8C%E5%8F%98%E9%A3%8E%E9%99%A9%23"
     },
     {
-      "rank": 35,
-      "word": "双手做羊蹄美甲要800元",
-      "hot": 630880,
+      "rank": 29,
+      "word": "20岁医学生五台山徒步遇难",
+      "hot": 282577,
       "label": "新",
-      "category": "美妆",
-      "onboard_time": 1798681220,
-      "rank_delta": 4,
+      "category": "民生新闻",
+      "onboard_time": 1798683442,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%2320%E5%B2%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%BE%92%E6%AD%A5%E9%81%87%E9%9A%BE%23"
+    },
+    {
+      "rank": 30,
+      "word": "三毛扮演者消失近三十年后近况",
+      "hot": 275162,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798680561,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8C%E6%89%8B%E5%81%9A%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%A6%81800%E5%85%83%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E6%AF%9B%E6%89%AE%E6%BC%94%E8%80%85%E6%B6%88%E5%A4%B1%E8%BF%91%E4%B8%89%E5%8D%81%E5%B9%B4%E5%90%8E%E8%BF%91%E5%86%B5%23"
+    },
+    {
+      "rank": 31,
+      "word": "红包分组",
+      "hot": 270822,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798680860,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A2%E5%8C%85%E5%88%86%E7%BB%84%23"
+    },
+    {
+      "rank": 32,
+      "word": "白鹿红包",
+      "hot": 270671,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798680982,
+      "rank_delta": -15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E7%BA%A2%E5%8C%85%23"
+    },
+    {
+      "rank": 33,
+      "word": "TFING红包",
+      "hot": 268478,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798682780,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23TFING%E7%BA%A2%E5%8C%85%23"
+    },
+    {
+      "rank": 34,
+      "word": "原来不是178不高",
+      "hot": 257636,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798672457,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E4%B8%8D%E6%98%AF178%E4%B8%8D%E9%AB%98%23"
+    },
+    {
+      "rank": 35,
+      "word": "宫百万已玩上新玩具活泼不少",
+      "hot": 227743,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798648161,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AB%E7%99%BE%E4%B8%87%E5%B7%B2%E7%8E%A9%E4%B8%8A%E6%96%B0%E7%8E%A9%E5%85%B7%E6%B4%BB%E6%B3%BC%E4%B8%8D%E5%B0%91%23"
     },
     {
       "rank": 36,
+      "word": "发朋友圈忘记屏蔽房东",
+      "hot": 227537,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798646424,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%BF%98%E8%AE%B0%E5%B1%8F%E8%94%BD%E6%88%BF%E4%B8%9C%23"
+    },
+    {
+      "rank": 37,
       "word": "吉隆坡偶遇霍震霆娜然",
-      "hot": 623600,
+      "hot": 195083,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798675340,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%89%E9%9A%86%E5%9D%A1%E5%81%B6%E9%81%87%E9%9C%8D%E9%9C%87%E9%9C%86%E5%A8%9C%E7%84%B6%23"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "word": "三星堆时间管理中",
-      "hot": 621162,
+      "hot": 187780,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798631062,
@@ -419,53 +430,42 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E6%98%9F%E5%A0%86%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86%E4%B8%AD%23"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "word": "登陆少年红包",
-      "hot": 617357,
+      "hot": 145288,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798677502,
-      "rank_delta": 0,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BB%E9%99%86%E5%B0%91%E5%B9%B4%E7%BA%A2%E5%8C%85%23"
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "word": "台湾女生用AI成为中国烹饪大师了",
+      "hot": 142319,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798682001,
+      "rank_delta": -10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E6%B9%BE%E5%A5%B3%E7%94%9F%E7%94%A8AI%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%83%B9%E9%A5%AA%E5%A4%A7%E5%B8%88%E4%BA%86%23"
+    },
+    {
+      "rank": 41,
       "word": "金正恩最新涉华表态",
-      "hot": 611818,
+      "hot": 139740,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798675761,
-      "rank_delta": -29,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81%23"
     },
     {
-      "rank": 40,
-      "word": "美国军事介入台海能力持续衰退",
-      "hot": 607781,
-      "label": "",
-      "category": "军事",
-      "onboard_time": 1798677562,
-      "rank_delta": -15,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E4%BB%8B%E5%85%A5%E5%8F%B0%E6%B5%B7%E8%83%BD%E5%8A%9B%E6%8C%81%E7%BB%AD%E8%A1%B0%E9%80%80%23"
-    },
-    {
-      "rank": 41,
-      "word": "职场性侵案崔丽丽丈夫发声谈维权",
-      "hot": 605015,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798675761,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%81%8C%E5%9C%BA%E6%80%A7%E4%BE%B5%E6%A1%88%E5%B4%94%E4%B8%BD%E4%B8%BD%E4%B8%88%E5%A4%AB%E5%8F%91%E5%A3%B0%E8%B0%88%E7%BB%B4%E6%9D%83%23"
-    },
-    {
       "rank": 42,
       "word": "2027新国补来了",
-      "hot": 602488,
+      "hot": 129215,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798661953,
@@ -476,391 +476,391 @@
     {
       "rank": 43,
       "word": "现在就出发",
-      "hot": 596039,
+      "hot": 128834,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798642163,
-      "rank_delta": -14,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
     },
     {
       "rank": 44,
-      "word": "羊蹄美甲火了网友吵翻",
-      "hot": 591749,
-      "label": "新",
-      "category": "美妆",
-      "onboard_time": 1798679781,
-      "rank_delta": 6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E7%81%AB%E4%BA%86%E7%BD%91%E5%8F%8B%E5%90%B5%E7%BF%BB%23"
-    },
-    {
-      "rank": 45,
-      "word": "周深登顶世界专辑榜TOP1",
-      "hot": 588120,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798674019,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E7%99%BB%E9%A1%B6%E4%B8%96%E7%95%8C%E4%B8%93%E8%BE%91%E6%A6%9CTOP1%23"
-    },
-    {
-      "rank": 46,
       "word": "05后男生为给crush点奶茶请了全班",
-      "hot": 585918,
+      "hot": 127438,
       "label": "新",
       "category": "情感",
       "onboard_time": 1798680982,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%2305%E5%90%8E%E7%94%B7%E7%94%9F%E4%B8%BA%E7%BB%99crush%E7%82%B9%E5%A5%B6%E8%8C%B6%E8%AF%B7%E4%BA%86%E5%85%A8%E7%8F%AD%23"
+    },
+    {
+      "rank": 45,
+      "word": "酒馆被偷到这种程度算搬家了",
+      "hot": 126626,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798682482,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%2305%E5%90%8E%E7%94%B7%E7%94%9F%E4%B8%BA%E7%BB%99crush%E7%82%B9%E5%A5%B6%E8%8C%B6%E8%AF%B7%E4%BA%86%E5%85%A8%E7%8F%AD%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%85%92%E9%A6%86%E8%A2%AB%E5%81%B7%E5%88%B0%E8%BF%99%E7%A7%8D%E7%A8%8B%E5%BA%A6%E7%AE%97%E6%90%AC%E5%AE%B6%E4%BA%86%23"
+    },
+    {
+      "rank": 46,
+      "word": "美国军事介入台海能力持续衰退",
+      "hot": 125382,
+      "label": "",
+      "category": "军事",
+      "onboard_time": 1798677562,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E4%BB%8B%E5%85%A5%E5%8F%B0%E6%B5%B7%E8%83%BD%E5%8A%9B%E6%8C%81%E7%BB%AD%E8%A1%B0%E9%80%80%23"
     },
     {
       "rank": 47,
       "word": "杨紫时隔6年再登东方跨年",
-      "hot": 578217,
+      "hot": 125128,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798677261,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E6%97%B6%E9%9A%946%E5%B9%B4%E5%86%8D%E7%99%BB%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%23"
     },
     {
       "rank": 48,
       "word": "A股2026年最后1个交易日",
-      "hot": 575641,
+      "hot": 123199,
       "label": "新",
       "category": "财经",
       "onboard_time": 1798678401,
-      "rank_delta": -3,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A12026%E5%B9%B4%E6%9C%80%E5%90%8E1%E4%B8%AA%E4%BA%A4%E6%98%93%E6%97%A5%23"
     },
     {
       "rank": 49,
-      "word": "跨年红包阵容",
-      "hot": 570361,
+      "word": "SpaceX特斯拉Anthropic",
+      "hot": 122770,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798647442,
+      "category": "互联网",
+      "onboard_time": 1798675881,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85%E9%98%B5%E5%AE%B9%23"
+      "url": "https://s.weibo.com/weibo?q=%23SpaceX%E7%89%B9%E6%96%AF%E6%8B%89Anthropic%23"
     },
     {
       "rank": 50,
-      "word": "越来越多攻击者尝试入侵银行系统",
-      "hot": 568944,
+      "word": "跨年红包阵容",
+      "hot": 121563,
       "label": "",
-      "category": "财经",
-      "onboard_time": 1798638084,
-      "rank_delta": -10,
+      "category": "综艺",
+      "onboard_time": 1798647442,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85%E9%98%B5%E5%AE%B9%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "策划小米SU7对撞测试博主获刑",
-      "hot": 1197949,
+      "hot": 1185735,
       "label": ""
     },
     {
       "rank": 2,
       "word": "金价700多专柜1000多的原因",
-      "hot": 864580,
+      "hot": 833344,
       "label": ""
     },
     {
       "rank": 3,
       "word": "节前市场供应丰富消费持续升温",
-      "hot": 659936,
+      "hot": 707843,
       "label": ""
     },
     {
       "rank": 4,
-      "word": "医生谈小羊蹄美甲健康风险",
-      "hot": 659785,
-      "label": ""
+      "word": "华为Mate90系列降价",
+      "hot": 529494,
+      "label": "新"
     },
     {
       "rank": 5,
-      "word": "华为Mate90系列降价",
-      "hot": 659006,
-      "label": "新"
+      "word": "医生谈小羊蹄美甲健康风险",
+      "hot": 414422,
+      "label": ""
     },
     {
       "rank": 6,
       "word": "吴宜泽成为世界第一后的采访",
-      "hot": 657993,
+      "hot": 385272,
       "label": "新"
     },
     {
       "rank": 7,
-      "word": "孙子不顾反对抱起弥留奶奶",
-      "hot": 657630,
-      "label": ""
+      "word": "2027江苏卫视跨年节目单官宣",
+      "hot": 384773,
+      "label": "新"
     },
     {
       "rank": 8,
       "word": "湖南跨年彩排节目单",
-      "hot": 656369,
+      "hot": 383839,
       "label": "新"
     },
     {
       "rank": 9,
-      "word": "这种后背痛不是肩周炎是心梗",
-      "hot": 655708,
+      "word": "孙子不顾反对抱起弥留奶奶",
+      "hot": 382413,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "2027江苏卫视跨年节目单官宣",
-      "hot": 655551,
-      "label": "新"
+      "word": "这种后背痛不是肩周炎是心梗",
+      "hot": 381918,
+      "label": ""
     },
     {
       "rank": 11,
       "word": "董子健评论区现状",
-      "hot": 654245,
+      "hot": 381003,
       "label": "热"
     },
     {
       "rank": 12,
-      "word": "跨年红包",
-      "hot": 654066,
+      "word": "刘宇红包",
+      "hot": 379077,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "孙怡曾说李小冉只能找二婚带孩子的",
-      "hot": 653034,
+      "word": "跨年红包",
+      "hot": 377914,
       "label": "热"
     },
     {
       "rank": 14,
-      "word": "19年那晚的朋友全失联了",
-      "hot": 652425,
+      "word": "田曦薇告别2026",
+      "hot": 377300,
       "label": ""
     },
     {
       "rank": 15,
-      "word": "田曦薇告别2026",
-      "hot": 651778,
+      "word": "吴宜泽将举行粉丝见面会",
+      "hot": 376860,
       "label": ""
     },
     {
       "rank": 16,
-      "word": "宣萱 正常人是不会嫁给傻子",
-      "hot": 651146,
+      "word": "古巴民众庆祝美国行动实为AI",
+      "hot": 376046,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "白鹿红包",
-      "hot": 650115,
+      "word": "孙怡之前发的手机壳写着远离男人",
+      "hot": 372233,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "吴宜泽将举行粉丝见面会",
-      "hot": 649817,
-      "label": ""
+      "word": "双手做羊蹄美甲要800元",
+      "hot": 367410,
+      "label": "新"
     },
     {
       "rank": 19,
-      "word": "科技巨头承认破坏性扫描纸质书训练AI",
-      "hot": 649041,
+      "word": "两京对比带火朱亚文朱瞻基",
+      "hot": 363907,
       "label": ""
     },
     {
       "rank": 20,
       "word": "正规黄金回收不会完全烧化别被忽悠",
-      "hot": 648127,
+      "hot": 358931,
       "label": ""
     },
     {
       "rank": 21,
-      "word": "孙怡之前发的手机壳写着远离男人",
-      "hot": 647626,
+      "word": "宣萱 正常人是不会嫁给傻子",
+      "hot": 355085,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "许晴快58岁了",
-      "hot": 646666,
-      "label": ""
+      "word": "孙怡曾说李小冉只能找二婚带孩子的",
+      "hot": 351801,
+      "label": "热"
     },
     {
       "rank": 23,
-      "word": "三毛扮演者消失近三十年后近况",
-      "hot": 645757,
+      "word": "行程图",
+      "hot": 347806,
       "label": "新"
     },
     {
       "rank": 24,
-      "word": "鸿茅药酒",
-      "hot": 645419,
-      "label": "新"
+      "word": "科技巨头承认破坏性扫描纸质书训练AI",
+      "hot": 344956,
+      "label": ""
     },
     {
       "rank": 25,
-      "word": "发朋友圈忘记屏蔽房东",
-      "hot": 644608,
+      "word": "19年那晚的朋友全失联了",
+      "hot": 342348,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "原来不是178不高",
-      "hot": 644191,
+      "word": "许晴快58岁了",
+      "hot": 338703,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "行程图",
-      "hot": 643227,
+      "word": "桂海潮论文被拒11次差点放弃科研",
+      "hot": 309555,
       "label": "新"
     },
     {
       "rank": 28,
-      "word": "多地临时叫停跨年活动",
-      "hot": 642236,
+      "word": "孙丞潇长期腹泻查出癌变风险",
+      "hot": 294053,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "宫百万已玩上新玩具活泼不少",
-      "hot": 641664,
-      "label": ""
+      "word": "20岁医学生五台山徒步遇难",
+      "hot": 282577,
+      "label": "新"
     },
     {
       "rank": 30,
-      "word": "台湾女生用AI成为中国烹饪大师了",
-      "hot": 640889,
+      "word": "三毛扮演者消失近三十年后近况",
+      "hot": 275162,
       "label": "新"
     },
     {
       "rank": 31,
-      "word": "TFING红包",
-      "hot": 640565,
+      "word": "红包分组",
+      "hot": 270822,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "红包分组",
-      "hot": 639916,
+      "word": "白鹿红包",
+      "hot": 270671,
       "label": "新"
     },
     {
       "rank": 33,
-      "word": "两京对比带火朱亚文朱瞻基",
-      "hot": 637549,
-      "label": ""
+      "word": "TFING红包",
+      "hot": 268478,
+      "label": "新"
     },
     {
       "rank": 34,
-      "word": "孙丞潇长期腹泻查出癌变风险",
-      "hot": 634051,
-      "label": "新"
+      "word": "原来不是178不高",
+      "hot": 257636,
+      "label": ""
     },
     {
       "rank": 35,
-      "word": "双手做羊蹄美甲要800元",
-      "hot": 630880,
-      "label": "新"
+      "word": "宫百万已玩上新玩具活泼不少",
+      "hot": 227743,
+      "label": ""
     },
     {
       "rank": 36,
-      "word": "吉隆坡偶遇霍震霆娜然",
-      "hot": 623600,
+      "word": "发朋友圈忘记屏蔽房东",
+      "hot": 227537,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "三星堆时间管理中",
-      "hot": 621162,
+      "word": "吉隆坡偶遇霍震霆娜然",
+      "hot": 195083,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "登陆少年红包",
-      "hot": 617357,
+      "word": "三星堆时间管理中",
+      "hot": 187780,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "金正恩最新涉华表态",
-      "hot": 611818,
+      "word": "登陆少年红包",
+      "hot": 145288,
       "label": ""
     },
     {
       "rank": 40,
-      "word": "美国军事介入台海能力持续衰退",
-      "hot": 607781,
-      "label": ""
+      "word": "台湾女生用AI成为中国烹饪大师了",
+      "hot": 142319,
+      "label": "新"
     },
     {
       "rank": 41,
-      "word": "职场性侵案崔丽丽丈夫发声谈维权",
-      "hot": 605015,
+      "word": "金正恩最新涉华表态",
+      "hot": 139740,
       "label": ""
     },
     {
       "rank": 42,
       "word": "2027新国补来了",
-      "hot": 602488,
+      "hot": 129215,
       "label": ""
     },
     {
       "rank": 43,
       "word": "现在就出发",
-      "hot": 596039,
+      "hot": 128834,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "羊蹄美甲火了网友吵翻",
-      "hot": 591749,
+      "word": "05后男生为给crush点奶茶请了全班",
+      "hot": 127438,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "周深登顶世界专辑榜TOP1",
-      "hot": 588120,
-      "label": ""
+      "word": "酒馆被偷到这种程度算搬家了",
+      "hot": 126626,
+      "label": "新"
     },
     {
       "rank": 46,
-      "word": "05后男生为给crush点奶茶请了全班",
-      "hot": 585918,
-      "label": "新"
+      "word": "美国军事介入台海能力持续衰退",
+      "hot": 125382,
+      "label": ""
     },
     {
       "rank": 47,
       "word": "杨紫时隔6年再登东方跨年",
-      "hot": 578217,
+      "hot": 125128,
       "label": ""
     },
     {
       "rank": 48,
       "word": "A股2026年最后1个交易日",
-      "hot": 575641,
+      "hot": 123199,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "跨年红包阵容",
-      "hot": 570361,
+      "word": "SpaceX特斯拉Anthropic",
+      "hot": 122770,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "越来越多攻击者尝试入侵银行系统",
-      "hot": 568944,
+      "word": "跨年红包阵容",
+      "hot": 121563,
       "label": ""
     }
   ]
