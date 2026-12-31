@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:02:05.190Z",
+  "updated_at": "2026-12-31T21:06:11.163Z",
   "sources": {
     "antiblack": {
       "source": "antiblack",
@@ -10,8 +10,8 @@
     },
     "broadcast": {
       "source": "broadcast",
-      "last_success_at": "2026-12-31T21:00:30.322Z",
-      "last_attempt_at": "2026-12-31T21:00:30.322Z",
+      "last_success_at": "2026-12-31T21:05:24.861Z",
+      "last_attempt_at": "2026-12-31T21:05:24.861Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -36,24 +36,31 @@
       "consecutive_failures": 0,
       "last_error": null
     },
+    "group:weibo": {
+      "source": "group:weibo",
+      "last_success_at": null,
+      "last_attempt_at": "2026-12-31T21:06:11.163Z",
+      "consecutive_failures": 1,
+      "last_error": "未收到该组状态文件（作业可能在上传前失败）"
+    },
     "heat": {
       "source": "heat",
-      "last_success_at": "2026-12-31T21:00:28.121Z",
-      "last_attempt_at": "2026-12-31T21:00:28.121Z",
+      "last_success_at": "2026-12-31T21:05:24.822Z",
+      "last_attempt_at": "2026-12-31T21:05:24.822Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "hotsearch": {
       "source": "hotsearch",
-      "last_success_at": "2026-12-31T20:55:20.799Z",
-      "last_attempt_at": "2026-12-31T20:55:20.799Z",
+      "last_success_at": "2026-12-31T21:05:43.302Z",
+      "last_attempt_at": "2026-12-31T21:05:43.302Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "iqiyi-metrics": {
       "source": "iqiyi-metrics",
-      "last_success_at": "2026-12-31T21:00:30.354Z",
-      "last_attempt_at": "2026-12-31T21:00:30.354Z",
+      "last_success_at": "2026-12-31T21:05:24.886Z",
+      "last_attempt_at": "2026-12-31T21:05:24.886Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -66,8 +73,8 @@
     },
     "mango": {
       "source": "mango",
-      "last_success_at": "2026-12-31T21:00:21.008Z",
-      "last_attempt_at": "2026-12-31T21:00:21.008Z",
+      "last_success_at": "2026-12-31T21:05:20.982Z",
+      "last_attempt_at": "2026-12-31T21:05:20.982Z",
       "consecutive_failures": 0,
       "last_error": null
     },
@@ -94,15 +101,15 @@
     },
     "rising": {
       "source": "rising",
-      "last_success_at": "2026-12-31T20:55:21.768Z",
-      "last_attempt_at": "2026-12-31T20:55:21.768Z",
+      "last_success_at": "2026-12-31T21:05:44.300Z",
+      "last_attempt_at": "2026-12-31T21:05:44.300Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "selected-hot": {
       "source": "selected-hot",
-      "last_success_at": "2026-12-31T21:00:21.108Z",
-      "last_attempt_at": "2026-12-31T21:00:21.108Z",
+      "last_success_at": "2026-12-31T21:05:47.570Z",
+      "last_attempt_at": "2026-12-31T21:05:47.570Z",
       "consecutive_failures": 0,
       "last_error": null
     },
