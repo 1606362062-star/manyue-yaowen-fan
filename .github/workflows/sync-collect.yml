@@ -265,6 +265,19 @@ jobs:
           skipped=$(printf '%s' "${SKIPPED_GROUPS:-}" | tr ' ' ',')
           node scripts/merge-collect-health.mjs --groups=iqiyi,hot,mango,weibo,misc --skipped="$skipped"
 
+      - name: Shadow write to Supabase
+        # 第三步「数据出 git」的影子阶段：把这一轮的产物并排写进 Supabase 的
+        # data_blobs / data_points，只用于比对，不参与发布，所以 continue-on-error。
+        # 没建 SUPABASE_SERVICE_ROLE 这个 secret 时整步跳过，git 仍是唯一真相源。
+        if: env.SUPABASE_SERVICE_ROLE != ''
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+        run: |
+          node scripts/publish-supabase.mjs | tee /tmp/sb-shadow.log
+          tail -1 /tmp/sb-shadow.log | sed 's/^\[supabase-shadow\] /- 影子写：/' >> "$GITHUB_STEP_SUMMARY"
+          grep -c '^\[supabase-shadow\] ERR ' /tmp/sb-shadow.log | sed 's/^/- 影子写错误条数：/' >> "$GITHUB_STEP_SUMMARY" || true
+
       - name: Handle admin data trigger
         if: always()
         continue-on-error: true
