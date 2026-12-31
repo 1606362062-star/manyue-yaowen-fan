@@ -3291,6 +3291,25 @@
     cursor: pointer;
   }
   .goal-tasks-done[aria-pressed="true"] { color: #2f3135; border-color: #9aa1a9; }
+  /* 微博日程候选条：只有任务后台登录状态才会渲染出来，访客看不到 */
+  .wb-cand { margin: 4px 0 10px; display: flex; flex-direction: column; gap: 6px; }
+  .wb-cand[hidden] { display: none; }
+  .wb-cand-head { color: #5d6064; font-size: 11px; letter-spacing: .04em; }
+  .wb-cand-item {
+    display: flex; align-items: center; gap: 9px; padding: 8px 10px;
+    border: 1px solid rgba(198, 200, 204, .7); border-radius: 12px; background: rgba(255, 255, 255, .7);
+  }
+  .wb-cand-thumb { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(198, 200, 204, .6); flex: none; }
+  .wb-cand-main { min-width: 0; flex: 1; }
+  .wb-cand-title { font-size: 13px; color: #2f3135; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .wb-cand-meta { margin-top: 2px; font-size: 11px; color: #8a8d92; }
+  .wb-cand-act { display: flex; gap: 6px; flex: none; }
+  .wb-cand-act .btn { min-height: 28px; padding: 4px 9px; font-size: 11px; }
+  .wb-cand-status { margin: 2px 0 0; font-size: 11px; color: #6b6e73; }
+  @media (max-width: 420px) {
+    .wb-cand-item { flex-wrap: wrap; }
+    .wb-cand-act { width: 100%; justify-content: flex-end; }
+  }
   body.theme-b .anti-form input:focus,
   body.theme-b .anti-form textarea:focus { outline: 2px solid rgba(34, 36, 39, .25); outline-offset: 1px; }
   body.theme-b .anti-form .btn { margin-top: 2px; }
@@ -4555,6 +4574,7 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
               <button type="button" class="pg-tab is-active" data-goal-tab="ys2" aria-pressed="true">宇宙闪烁请注意2</button>
               <button type="button" class="pg-tab" data-goal-tab="ssbx" aria-pressed="false">声生不息</button>
             </div>
+            <div class="wb-cand" id="wbCandBar" hidden></div>
             <div class="goal-list" id="goalList">
               <p class="goal-empty">读取中…</p>
             </div>
@@ -12878,6 +12898,206 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
       if (!modal.hidden && antiSession) renderGoalTaskAdminList();
     }, 60000);
   }
+  /* ---------- 微博日程 → 任务候选（一键加入，不自动写库） ---------- */
+  /* 采集侧（src/scripts/weibo-snapshot.mjs）已经把「文后数据组」等账号的最近 8 条
+     带图文案写进 weibo.json。这里只做候选展示：命中「日程表」的贴文列出来，
+     点「加入任务」才 POST goal_tasks，所以不会出现自动建错任务脏数据。
+     已加入的判断 = 任务的 url 和这条微博链接相同；「忽略」只存本机。 */
+  var WB_CAND_IGNORE_KEY = 'manyue.wbTaskCand.ignored.v1';
+  var WB_CAND_ACCOUNTS = { main: '文后数据组', promo: '文后网宣组', report: '文后音源组' };
+  var WB_CAND_GOALS = [
+    { re: /(宇闪|宇宙闪烁)/, goal: 'ys2', label: '宇宙闪烁请注意2' },
+    { re: /(声生不息)/, goal: 'ssbx', label: '声生不息' }
+  ];
+  var wbCandData = null;
+  function wbCandIgnored() {
+    try { var v = JSON.parse(localStorage.getItem(WB_CAND_IGNORE_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; }
+  }
+  function wbCandIgnore(mid) {
+    var list = wbCandIgnored();
+    if (list.indexOf(mid) < 0) list.push(mid);
+    try { localStorage.setItem(WB_CAND_IGNORE_KEY, JSON.stringify(list.slice(-200))); } catch (e) {}
+  }
+  function wbHttp(url) {
+    return /^https?:\/\//i.test(String(url || '')) ? String(url) : '';
+  }
+  function wbCandTitle(text) {
+    var s = String(text || '').replace(/#[^#]{1,60}#/g, '').replace(/@[^\s@]{1,40}/g, '').replace(/\s+/g, ' ').trim();
+    var m = /(\S{0,30}日程表)/.exec(s);
+    if (m) return m[1].slice(0, 60);
+    return (s || '微博新任务').slice(0, 40);
+  }
+  /* 「12月31日」→ 北京时间的当天窗口（00:00–23:59:59 +08）。跨年靠发布月份兜底。 */
+  function wbCandWindow(text, publishedIso) {
+    var pub = new Date(publishedIso || '');
+    var pubBj = isNaN(pub.getTime()) ? bjDate(0) : bjDate(pub.getTime() - Date.now());
+    var year = pubBj.getUTCFullYear();
+    var m = /(\d{1,2})月(\d{1,2})日/.exec(String(text || ''));
+    if (!m) return { startsAt: null, endsAt: null, dayLabel: '' };
+    var month = Number(m[1]) - 1;
+    var day = Number(m[2]);
+    if (month < pubBj.getUTCMonth() - 1) year += 1;
+    var start = new Date(Date.UTC(year, month, day) - 8 * 3600 * 1000);
+    var end = new Date(Date.UTC(year, month, day) + 24 * 3600 * 1000 - 1000 - 8 * 3600 * 1000);
+    if (isNaN(start.getTime())) return { startsAt: null, endsAt: null, dayLabel: '' };
+    return {
+      startsAt: start.toISOString(),
+      endsAt: end.toISOString(),
+      dayLabel: pad(month + 1) + '/' + pad(day)
+    };
+  }
+  function wbCandList(weibo) {
+    var out = [];
+    var used = {};
+    (goalDbRows || []).forEach(function (row) { if (row && row.url) used[String(row.url)] = 1; });
+    var ignored = wbCandIgnored();
+    var now = Date.now();
+    ((weibo && weibo.accounts) || []).forEach(function (acc) {
+      if (!WB_CAND_ACCOUNTS[acc.id]) return;
+      (acc.posts || []).forEach(function (post) {
+        var text = String(post.text || '');
+        if (text.indexOf('日程表') < 0) return;
+        var mid = String(post.mid || post.mblogid || '');
+        if (!mid || ignored.indexOf(mid) >= 0) return;
+        var url = wbHttp(post.url);
+        if (url && used[url]) return;
+        var iso = Date.parse(post.published_iso || post.created_at || '');
+        if (!isNaN(iso) && now - iso > 36 * 3600 * 1000) return;
+        var goals = WB_CAND_GOALS.filter(function (item) { return item.re.test(text); });
+        if (!goals.length) goals = [{ goal: 'routine', label: '常规任务' }];
+        var win = wbCandWindow(text, post.published_iso);
+        goals.forEach(function (goal) {
+          out.push({
+            key: mid + ':' + goal.goal,
+            mid: mid,
+            goal: goal.goal,
+            goalLabel: goal.label,
+            title: wbCandTitle(text),
+            url: url,
+            pics: (Array.isArray(post.pics) ? post.pics : []).map(wbHttp).filter(Boolean),
+            account: acc.name || WB_CAND_ACCOUNTS[acc.id],
+            published: String(post.published_at || ''),
+            startsAt: win.startsAt,
+            endsAt: win.endsAt,
+            dayLabel: win.dayLabel
+          });
+        });
+      });
+    });
+    return out.slice(0, 4);
+  }
+  function wbCandHtml(c) {
+    var thumb = c.pics.length ? '<img class="wb-cand-thumb" src="' + esc(c.pics[0]) + '" alt="" loading="lazy" decoding="async">' : '';
+    return '<div class="wb-cand-item" data-wb-cand="' + esc(c.key) + '">' + thumb +
+      '<div class="wb-cand-main"><div class="wb-cand-title">' + esc(c.title) + '</div>' +
+      '<div class="wb-cand-meta">' + esc(c.goalLabel) + (c.dayLabel ? ' · ' + esc(c.dayLabel) : '') +
+      ' · ' + esc(c.account) + ' ' + esc(c.published) + (c.pics.length ? ' · ' + c.pics.length + ' 张图' : '') + '</div></div>' +
+      '<div class="wb-cand-act">' +
+      '<button type="button" class="btn btn-ghost" data-wb-accept>加入任务</button>' +
+      '<button type="button" class="btn btn-ghost" data-wb-ignore>忽略</button>' +
+      '</div></div>';
+  }
+  function renderWeiboTaskBar() {
+    var bar = document.getElementById('wbCandBar');
+    if (!bar) return;
+    var session = antiLoadSession();
+    if (!session || !session.access_token || !wbCandData) {
+      bar.hidden = true;
+      bar.innerHTML = '';
+      return;
+    }
+    var list = wbCandList(wbCandData);
+    if (!list.length) {
+      bar.hidden = true;
+      bar.innerHTML = '';
+      return;
+    }
+    bar.hidden = false;
+    bar.innerHTML = '<div class="wb-cand-head">微博刚发的日程（还没变成任务）</div>' + list.map(wbCandHtml).join('');
+  }
+  function loadWeiboTaskCandidates() {
+    if (!window.fetch || location.protocol === 'file:') return;
+    if (!antiLoadSession()) return;
+    jsonFetch('./weibo.json')
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) { if (data) { wbCandData = data; renderWeiboTaskBar(); } })
+      .catch(function () {});
+  }
+  function wbCandAdd(c, btn) {
+    var session = antiLoadSession();
+    if (!session || !session.access_token) { wbCandStatus('请先在任务后台登录一次。'); return; }
+    var payload = {
+      goal_id: c.goal,
+      title: c.title,
+      url: c.url || null,
+      action_label: '看原博',
+      note: '来自微博 ' + c.account + ' · ' + c.published + (c.dayLabel ? ' · 日程日期 ' + c.dayLabel : '') + ' · mid=' + c.mid,
+      images: c.pics,
+      starts_at: c.startsAt,
+      ends_at: c.endsAt,
+      reset_start: '1970-01-01',
+      reset_end: '1970-01-01',
+      sort_order: 50,
+      active: true,
+      is_checkin: true,
+      updated_at: new Date().toISOString()
+    };
+    if (btn) { btn.disabled = true; btn.textContent = '加入中…'; }
+    fetch(GOAL_TASKS_URL, {
+      method: 'POST',
+      headers: {
+        apikey: SUPABASE_CONFIG.key,
+        Authorization: 'Bearer ' + session.access_token,
+        'Content-Type': 'application/json',
+        Prefer: 'return=representation'
+      },
+      body: JSON.stringify(payload)
+    }).then(function (response) {
+      if (!response.ok) return goalAdminErrorText(response, '这条任务没有加进去');
+      return response.json().catch(function () { return null; });
+    }).then(function () {
+      return Promise.resolve(loadGoalDbTasks()).then(function () {
+        loadWeiboTaskCandidates();
+        renderGoals(goalsCache);
+        wbCandStatus('已加入「' + c.title + '」。');
+      });
+    }).catch(function (error) {
+      wbCandStatus(error && error.message ? error.message : '加入失败，请稍后再试。');
+    }).then(function () {
+      if (btn) { btn.disabled = false; btn.textContent = '加入任务'; }
+    });
+  }
+  function wbCandStatus(message) {
+    var bar = document.getElementById('wbCandBar');
+    var tip = bar ? bar.querySelector('.wb-cand-status') : null;
+    if (!tip && bar) {
+      tip = document.createElement('p');
+      tip.className = 'wb-cand-status';
+      bar.appendChild(tip);
+    }
+    if (tip) tip.textContent = message || '';
+  }
+  (function initWeiboTaskBar() {
+    var bar = document.getElementById('wbCandBar');
+    if (!bar) return;
+    bar.addEventListener('click', function (event) {
+      var button = event.target.closest ? event.target.closest('button') : null;
+      if (!button) return;
+      var item = button.closest('.wb-cand-item');
+      var key = item ? item.getAttribute('data-wb-cand') : '';
+      var c = wbCandList(wbCandData || {}).filter(function (row) { return row.key === key; })[0];
+      if (!c) return;
+      if (button.hasAttribute('data-wb-ignore')) {
+        wbCandIgnore(c.mid);
+        renderWeiboTaskBar();
+        wbCandStatus('已忽略，这条不再出现在候选里（只影响本机）。');
+        return;
+      }
+      if (button.hasAttribute('data-wb-accept')) wbCandAdd(c, button);
+    });
+    loadWeiboTaskCandidates();
+    setInterval(function () { if (!document.hidden) loadWeiboTaskCandidates(); }, 60 * 1000);
+  })();
   initGoalAdmin();
   loadGoalFlowerCounts();
 
