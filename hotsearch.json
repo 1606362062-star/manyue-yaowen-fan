@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T23:10:19.312Z",
+    "checked_at": "2026-12-31T23:15:18.364Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-31T22:55:20.384Z",
+    "previous_checked_at": "2026-12-31T23:05:21.177Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 628162,
+      "hot": 661905,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798709543,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "跨年演唱会各卫视收视率",
-      "hot": 584977,
+      "hot": 616346,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798747217,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "新年贺词的暖心话",
-      "hot": 355672,
+      "hot": 381444,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798721185,
@@ -47,8 +47,8 @@
     {
       "rank": 4,
       "word": "2027壁纸",
-      "hot": 326234,
-      "label": "",
+      "hot": 314350,
+      "label": "沸",
       "category": "情感",
       "onboard_time": 1798735045,
       "rank_delta": 0,
@@ -57,19 +57,19 @@
     },
     {
       "rank": 5,
-      "word": "国防部回应南天门计划",
-      "hot": 324724,
-      "label": "",
-      "category": "国内时政",
-      "onboard_time": 1798732047,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%23"
+      "word": "元旦",
+      "hot": 277851,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798758797,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%23"
     },
     {
       "rank": 6,
       "word": "邓超回应舞台疯了",
-      "hot": 324199,
+      "hot": 275404,
       "label": "热",
       "category": "剧集",
       "onboard_time": 1798744577,
@@ -80,40 +80,40 @@
     {
       "rank": 7,
       "word": "湖南卫视杀疯了",
-      "hot": 322886,
+      "hot": 273114,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798728327,
-      "rank_delta": 0,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86%23"
     },
     {
       "rank": 8,
-      "word": "新年红包",
-      "hot": 320347,
+      "word": "国防部回应南天门计划",
+      "hot": 267856,
       "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798735225,
+      "category": "国内时政",
+      "onboard_time": 1798732047,
       "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%23"
     },
     {
       "rank": 9,
       "word": "肖战陈伟霆于适站一起",
-      "hot": 319004,
+      "hot": 266143,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798743916,
-      "rank_delta": -1,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E9%99%88%E4%BC%9F%E9%9C%86%E4%BA%8E%E9%80%82%E7%AB%99%E4%B8%80%E8%B5%B7%23"
     },
     {
       "rank": 10,
       "word": "幸福是点亮千家万户的那盏灯",
-      "hot": 316922,
+      "hot": 264369,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798733309,
@@ -124,62 +124,128 @@
     {
       "rank": 11,
       "word": "张凌赫摘面纱已经成神了",
-      "hot": 316534,
+      "hot": 264126,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798725988,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86%23"
     },
     {
       "rank": 12,
       "word": "王楚然穿这么美也跟陶喆怪叫吗",
-      "hot": 314963,
+      "hot": 263800,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798729827,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%A9%BF%E8%BF%99%E4%B9%88%E7%BE%8E%E4%B9%9F%E8%B7%9F%E9%99%B6%E5%96%86%E6%80%AA%E5%8F%AB%E5%90%97%23"
     },
     {
       "rank": 13,
       "word": "马天宇晒后会友期合照",
-      "hot": 312460,
+      "hot": 223434,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798735225,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%99%92%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%88%E7%85%A7%23"
     },
     {
       "rank": 14,
       "word": "刘浩存一开口我惊呆了",
-      "hot": 311268,
+      "hot": 138754,
       "label": "",
       "category": "音乐",
       "onboard_time": 1798741578,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E5%BC%80%E5%8F%A3%E6%88%91%E6%83%8A%E5%91%86%E4%BA%86%23"
     },
     {
       "rank": 15,
-      "word": "新年快乐",
-      "hot": 310632,
+      "word": "新年红包",
+      "hot": 87315,
       "label": "",
       "category": "民生新闻",
-      "onboard_time": 1798732528,
-      "rank_delta": 5,
+      "onboard_time": 1798735225,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85%23"
     },
     {
       "rank": 16,
+      "word": "丞磊徐若晗跨年舞台收视第一",
+      "hot": 87052,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798756756,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%BE%90%E8%8B%A5%E6%99%97%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E6%94%B6%E8%A7%86%E7%AC%AC%E4%B8%80%23"
+    },
+    {
+      "rank": 17,
+      "word": "张凌赫耍帅忘了流程",
+      "hot": 86879,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798737083,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%80%8D%E5%B8%85%E5%BF%98%E4%BA%86%E6%B5%81%E7%A8%8B%23"
+    },
+    {
+      "rank": 18,
+      "word": "车厘子自由了但不好吃了",
+      "hot": 86308,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798738701,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23"
+    },
+    {
+      "rank": 19,
+      "word": "旧版iPhone零点击攻击",
+      "hot": 86012,
+      "label": "",
+      "category": "数码",
+      "onboard_time": 1798724728,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB%23"
+    },
+    {
+      "rank": 20,
+      "word": "特朗普禁止中国汽车进入美国市场",
+      "hot": 85739,
+      "label": "",
+      "category": "国际时政,互联网",
+      "onboard_time": 1798706362,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23"
+    },
+    {
+      "rank": 21,
+      "word": "阿信 假唱",
+      "hot": 85499,
+      "label": "热",
+      "category": "综艺",
+      "onboard_time": 1798732047,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%20%E5%81%87%E5%94%B1%23"
+    },
+    {
+      "rank": 22,
       "word": "许飞厉娜同台 气氛微妙",
-      "hot": 308894,
+      "hot": 85010,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798722146,
@@ -188,108 +254,31 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%90%8C%E5%8F%B0%20%E6%B0%94%E6%B0%9B%E5%BE%AE%E5%A6%99%23"
     },
     {
-      "rank": 17,
-      "word": "张凌赫耍帅忘了流程",
-      "hot": 306874,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798737083,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%80%8D%E5%B8%85%E5%BF%98%E4%BA%86%E6%B5%81%E7%A8%8B%23"
-    },
-    {
-      "rank": 18,
-      "word": "跨年 吃葡萄",
-      "hot": 304750,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798724668,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%20%E5%90%83%E8%91%A1%E8%90%84%23"
-    },
-    {
-      "rank": 19,
-      "word": "旧版iPhone零点击攻击",
-      "hot": 304040,
-      "label": "",
-      "category": "数码",
-      "onboard_time": 1798724728,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB%23"
-    },
-    {
-      "rank": 20,
-      "word": "特朗普禁止中国汽车进入美国市场",
-      "hot": 302293,
-      "label": "",
-      "category": "国际时政,互联网",
-      "onboard_time": 1798706362,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%23"
-    },
-    {
-      "rank": 21,
-      "word": "阿信 假唱",
-      "hot": 301302,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798732047,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%20%E5%81%87%E5%94%B1%23"
-    },
-    {
-      "rank": 22,
-      "word": "丞磊徐若晗跨年舞台收视第一",
-      "hot": 299508,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798756756,
-      "rank_delta": 9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%BE%90%E8%8B%A5%E6%99%97%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E6%94%B6%E8%A7%86%E7%AC%AC%E4%B8%80%23"
-    },
-    {
       "rank": 23,
-      "word": "伴舞跳得这么骚 转头发现是邓超",
-      "hot": 297674,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798728688,
-      "rank_delta": 3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%B4%E8%88%9E%E8%B7%B3%E5%BE%97%E8%BF%99%E4%B9%88%E9%AA%9A%20%E8%BD%AC%E5%A4%B4%E5%8F%91%E7%8E%B0%E6%98%AF%E9%82%93%E8%B6%85%23"
-    },
-    {
-      "rank": 24,
       "word": "肖战ending美成啥样了",
-      "hot": 296241,
+      "hot": 84771,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798726227,
-      "rank_delta": -1,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86%23"
     },
     {
-      "rank": 25,
-      "word": "明天开始就是10后的天下了",
-      "hot": 295013,
+      "rank": 24,
+      "word": "新年快乐",
+      "hot": 84450,
       "label": "",
-      "category": "幽默",
-      "onboard_time": 1798719144,
-      "rank_delta": -1,
+      "category": "民生新闻",
+      "onboard_time": 1798732528,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%23"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "word": "网红雪饼猴新单位公布",
-      "hot": 292981,
+      "hot": 83867,
       "label": "新",
       "category": "网红",
       "onboard_time": 1798758557,
@@ -298,86 +287,86 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E7%BA%A2%E9%9B%AA%E9%A5%BC%E7%8C%B4%E6%96%B0%E5%8D%95%E4%BD%8D%E5%85%AC%E5%B8%83%23"
     },
     {
-      "rank": 27,
-      "word": "夫妻撕下新电视保护膜铺在餐桌上",
-      "hot": 291623,
+      "rank": 26,
+      "word": "伴舞跳得这么骚 转头发现是邓超",
+      "hot": 83598,
       "label": "",
-      "category": "幽默",
-      "onboard_time": 1798737802,
-      "rank_delta": 0,
+      "category": "综艺",
+      "onboard_time": 1798728688,
+      "rank_delta": -5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E6%92%95%E4%B8%8B%E6%96%B0%E7%94%B5%E8%A7%86%E4%BF%9D%E6%8A%A4%E8%86%9C%E9%93%BA%E5%9C%A8%E9%A4%90%E6%A1%8C%E4%B8%8A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%B4%E8%88%9E%E8%B7%B3%E5%BE%97%E8%BF%99%E4%B9%88%E9%AA%9A%20%E8%BD%AC%E5%A4%B4%E5%8F%91%E7%8E%B0%E6%98%AF%E9%82%93%E8%B6%85%23"
+    },
+    {
+      "rank": 27,
+      "word": "跨年 吃葡萄",
+      "hot": 83410,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798724668,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%20%E5%90%83%E8%91%A1%E8%90%84%23"
     },
     {
       "rank": 28,
-      "word": "车厘子自由了但不好吃了",
-      "hot": 289972,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798738701,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23"
-    },
-    {
-      "rank": 29,
       "word": "跨年",
-      "hot": 287388,
+      "hot": 82983,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798734328,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%23"
     },
     {
+      "rank": 29,
+      "word": "QwenImage3.5写多语言",
+      "hot": 82663,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798758016,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23QwenImage3.5%E5%86%99%E5%A4%9A%E8%AF%AD%E8%A8%80%23"
+    },
+    {
       "rank": 30,
-      "word": "客服说你以后上班的地方",
-      "hot": 286227,
+      "word": "明天开始就是10后的天下了",
+      "hot": 82364,
       "label": "",
       "category": "幽默",
-      "onboard_time": 1798723287,
-      "rank_delta": -1,
+      "onboard_time": 1798719144,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%A2%E6%9C%8D%E8%AF%B4%E4%BD%A0%E4%BB%A5%E5%90%8E%E4%B8%8A%E7%8F%AD%E7%9A%84%E5%9C%B0%E6%96%B9%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86%23"
     },
     {
       "rank": 31,
       "word": "鞠婧祎公主切 少女暴君",
-      "hot": 285190,
+      "hot": 81747,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798729106,
-      "rank_delta": -6,
+      "rank_delta": -4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9E%A0%E5%A9%A7%E7%A5%8E%E5%85%AC%E4%B8%BB%E5%88%87%20%E5%B0%91%E5%A5%B3%E6%9A%B4%E5%90%9B%23"
     },
     {
       "rank": 32,
-      "word": "贝儿 难听",
-      "hot": 283540,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798726648,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%9D%E5%84%BF%20%E9%9A%BE%E5%90%AC%23"
+      "word": "曝孙怡和吴宜泽经常打游戏",
+      "hot": 81696,
+      "label": "新",
+      "category": "艺人,体育",
+      "onboard_time": 1798758737,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E5%92%8C%E5%90%B4%E5%AE%9C%E6%B3%BD%E7%BB%8F%E5%B8%B8%E6%89%93%E6%B8%B8%E6%88%8F%23"
     },
     {
       "rank": 33,
-      "word": "王安宇 刚在广场跳了一曲回来了",
-      "hot": 281961,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798758435,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%20%E5%88%9A%E5%9C%A8%E5%B9%BF%E5%9C%BA%E8%B7%B3%E4%BA%86%E4%B8%80%E6%9B%B2%E5%9B%9E%E6%9D%A5%E4%BA%86%23"
-    },
-    {
-      "rank": 34,
       "word": "第一次看到这么势均力敌的脸",
-      "hot": 280947,
+      "hot": 81083,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798734506,
@@ -386,42 +375,53 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E8%BF%99%E4%B9%88%E5%8A%BF%E5%9D%87%E5%8A%9B%E6%95%8C%E7%9A%84%E8%84%B8%23"
     },
     {
-      "rank": 35,
-      "word": "QwenImage3.5写多语言",
-      "hot": 278073,
+      "rank": 34,
+      "word": "王安宇 刚在广场跳了一曲回来了",
+      "hot": 80744,
       "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798758016,
+      "category": "艺人",
+      "onboard_time": 1798758435,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23QwenImage3.5%E5%86%99%E5%A4%9A%E8%AF%AD%E8%A8%80%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%20%E5%88%9A%E5%9C%A8%E5%B9%BF%E5%9C%BA%E8%B7%B3%E4%BA%86%E4%B8%80%E6%9B%B2%E5%9B%9E%E6%9D%A5%E4%BA%86%23"
+    },
+    {
+      "rank": 35,
+      "word": "夫妻撕下新电视保护膜铺在餐桌上",
+      "hot": 80397,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798737802,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AB%E5%A6%BB%E6%92%95%E4%B8%8B%E6%96%B0%E7%94%B5%E8%A7%86%E4%BF%9D%E6%8A%A4%E8%86%9C%E9%93%BA%E5%9C%A8%E9%A4%90%E6%A1%8C%E4%B8%8A%23"
     },
     {
       "rank": 36,
-      "word": "感觉章若楠的手要被捏断了",
-      "hot": 277731,
+      "word": "带着热爱和期许奔赴2027",
+      "hot": 80119,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798737861,
+      "category": "国内时政",
+      "onboard_time": 1798721845,
       "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E7%AB%A0%E8%8B%A5%E6%A5%A0%E7%9A%84%E6%89%8B%E8%A6%81%E8%A2%AB%E6%8D%8F%E6%96%AD%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23"
     },
     {
       "rank": 37,
-      "word": "迪丽热巴2027第一套造型",
-      "hot": 275492,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798758256,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B42027%E7%AC%AC%E4%B8%80%E5%A5%97%E9%80%A0%E5%9E%8B%23"
+      "word": "贝儿 难听",
+      "hot": 79660,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798726648,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%9D%E5%84%BF%20%E9%9A%BE%E5%90%AC%23"
     },
     {
       "rank": 38,
       "word": "时代少年团 我们一定会再见面",
-      "hot": 274212,
+      "hot": 79366,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798758497,
@@ -431,8 +431,52 @@
     },
     {
       "rank": 39,
+      "word": "迪丽热巴2027第一套造型",
+      "hot": 79229,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798758256,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B42027%E7%AC%AC%E4%B8%80%E5%A5%97%E9%80%A0%E5%9E%8B%23"
+    },
+    {
+      "rank": 40,
+      "word": "感觉章若楠的手要被捏断了",
+      "hot": 78953,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798737861,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E7%AB%A0%E8%8B%A5%E6%A5%A0%E7%9A%84%E6%89%8B%E8%A6%81%E8%A2%AB%E6%8D%8F%E6%96%AD%E4%BA%86%23"
+    },
+    {
+      "rank": 41,
+      "word": "2027第一条微博",
+      "hot": 78551,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798734925,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%232027%E7%AC%AC%E4%B8%80%E6%9D%A1%E5%BE%AE%E5%8D%9A%23"
+    },
+    {
+      "rank": 42,
+      "word": "杨紫唱歌怎么这么好听",
+      "hot": 78143,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798726048,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%94%B1%E6%AD%8C%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%A5%BD%E5%90%AC%23"
+    },
+    {
+      "rank": 43,
       "word": "关晓彤换厚衣服 又暖又美",
-      "hot": 272308,
+      "hot": 77893,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798726408,
@@ -441,42 +485,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E6%99%93%E5%BD%A4%E6%8D%A2%E5%8E%9A%E8%A1%A3%E6%9C%8D%20%E5%8F%88%E6%9A%96%E5%8F%88%E7%BE%8E%23"
     },
     {
-      "rank": 40,
-      "word": "带着热爱和期许奔赴2027",
-      "hot": 271481,
-      "label": "",
-      "category": "国内时政",
-      "onboard_time": 1798721845,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23"
-    },
-    {
-      "rank": 41,
-      "word": "杨紫唱歌怎么这么好听",
-      "hot": 268840,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798726048,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%94%B1%E6%AD%8C%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%A5%BD%E5%90%AC%23"
-    },
-    {
-      "rank": 42,
-      "word": "2027第一条微博",
-      "hot": 268100,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798734925,
-      "rank_delta": -9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%232027%E7%AC%AC%E4%B8%80%E6%9D%A1%E5%BE%AE%E5%8D%9A%23"
-    },
-    {
-      "rank": 43,
+      "rank": 44,
       "word": "名侦探柯南",
-      "hot": 267015,
+      "hot": 77316,
       "label": "",
       "category": "动漫",
       "onboard_time": 1798735225,
@@ -485,9 +496,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97%23"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "word": "华晨宇肋骨断了还唱成这样",
-      "hot": 265077,
+      "hot": 77091,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798734448,
@@ -496,371 +507,360 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%96%AD%E4%BA%86%E8%BF%98%E5%94%B1%E6%88%90%E8%BF%99%E6%A0%B7%23"
     },
     {
-      "rank": 45,
-      "word": "TOP直播",
-      "hot": 263265,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798733127,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23TOP%E7%9B%B4%E6%92%AD%23"
-    },
-    {
       "rank": 46,
-      "word": "微博年度报告",
-      "hot": 261244,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798725929,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
-    },
-    {
-      "rank": 47,
       "word": "用纸切冰冻牛肉竟然真的可以",
-      "hot": 260567,
+      "hot": 76699,
       "label": "",
       "category": "科学科普",
       "onboard_time": 1798722325,
-      "rank_delta": -17,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%A8%E7%BA%B8%E5%88%87%E5%86%B0%E5%86%BB%E7%89%9B%E8%82%89%E7%AB%9F%E7%84%B6%E7%9C%9F%E7%9A%84%E5%8F%AF%E4%BB%A5%23"
     },
     {
+      "rank": 47,
+      "word": "微博年度报告",
+      "hot": 76266,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798725929,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%23"
+    },
+    {
       "rank": 48,
       "word": "地平线单月28.2万颗超英伟达",
-      "hot": 258217,
+      "hot": 75871,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798758016,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9C%B0%E5%B9%B3%E7%BA%BF%E5%8D%95%E6%9C%8828.2%E4%B8%87%E9%A2%97%E8%B6%85%E8%8B%B1%E4%BC%9F%E8%BE%BE%23"
     },
     {
       "rank": 49,
-      "word": "张杰吉尼斯世界纪录",
-      "hot": 256989,
-      "label": "",
-      "category": "演出,综艺",
-      "onboard_time": 1798731149,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%9D%B0%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23"
-    },
-    {
-      "rank": 50,
       "word": "新年贺词全文",
-      "hot": 255057,
+      "hot": 75551,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798716562,
       "rank_delta": -6,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23"
+    },
+    {
+      "rank": 50,
+      "word": "客服说你以后上班的地方",
+      "hot": 75170,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798723287,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%A2%E6%9C%8D%E8%AF%B4%E4%BD%A0%E4%BB%A5%E5%90%8E%E4%B8%8A%E7%8F%AD%E7%9A%84%E5%9C%B0%E6%96%B9%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 628162,
+      "hot": 661905,
       "label": ""
     },
     {
       "rank": 2,
       "word": "跨年演唱会各卫视收视率",
-      "hot": 584977,
+      "hot": 616346,
       "label": "热"
     },
     {
       "rank": 3,
       "word": "新年贺词的暖心话",
-      "hot": 355672,
+      "hot": 381444,
       "label": ""
     },
     {
       "rank": 4,
       "word": "2027壁纸",
-      "hot": 326234,
-      "label": ""
+      "hot": 314350,
+      "label": "沸"
     },
     {
       "rank": 5,
-      "word": "国防部回应南天门计划",
-      "hot": 324724,
-      "label": ""
+      "word": "元旦",
+      "hot": 277851,
+      "label": "新"
     },
     {
       "rank": 6,
       "word": "邓超回应舞台疯了",
-      "hot": 324199,
+      "hot": 275404,
       "label": "热"
     },
     {
       "rank": 7,
       "word": "湖南卫视杀疯了",
-      "hot": 322886,
+      "hot": 273114,
       "label": "热"
     },
     {
       "rank": 8,
-      "word": "新年红包",
-      "hot": 320347,
+      "word": "国防部回应南天门计划",
+      "hot": 267856,
       "label": ""
     },
     {
       "rank": 9,
       "word": "肖战陈伟霆于适站一起",
-      "hot": 319004,
+      "hot": 266143,
       "label": "热"
     },
     {
       "rank": 10,
       "word": "幸福是点亮千家万户的那盏灯",
-      "hot": 316922,
+      "hot": 264369,
       "label": ""
     },
     {
       "rank": 11,
       "word": "张凌赫摘面纱已经成神了",
-      "hot": 316534,
+      "hot": 264126,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "王楚然穿这么美也跟陶喆怪叫吗",
-      "hot": 314963,
+      "hot": 263800,
       "label": "热"
     },
     {
       "rank": 13,
       "word": "马天宇晒后会友期合照",
-      "hot": 312460,
+      "hot": 223434,
       "label": "热"
     },
     {
       "rank": 14,
       "word": "刘浩存一开口我惊呆了",
-      "hot": 311268,
+      "hot": 138754,
       "label": ""
     },
     {
       "rank": 15,
-      "word": "新年快乐",
-      "hot": 310632,
+      "word": "新年红包",
+      "hot": 87315,
       "label": ""
     },
     {
       "rank": 16,
-      "word": "许飞厉娜同台 气氛微妙",
-      "hot": 308894,
-      "label": "热"
+      "word": "丞磊徐若晗跨年舞台收视第一",
+      "hot": 87052,
+      "label": "新"
     },
     {
       "rank": 17,
       "word": "张凌赫耍帅忘了流程",
-      "hot": 306874,
+      "hot": 86879,
       "label": "热"
     },
     {
       "rank": 18,
-      "word": "跨年 吃葡萄",
-      "hot": 304750,
+      "word": "车厘子自由了但不好吃了",
+      "hot": 86308,
       "label": ""
     },
     {
       "rank": 19,
       "word": "旧版iPhone零点击攻击",
-      "hot": 304040,
+      "hot": 86012,
       "label": ""
     },
     {
       "rank": 20,
       "word": "特朗普禁止中国汽车进入美国市场",
-      "hot": 302293,
+      "hot": 85739,
       "label": ""
     },
     {
       "rank": 21,
       "word": "阿信 假唱",
-      "hot": 301302,
+      "hot": 85499,
       "label": "热"
     },
     {
       "rank": 22,
-      "word": "丞磊徐若晗跨年舞台收视第一",
-      "hot": 299508,
-      "label": "新"
+      "word": "许飞厉娜同台 气氛微妙",
+      "hot": 85010,
+      "label": "热"
     },
     {
       "rank": 23,
-      "word": "伴舞跳得这么骚 转头发现是邓超",
-      "hot": 297674,
+      "word": "肖战ending美成啥样了",
+      "hot": 84771,
       "label": "热"
     },
     {
       "rank": 24,
-      "word": "肖战ending美成啥样了",
-      "hot": 296241,
-      "label": "热"
-    },
-    {
-      "rank": 25,
-      "word": "明天开始就是10后的天下了",
-      "hot": 295013,
+      "word": "新年快乐",
+      "hot": 84450,
       "label": ""
     },
     {
-      "rank": 26,
+      "rank": 25,
       "word": "网红雪饼猴新单位公布",
-      "hot": 292981,
+      "hot": 83867,
       "label": "新"
     },
     {
+      "rank": 26,
+      "word": "伴舞跳得这么骚 转头发现是邓超",
+      "hot": 83598,
+      "label": ""
+    },
+    {
       "rank": 27,
-      "word": "夫妻撕下新电视保护膜铺在餐桌上",
-      "hot": 291623,
+      "word": "跨年 吃葡萄",
+      "hot": 83410,
       "label": ""
     },
     {
       "rank": 28,
-      "word": "车厘子自由了但不好吃了",
-      "hot": 289972,
+      "word": "跨年",
+      "hot": 82983,
       "label": ""
     },
     {
       "rank": 29,
-      "word": "跨年",
-      "hot": 287388,
-      "label": ""
+      "word": "QwenImage3.5写多语言",
+      "hot": 82663,
+      "label": "新"
     },
     {
       "rank": 30,
-      "word": "客服说你以后上班的地方",
-      "hot": 286227,
+      "word": "明天开始就是10后的天下了",
+      "hot": 82364,
       "label": ""
     },
     {
       "rank": 31,
       "word": "鞠婧祎公主切 少女暴君",
-      "hot": 285190,
+      "hot": 81747,
       "label": ""
     },
     {
       "rank": 32,
-      "word": "贝儿 难听",
-      "hot": 283540,
-      "label": ""
+      "word": "曝孙怡和吴宜泽经常打游戏",
+      "hot": 81696,
+      "label": "新"
     },
     {
       "rank": 33,
-      "word": "王安宇 刚在广场跳了一曲回来了",
-      "hot": 281961,
-      "label": "新"
-    },
-    {
-      "rank": 34,
       "word": "第一次看到这么势均力敌的脸",
-      "hot": 280947,
+      "hot": 81083,
       "label": ""
     },
     {
-      "rank": 35,
-      "word": "QwenImage3.5写多语言",
-      "hot": 278073,
+      "rank": 34,
+      "word": "王安宇 刚在广场跳了一曲回来了",
+      "hot": 80744,
       "label": "新"
     },
     {
+      "rank": 35,
+      "word": "夫妻撕下新电视保护膜铺在餐桌上",
+      "hot": 80397,
+      "label": ""
+    },
+    {
       "rank": 36,
-      "word": "感觉章若楠的手要被捏断了",
-      "hot": 277731,
+      "word": "带着热爱和期许奔赴2027",
+      "hot": 80119,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "迪丽热巴2027第一套造型",
-      "hot": 275492,
-      "label": "新"
+      "word": "贝儿 难听",
+      "hot": 79660,
+      "label": ""
     },
     {
       "rank": 38,
       "word": "时代少年团 我们一定会再见面",
-      "hot": 274212,
+      "hot": 79366,
       "label": "新"
     },
     {
       "rank": 39,
-      "word": "关晓彤换厚衣服 又暖又美",
-      "hot": 272308,
-      "label": ""
+      "word": "迪丽热巴2027第一套造型",
+      "hot": 79229,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "带着热爱和期许奔赴2027",
-      "hot": 271481,
+      "word": "感觉章若楠的手要被捏断了",
+      "hot": 78953,
       "label": ""
     },
     {
       "rank": 41,
-      "word": "杨紫唱歌怎么这么好听",
-      "hot": 268840,
+      "word": "2027第一条微博",
+      "hot": 78551,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "2027第一条微博",
-      "hot": 268100,
+      "word": "杨紫唱歌怎么这么好听",
+      "hot": 78143,
       "label": ""
     },
     {
       "rank": 43,
-      "word": "名侦探柯南",
-      "hot": 267015,
+      "word": "关晓彤换厚衣服 又暖又美",
+      "hot": 77893,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "华晨宇肋骨断了还唱成这样",
-      "hot": 265077,
+      "word": "名侦探柯南",
+      "hot": 77316,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "TOP直播",
-      "hot": 263265,
+      "word": "华晨宇肋骨断了还唱成这样",
+      "hot": 77091,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "微博年度报告",
-      "hot": 261244,
+      "word": "用纸切冰冻牛肉竟然真的可以",
+      "hot": 76699,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "用纸切冰冻牛肉竟然真的可以",
-      "hot": 260567,
+      "word": "微博年度报告",
+      "hot": 76266,
       "label": ""
     },
     {
       "rank": 48,
       "word": "地平线单月28.2万颗超英伟达",
-      "hot": 258217,
+      "hot": 75871,
       "label": "新"
     },
     {
       "rank": 49,
-      "word": "张杰吉尼斯世界纪录",
-      "hot": 256989,
+      "word": "新年贺词全文",
+      "hot": 75551,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "新年贺词全文",
-      "hot": 255057,
+      "word": "客服说你以后上班的地方",
+      "hot": 75170,
       "label": ""
     }
   ]
