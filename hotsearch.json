@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T06:20:25.986Z",
+    "checked_at": "2026-12-31T06:30:23.223Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-31T06:10:23.637Z",
+    "previous_checked_at": "2026-12-31T06:20:25.986Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "吴宜泽目前世界排名第一",
-      "hot": 1130843,
+      "hot": 1130695,
       "label": "",
       "category": "体育",
       "onboard_time": 1798690162,
@@ -25,8 +25,8 @@
     {
       "rank": 2,
       "word": "紫色大丽花大结局",
-      "hot": 797325,
-      "label": "新",
+      "hot": 837581,
+      "label": "",
       "category": "剧集",
       "onboard_time": 1798692982,
       "rank_delta": 0,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "九张海报看见非遗中国",
-      "hot": 648230,
+      "hot": 627169,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798686023,
@@ -46,19 +46,19 @@
     },
     {
       "rank": 4,
-      "word": "湖南卫视跨年晚会陪看节目单",
-      "hot": 547373,
+      "word": "跨年节目单",
+      "hot": 518960,
       "label": "新",
       "category": "综艺",
-      "onboard_time": 1798694661,
-      "rank_delta": 0,
+      "onboard_time": 1798697782,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%99%AA%E7%9C%8B%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
     },
     {
       "rank": 5,
       "word": "后会友期 线面繁殖",
-      "hot": 468395,
+      "hot": 480346,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798694543,
@@ -68,31 +68,9 @@
     },
     {
       "rank": 6,
-      "word": "吴宜泽成为世界第一后的采访",
-      "hot": 439081,
-      "label": "热",
-      "category": "体育",
-      "onboard_time": 1798682841,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF%23"
-    },
-    {
-      "rank": 7,
-      "word": "跨年节目单",
-      "hot": 390269,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798697782,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
-    },
-    {
-      "rank": 8,
       "word": "欠银行十几万没还用9999手机号抵债",
-      "hot": 358195,
-      "label": "新",
+      "hot": 443509,
+      "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798692742,
       "rank_delta": 2,
@@ -100,152 +78,185 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%AC%A0%E9%93%B6%E8%A1%8C%E5%8D%81%E5%87%A0%E4%B8%87%E6%B2%A1%E8%BF%98%E7%94%A89999%E6%89%8B%E6%9C%BA%E5%8F%B7%E6%8A%B5%E5%80%BA%23"
     },
     {
-      "rank": 9,
-      "word": "双手做羊蹄美甲要800元",
-      "hot": 316961,
+      "rank": 7,
+      "word": "许飞工作室说后会无期",
+      "hot": 383430,
       "label": "",
-      "category": "美妆",
-      "onboard_time": 1798681220,
-      "rank_delta": -1,
+      "category": "综艺",
+      "onboard_time": 1798691061,
+      "rank_delta": 5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8C%E6%89%8B%E5%81%9A%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%A6%81800%E5%85%83%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%B7%A5%E4%BD%9C%E5%AE%A4%E8%AF%B4%E5%90%8E%E4%BC%9A%E6%97%A0%E6%9C%9F%23"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "word": "湖南卫视跨年晚会陪看节目单",
+      "hot": 383198,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798694661,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%99%AA%E7%9C%8B%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+    },
+    {
+      "rank": 9,
       "word": "AI普通用户和重度用户的区别",
-      "hot": 312279,
+      "hot": 316324,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798691540,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23AI%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E5%92%8C%E9%87%8D%E5%BA%A6%E7%94%A8%E6%88%B7%E7%9A%84%E5%8C%BA%E5%88%AB%23"
     },
     {
+      "rank": 10,
+      "word": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+      "hot": 263340,
+      "label": "",
+      "category": "舆论监督",
+      "onboard_time": 1798691061,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC%23"
+    },
+    {
       "rank": 11,
       "word": "董子健评论区现状",
-      "hot": 312167,
+      "hot": 262912,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798643184,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E5%AD%90%E5%81%A5%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%8E%B0%E7%8A%B6%23"
     },
     {
       "rank": 12,
-      "word": "许飞工作室说后会无期",
-      "hot": 305232,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798691061,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%B7%A5%E4%BD%9C%E5%AE%A4%E8%AF%B4%E5%90%8E%E4%BC%9A%E6%97%A0%E6%9C%9F%23"
-    },
-    {
-      "rank": 13,
-      "word": "特好喝只需0.07秒",
-      "hot": 299329,
-      "label": "新",
-      "category": "美食",
-      "onboard_time": 1798695622,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E5%A5%BD%E5%96%9D%E5%8F%AA%E9%9C%800.07%E7%A7%92%23"
-    },
-    {
-      "rank": 14,
       "word": "记者实探青稚公司现场大门紧闭",
-      "hot": 294416,
-      "label": "新",
+      "hot": 262701,
+      "label": "",
       "category": "电竞",
       "onboard_time": 1798692742,
-      "rank_delta": 0,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B0%E8%80%85%E5%AE%9E%E6%8E%A2%E9%9D%92%E7%A8%9A%E5%85%AC%E5%8F%B8%E7%8E%B0%E5%9C%BA%E5%A4%A7%E9%97%A8%E7%B4%A7%E9%97%AD%23"
     },
     {
-      "rank": 15,
+      "rank": 13,
+      "word": "双手做羊蹄美甲要800元",
+      "hot": 262170,
+      "label": "",
+      "category": "美妆",
+      "onboard_time": 1798681220,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8C%E6%89%8B%E5%81%9A%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%A6%81800%E5%85%83%23"
+    },
+    {
+      "rank": 14,
       "word": "现发第一季总编剧力挺金晨",
-      "hot": 284307,
+      "hot": 259947,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798686501,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%91%E7%AC%AC%E4%B8%80%E5%AD%A3%E6%80%BB%E7%BC%96%E5%89%A7%E5%8A%9B%E6%8C%BA%E9%87%91%E6%99%A8%23"
     },
     {
+      "rank": 15,
+      "word": "吴宜泽成为世界第一后的采访",
+      "hot": 258171,
+      "label": "热",
+      "category": "体育",
+      "onboard_time": 1798682841,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF%23"
+    },
+    {
       "rank": 16,
+      "word": "厉娜什么都没说就看着许飞",
+      "hot": 251802,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798696702,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E8%AF%B4%E5%B0%B1%E7%9C%8B%E7%9D%80%E8%AE%B8%E9%A3%9E%23"
+    },
+    {
+      "rank": 17,
+      "word": "张萌老公觉得马天宇不下车是脚崴了",
+      "hot": 248677,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798697062,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%80%81%E5%85%AC%E8%A7%89%E5%BE%97%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%8D%E4%B8%8B%E8%BD%A6%E6%98%AF%E8%84%9A%E5%B4%B4%E4%BA%86%23"
+    },
+    {
+      "rank": 18,
       "word": "沈腾贾玲关晓彤宋亚轩合体出场",
-      "hot": 283210,
+      "hot": 246333,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798687161,
-      "rank_delta": 0,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E5%85%B3%E6%99%93%E5%BD%A4%E5%AE%8B%E4%BA%9A%E8%BD%A9%E5%90%88%E4%BD%93%E5%87%BA%E5%9C%BA%23"
     },
     {
-      "rank": 17,
-      "word": "赵丽颖 浪琴",
-      "hot": 278384,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798697422,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%20%E6%B5%AA%E7%90%B4%23"
-    },
-    {
-      "rank": 18,
-      "word": "曝孙怡滕光正曾被网友航班上偶遇",
-      "hot": 268141,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798697483,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E6%BB%95%E5%85%89%E6%AD%A3%E6%9B%BE%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%88%AA%E7%8F%AD%E4%B8%8A%E5%81%B6%E9%81%87%23"
-    },
-    {
       "rank": 19,
-      "word": "李阳下跪致敬环卫工后又向猪肉鞠躬",
-      "hot": 267170,
-      "label": "",
-      "category": "舆论监督",
-      "onboard_time": 1798691061,
-      "rank_delta": -1,
+      "word": "影石高管炮轰大疆",
+      "hot": 244349,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798694842,
+      "rank_delta": 10,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%98%B3%E4%B8%8B%E8%B7%AA%E8%87%B4%E6%95%AC%E7%8E%AF%E5%8D%AB%E5%B7%A5%E5%90%8E%E5%8F%88%E5%90%91%E7%8C%AA%E8%82%89%E9%9E%A0%E8%BA%AC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E7%9F%B3%E9%AB%98%E7%AE%A1%E7%82%AE%E8%BD%B0%E5%A4%A7%E7%96%86%23"
     },
     {
       "rank": 20,
-      "word": "铜价瞬间飙涨",
-      "hot": 252590,
-      "label": "新",
+      "word": "个税确认今日截止",
+      "hot": 242831,
+      "label": "",
       "category": "财经",
-      "onboard_time": 1798695262,
-      "rank_delta": 0,
+      "onboard_time": 1798685060,
+      "rank_delta": 8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%93%9C%E4%BB%B7%E7%9E%AC%E9%97%B4%E9%A3%99%E6%B6%A8%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AA%E7%A8%8E%E7%A1%AE%E8%AE%A4%E4%BB%8A%E6%97%A5%E6%88%AA%E6%AD%A2%23"
     },
     {
       "rank": 21,
-      "word": "厉娜什么都没说就看着许飞",
-      "hot": 252456,
+      "word": "特好喝只需0.07秒",
+      "hot": 239803,
       "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798696702,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E8%AF%B4%E5%B0%B1%E7%9C%8B%E7%9D%80%E8%AE%B8%E9%A3%9E%23"
+      "category": "美食",
+      "onboard_time": 1798695622,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E5%A5%BD%E5%96%9D%E5%8F%AA%E9%9C%800.07%E7%A7%92%23"
     },
     {
       "rank": 22,
+      "word": "赵丽颖 浪琴",
+      "hot": 239235,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798697422,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%20%E6%B5%AA%E7%90%B4%23"
+    },
+    {
+      "rank": 23,
       "word": "导师直播怒斥CP粉",
-      "hot": 251208,
+      "hot": 236343,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798688362,
@@ -254,86 +265,75 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%AF%BC%E5%B8%88%E7%9B%B4%E6%92%AD%E6%80%92%E6%96%A5CP%E7%B2%89%23"
     },
     {
-      "rank": 23,
-      "word": "曾辉红包",
-      "hot": 249213,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798695142,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E7%BA%A2%E5%8C%85%23"
-    },
-    {
       "rank": 24,
-      "word": "张萌老公觉得马天宇不下车是脚崴了",
-      "hot": 248083,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798697062,
-      "rank_delta": 10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%80%81%E5%85%AC%E8%A7%89%E5%BE%97%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%8D%E4%B8%8B%E8%BD%A6%E6%98%AF%E8%84%9A%E5%B4%B4%E4%BA%86%23"
-    },
-    {
-      "rank": 25,
       "word": "跨年红包",
-      "hot": 248006,
+      "hot": 232183,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798677801,
-      "rank_delta": -6,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E7%BA%A2%E5%8C%85%23"
     },
     {
+      "rank": 25,
+      "word": "曾辉红包",
+      "hot": 231522,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798695142,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E7%BA%A2%E5%8C%85%23"
+    },
+    {
       "rank": 26,
+      "word": "丁禹兮红包",
+      "hot": 229294,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798693223,
+      "rank_delta": 6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A6%B9%E5%85%AE%E7%BA%A2%E5%8C%85%23"
+    },
+    {
+      "rank": 27,
+      "word": "跨年吃12颗葡萄许愿",
+      "hot": 228350,
+      "label": "新",
+      "category": "情感",
+      "onboard_time": 1798697242,
+      "rank_delta": 20,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF%23"
+    },
+    {
+      "rank": 28,
+      "word": "铜价瞬间飙涨",
+      "hot": 225670,
+      "label": "新",
+      "category": "财经",
+      "onboard_time": 1798695262,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%93%9C%E4%BB%B7%E7%9E%AC%E9%97%B4%E9%A3%99%E6%B6%A8%23"
+    },
+    {
+      "rank": 29,
       "word": "和平精英36款道具返场",
-      "hot": 246104,
+      "hot": 222097,
       "label": "新",
       "category": "游戏",
       "onboard_time": 1798695501,
-      "rank_delta": 3,
+      "rank_delta": -3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B136%E6%AC%BE%E9%81%93%E5%85%B7%E8%BF%94%E5%9C%BA%23"
     },
     {
-      "rank": 27,
-      "word": "加班时突然收到资助妹妹的成绩单",
-      "hot": 245041,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798685721,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E7%8F%AD%E6%97%B6%E7%AA%81%E7%84%B6%E6%94%B6%E5%88%B0%E8%B5%84%E5%8A%A9%E5%A6%B9%E5%A6%B9%E7%9A%84%E6%88%90%E7%BB%A9%E5%8D%95%23"
-    },
-    {
-      "rank": 28,
-      "word": "个税确认今日截止",
-      "hot": 243846,
-      "label": "",
-      "category": "财经",
-      "onboard_time": 1798685060,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AA%E7%A8%8E%E7%A1%AE%E8%AE%A4%E4%BB%8A%E6%97%A5%E6%88%AA%E6%AD%A2%23"
-    },
-    {
-      "rank": 29,
-      "word": "影石高管炮轰大疆",
-      "hot": 242836,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798694842,
-      "rank_delta": 8,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E7%9F%B3%E9%AB%98%E7%AE%A1%E7%82%AE%E8%BD%B0%E5%A4%A7%E7%96%86%23"
-    },
-    {
       "rank": 30,
       "word": "2027江苏卫视跨年节目单官宣",
-      "hot": 241312,
+      "hot": 218935,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798682542,
@@ -343,206 +343,195 @@
     },
     {
       "rank": 31,
+      "word": "浪琴客服回应赵丽颖代言到期",
+      "hot": 217504,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798697903,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%BB%A3%E8%A8%80%E5%88%B0%E6%9C%9F%23"
+    },
+    {
+      "rank": 32,
       "word": "爆料人还在锤孙怡",
-      "hot": 240352,
+      "hot": 215962,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798629262,
-      "rank_delta": -9,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%88%86%E6%96%99%E4%BA%BA%E8%BF%98%E5%9C%A8%E9%94%A4%E5%AD%99%E6%80%A1%23"
     },
     {
-      "rank": 32,
-      "word": "丁禹兮红包",
-      "hot": 239728,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798693223,
-      "rank_delta": -9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A6%B9%E5%85%AE%E7%BA%A2%E5%8C%85%23"
-    },
-    {
       "rank": 33,
-      "word": "王牌对王牌预告看哭了",
-      "hot": 238925,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798696462,
-      "rank_delta": 3,
+      "word": "董子健带女儿逛卢浮宫",
+      "hot": 215763,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798689861,
+      "rank_delta": 5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E9%A2%84%E5%91%8A%E7%9C%8B%E5%93%AD%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E5%AD%90%E5%81%A5%E5%B8%A6%E5%A5%B3%E5%84%BF%E9%80%9B%E5%8D%A2%E6%B5%AE%E5%AE%AB%23"
     },
     {
       "rank": 34,
       "word": "猥亵儿童教师脱岗服刑仍领薪37万",
-      "hot": 236819,
+      "hot": 215546,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798695801,
-      "rank_delta": 6,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8C%A5%E4%BA%B5%E5%84%BF%E7%AB%A5%E6%95%99%E5%B8%88%E8%84%B1%E5%B2%97%E6%9C%8D%E5%88%91%E4%BB%8D%E9%A2%86%E8%96%AA37%E4%B8%87%23"
     },
     {
       "rank": 35,
-      "word": "浪琴客服回应赵丽颖代言到期",
-      "hot": 235550,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798697903,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%BB%A3%E8%A8%80%E5%88%B0%E6%9C%9F%23"
-    },
-    {
-      "rank": 36,
-      "word": "后会友期",
-      "hot": 230009,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798690823,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
-    },
-    {
-      "rank": 37,
       "word": "王俊凯听到杨超越卡路里的反应",
-      "hot": 226997,
+      "hot": 215381,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798691181,
-      "rank_delta": -12,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%90%AC%E5%88%B0%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%8D%A1%E8%B7%AF%E9%87%8C%E7%9A%84%E5%8F%8D%E5%BA%94%23"
     },
     {
-      "rank": 38,
-      "word": "董子健带女儿逛卢浮宫",
-      "hot": 226879,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798689861,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E5%AD%90%E5%81%A5%E5%B8%A6%E5%A5%B3%E5%84%BF%E9%80%9B%E5%8D%A2%E6%B5%AE%E5%AE%AB%23"
-    },
-    {
-      "rank": 39,
-      "word": "同母异父哥哥无家可归我转100块",
-      "hot": 226334,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798682780,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8C%E6%AF%8D%E5%BC%82%E7%88%B6%E5%93%A5%E5%93%A5%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E6%88%91%E8%BD%AC100%E5%9D%97%23"
-    },
-    {
-      "rank": 40,
+      "rank": 36,
       "word": "下周还有后会友期",
-      "hot": 225995,
+      "hot": 215058,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798692563,
-      "rank_delta": -5,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8B%E5%91%A8%E8%BF%98%E6%9C%89%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
     },
     {
-      "rank": 41,
+      "rank": 37,
+      "word": "曝孙怡滕光正曾被网友航班上偶遇",
+      "hot": 214829,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798697483,
+      "rank_delta": -19,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E6%BB%95%E5%85%89%E6%AD%A3%E6%9B%BE%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%88%AA%E7%8F%AD%E4%B8%8A%E5%81%B6%E9%81%87%23"
+    },
+    {
+      "rank": 38,
+      "word": "加班时突然收到资助妹妹的成绩单",
+      "hot": 214819,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798685721,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8A%A0%E7%8F%AD%E6%97%B6%E7%AA%81%E7%84%B6%E6%94%B6%E5%88%B0%E8%B5%84%E5%8A%A9%E5%A6%B9%E5%A6%B9%E7%9A%84%E6%88%90%E7%BB%A9%E5%8D%95%23"
+    },
+    {
+      "rank": 39,
       "word": "宣萱 正常人是不会嫁给傻子",
-      "hot": 225893,
+      "hot": 214444,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798680320,
-      "rank_delta": -14,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AE%A3%E8%90%B1%20%E6%AD%A3%E5%B8%B8%E4%BA%BA%E6%98%AF%E4%B8%8D%E4%BC%9A%E5%AB%81%E7%BB%99%E5%82%BB%E5%AD%90%23"
     },
     {
-      "rank": 42,
-      "word": "月薪1.5万育婴师尿不湿都换不利索",
-      "hot": 225374,
+      "rank": 40,
+      "word": "湖南卫视跨年节目单",
+      "hot": 214213,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798697181,
-      "rank_delta": -1,
+      "category": "综艺",
+      "onboard_time": 1798698442,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+    },
+    {
+      "rank": 41,
+      "word": "时代少年团红包",
+      "hot": 213915,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798689023,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E7%BA%A2%E5%8C%85%23"
+    },
+    {
+      "rank": 42,
+      "word": "同母异父哥哥无家可归我转100块",
+      "hot": 213893,
+      "label": "",
+      "category": "情感",
+      "onboard_time": 1798682780,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%88%E8%96%AA1.5%E4%B8%87%E8%82%B2%E5%A9%B4%E5%B8%88%E5%B0%BF%E4%B8%8D%E6%B9%BF%E9%83%BD%E6%8D%A2%E4%B8%8D%E5%88%A9%E7%B4%A2%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8C%E6%AF%8D%E5%BC%82%E7%88%B6%E5%93%A5%E5%93%A5%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E6%88%91%E8%BD%AC100%E5%9D%97%23"
     },
     {
       "rank": 43,
-      "word": "马天宇说青稚在作祟",
-      "hot": 225037,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798694842,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%AF%B4%E9%9D%92%E7%A8%9A%E5%9C%A8%E4%BD%9C%E7%A5%9F%23"
-    },
-    {
-      "rank": 44,
       "word": "代体检卖家称1天收入可达七八万",
-      "hot": 224777,
+      "hot": 213521,
       "label": "新",
       "category": "舆论监督",
       "onboard_time": 1798695082,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A3%E4%BD%93%E6%A3%80%E5%8D%96%E5%AE%B6%E7%A7%B01%E5%A4%A9%E6%94%B6%E5%85%A5%E5%8F%AF%E8%BE%BE%E4%B8%83%E5%85%AB%E4%B8%87%23"
     },
     {
+      "rank": 44,
+      "word": "男孩为全班没作业憋笑差点憋出内伤",
+      "hot": 213336,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798698501,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%A9%E4%B8%BA%E5%85%A8%E7%8F%AD%E6%B2%A1%E4%BD%9C%E4%B8%9A%E6%86%8B%E7%AC%91%E5%B7%AE%E7%82%B9%E6%86%8B%E5%87%BA%E5%86%85%E4%BC%A4%23"
+    },
+    {
       "rank": 45,
+      "word": "帝国理工一天烧掉打工人一月工资",
+      "hot": 213050,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798698203,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%9D%E5%9B%BD%E7%90%86%E5%B7%A5%E4%B8%80%E5%A4%A9%E7%83%A7%E6%8E%89%E6%89%93%E5%B7%A5%E4%BA%BA%E4%B8%80%E6%9C%88%E5%B7%A5%E8%B5%84%23"
+    },
+    {
+      "rank": 46,
+      "word": "马斯克称Grok5已超越所有公开模型",
+      "hot": 212821,
+      "label": "",
+      "category": "互联网",
+      "onboard_time": 1798688123,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0Grok5%E5%B7%B2%E8%B6%85%E8%B6%8A%E6%89%80%E6%9C%89%E5%85%AC%E5%BC%80%E6%A8%A1%E5%9E%8B%23"
+    },
+    {
+      "rank": 47,
       "word": "荣耀影像的圈内口碑是攒出来的",
-      "hot": 224438,
+      "hot": 212553,
       "label": "新",
       "category": "数码",
       "onboard_time": 1798693642,
-      "rank_delta": -13,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%8D%A3%E8%80%80%E5%BD%B1%E5%83%8F%E7%9A%84%E5%9C%88%E5%86%85%E5%8F%A3%E7%A2%91%E6%98%AF%E6%94%92%E5%87%BA%E6%9D%A5%E7%9A%84%23"
     },
     {
-      "rank": 46,
-      "word": "如何看待车企为车主兜底",
-      "hot": 223972,
-      "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798696762,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%BD%A6%E4%BC%81%E4%B8%BA%E8%BD%A6%E4%B8%BB%E5%85%9C%E5%BA%95%23"
-    },
-    {
-      "rank": 47,
-      "word": "跨年吃12颗葡萄许愿",
-      "hot": 223756,
-      "label": "新",
-      "category": "情感",
-      "onboard_time": 1798697242,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF%23"
-    },
-    {
       "rank": 48,
-      "word": "马斯克称Grok5已超越所有公开模型",
-      "hot": 223553,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798688123,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0Grok5%E5%B7%B2%E8%B6%85%E8%B6%8A%E6%89%80%E6%9C%89%E5%85%AC%E5%BC%80%E6%A8%A1%E5%9E%8B%23"
-    },
-    {
-      "rank": 49,
       "word": "法国人问为什么法国没有中国快递柜",
-      "hot": 223094,
+      "hot": 212386,
       "label": "",
       "category": "海外新闻",
       "onboard_time": 1798686920,
@@ -551,316 +540,327 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E5%9B%BD%E4%BA%BA%E9%97%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%B3%95%E5%9B%BD%E6%B2%A1%E6%9C%89%E4%B8%AD%E5%9B%BD%E5%BF%AB%E9%80%92%E6%9F%9C%23"
     },
     {
-      "rank": 50,
-      "word": "2026年度新品研发的精神状态",
-      "hot": 222789,
+      "rank": 49,
+      "word": "30年前的春晚优雅永不过时",
+      "hot": 212216,
       "label": "新",
-      "category": "美食",
-      "onboard_time": 1798693642,
-      "rank_delta": -3,
+      "category": "综艺",
+      "onboard_time": 1798698501,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%2330%E5%B9%B4%E5%89%8D%E7%9A%84%E6%98%A5%E6%99%9A%E4%BC%98%E9%9B%85%E6%B0%B8%E4%B8%8D%E8%BF%87%E6%97%B6%23"
+    },
+    {
+      "rank": 50,
+      "word": "如何看待车企为车主兜底",
+      "hot": 211953,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798696762,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%93%81%E7%A0%94%E5%8F%91%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%8A%B6%E6%80%81%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%BD%A6%E4%BC%81%E4%B8%BA%E8%BD%A6%E4%B8%BB%E5%85%9C%E5%BA%95%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "吴宜泽目前世界排名第一",
-      "hot": 1130843,
+      "hot": 1130695,
       "label": ""
     },
     {
       "rank": 2,
       "word": "紫色大丽花大结局",
-      "hot": 797325,
-      "label": "新"
+      "hot": 837581,
+      "label": ""
     },
     {
       "rank": 3,
       "word": "九张海报看见非遗中国",
-      "hot": 648230,
+      "hot": 627169,
       "label": ""
     },
     {
       "rank": 4,
-      "word": "湖南卫视跨年晚会陪看节目单",
-      "hot": 547373,
+      "word": "跨年节目单",
+      "hot": 518960,
       "label": "新"
     },
     {
       "rank": 5,
       "word": "后会友期 线面繁殖",
-      "hot": 468395,
+      "hot": 480346,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "吴宜泽成为世界第一后的采访",
-      "hot": 439081,
+      "word": "欠银行十几万没还用9999手机号抵债",
+      "hot": 443509,
       "label": "热"
     },
     {
       "rank": 7,
-      "word": "跨年节目单",
-      "hot": 390269,
-      "label": "新"
+      "word": "许飞工作室说后会无期",
+      "hot": 383430,
+      "label": ""
     },
     {
       "rank": 8,
-      "word": "欠银行十几万没还用9999手机号抵债",
-      "hot": 358195,
+      "word": "湖南卫视跨年晚会陪看节目单",
+      "hot": 383198,
       "label": "新"
     },
     {
       "rank": 9,
-      "word": "双手做羊蹄美甲要800元",
-      "hot": 316961,
+      "word": "AI普通用户和重度用户的区别",
+      "hot": 316324,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "AI普通用户和重度用户的区别",
-      "hot": 312279,
+      "word": "李阳下跪致敬环卫工后又向猪肉鞠躬",
+      "hot": 263340,
       "label": ""
     },
     {
       "rank": 11,
       "word": "董子健评论区现状",
-      "hot": 312167,
+      "hot": 262912,
       "label": "热"
     },
     {
       "rank": 12,
-      "word": "许飞工作室说后会无期",
-      "hot": 305232,
-      "label": "热"
+      "word": "记者实探青稚公司现场大门紧闭",
+      "hot": 262701,
+      "label": ""
     },
     {
       "rank": 13,
-      "word": "特好喝只需0.07秒",
-      "hot": 299329,
-      "label": "新"
+      "word": "双手做羊蹄美甲要800元",
+      "hot": 262170,
+      "label": ""
     },
     {
       "rank": 14,
-      "word": "记者实探青稚公司现场大门紧闭",
-      "hot": 294416,
-      "label": "新"
+      "word": "现发第一季总编剧力挺金晨",
+      "hot": 259947,
+      "label": ""
     },
     {
       "rank": 15,
-      "word": "现发第一季总编剧力挺金晨",
-      "hot": 284307,
-      "label": ""
+      "word": "吴宜泽成为世界第一后的采访",
+      "hot": 258171,
+      "label": "热"
     },
     {
       "rank": 16,
-      "word": "沈腾贾玲关晓彤宋亚轩合体出场",
-      "hot": 283210,
-      "label": ""
+      "word": "厉娜什么都没说就看着许飞",
+      "hot": 251802,
+      "label": "新"
     },
     {
       "rank": 17,
-      "word": "赵丽颖 浪琴",
-      "hot": 278384,
+      "word": "张萌老公觉得马天宇不下车是脚崴了",
+      "hot": 248677,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "曝孙怡滕光正曾被网友航班上偶遇",
-      "hot": 268141,
-      "label": "新"
-    },
-    {
-      "rank": 19,
-      "word": "李阳下跪致敬环卫工后又向猪肉鞠躬",
-      "hot": 267170,
+      "word": "沈腾贾玲关晓彤宋亚轩合体出场",
+      "hot": 246333,
       "label": ""
     },
     {
-      "rank": 20,
-      "word": "铜价瞬间飙涨",
-      "hot": 252590,
+      "rank": 19,
+      "word": "影石高管炮轰大疆",
+      "hot": 244349,
       "label": "新"
     },
     {
+      "rank": 20,
+      "word": "个税确认今日截止",
+      "hot": 242831,
+      "label": ""
+    },
+    {
       "rank": 21,
-      "word": "厉娜什么都没说就看着许飞",
-      "hot": 252456,
+      "word": "特好喝只需0.07秒",
+      "hot": 239803,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "导师直播怒斥CP粉",
-      "hot": 251208,
-      "label": ""
+      "word": "赵丽颖 浪琴",
+      "hot": 239235,
+      "label": "新"
     },
     {
       "rank": 23,
-      "word": "曾辉红包",
-      "hot": 249213,
-      "label": "新"
-    },
-    {
-      "rank": 24,
-      "word": "张萌老公觉得马天宇不下车是脚崴了",
-      "hot": 248083,
-      "label": "新"
-    },
-    {
-      "rank": 25,
-      "word": "跨年红包",
-      "hot": 248006,
+      "word": "导师直播怒斥CP粉",
+      "hot": 236343,
       "label": ""
     },
     {
+      "rank": 24,
+      "word": "跨年红包",
+      "hot": 232183,
+      "label": ""
+    },
+    {
+      "rank": 25,
+      "word": "曾辉红包",
+      "hot": 231522,
+      "label": "新"
+    },
+    {
       "rank": 26,
-      "word": "和平精英36款道具返场",
-      "hot": 246104,
+      "word": "丁禹兮红包",
+      "hot": 229294,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "加班时突然收到资助妹妹的成绩单",
-      "hot": 245041,
-      "label": ""
+      "word": "跨年吃12颗葡萄许愿",
+      "hot": 228350,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "个税确认今日截止",
-      "hot": 243846,
-      "label": ""
+      "word": "铜价瞬间飙涨",
+      "hot": 225670,
+      "label": "新"
     },
     {
       "rank": 29,
-      "word": "影石高管炮轰大疆",
-      "hot": 242836,
+      "word": "和平精英36款道具返场",
+      "hot": 222097,
       "label": "新"
     },
     {
       "rank": 30,
       "word": "2027江苏卫视跨年节目单官宣",
-      "hot": 241312,
+      "hot": 218935,
       "label": ""
     },
     {
       "rank": 31,
-      "word": "爆料人还在锤孙怡",
-      "hot": 240352,
-      "label": ""
+      "word": "浪琴客服回应赵丽颖代言到期",
+      "hot": 217504,
+      "label": "新"
     },
     {
       "rank": 32,
-      "word": "丁禹兮红包",
-      "hot": 239728,
-      "label": "新"
+      "word": "爆料人还在锤孙怡",
+      "hot": 215962,
+      "label": ""
     },
     {
       "rank": 33,
-      "word": "王牌对王牌预告看哭了",
-      "hot": 238925,
-      "label": "新"
+      "word": "董子健带女儿逛卢浮宫",
+      "hot": 215763,
+      "label": ""
     },
     {
       "rank": 34,
       "word": "猥亵儿童教师脱岗服刑仍领薪37万",
-      "hot": 236819,
+      "hot": 215546,
       "label": "新"
     },
     {
       "rank": 35,
-      "word": "浪琴客服回应赵丽颖代言到期",
-      "hot": 235550,
-      "label": "新"
+      "word": "王俊凯听到杨超越卡路里的反应",
+      "hot": 215381,
+      "label": ""
     },
     {
       "rank": 36,
-      "word": "后会友期",
-      "hot": 230009,
+      "word": "下周还有后会友期",
+      "hot": 215058,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "王俊凯听到杨超越卡路里的反应",
-      "hot": 226997,
-      "label": ""
+      "word": "曝孙怡滕光正曾被网友航班上偶遇",
+      "hot": 214829,
+      "label": "新"
     },
     {
       "rank": 38,
-      "word": "董子健带女儿逛卢浮宫",
-      "hot": 226879,
+      "word": "加班时突然收到资助妹妹的成绩单",
+      "hot": 214819,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "同母异父哥哥无家可归我转100块",
-      "hot": 226334,
+      "word": "宣萱 正常人是不会嫁给傻子",
+      "hot": 214444,
       "label": ""
     },
     {
       "rank": 40,
-      "word": "下周还有后会友期",
-      "hot": 225995,
-      "label": ""
+      "word": "湖南卫视跨年节目单",
+      "hot": 214213,
+      "label": "新"
     },
     {
       "rank": 41,
-      "word": "宣萱 正常人是不会嫁给傻子",
-      "hot": 225893,
+      "word": "时代少年团红包",
+      "hot": 213915,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "月薪1.5万育婴师尿不湿都换不利索",
-      "hot": 225374,
-      "label": "新"
+      "word": "同母异父哥哥无家可归我转100块",
+      "hot": 213893,
+      "label": ""
     },
     {
       "rank": 43,
-      "word": "马天宇说青稚在作祟",
-      "hot": 225037,
+      "word": "代体检卖家称1天收入可达七八万",
+      "hot": 213521,
       "label": "新"
     },
     {
       "rank": 44,
-      "word": "代体检卖家称1天收入可达七八万",
-      "hot": 224777,
+      "word": "男孩为全班没作业憋笑差点憋出内伤",
+      "hot": 213336,
       "label": "新"
     },
     {
       "rank": 45,
-      "word": "荣耀影像的圈内口碑是攒出来的",
-      "hot": 224438,
+      "word": "帝国理工一天烧掉打工人一月工资",
+      "hot": 213050,
       "label": "新"
     },
     {
       "rank": 46,
-      "word": "如何看待车企为车主兜底",
-      "hot": 223972,
-      "label": "新"
+      "word": "马斯克称Grok5已超越所有公开模型",
+      "hot": 212821,
+      "label": ""
     },
     {
       "rank": 47,
-      "word": "跨年吃12颗葡萄许愿",
-      "hot": 223756,
+      "word": "荣耀影像的圈内口碑是攒出来的",
+      "hot": 212553,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "马斯克称Grok5已超越所有公开模型",
-      "hot": 223553,
+      "word": "法国人问为什么法国没有中国快递柜",
+      "hot": 212386,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "法国人问为什么法国没有中国快递柜",
-      "hot": 223094,
-      "label": ""
+      "word": "30年前的春晚优雅永不过时",
+      "hot": 212216,
+      "label": "新"
     },
     {
       "rank": 50,
-      "word": "2026年度新品研发的精神状态",
-      "hot": 222789,
+      "word": "如何看待车企为车主兜底",
+      "hot": 211953,
       "label": "新"
     }
   ]
