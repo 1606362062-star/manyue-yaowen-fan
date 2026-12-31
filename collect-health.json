@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:37:34.073Z",
+  "updated_at": "2026-12-31T01:43:15.586Z",
   "sources": {
     "antiblack": {
       "source": "antiblack",
@@ -10,127 +10,127 @@
     },
     "broadcast": {
       "source": "broadcast",
-      "last_success_at": "2026-12-31T01:37:10.531Z",
-      "last_attempt_at": "2026-12-31T01:37:10.531Z",
+      "last_success_at": "2026-12-31T01:39:53.081Z",
+      "last_attempt_at": "2026-12-31T01:39:53.081Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "daily": {
       "source": "daily",
-      "last_success_at": "2026-12-30T16:00:26.426Z",
-      "last_attempt_at": "2026-12-30T16:00:26.426Z",
+      "last_success_at": "2026-12-31T01:43:06.687Z",
+      "last_attempt_at": "2026-12-31T01:43:06.687Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "douyin": {
       "source": "douyin",
-      "last_success_at": "2026-12-31T01:35:37.642Z",
-      "last_attempt_at": "2026-12-31T01:35:37.642Z",
+      "last_success_at": "2026-12-31T01:40:12.070Z",
+      "last_attempt_at": "2026-12-31T01:40:12.070Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "douyin-profile": {
       "source": "douyin-profile",
-      "last_success_at": "2026-12-31T01:30:25.051Z",
-      "last_attempt_at": "2026-12-31T01:30:25.051Z",
+      "last_success_at": "2026-12-31T01:39:57.982Z",
+      "last_attempt_at": "2026-12-31T01:39:57.982Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "heat": {
       "source": "heat",
-      "last_success_at": "2026-12-31T01:37:10.479Z",
-      "last_attempt_at": "2026-12-31T01:37:10.479Z",
+      "last_success_at": "2026-12-31T01:39:53.038Z",
+      "last_attempt_at": "2026-12-31T01:39:53.038Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "hotsearch": {
       "source": "hotsearch",
-      "last_success_at": "2026-12-31T01:30:24.707Z",
-      "last_attempt_at": "2026-12-31T01:30:24.707Z",
+      "last_success_at": "2026-12-31T01:39:54.517Z",
+      "last_attempt_at": "2026-12-31T01:39:54.517Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "iqiyi-metrics": {
       "source": "iqiyi-metrics",
-      "last_success_at": "2026-12-31T01:37:10.565Z",
-      "last_attempt_at": "2026-12-31T01:37:10.565Z",
+      "last_success_at": "2026-12-31T01:39:53.114Z",
+      "last_attempt_at": "2026-12-31T01:39:53.114Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "iqiyi-rank": {
       "source": "iqiyi-rank",
-      "last_success_at": "2026-12-31T01:35:46.336Z",
-      "last_attempt_at": "2026-12-31T01:35:46.336Z",
+      "last_success_at": "2026-12-31T01:40:22.580Z",
+      "last_attempt_at": "2026-12-31T01:40:22.580Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "mango": {
       "source": "mango",
-      "last_success_at": "2026-12-31T01:35:39.490Z",
-      "last_attempt_at": "2026-12-31T01:35:39.490Z",
+      "last_success_at": "2026-12-31T01:40:05.356Z",
+      "last_attempt_at": "2026-12-31T01:40:05.356Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "maoyan": {
       "source": "maoyan",
-      "last_success_at": "2026-12-31T01:35:46.367Z",
-      "last_attempt_at": "2026-12-31T01:35:46.367Z",
+      "last_success_at": "2026-12-31T01:40:22.610Z",
+      "last_attempt_at": "2026-12-31T01:40:22.610Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "maoyan-variety": {
       "source": "maoyan-variety",
       "last_success_at": "2026-12-30T21:30:25.242Z",
-      "last_attempt_at": "2026-12-30T21:30:25.242Z",
-      "consecutive_failures": 0,
-      "last_error": null
+      "last_attempt_at": "2026-12-31T01:40:05.356Z",
+      "consecutive_failures": 1,
+      "last_error": "maoyan variety fetch failed: fetch failed keep existing maoyan-variety.json"
     },
     "music": {
       "source": "music",
-      "last_success_at": "2026-12-30T23:00:26.474Z",
-      "last_attempt_at": "2026-12-30T23:00:26.474Z",
+      "last_success_at": "2026-12-31T01:39:57.836Z",
+      "last_attempt_at": "2026-12-31T01:39:57.836Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "rising": {
       "source": "rising",
-      "last_success_at": "2026-12-31T01:30:25.797Z",
-      "last_attempt_at": "2026-12-31T01:30:25.797Z",
+      "last_success_at": "2026-12-31T01:39:55.995Z",
+      "last_attempt_at": "2026-12-31T01:39:55.995Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "selected-hot": {
       "source": "selected-hot",
-      "last_success_at": "2026-12-31T01:37:05.898Z",
-      "last_attempt_at": "2026-12-31T01:37:05.898Z",
+      "last_success_at": "2026-12-31T01:40:01.326Z",
+      "last_attempt_at": "2026-12-31T01:40:01.326Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "task-progress": {
       "source": "task-progress",
-      "last_success_at": "2026-12-31T01:32:15.629Z",
-      "last_attempt_at": "2026-12-31T01:32:15.629Z",
+      "last_success_at": "2026-12-31T01:41:45.177Z",
+      "last_attempt_at": "2026-12-31T01:41:45.177Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "third-party": {
       "source": "third-party",
-      "last_success_at": "2026-12-31T01:36:18.115Z",
-      "last_attempt_at": "2026-12-31T01:36:18.115Z",
+      "last_success_at": "2026-12-31T01:40:54.102Z",
+      "last_attempt_at": "2026-12-31T01:40:54.102Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "topic-plays": {
       "source": "topic-plays",
-      "last_success_at": "2026-12-31T01:15:33.681Z",
-      "last_attempt_at": "2026-12-31T01:15:33.681Z",
+      "last_success_at": "2026-12-31T01:39:53.363Z",
+      "last_attempt_at": "2026-12-31T01:39:53.363Z",
       "consecutive_failures": 0,
       "last_error": null
     },
     "weibo": {
       "source": "weibo",
-      "last_success_at": "2026-12-31T01:35:23.031Z",
-      "last_attempt_at": "2026-12-31T01:35:23.031Z",
+      "last_success_at": "2026-12-31T01:39:59.850Z",
+      "last_attempt_at": "2026-12-31T01:39:59.850Z",
       "consecutive_failures": 0,
       "last_error": null
     }
