@@ -1012,7 +1012,9 @@
 .guard-embed { width: 100%; min-width: 0; }
 .guard-frame { display: block; width: 100%; height: calc(100vh - 150px); min-height: 600px; border: 0; border-radius: 18px; background: #fff; }
 @media (max-width: 640px) {
-  .guard-frame { height: calc(100vh - 160px); min-height: 560px; }
+  /* 手机上 iframe 里再套一层滚动很难受：高度改成动态视口（地址栏收缩也不跳），
+     并取消 560px 下限，让守护清单跟着这一屏走完，外层页面基本不用滚。 */
+  .guard-frame { height: calc(100dvh - 186px); min-height: 420px; }
 }
   .view > .section { min-width: 0; }
   .view > .section,
