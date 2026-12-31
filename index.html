@@ -3300,12 +3300,14 @@
   .gs-box { margin: 10px 0; padding: 10px 12px; border: 1px solid rgba(198, 200, 204, .7); border-radius: 14px; background: rgba(255, 255, 255, .55); }
   .gs-box[hidden] { display: none; }
   /* 任务管理弹窗分段：一次只显示一段，手机端不用在长表单里翻找入口。 */
-  .ga-tabs { display: flex; gap: 6px; padding: 0 14px; margin: 0 0 8px; border-bottom: 1px solid rgba(198, 200, 204, .6); }
-  .ga-tab { flex: 1; border: 0; background: none; padding: 9px 4px; font-size: 13px; color: #6b6e73; border-bottom: 2px solid transparent; cursor: pointer; }
+  .ga-tabs { display: flex; gap: 6px; padding: 0 14px; margin: 0 0 8px; border-bottom: 1px solid rgba(198, 200, 204, .6); overflow-x: auto; }
+  .ga-tab { flex: 1 0 auto; white-space: nowrap; border: 0; background: none; padding: 9px 8px; font-size: 13px; color: #6b6e73; border-bottom: 2px solid transparent; cursor: pointer; }
   .ga-tab.is-active { color: #17181a; font-weight: 600; border-bottom-color: #c77da3; }
   .ga-badge { display: inline-block; min-width: 17px; margin-left: 5px; padding: 0 4px; border-radius: 9px; background: #c77da3; color: #fff; font-size: 10px; line-height: 17px; text-align: center; }
-  .goal-admin-panel[data-ga-tab="sched"] .goal-admin-body > :not(.gs-box) { display: none !important; }
-  .goal-admin-panel[data-ga-tab="manual"] .gs-box { display: none !important; }
+  /* 面板显隐由 JS 直接写 hidden 属性，不再用父级属性选择器（旧写法在 iOS Safari 上点切页没反应） */
+  .ga-pane[hidden] { display: none !important; }
+  .ga-jump { font-size: 11px; line-height: 1.4; padding: 4px 8px; border-radius: 8px; margin-left: auto; }
+  .ga-jump + .ga-jump { margin-left: 6px; }
   details.ga-fold { margin: 8px 0; padding: 6px 10px; border: 1px dashed rgba(160, 162, 167, .7); border-radius: 12px; background: rgba(255, 255, 255, .35); }
   details.ga-fold > summary { font-size: 12px; color: #5d6064; cursor: pointer; list-style: none; }
   details.ga-fold > summary::-webkit-details-marker { display: none; }
@@ -5130,15 +5132,15 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       <button class="goal-admin-close" id="goalAdminClose" type="button" aria-label="关闭任务管理">×</button>
     </div>
 
-    <!-- 手机端把「手动建任务」和「微博日程」拆成两段，一次只看一件事，也免得日程入口沉在长表单下面 -->
-    <div class="ga-tabs" id="goalAdminTabs">
-      <button class="ga-tab is-active" type="button" data-ga-tab="manual">手动任务</button>
-      <button class="ga-tab" type="button" data-ga-tab="sched">微博日程<span class="ga-badge" id="gaSchedBadge" hidden></span></button>
+    <!-- 三个面板一次只看一个：新建任务 / 已有任务 / 微博日程。以后要加别的「用户内容」来源，
+         在这里补一个 <button data-ga-tab="xxx">，再在 body 里补一个 <div class="ga-pane" data-ga-pane="xxx">，goalAdminTab 会自动接管 -->
+    <div class="ga-tabs" id="goalAdminTabs" role="tablist">
+      <button class="ga-tab is-active" type="button" role="tab" data-ga-tab="new">新建任务</button>
+      <button class="ga-tab" type="button" role="tab" data-ga-tab="list">已有任务<span class="ga-badge" id="gaListBadge" hidden></span></button>
+      <button class="ga-tab" type="button" role="tab" data-ga-tab="sched">微博日程<span class="ga-badge" id="gaSchedBadge" hidden></span></button>
     </div>
 
-    <div class="goal-admin-body">
-      <p class="goal-admin-note">任务会按上下架和时间窗自动出现或隐藏。没有开始 / 结束时间就长期显示。常规任务按排序值从小到大排，固定任务按 0 计，数字越小越靠前。</p>
-
+    <div class="goal-admin-body" id="goalAdminBody">
       <form class="anti-form" id="goalAdminLoginForm" hidden>
         <label>邮箱<input type="email" id="goalAdminEmail" autocomplete="username" required /></label>
         <label>密码<input type="password" id="goalAdminPassword" autocomplete="current-password" required /></label>
@@ -5150,19 +5152,8 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
         <button class="btn btn-ghost" type="button" id="goalAdminLogoutBtn">退出登录</button>
       </div>
 
-      <section class="gs-box" id="goalSchedBox" hidden>
-        <div class="gs-head"><strong>微博日程</strong><span class="gs-meta" id="goalSchedMeta"></span></div>
-        <div class="gs-posts" id="goalSchedPosts"></div>
-        <label class="gs-paste">把日程表图里的文字贴进来（手机长按图片选字复制），一行一条
-          <textarea id="goalSchedText" rows="5" placeholder="9:00-10:00 宇闪2EP03 弹幕+讨论团建"></textarea>
-        </label>
-        <div class="gs-act">
-          <button class="btn" type="button" id="goalSchedParse">拆成任务</button>
-          <button class="btn btn-ghost" type="button" id="goalSchedClear">清空</button>
-        </div>
-        <div class="gs-preview" id="goalSchedPreview"></div>
-        <p class="gs-status" id="goalSchedStatus"></p>
-      </section>
+      <div class="ga-pane" data-ga-pane="new">
+      <p class="goal-admin-note">任务会按上下架和时间窗自动出现或隐藏。没有开始 / 结束时间就长期显示。常规任务按排序值从小到大排，固定任务按 0 计，数字越小越靠前。</p>
 
       <form class="anti-form" id="goalTaskForm" hidden>
         <div class="goal-admin-grid">
@@ -5232,7 +5223,9 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       </form>
 
       <p class="anti-form-status" id="goalTaskStatus" role="status"></p>
+      </div><!-- /ga-pane new -->
 
+      <div class="ga-pane" data-ga-pane="list" hidden>
       <div class="goal-admin-tabs" id="goalTaskAdminTabs" hidden></div>
 
       <div class="goal-admin-episode" id="goalTaskAdminEpisode" hidden>
@@ -5254,10 +5247,30 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
       <div class="goal-admin-list-head">
         <h3>已有任务</h3>
         <span id="goalTaskAdminCount">-</span>
+        <button class="btn btn-ghost ga-jump" type="button" id="gaGoNewBtn">＋ 去新建</button>
+        <button class="btn btn-ghost ga-jump" type="button" id="gaGoSchedBtn">微博日程拆任务</button>
       </div>
       <div class="goal-admin-list" id="goalTaskAdminList">
         <p class="goal-admin-empty">登录后在这里管理任务。</p>
       </div>
+      </div><!-- /ga-pane list -->
+
+      <div class="ga-pane" data-ga-pane="sched" hidden>
+        <p class="gs-empty" id="gaSchedHint" hidden>登录管理员后才能读取微博日程贴文。</p>
+        <section class="gs-box" id="goalSchedBox" hidden>
+          <div class="gs-head"><strong>微博日程</strong><span class="gs-meta" id="goalSchedMeta"></span></div>
+          <div class="gs-posts" id="goalSchedPosts"><p class="gs-empty">正在读取最近 36 小时的日程贴文…</p></div>
+          <label class="gs-paste">把日程表图里的文字贴进来（手机长按图片选字复制），一行一条
+            <textarea id="goalSchedText" rows="5" placeholder="9:00-10:00 宇闪2EP03 弹幕+讨论团建"></textarea>
+          </label>
+          <div class="gs-act">
+            <button class="btn" type="button" id="goalSchedParse">拆成任务</button>
+            <button class="btn btn-ghost" type="button" id="goalSchedClear">清空</button>
+          </div>
+          <div class="gs-preview" id="goalSchedPreview"></div>
+          <p class="gs-status" id="goalSchedStatus"></p>
+        </section>
+      </div><!-- /ga-pane sched -->
     </div>
   </div>
 </div>
@@ -12323,6 +12336,12 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var count = goalAdminEl('goalTaskAdminCount');
     if (!list) return;
     if (count) count.textContent = goalDbLoaded && !goalDbError ? goalDbRows.length + ' 条' : '-';
+    var listBadge = goalAdminEl('gaListBadge');
+    if (listBadge) {
+      var total = goalDbLoaded && !goalDbError ? goalDbRows.length : 0;
+      listBadge.textContent = total;
+      listBadge.hidden = !total;
+    }
     renderGoalTaskAdminTabs(goalDbRows);
     renderGoalEpisodeAdmin();
     if (!antiConfigured()) {
@@ -12515,8 +12534,11 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var cancel = goalAdminEl('goalTaskCancelEditBtn');
     if (cancel) cancel.hidden = false;
     goalAdminStatus('正在编辑「' + (row.title || '这条任务') + '」，改完点保存。');
-    var form = goalAdminEl('goalTaskForm');
-    if (form && form.scrollIntoView) form.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    /* 编辑按钮在「已有任务」面板里，点完直接把用户带到「新建任务」面板，不用再靠长页面滚动定位 */
+    goalAdminPane('new');
+    var titleInput = goalAdminEl('goalTaskTitle');
+    /* 触屏上自动聚焦会弹键盘并把页面顶偏，只在桌面端抢焦点 */
+    if (titleInput && titleInput.focus && !(window.matchMedia && window.matchMedia('(hover: none)').matches)) titleInput.focus();
   }
   function goalAdminToggle(id) {
     if (!antiSession) { goalAdminStatus('请先登录管理员账号。', 'err'); return; }
@@ -12568,7 +12590,9 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var form = goalAdminEl('goalTaskForm');
     var who = goalAdminEl('goalAdminWho');
     var email = goalAdminEl('goalAdminUserEmail');
+    var schedHint = goalAdminEl('gaSchedHint');
     if (!login || !sessionBox || !form) return;
+    if (schedHint) schedHint.hidden = !!antiSession;
     if (!antiConfigured()) {
       login.hidden = true;
       sessionBox.hidden = true;
@@ -12627,13 +12651,24 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     });
     gsFoldAuto = false;
   }
-  function goalAdminTab(which) {
+  /* 任务管理弹窗的面板切换。注意：这里不能叫 goalAdminTab —— 上面 11852 行有
+     var goalAdminTab = 'all'（分组筛选页），同名函数会在脚本执行到那一行时被字符串覆盖，
+     点击按钮就变成 "goalAdminTab is not a function"，表现就是「点微博日程点不动」。 */
+  function goalAdminPane(which) {
+    var want = (which === 'list' || which === 'sched') ? which : 'new';
     var panel = document.querySelector('.goal-admin-panel');
-    if (!panel) return;
-    panel.setAttribute('data-ga-tab', which === 'sched' ? 'sched' : 'manual');
-    Array.prototype.forEach.call(document.querySelectorAll('#goalAdminTabs .ga-tab'), function (b) {
-      b.classList.toggle('is-active', b.getAttribute('data-ga-tab') === panel.getAttribute('data-ga-tab'));
+    if (panel) panel.setAttribute('data-ga-pane', want);
+    Array.prototype.forEach.call(document.querySelectorAll('.goal-admin-body .ga-pane'), function (p) {
+      p.hidden = p.getAttribute('data-ga-pane') !== want;
     });
+    Array.prototype.forEach.call(document.querySelectorAll('#goalAdminTabs .ga-tab'), function (b) {
+      var on = b.getAttribute('data-ga-tab') === want;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    var body = goalAdminEl('goalAdminBody');
+    if (body) body.scrollTop = 0;
+    if (want === 'sched') loadWeiboTaskCandidates();
   }
   function goalAdminOpen() {
     var modal = goalAdminEl('goalAdmin');
@@ -12645,7 +12680,7 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     modal.hidden = false;
     document.body.classList.add('goal-admin-open');
     goalAdminSync();
-    goalAdminTab('manual');
+    goalAdminPane('new');
     goalAdminFolds();
     loadGoalDbTasks();
     loadWeiboTaskCandidates();
@@ -13188,9 +13223,13 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     });
     if (!session || !session.access_token) {
       box.hidden = true;
+      var hintOut = gsEl('gaSchedHint');
+      if (hintOut) hintOut.hidden = false;
       return;
     }
     box.hidden = false;
+    var hint = gsEl('gaSchedHint');
+    if (hint) hint.hidden = true;
     var posts = gsEl('goalSchedPosts');
     var meta = gsEl('goalSchedMeta');
     var badge = gsEl('gaSchedBadge');
@@ -13324,8 +13363,12 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   }
   (function initWeiboScheduleBox() {
     Array.prototype.forEach.call(document.querySelectorAll('#goalAdminTabs .ga-tab'), function (btn) {
-      btn.addEventListener('click', function () { goalAdminTab(btn.getAttribute('data-ga-tab')); });
+      btn.addEventListener('click', function () { goalAdminPane(btn.getAttribute('data-ga-tab')); });
     });
+    var goNew = gsEl('gaGoNewBtn');
+    if (goNew) goNew.addEventListener('click', function () { goalAdminResetForm(); goalAdminPane('new'); });
+    var goSched = gsEl('gaGoSchedBtn');
+    if (goSched) goSched.addEventListener('click', function () { goalAdminPane('sched'); });
     Array.prototype.forEach.call(document.querySelectorAll('#goalTaskForm details.ga-fold'), function (d) {
       d.addEventListener('toggle', function () {
         if (gsFoldAuto) return;
