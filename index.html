@@ -5539,8 +5539,13 @@ body.theme-b .goal-tut-lb-count { min-width: 46px; color: rgba(255, 255, 255, .8
     var p = key.split('-').map(Number);
     return new Date(p[0], p[1] - 1, p[2]);
   };
-  var today = new Date();
-  var todayKey = keyOf(today.getFullYear(), today.getMonth(), today.getDate());
+  /* 「今天」一律按北京时间算。数据都是国内采集的（热度日、应援日、每日记录），
+     按访客本地时区会让海外用户在北京 00:00–08:00 这段把昨天当今天：日历高亮、
+     三处每日打卡的复位、物料「今天/明天」标签都会和站点自己的日期错位一天。 */
+  var bjDate = function (offsetMs) { return new Date(Date.now() + (offsetMs || 0) + 8 * 3600 * 1000); };
+  var bjKey = function (d) { return d.getUTCFullYear() + '-' + pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate()); };
+  var today = bjDate(0);
+  var todayKey = bjKey(today);
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var WEEK = '日一二三四五六';
 
@@ -5765,8 +5770,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   var ROUTINE_TASK_KEY = 'manyue.routine.tasks.v1';
   var ROUTINE_TASK_DAY_KEY = ROUTINE_TASK_KEY + '.date';
   function routineTodayKey() {
-    var d = new Date();
-    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+    return bjKey(bjDate(0));
   }
   function routineCheckChecked(item, key, map) {
     var entry = map[key];
@@ -7623,8 +7627,7 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   var GOAL_TASK_KEY = 'manyue.goal.tasks.v1';
   var GOAL_TASK_DAY_KEY = GOAL_TASK_KEY + '.date';
   function goalTodayKey() {
-    var d = new Date();
-    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+    return bjKey(bjDate(0));
   }
   function goalTaskEntryDay(entry) {
     if (!entry || entry === 1 || entry === true) return '';
@@ -7761,10 +7764,8 @@ return TAB_NAMES.indexOf(value) >= 0 ? value : '';
   function goalUpdateTag(date) {
     var s = String(date || '');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return '';
-    var dayKey = function (d) {
-      return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
-    };
-    var now = new Date();
+    var dayKey = function (d) { return bjKey(d); };
+    var now = bjDate(0);
     if (s === dayKey(now)) return '今天';
     if (s === dayKey(new Date(now.getTime() + 86400000))) return '明天';
     return s.slice(5).replace('-', '/');
@@ -9025,8 +9026,8 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   };
   var calendarIsSample = false;
   var state = {
-    viewYear: today.getFullYear(),
-    viewMonth: today.getMonth(),
+    viewYear: today.getUTCFullYear(),
+    viewMonth: today.getUTCMonth(),
     selected: todayKey,
     filter: 'all',
     focusedEvent: null
@@ -9283,8 +9284,8 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   document.getElementById('calPrev').addEventListener('click', function () { shiftMonth(-1); });
   document.getElementById('calNext').addEventListener('click', function () { shiftMonth(1); });
   document.getElementById('calToday').addEventListener('click', function () {
-    state.viewYear = today.getFullYear();
-    state.viewMonth = today.getMonth();
+    state.viewYear = today.getUTCFullYear();
+    state.viewMonth = today.getUTCMonth();
     state.selected = todayKey;
     state.focusedEvent = null;
     setTypeFilter('all');
@@ -13161,8 +13162,9 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
   var KEY = 'manyue.routine.tasks.v1';
   var DAY_KEY = KEY + '.date';
   function todayStamp() {
-    var d = new Date();
-    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    /* 同上：按北京时间取「今天」，和主页日历、每日记录用同一个日界 */
+    var d = new Date(Date.now() + 8 * 3600 * 1000);
+    return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
   }
   function entryDay(entry) {
     if (!entry || entry === 1 || entry === true) return '';
