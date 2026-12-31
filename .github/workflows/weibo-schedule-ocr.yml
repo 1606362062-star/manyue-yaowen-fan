@@ -1,0 +1,63 @@
+name: Weibo schedule OCR
+
+# 「任务管理 → 微博日程」的识图后端。
+# 每轮只看 36 小时内、文案含「日程表」、还没识别过的贴文（一般一天一张），
+# 结果写 weibo-schedule.json；前台只取现成文字预填输入框，建任务仍需用户点确认。
+# 模型和 OCR 引擎都在这条独立流水线里装，不拖累 sync-collect 的主采集链。
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '重新识别已有日程（留空=只处理新贴文）'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weibo-schedule-ocr
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch collectors from private src
+        env:
+          SRC_TOKEN: ${{ secrets.SRC_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${SRC_TOKEN}@github.com/1606362062-star/manyue-yaowen-src.git" "$RUNNER_TEMP/src"
+          rm -rf ./scripts
+          cp -r "$RUNNER_TEMP/src/scripts" ./scripts
+          echo "collectors: $(ls ./scripts | wc -l) entries from manyue-yaowen-src"
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Cache OCR models
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/rapidocr-models
+          key: rapidocr-models-v3.10.0
+
+      - name: Install OCR engine
+        run: npm install --no-save --no-audit --no-fund rapidocr-node
+
+      - name: Recognize schedule images
+        env:
+          RAPIDOCR_MODEL_DIR: ${{ runner.temp }}/rapidocr-models
+          FORCE: ${{ inputs.force }}
+        run: node scripts/weibo-schedule-ocr.mjs
+
+      - name: Commit result
+        run: bash scripts/commit-data.sh weibo-schedule.json

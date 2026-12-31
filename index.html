@@ -3305,6 +3305,7 @@
   .gs-post-text { font-size: 12.5px; color: #2f3135; }
   .gs-post-meta { margin-top: 2px; font-size: 11px; color: #8a8d92; }
   .gs-link { font-size: 11px; color: #6b6e73; flex: none; text-decoration: none; }
+  .gs-fill { flex: none; font-size: 11px; line-height: 1.4; padding: 5px 8px; border-radius: 8px; }
   .gs-paste { display: block; font-size: 11px; color: #5d6064; }
   .gs-paste textarea { margin-top: 4px; min-height: 78px; }
   .gs-act { display: flex; gap: 8px; margin-top: 8px; }
@@ -12931,6 +12932,16 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     { re: /(声生不息)/, goal: 'ssbx', label: '声生不息' }
   ];
   var wbCandData = null;
+  /* 采集侧 OCR 结果（weibo-schedule.json）：mid → 日程行数组。前台不跑模型，只取现成文字。 */
+  var wbSchedOcr = null;
+  var gsOcrAutoFilled = false;
+  function gsOcrLines(mid) {
+    var items = wbSchedOcr && Array.isArray(wbSchedOcr.items) ? wbSchedOcr.items : [];
+    for (var i = 0; i < items.length; i++) {
+      if (String(items[i].mid) === String(mid) && items[i].lines && items[i].lines.length) return items[i];
+    }
+    return null;
+  }
   function wbCandIgnored() {
     try { var v = JSON.parse(localStorage.getItem(WB_CAND_IGNORE_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; }
   }
@@ -13066,13 +13077,25 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var img = c.pics.length
       ? '<img class="gs-img" src="' + esc(c.pics[0]) + '" alt="日程表原图" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
       : '';
-    return '<div class="gs-post">' + img +
+    var ocr = gsOcrLines(c.mid);
+    return '<div class="gs-post" data-mid="' + esc(c.mid) + '">' + img +
       '<div class="gs-post-main"><div class="gs-post-text">' + esc(c.title) + '</div>' +
       '<div class="gs-post-meta">' + esc(c.account) + ' · ' + esc(c.published) +
       (c.pics.length ? ' · ' + c.pics.length + ' 张图' : ' · 无图') +
-      (c.dayLabel ? ' · 日程 ' + esc(c.dayLabel) : '') + '</div></div>' +
+      (c.dayLabel ? ' · 日程 ' + esc(c.dayLabel) : '') +
+      (ocr ? ' · 已识别 ' + ocr.lines.length + ' 行' : '') + '</div></div>' +
+      (ocr ? '<button class="btn btn-ghost gs-fill" type="button" data-fill="' + esc(c.mid) + '">填入识别文字</button>' : '') +
       (c.url ? '<a class="gs-link" href="' + esc(c.url) + '" target="_blank" rel="noopener">原博 ↗</a>' : '') +
       '</div>';
+  }
+  function gsFillFromOcr(mid) {
+    var paste = gsEl('goalSchedText');
+    var item = gsOcrLines(mid);
+    if (!paste || !item) return false;
+    paste.value = item.lines.join('\n');
+    paste.focus();
+    gsStatus('已填入识别出的 ' + item.lines.length + ' 行，直接点「拆成任务」核对。', 'ok');
+    return true;
   }
   function renderWeiboScheduleBox() {
     var box = gsEl('goalSchedBox');
@@ -13093,6 +13116,18 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     var meta = gsEl('goalSchedMeta');
     if (meta) meta.textContent = list.length + ' 条待处理 · 只在本机记录忽略';
     if (posts) posts.innerHTML = list.map(gsPostHtml).join('');
+    if (posts) {
+      Array.prototype.forEach.call(posts.querySelectorAll('[data-fill]'), function (btn) {
+        btn.addEventListener('click', function () { gsFillFromOcr(btn.getAttribute('data-fill')); });
+      });
+      /* 只有一条日程且识别成功时自动填一次，用户清空后不再打扰（60 秒还会重渲染）。 */
+      var paste = gsEl('goalSchedText');
+      var ready = list.filter(function (c) { return gsOcrLines(c.mid); });
+      if (paste && !gsOcrAutoFilled && !paste.value && ready.length === 1) {
+        gsOcrAutoFilled = true;
+        gsFillFromOcr(ready[0].mid);
+      }
+    }
   }
   function loadWeiboTaskCandidates() {
     if (!window.fetch || location.protocol === 'file:') return;
@@ -13100,6 +13135,10 @@ var TYPE_LABEL = { schedule: '行程', variety: '综艺', live: '直播', offlin
     jsonFetch('./weibo.json')
       .then(function (res) { return res.ok ? res.json() : null; })
       .then(function (data) { if (data) { wbCandData = data; renderWeiboScheduleBox(); } })
+      .catch(function () {});
+    jsonFetch('./weibo-schedule.json')
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) { if (data) { wbSchedOcr = data; renderWeiboScheduleBox(); } })
       .catch(function () {});
   }
   /* 预览 + 批量入库：一次 POST 数组，PostgREST 会全部插入 */
