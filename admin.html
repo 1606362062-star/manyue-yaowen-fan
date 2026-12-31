@@ -15,6 +15,8 @@
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- 微博图床防盗链：iOS Safari 会忽略单张 <img> 上的 referrerpolicy，必须在 head 里全局关 -->
+<meta name="referrer" content="no-referrer" />
 <meta name="robots" content="noindex,nofollow" />
 <link rel="icon" href="data:," />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'self'" />
@@ -79,9 +81,34 @@
     font-size: 12.5px; min-width: 0;
   }
   textarea { resize: vertical; }
+  /* 任务面板分段：新建任务 / 已有任务 / 微博日程，一次只看一段。
+     以后要加别的「用户内容」来源，在 #taskSeg 补一个 button、正文补一个 .seg-pane 就行。 */
+  .seg { display: flex; gap: 6px; margin: 10px 0 12px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+  .seg-btn { flex: 1 0 auto; border: 0; background: none; padding: 8px 10px; color: var(--muted); border-bottom: 2px solid transparent; cursor: pointer; font-size: 13px; }
+  .seg-btn.is-on { color: var(--ink); font-weight: 600; border-bottom-color: #c77da3; }
+  .seg-n { display: inline-block; min-width: 17px; margin-left: 4px; padding: 0 4px; border-radius: 9px; background: rgba(199, 125, 163, .16); color: #a1517a; font-size: 10.5px; line-height: 17px; }
+  .seg-pane[hidden] { display: none !important; }
+  .sb-wrap { display: flex; flex-direction: column; gap: 8px; }
+  .sb-item { display: flex; gap: 10px; align-items: flex-start; padding: 9px 10px; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+  .sb-img { width: 46px; height: 62px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: #f4f5f7; flex: none; }
+  .sb-main { flex: 1; min-width: 0; }
+  .sb-title { font-size: 13px; color: var(--ink); }
+  .sb-meta { margin-top: 2px; font-size: 11px; color: var(--muted); word-break: break-all; }
+  .sb-lines { margin: 7px 0 0; padding: 7px 9px; border-radius: 9px; background: #f7f8fa; border: 1px solid var(--line); font-size: 12px; line-height: 1.55; white-space: pre-wrap; }
+  .sb-act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; align-items: center; }
+  .sb-act button { padding: 5px 10px; font-size: 11.5px; }
+  .sb-note { margin: 0 0 10px; color: var(--muted); font-size: 12px; }
+  .sb-manual { margin-top: 12px; padding: 8px 10px; border: 1px dashed var(--line); border-radius: 10px; }
+  .sb-manual summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
   /* 手机端坑：控件字号小于 16px 时，聚焦输入框会把整页放大（「新增老是自动放大」）。
-     窄屏统一提到 16px，桌面端密度不变；勾选/滑块/文件控件不受影响。 */
+     输入控件必须留 16px，但标签和按钮也一起提一档，否则筛选框里的字看着比外面还大。 */
   @media (max-width: 820px) {
+    label, .panel-note, .sub-note, .msg, .sb-note { font-size: 13px; }
+    button { font-size: 13px; }
+    .tools button, .sb-act button { font-size: 12.5px; }
+    .tools { align-items: flex-end; gap: 8px 10px; }
+    .tools label { display: block; flex: 1 1 44%; }
+    .tools select { width: 100%; padding: 7px 9px; }
     input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
     textarea, select { font-size: 16px !important; }
   }
@@ -436,27 +463,14 @@
       <article class="card">
         <div class="panel-head"><h2>任务管理</h2><span class="tag" id="taskTag">—</span></div>
         <p class="panel-note">按上下架和时间窗控制前台显示；过期任务可以重新触发，顺延结束时间并重新上架。</p>
-        <div class="tools">
-          <button type="button" id="taskNew">新建任务</button>
-          <label>状态
-            <select id="taskFilter">
-              <option value="all">全部</option>
-              <option value="live">上架中</option>
-              <option value="expired">已过期</option>
-              <option value="wait">未开始</option>
-              <option value="off">已下架</option>
-            </select>
-          </label>
-          <label>分组
-            <select id="taskGroupFilter">
-              <option value="all">全部分组</option>
-            </select>
-          </label>
-          <button type="button" class="ghost" id="taskFilterReset" hidden>重置筛选</button>
-          <button type="button" class="ghost" id="taskRefresh">刷新</button>
+        <div class="seg" id="taskSeg" role="tablist">
+          <button type="button" class="seg-btn is-on" role="tab" data-seg="new">新建任务</button>
+          <button type="button" class="seg-btn" role="tab" data-seg="list">已有任务<span class="seg-n" id="segTaskN" hidden>0</span></button>
+          <button type="button" class="seg-btn" role="tab" data-seg="sched">微博日程<span class="seg-n" id="segSchedN" hidden>0</span></button>
         </div>
 
-        <form class="form-grid" id="taskForm" hidden>
+        <div class="seg-pane" data-seg-pane="new">
+        <form class="form-grid" id="taskForm">
           <div class="form-head span2"><h2 id="taskFormTitle">新建任务</h2><span class="sub-note">留空的字段不会覆盖已有值</span></div>
           <label class="span2">标题<input type="text" id="taskTitle" maxlength="120" required /></label>
           <label>分组
@@ -520,9 +534,47 @@
           <div class="form-actions"><button type="button" id="episodeSave">保存这一期目标</button></div>
           <p class="msg" id="episodeMsg" role="status"></p>
         </article>
+        </div><!-- /seg-pane new -->
+
+        <div class="seg-pane" data-seg-pane="list" hidden>
+        <div class="tools">
+          <button type="button" id="taskNew">＋ 新建任务</button>
+          <label>状态
+            <select id="taskFilter">
+              <option value="all">全部</option>
+              <option value="live">上架中</option>
+              <option value="expired">已过期</option>
+              <option value="wait">未开始</option>
+              <option value="off">已下架</option>
+            </select>
+          </label>
+          <label>分组
+            <select id="taskGroupFilter">
+              <option value="all">全部分组</option>
+            </select>
+          </label>
+          <button type="button" class="ghost" id="taskFilterReset" hidden>重置筛选</button>
+          <button type="button" class="ghost" id="taskRefresh">刷新</button>
+        </div>
 
         <p class="msg" id="taskMsg" role="status"></p>
         <div id="taskList"><p class="empty">登录后加载。</p></div>
+        </div><!-- /seg-pane list -->
+
+        <div class="seg-pane" data-seg-pane="sched" hidden>
+          <p class="sb-note">每小时抓三条官博的「日程表」贴文并识别图中文字（PP-OCRv6），只列最近 36 小时还没过的日程。核对无误再写入任务表，不会自动写。</p>
+          <div class="sb-wrap" id="schedWrap"><p class="empty">读取中…</p></div>
+          <details class="sb-manual">
+            <summary>识别没覆盖到时，自己贴文字拆任务</summary>
+            <label>一行一条<textarea id="schedPaste" rows="4" placeholder="9:00-10:00 宇闪2EP03 弹幕+讨论团建"></textarea></label>
+            <div class="sb-act">
+              <button type="button" id="schedParse">预览拆条</button>
+              <button type="button" class="ghost" id="schedClear">清空</button>
+            </div>
+            <div id="schedManualPreview"></div>
+          </details>
+          <p class="msg" id="schedMsg" role="status"></p>
+        </div>
       </article>
     </section>
 
@@ -2096,7 +2148,7 @@
     $('taskFormTitle').textContent = '新建任务';
     $('taskSave').textContent = '保存任务';
     $('taskCancel').hidden = true;
-    $('taskForm').hidden = true;
+    $('taskForm').hidden = false;
     setMsg('taskMsg', '', '');
   }
 
@@ -2105,11 +2157,31 @@
     $('taskResetRange').hidden = mode !== 'range';
   }
 
+  function isTouchUI() {
+    return !!(window.matchMedia && window.matchMedia('(hover: none)').matches);
+  }
+
+  /* 任务卡片分成三段面板，hidden 由 JS 直接写（和前台弹窗同一套做法） */
+  var taskSeg = 'new';
+  function setTaskSeg(which) {
+    taskSeg = (which === 'list' || which === 'sched') ? which : 'new';
+    Array.prototype.forEach.call(document.querySelectorAll('#tab-tasks .seg-pane'), function (p) {
+      p.hidden = p.getAttribute('data-seg-pane') !== taskSeg;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#taskSeg .seg-btn'), function (b) {
+      var on = b.getAttribute('data-seg') === taskSeg;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (taskSeg === 'list') renderTasks();
+    if (taskSeg === 'sched') loadSchedPosts();
+  }
+
   function openTaskForm() {
     resetTaskForm();
-    $('taskForm').hidden = false;
+    setTaskSeg('new');
     $('taskFormTitle').textContent = '新建任务';
-    $('taskTitle').focus();
+    if (!isTouchUI()) $('taskTitle').focus();
   }
 
   function editTask(id) {
@@ -2118,6 +2190,7 @@
     resetTaskForm();
     state.editingTask = String(row.id);
     $('taskForm').hidden = false;
+    setTaskSeg('new');
     $('taskFormTitle').textContent = '编辑任务';
     $('taskSave').textContent = '保存修改';
     $('taskCancel').hidden = false;
@@ -2161,7 +2234,7 @@
       if (hasKey) { pick.value = String(row.episode_key); fillEpisodeTargets(); }
     });
     setMsg('taskMsg', '', '');
-    $('taskTitle').focus();
+    if (!isTouchUI()) $('taskTitle').focus();
   }
 
   function taskPayload() {
@@ -2246,6 +2319,7 @@
     }).then(function () {
       resetTaskForm();
       setMsg('taskMsg', 'ok', id ? '修改已保存，前台刷新后生效。' : '任务已发布，前台刷新后生效。');
+      setTaskSeg('list');
       return reloadTasks();
     }).catch(function (err) {
       if (guard(err)) return;
@@ -2267,6 +2341,235 @@
     }).catch(function (err) {
       if (!guard(err)) renderTasks();
     });
+  }
+
+  /* ---------- 微博日程拆任务 ----------
+     数据来自 CI 的识别产物 weibo-schedule.json（rapidocr-node / PP-OCRv6，每小时一轮，只留最近 36 小时）。
+     页面只负责列出来给人核对，确认后才批量写 goal_tasks；识别漏了还能自己贴文字走同一套解析。
+     行格式与前台弹窗完全一致，两处写出来的任务字段相同。 */
+  var SCHED_ACCOUNT_LABELS = { main: '主号', promo: '宣传号', report: '数据号' };
+  var SCHED_GOAL_LABELS = { ssbx: '声生不息', ys2: '宇宙闪烁请注意2', routine: '常规任务' };
+  var SCHED_IMG_VARIANTS = ['mw2000', 'orj960', 'wapbig', 'thumbnail'];
+  var schedItems = null;
+  var schedLoading = false;
+  var schedDone = (function () {
+    try { return JSON.parse(localStorage.getItem('manyue_sched_done') || '{}') || {}; } catch (e) { return {}; }
+  })();
+
+  function schedMarkSaved(mid, n) {
+    if (!mid || mid === 'manual') return;
+    schedDone[String(mid)] = { at: new Date().toISOString(), count: n };
+    try { localStorage.setItem('manyue_sched_done', JSON.stringify(schedDone)); } catch (e) {}
+  }
+
+  function schedToday() {
+    return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+
+  function schedDayFromText(text) {
+    var m = /(20\d{2})[\/.-](\d{1,2})[\/.-](\d{1,2})/.exec(String(text || ''));
+    if (!m) m = /(20\d{2})年(\d{1,2})月(\d{1,2})日/.exec(String(text || ''));
+    if (!m) return '';
+    return m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2);
+  }
+
+  /* 日程日期按北京时间摊成整天窗口 */
+  function schedWin(day) {
+    var m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(String(day || ''));
+    if (!m) return { startsAt: null, endsAt: null };
+    var start = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) - 8 * 3600 * 1000);
+    if (isNaN(start.getTime())) return { startsAt: null, endsAt: null };
+    return { startsAt: start.toISOString(), endsAt: new Date(start.getTime() + 24 * 3600 * 1000 - 1000).toISOString() };
+  }
+
+  function schedGoalOf(text) {
+    if (/(宇闪|宇宙闪烁)/.test(text)) return 'ys2';
+    if (/(声生不息)/.test(text)) return 'ssbx';
+    return 'routine';
+  }
+
+  /* 一行「9:00-10:00 宇闪2EP03 弹幕+讨论团建」→ 一条任务，规则与前台弹窗一致 */
+  function schedParseLines(text, fallbackDay) {
+    var rows = [];
+    String(text || '').split(/\r?\n/).forEach(function (line) {
+      var s = line.replace(/\s+/g, ' ').trim();
+      if (!s) return;
+      if (/^(时间|团建内容|日程表)/.test(s) || /^@/.test(s)) return;
+      var day = schedDayFromText(s) || fallbackDay || '';
+      var m = /^(\d{1,2})\s*[:：.]\s*(\d{2})\s*[^\d]{1,4}(\d{1,2})\s*[:：.]\s*(\d{2})\s*(.+)$/.exec(s);
+      if (!m && /^\d{4}\s*[-/.年]\s*\d{1,2}\s*[-/.月]\s*\d{1,2}/.test(s)) return;
+      if (m) {
+        rows.push({ title: m[1] + ':' + m[2] + '–' + m[3] + ':' + m[4] + ' ' + m[5].trim(), goal: schedGoalOf(s), day: day });
+        return;
+      }
+      if (/^\d/.test(s)) return;
+      rows.push({ title: s.slice(0, 120), goal: schedGoalOf(s), day: day });
+    });
+    return rows;
+  }
+
+  function schedImgFallback(im) {
+    var src = im.getAttribute('src') || '';
+    var hit = -1;
+    for (var i = 0; i < SCHED_IMG_VARIANTS.length; i++) {
+      if (src.indexOf('/' + SCHED_IMG_VARIANTS[i] + '/') >= 0) { hit = i; break; }
+    }
+    if (hit >= 0 && hit + 1 < SCHED_IMG_VARIANTS.length) {
+      im.src = src.replace(/\/[a-z0-9]+\//i, '/' + SCHED_IMG_VARIANTS[hit + 1] + '/');
+      return;
+    }
+    im.style.display = 'none';
+  }
+
+  function loadSchedPosts() {
+    if (schedLoading) return;
+    if (schedItems) { renderSchedPosts(); return; }
+    schedLoading = true;
+    if (!window.fetch || location.protocol === 'file:') { schedLoading = false; renderSchedPosts(); return; }
+    fetch('./weibo-schedule.json', { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) { schedItems = data && Array.isArray(data.items) ? data.items : []; })
+      .catch(function () { schedItems = []; })
+      .then(function () { schedLoading = false; renderSchedPosts(); });
+  }
+
+  function schedPreviewHtml(rows, item) {
+    if (!rows.length) {
+      return '<p class="empty">没解析出带时间的行。一行一条，格式像「9:00-10:00 宇闪2EP03 弹幕+讨论团建」。</p>';
+    }
+    return '<div class="sb-lines">' + rows.map(function (r, i) {
+      return (i + 1) + '. [' + esc(SCHED_GOAL_LABELS[r.goal] || r.goal) + '] ' + esc(r.title) +
+        (r.day ? ' <span class="sb-meta">' + esc(r.day) + '</span>' : '');
+    }).join('<br />') + '</div>' +
+      '<div class="sb-act">' +
+      (item && item.pic ? '<label class="check"><input type="checkbox" data-sched-attach checked />把日程图挂到每条任务</label>' : '') +
+      '<button type="button" data-sched-commit>确认写入 ' + rows.length + ' 条</button>' +
+      '</div>';
+  }
+
+  function schedShowPreview(host, rows, item) {
+    if (!host) return;
+    host.__schedRows = rows;
+    host.__schedItem = item;
+    host.innerHTML = schedPreviewHtml(rows, item);
+    var commit = host.querySelector('[data-sched-commit]');
+    if (!commit) return;
+    commit.addEventListener('click', function () {
+      var attach = host.querySelector('[data-sched-attach]');
+      schedCommit(host.__schedItem, host.__schedRows, !!(attach && attach.checked), commit);
+    });
+  }
+
+  function schedCommit(item, rows, attach, btn) {
+    if (!isAdmin()) { setMsg('schedMsg', 'err', '只有主管理员能写任务表，请先登录。'); return; }
+    if (!rows || !rows.length) return;
+    var nowIso = new Date().toISOString();
+    var manual = !item || item.mid === 'manual';
+    var body = rows.map(function (r, i) {
+      var win = schedWin(r.day || (item && item.day) || schedToday());
+      var note = manual ? '日程文字手动拆条'
+        : '微博日程表拆条 · ' + (SCHED_ACCOUNT_LABELS[item.account] || item.account || '官博') + ' ' + String(item.published_iso || '').slice(0, 16) + ' · mid=' + item.mid;
+      return {
+        goal_id: r.goal,
+        title: String(r.title || '').slice(0, 120),
+        url: !manual && item.url ? item.url : null,
+        action_label: !manual && item.url ? '看原博' : null,
+        note: note,
+        images: attach && !manual && item.pic ? [item.pic] : [],
+        starts_at: win.startsAt,
+        ends_at: win.endsAt,
+        reset_start: '1970-01-01',
+        reset_end: '1970-01-01',
+        sort_order: 50 + i * 5,
+        active: true,
+        is_checkin: true,
+        updated_at: nowIso
+      };
+    });
+    if (btn) { btn.disabled = true; btn.textContent = '写入中…'; }
+    api('/rest/v1/goal_tasks', { method: 'POST', body: body, prefer: 'return=representation' })
+      .then(function () {
+        if (!manual) schedMarkSaved(item.mid, body.length);
+        setMsg('schedMsg', 'ok', '已写入 ' + body.length + ' 条任务，前台刷新后生效。');
+        renderSchedPosts();
+        return reloadTasks();
+      })
+      .catch(function (err) {
+        if (btn) { btn.disabled = false; btn.textContent = '确认写入 ' + body.length + ' 条'; }
+        if (!guard(err)) setMsg('schedMsg', 'err', errorText(err));
+      });
+  }
+
+  function renderSchedPosts() {
+    var wrap = $('schedWrap');
+    if (!wrap) return;
+    var items = Array.isArray(schedItems) ? schedItems : [];
+    var badge = $('segSchedN');
+    if (badge) {
+      var open = items.filter(function (it) { return !schedDone[String(it.mid)]; }).length;
+      badge.textContent = open;
+      badge.hidden = !open;
+    }
+    if (!items.length) {
+      wrap.innerHTML = '<p class="empty">' + (schedLoading ? '读取中…'
+        : '还没有识别到最近 36 小时的「日程表」贴文。也可以展开下面自己贴文字拆条。') + '</p>';
+      return;
+    }
+    var today = schedToday();
+    wrap.innerHTML = items.map(function (it, idx) {
+      var rows = schedParseLines((it.lines || []).join('\n'), it.day || today);
+      var done = schedDone[String(it.mid)];
+      var expired = it.day && it.day < today;
+      var notes = [];
+      if (done) notes.push('已写入 ' + done.count + ' 条 · ' + fmtTime(done.at));
+      if (expired) notes.push('日程日期已过，写进去按这天显示');
+      return '<div class="sb-item">' +
+        '<img class="sb-img" src="' + esc(it.pic || '') + '" alt="" referrerpolicy="no-referrer" data-sched-idx="' + idx + '" />' +
+        '<div class="sb-main">' +
+          '<div class="sb-title">' + esc(it.day || '未标日期') + ' · ' + esc(SCHED_ACCOUNT_LABELS[it.account] || it.account || '官博') +
+          ' · 识别 ' + (it.lines || []).length + ' 行</div>' +
+          '<div class="sb-meta">置信 ' + esc(String(it.conf == null ? '-' : it.conf)) + ' · 识别于 ' + esc(fmtTime(it.ocr_iso)) +
+          (notes.length ? ' · ' + esc(notes.join(' · ')) : '') +
+          (it.url ? ' · <a href="' + esc(it.url) + '" target="_blank" rel="noopener">看原博</a>' : '') + '</div>' +
+          '<div class="sb-lines">' + esc((it.lines || []).join('\n')) + '</div>' +
+          (done ? '' : '<div class="sb-act"><button type="button" class="ghost" data-sched-preview="' + idx + '">预览拆条（' + rows.length + ' 条）</button></div>') +
+          '<div id="schedPrev-' + idx + '"></div>' +
+        '</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(wrap.querySelectorAll('img.sb-img'), function (im) {
+      im.addEventListener('error', function () { schedImgFallback(im); });
+    });
+    Array.prototype.forEach.call(wrap.querySelectorAll('[data-sched-preview]'), function (btn) {
+      btn.addEventListener('click', function () {
+        var idx = Number(btn.getAttribute('data-sched-preview'));
+        var it = items[idx];
+        if (!it) return;
+        schedShowPreview($('schedPrev-' + idx), schedParseLines((it.lines || []).join('\n'), it.day || schedToday()), it);
+        btn.hidden = true;
+      });
+    });
+  }
+
+  function initSchedPanel() {
+    var paste = $('schedPaste');
+    var parse = $('schedParse');
+    var clear = $('schedClear');
+    if (parse && paste) {
+      parse.addEventListener('click', function () {
+        var day = schedDayFromText(paste.value) || schedToday();
+        var rows = schedParseLines(paste.value, day);
+        schedShowPreview($('schedManualPreview'), rows, { mid: 'manual', day: day, pic: '', url: '' });
+        setMsg('schedMsg', rows.length ? 'ok' : 'err', rows.length ? '认到 ' + rows.length + ' 条，核对后再点写入。' : '没认到带时间的行。');
+      });
+    }
+    if (clear && paste) {
+      clear.addEventListener('click', function () {
+        paste.value = '';
+        var host = $('schedManualPreview');
+        if (host) { host.innerHTML = ''; host.__schedRows = null; }
+        setMsg('schedMsg', '', '');
+      });
+    }
   }
 
   function toggleTask(id) {
@@ -2337,6 +2640,11 @@
     var list = $('taskList');
     var tag = $('taskTag');
     var allRows = state.tasks || [];
+    var segN = $('segTaskN');
+    if (segN) {
+      segN.textContent = allRows.length;
+      segN.hidden = !allRows.length;
+    }
     var groupFilter = typeof state.taskGroupFilter === 'string' ? state.taskGroupFilter : 'all';
     if (state.tasksLoaded && !state.tasksError && groupFilter !== 'all' && taskGroupList(allRows).indexOf(groupFilter) < 0) {
       groupFilter = 'all';
@@ -4612,7 +4920,12 @@
 
     $('ovRefresh').addEventListener('click', function () { loadOverview(true); });
     $('taskNew').addEventListener('click', openTaskForm);
-    $('taskCancel').addEventListener('click', resetTaskForm);
+    $('taskCancel').addEventListener('click', function () { resetTaskForm(); setTaskSeg('list'); });
+    Array.prototype.forEach.call(document.querySelectorAll('#taskSeg .seg-btn'), function (btn) {
+      btn.addEventListener('click', function () { setTaskSeg(btn.getAttribute('data-seg')); });
+    });
+    initSchedPanel();
+    setTaskSeg('new');
     $('taskRefresh').addEventListener('click', function () { loadTasks(true); });
     $('taskFilter').addEventListener('change', function () {
       state.taskFilter = $('taskFilter').value || 'all';
