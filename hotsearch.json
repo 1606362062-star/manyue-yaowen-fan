@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T12:25:26.951Z",
+    "checked_at": "2026-12-31T12:35:22.482Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2026-12-31T12:15:40.811Z",
+    "previous_checked_at": "2026-12-31T12:25:26.951Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 3028783,
+      "hot": 2537127,
       "label": "热",
       "category": "国内时政",
       "onboard_time": 1798709543,
@@ -25,7 +25,7 @@
     {
       "rank": 2,
       "word": "湖南卫视跨年演唱会",
-      "hot": 2878374,
+      "hot": 2473527,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798716261,
@@ -36,7 +36,7 @@
     {
       "rank": 3,
       "word": "带上2026的底气奔向2027",
-      "hot": 2397624,
+      "hot": 2142528,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798700423,
@@ -47,7 +47,7 @@
     {
       "rank": 4,
       "word": "祝大家三阳开泰四时呈祥",
-      "hot": 2273088,
+      "hot": 2105265,
       "label": "新",
       "category": "国内时政",
       "onboard_time": 1798717222,
@@ -58,7 +58,7 @@
     {
       "rank": 5,
       "word": "央视跨晚节目单堪比春晚",
-      "hot": 2201569,
+      "hot": 2082450,
       "label": "热",
       "category": "综艺",
       "onboard_time": 1798713081,
@@ -69,18 +69,18 @@
     {
       "rank": 6,
       "word": "王俊凯飞碟从天而降",
-      "hot": 1787274,
+      "hot": 1349604,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798719564,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E9%A3%9E%E7%A2%9F%E4%BB%8E%E5%A4%A9%E8%80%8C%E9%99%8D%23"
     },
     {
       "rank": 7,
       "word": "跨年文案",
-      "hot": 1765312,
+      "hot": 517250,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798710982,
@@ -91,62 +91,73 @@
     {
       "rank": 8,
       "word": "跨年节目单",
-      "hot": 1758460,
+      "hot": 516642,
       "label": "沸",
       "category": "综艺",
       "onboard_time": 1798697782,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
     },
     {
       "rank": 9,
-      "word": "新年贺词全文",
-      "hot": 1582738,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798716562,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23"
-    },
-    {
-      "rank": 10,
       "word": "王腾称明年手机价格难以想象",
-      "hot": 1570619,
+      "hot": 507661,
       "label": "新",
       "category": "互联网",
       "onboard_time": 1798717462,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%85%BE%E7%A7%B0%E6%98%8E%E5%B9%B4%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E9%9A%BE%E4%BB%A5%E6%83%B3%E8%B1%A1%23"
     },
     {
-      "rank": 11,
-      "word": "江苏卫视跨年",
-      "hot": 1561681,
+      "rank": 10,
+      "word": "新年贺词全文",
+      "hot": 507501,
       "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798716202,
-      "rank_delta": -3,
+      "category": "国内时政",
+      "onboard_time": 1798716562,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "word": "湖南跨年开场 赢很大",
-      "hot": 1310733,
+      "hot": 507155,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798719144,
-      "rank_delta": 2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BC%80%E5%9C%BA%20%E8%B5%A2%E5%BE%88%E5%A4%A7%23"
     },
     {
+      "rank": 12,
+      "word": "江苏卫视跨年",
+      "hot": 506893,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798716202,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%23"
+    },
+    {
       "rank": 13,
+      "word": "苏醒晒和厉娜许飞合照",
+      "hot": 506569,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798719864,
+      "rank_delta": 10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E6%99%92%E5%92%8C%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E5%90%88%E7%85%A7%23"
+    },
+    {
+      "rank": 14,
       "word": "东方卫视跨年",
-      "hot": 1139881,
+      "hot": 506164,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798716503,
@@ -155,20 +166,9 @@
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%23"
     },
     {
-      "rank": 14,
-      "word": "明星红包",
-      "hot": 1035042,
-      "label": "热",
-      "category": "艺人",
-      "onboard_time": 1798711043,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E7%BA%A2%E5%8C%85%23"
-    },
-    {
       "rank": 15,
       "word": "特朗普禁止中国汽车进入美国市场",
-      "hot": 899510,
+      "hot": 505879,
       "label": "",
       "category": "国际时政,互联网",
       "onboard_time": 1798706362,
@@ -178,690 +178,690 @@
     },
     {
       "rank": 16,
-      "word": "B站跨年晚会",
-      "hot": 816316,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798717521,
-      "rank_delta": -3,
+      "word": "明星红包",
+      "hot": 505817,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798711043,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E7%BA%A2%E5%8C%85%23"
     },
     {
       "rank": 17,
-      "word": "苏醒文案",
-      "hot": 803389,
+      "word": "湖南卫视 画质好糊",
+      "hot": 505314,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798719683,
+      "category": "综艺",
+      "onboard_time": 1798719926,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E6%96%87%E6%A1%88%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%20%E7%94%BB%E8%B4%A8%E5%A5%BD%E7%B3%8A%23"
     },
     {
       "rank": 18,
-      "word": "新闻联播",
-      "hot": 800081,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798717281,
-      "rank_delta": 9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD%23"
-    },
-    {
-      "rank": 19,
       "word": "我国关键核心技术接连突破",
-      "hot": 741098,
+      "hot": 505177,
       "label": "新",
       "category": "国内时政,互联网",
       "onboard_time": 1798718064,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E5%85%B3%E9%94%AE%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF%E6%8E%A5%E8%BF%9E%E7%AA%81%E7%A0%B4%23"
     },
     {
+      "rank": 19,
+      "word": "AI沪上阿姨在京东JoyAI发奶茶",
+      "hot": 504680,
+      "label": "新",
+      "category": "互联网",
+      "onboard_time": 1798719383,
+      "rank_delta": 13,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23AI%E6%B2%AA%E4%B8%8A%E9%98%BF%E5%A7%A8%E5%9C%A8%E4%BA%AC%E4%B8%9CJoyAI%E5%8F%91%E5%A5%B6%E8%8C%B6%23"
+    },
+    {
       "rank": 20,
+      "word": "新闻联播",
+      "hot": 504455,
+      "label": "新",
+      "category": "国内时政",
+      "onboard_time": 1798717281,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD%23"
+    },
+    {
+      "rank": 21,
+      "word": "祝大家福气满满喜气洋洋",
+      "hot": 504108,
+      "label": "新",
+      "category": "国内时政",
+      "onboard_time": 1798720224,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E5%A4%A7%E5%AE%B6%E7%A6%8F%E6%B0%94%E6%BB%A1%E6%BB%A1%E5%96%9C%E6%B0%94%E6%B4%8B%E6%B4%8B%23"
+    },
+    {
+      "rank": 22,
+      "word": "苏醒文案",
+      "hot": 503950,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798719683,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E6%96%87%E6%A1%88%23"
+    },
+    {
+      "rank": 23,
+      "word": "B站跨年晚会",
+      "hot": 503566,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798717521,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
+    },
+    {
+      "rank": 24,
       "word": "Claude帮退33397元机票",
-      "hot": 714671,
+      "hot": 503393,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798712361,
-      "rank_delta": 0,
+      "rank_delta": -4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8%23"
     },
     {
-      "rank": 21,
-      "word": "2027新年贺词金句",
-      "hot": 686579,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798718843,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%23"
-    },
-    {
-      "rank": 22,
-      "word": "湖南卫视跨年节目单",
-      "hot": 649633,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798698442,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
-    },
-    {
-      "rank": 23,
-      "word": "苏醒晒和厉娜许飞合照",
-      "hot": 645599,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798719864,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E6%99%92%E5%92%8C%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E5%90%88%E7%85%A7%23"
-    },
-    {
-      "rank": 24,
-      "word": "41岁男子回应要当外公了",
-      "hot": 620005,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798706122,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81%E7%94%B7%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A6%81%E5%BD%93%E5%A4%96%E5%85%AC%E4%BA%86%23"
-    },
-    {
       "rank": 25,
-      "word": "浙江卫视跨年",
-      "hot": 610242,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798716321,
-      "rank_delta": -9,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%23"
-    },
-    {
-      "rank": 26,
       "word": "豆包出卖王星越",
-      "hot": 556602,
+      "hot": 502939,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798716862,
-      "rank_delta": -3,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%87%BA%E5%8D%96%E7%8E%8B%E6%98%9F%E8%B6%8A%23"
     },
     {
-      "rank": 27,
-      "word": "赵丽颖 浪琴",
-      "hot": 553794,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798697422,
-      "rank_delta": -10,
+      "rank": 26,
+      "word": "浙江卫视跨年",
+      "hot": 502787,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798716321,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%20%E6%B5%AA%E7%90%B4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%23"
+    },
+    {
+      "rank": 27,
+      "word": "肖战跨年封面站位稳居C位",
+      "hot": 489599,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798720285,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%B7%A8%E5%B9%B4%E5%B0%81%E9%9D%A2%E7%AB%99%E4%BD%8D%E7%A8%B3%E5%B1%85C%E4%BD%8D%23"
     },
     {
       "rank": 28,
+      "word": "明天开始就是10后的天下了",
+      "hot": 488719,
+      "label": "新",
+      "category": "幽默",
+      "onboard_time": 1798719144,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86%23"
+    },
+    {
+      "rank": 29,
       "word": "医院规培生电梯内遭患者家属殴打",
-      "hot": 503446,
+      "hot": 486771,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798717943,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E9%99%A2%E8%A7%84%E5%9F%B9%E7%94%9F%E7%94%B5%E6%A2%AF%E5%86%85%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E6%AE%B4%E6%89%93%23"
     },
     {
-      "rank": 29,
-      "word": "明天开始就是10后的天下了",
-      "hot": 493100,
-      "label": "新",
-      "category": "幽默",
-      "onboard_time": 1798719144,
+      "rank": 30,
+      "word": "A股2026年收官日超4700股上涨",
+      "hot": 485209,
+      "label": "",
+      "category": "财经",
+      "onboard_time": 1798712842,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%B0%B1%E6%98%AF10%E5%90%8E%E7%9A%84%E5%A4%A9%E4%B8%8B%E4%BA%86%23"
-    },
-    {
-      "rank": 30,
-      "word": "央视跨年晚会",
-      "hot": 483161,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798716862,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A12026%E5%B9%B4%E6%94%B6%E5%AE%98%E6%97%A5%E8%B6%854700%E8%82%A1%E4%B8%8A%E6%B6%A8%23"
     },
     {
       "rank": 31,
       "word": "白小纯只要去AG直接王朝了",
-      "hot": 481673,
+      "hot": 484890,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798716681,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%AA%E8%A6%81%E5%8E%BBAG%E7%9B%B4%E6%8E%A5%E7%8E%8B%E6%9C%9D%E4%BA%86%23"
     },
     {
       "rank": 32,
-      "word": "AI沪上阿姨在京东JoyAI发奶茶",
-      "hot": 480542,
-      "label": "新",
-      "category": "互联网",
-      "onboard_time": 1798719383,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23AI%E6%B2%AA%E4%B8%8A%E9%98%BF%E5%A7%A8%E5%9C%A8%E4%BA%AC%E4%B8%9CJoyAI%E5%8F%91%E5%A5%B6%E8%8C%B6%23"
+      "word": "赵丽颖 浪琴",
+      "hot": 483416,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798697422,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%20%E6%B5%AA%E7%90%B4%23"
     },
     {
       "rank": 33,
-      "word": "醒醒 奥数",
-      "hot": 479929,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798708162,
-      "rank_delta": -12,
+      "word": "央视跨年晚会",
+      "hot": 470392,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798716862,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%86%92%E9%86%92%20%E5%A5%A5%E6%95%B0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
     },
     {
       "rank": 34,
-      "word": "让中华文化在守正创新中光彩熠熠",
-      "hot": 477062,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798719564,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A9%E4%B8%AD%E5%8D%8E%E6%96%87%E5%8C%96%E5%9C%A8%E5%AE%88%E6%AD%A3%E5%88%9B%E6%96%B0%E4%B8%AD%E5%85%89%E5%BD%A9%E7%86%A0%E7%86%A0%23"
-    },
-    {
-      "rank": 35,
-      "word": "霍启山手提四个袋子也要和娜然牵手",
-      "hot": 476829,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798709841,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E6%89%8B%E6%8F%90%E5%9B%9B%E4%B8%AA%E8%A2%8B%E5%AD%90%E4%B9%9F%E8%A6%81%E5%92%8C%E5%A8%9C%E7%84%B6%E7%89%B5%E6%89%8B%23"
-    },
-    {
-      "rank": 36,
-      "word": "跨年晚会",
-      "hot": 450087,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798716923,
-      "rank_delta": -5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%23"
-    },
-    {
-      "rank": 37,
-      "word": "央视跨年节目单",
-      "hot": 423753,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798711222,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
-    },
-    {
-      "rank": 38,
-      "word": "江苏卫视跨年王俊凯开场",
-      "hot": 308575,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798719744,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%BC%80%E5%9C%BA%23"
-    },
-    {
-      "rank": 39,
-      "word": "越来越多外国友人喜欢中式美学",
-      "hot": 297894,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798719445,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%A4%96%E5%9B%BD%E5%8F%8B%E4%BA%BA%E5%96%9C%E6%AC%A2%E4%B8%AD%E5%BC%8F%E7%BE%8E%E5%AD%A6%23"
-    },
-    {
-      "rank": 40,
-      "word": "B站跨年又给春晚保送生了",
-      "hot": 290854,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798719744,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E5%B9%B4%E5%8F%88%E7%BB%99%E6%98%A5%E6%99%9A%E4%BF%9D%E9%80%81%E7%94%9F%E4%BA%86%23"
-    },
-    {
-      "rank": 41,
-      "word": "美顺与长生护妻咬耳赔50万",
-      "hot": 289525,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798718963,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E6%8A%A4%E5%A6%BB%E5%92%AC%E8%80%B3%E8%B5%9450%E4%B8%87%23"
-    },
-    {
-      "rank": 42,
-      "word": "东方卫视跨年晚会节目单",
-      "hot": 288748,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798711043,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95%23"
-    },
-    {
-      "rank": 43,
-      "word": "肖战跨年封面大C位",
-      "hot": 270673,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798703242,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%B7%A8%E5%B9%B4%E5%B0%81%E9%9D%A2%E5%A4%A7C%E4%BD%8D%23"
-    },
-    {
-      "rank": 44,
-      "word": "白小纯青稚陪看",
-      "hot": 262551,
-      "label": "",
-      "category": "综艺,电竞",
-      "onboard_time": 1798705761,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E9%99%AA%E7%9C%8B%23"
-    },
-    {
-      "rank": 45,
-      "word": "县委书记的爱好不能变成全县KPI",
-      "hot": 240268,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798709422,
-      "rank_delta": -17,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E4%B8%8D%E8%83%BD%E5%8F%98%E6%88%90%E5%85%A8%E5%8E%BFKPI%23"
-    },
-    {
-      "rank": 46,
-      "word": "峰哥晒69万年账单称自己只花5万",
-      "hot": 239757,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798710501,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B3%B0%E5%93%A5%E6%99%9269%E4%B8%87%E5%B9%B4%E8%B4%A6%E5%8D%95%E7%A7%B0%E8%87%AA%E5%B7%B1%E5%8F%AA%E8%8A%B15%E4%B8%87%23"
-    },
-    {
-      "rank": 47,
       "word": "以色列新总理被迫住酒店",
-      "hot": 234303,
+      "hot": 469849,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798710320,
-      "rank_delta": -17,
+      "rank_delta": 13,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E8%A2%AB%E8%BF%AB%E4%BD%8F%E9%85%92%E5%BA%97%23"
     },
     {
-      "rank": 48,
-      "word": "前额叶很多人35岁开始衰退了",
-      "hot": 231743,
+      "rank": 35,
+      "word": "醒醒 奥数",
+      "hot": 469715,
       "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798704080,
-      "rank_delta": -10,
+      "category": "艺人",
+      "onboard_time": 1798708162,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E9%A2%9D%E5%8F%B6%E5%BE%88%E5%A4%9A%E4%BA%BA35%E5%B2%81%E5%BC%80%E5%A7%8B%E8%A1%B0%E9%80%80%E4%BA%86%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%86%92%E9%86%92%20%E5%A5%A5%E6%95%B0%23"
     },
     {
-      "rank": 49,
+      "rank": 36,
+      "word": "霍启山手提四个袋子也要和娜然牵手",
+      "hot": 431874,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798709841,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E6%89%8B%E6%8F%90%E5%9B%9B%E4%B8%AA%E8%A2%8B%E5%AD%90%E4%B9%9F%E8%A6%81%E5%92%8C%E5%A8%9C%E7%84%B6%E7%89%B5%E6%89%8B%23"
+    },
+    {
+      "rank": 37,
+      "word": "湖南卫视跨年节目单",
+      "hot": 429742,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798698442,
+      "rank_delta": -15,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+    },
+    {
+      "rank": 38,
+      "word": "王俊凯现场换衣服",
+      "hot": 322173,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798720464,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E7%8E%B0%E5%9C%BA%E6%8D%A2%E8%A1%A3%E6%9C%8D%23"
+    },
+    {
+      "rank": 39,
+      "word": "希望更多台湾同胞参与祖国统一大业",
+      "hot": 321484,
+      "label": "新",
+      "category": "国内时政",
+      "onboard_time": 1798717642,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B8%8C%E6%9C%9B%E6%9B%B4%E5%A4%9A%E5%8F%B0%E6%B9%BE%E5%90%8C%E8%83%9E%E5%8F%82%E4%B8%8E%E7%A5%96%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%A4%A7%E4%B8%9A%23"
+    },
+    {
+      "rank": 40,
+      "word": "B站跨年又给春晚保送生了",
+      "hot": 309806,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798719744,
+      "rank_delta": 0,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23B%E7%AB%99%E8%B7%A8%E5%B9%B4%E5%8F%88%E7%BB%99%E6%98%A5%E6%99%9A%E4%BF%9D%E9%80%81%E7%94%9F%E4%BA%86%23"
+    },
+    {
+      "rank": 41,
+      "word": "马嘉祺问新剧观后感",
+      "hot": 301388,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798720163,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%98%89%E7%A5%BA%E9%97%AE%E6%96%B0%E5%89%A7%E8%A7%82%E5%90%8E%E6%84%9F%23"
+    },
+    {
+      "rank": 42,
+      "word": "县委书记的爱好不能变成全县KPI",
+      "hot": 297881,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798709422,
+      "rank_delta": 3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E4%B8%8D%E8%83%BD%E5%8F%98%E6%88%90%E5%85%A8%E5%8E%BFKPI%23"
+    },
+    {
+      "rank": 43,
+      "word": "杨紫东方跨年晚会工作室出图",
+      "hot": 293305,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798720224,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%87%BA%E5%9B%BE%23"
+    },
+    {
+      "rank": 44,
+      "word": "央视跨年节目单",
+      "hot": 292617,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798711222,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+    },
+    {
+      "rank": 45,
       "word": "为什么跨年大家都发朋友圈",
-      "hot": 226488,
+      "hot": 292105,
       "label": "新",
       "category": "情感",
       "onboard_time": 1798719324,
-      "rank_delta": 0,
+      "rank_delta": 4,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B7%A8%E5%B9%B4%E5%A4%A7%E5%AE%B6%E9%83%BD%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%23"
     },
     {
-      "rank": 50,
-      "word": "A股再现27亿天价离婚",
-      "hot": 221331,
+      "rank": 46,
+      "word": "41岁男子回应要当外公了",
+      "hot": 290354,
       "label": "",
-      "category": "财经",
-      "onboard_time": 1798701561,
-      "rank_delta": 0,
+      "category": "民生新闻",
+      "onboard_time": 1798706122,
+      "rank_delta": -22,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%86%8D%E7%8E%B027%E4%BA%BF%E5%A4%A9%E4%BB%B7%E7%A6%BB%E5%A9%9A%23"
+      "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81%E7%94%B7%E5%AD%90%E5%9B%9E%E5%BA%94%E8%A6%81%E5%BD%93%E5%A4%96%E5%85%AC%E4%BA%86%23"
+    },
+    {
+      "rank": 47,
+      "word": "DRGTCG状态",
+      "hot": 289486,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798719084,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23DRGTCG%E7%8A%B6%E6%80%81%23"
+    },
+    {
+      "rank": 48,
+      "word": "峰哥晒69万年账单称自己只花5万",
+      "hot": 288781,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798710501,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B3%B0%E5%93%A5%E6%99%9269%E4%B8%87%E5%B9%B4%E8%B4%A6%E5%8D%95%E7%A7%B0%E8%87%AA%E5%B7%B1%E5%8F%AA%E8%8A%B15%E4%B8%87%23"
+    },
+    {
+      "rank": 49,
+      "word": "前额叶很多人35岁开始衰退了",
+      "hot": 287468,
+      "label": "",
+      "category": "健康医疗",
+      "onboard_time": 1798704080,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E9%A2%9D%E5%8F%B6%E5%BE%88%E5%A4%9A%E4%BA%BA35%E5%B2%81%E5%BC%80%E5%A7%8B%E8%A1%B0%E9%80%80%E4%BA%86%23"
+    },
+    {
+      "rank": 50,
+      "word": "白小纯还带领域拿过冠军",
+      "hot": 286596,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798717102,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%98%E5%B8%A6%E9%A2%86%E5%9F%9F%E6%8B%BF%E8%BF%87%E5%86%A0%E5%86%9B%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 3028783,
+      "hot": 2537127,
       "label": "热"
     },
     {
       "rank": 2,
       "word": "湖南卫视跨年演唱会",
-      "hot": 2878374,
+      "hot": 2473527,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "带上2026的底气奔向2027",
-      "hot": 2397624,
+      "hot": 2142528,
       "label": ""
     },
     {
       "rank": 4,
       "word": "祝大家三阳开泰四时呈祥",
-      "hot": 2273088,
+      "hot": 2105265,
       "label": "新"
     },
     {
       "rank": 5,
       "word": "央视跨晚节目单堪比春晚",
-      "hot": 2201569,
+      "hot": 2082450,
       "label": "热"
     },
     {
       "rank": 6,
       "word": "王俊凯飞碟从天而降",
-      "hot": 1787274,
+      "hot": 1349604,
       "label": "新"
     },
     {
       "rank": 7,
       "word": "跨年文案",
-      "hot": 1765312,
+      "hot": 517250,
       "label": ""
     },
     {
       "rank": 8,
       "word": "跨年节目单",
-      "hot": 1758460,
+      "hot": 516642,
       "label": "沸"
     },
     {
       "rank": 9,
-      "word": "新年贺词全文",
-      "hot": 1582738,
+      "word": "王腾称明年手机价格难以想象",
+      "hot": 507661,
       "label": "新"
     },
     {
       "rank": 10,
-      "word": "王腾称明年手机价格难以想象",
-      "hot": 1570619,
+      "word": "新年贺词全文",
+      "hot": 507501,
       "label": "新"
     },
     {
       "rank": 11,
-      "word": "江苏卫视跨年",
-      "hot": 1561681,
+      "word": "湖南跨年开场 赢很大",
+      "hot": 507155,
       "label": "新"
     },
     {
       "rank": 12,
-      "word": "湖南跨年开场 赢很大",
-      "hot": 1310733,
+      "word": "江苏卫视跨年",
+      "hot": 506893,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "东方卫视跨年",
-      "hot": 1139881,
+      "word": "苏醒晒和厉娜许飞合照",
+      "hot": 506569,
       "label": "新"
     },
     {
       "rank": 14,
-      "word": "明星红包",
-      "hot": 1035042,
-      "label": "热"
+      "word": "东方卫视跨年",
+      "hot": 506164,
+      "label": "新"
     },
     {
       "rank": 15,
       "word": "特朗普禁止中国汽车进入美国市场",
-      "hot": 899510,
+      "hot": 505879,
       "label": ""
     },
     {
       "rank": 16,
-      "word": "B站跨年晚会",
-      "hot": 816316,
-      "label": "新"
+      "word": "明星红包",
+      "hot": 505817,
+      "label": ""
     },
     {
       "rank": 17,
-      "word": "苏醒文案",
-      "hot": 803389,
+      "word": "湖南卫视 画质好糊",
+      "hot": 505314,
       "label": "新"
     },
     {
       "rank": 18,
-      "word": "新闻联播",
-      "hot": 800081,
+      "word": "我国关键核心技术接连突破",
+      "hot": 505177,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "我国关键核心技术接连突破",
-      "hot": 741098,
+      "word": "AI沪上阿姨在京东JoyAI发奶茶",
+      "hot": 504680,
       "label": "新"
     },
     {
       "rank": 20,
-      "word": "Claude帮退33397元机票",
-      "hot": 714671,
-      "label": ""
+      "word": "新闻联播",
+      "hot": 504455,
+      "label": "新"
     },
     {
       "rank": 21,
-      "word": "2027新年贺词金句",
-      "hot": 686579,
+      "word": "祝大家福气满满喜气洋洋",
+      "hot": 504108,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "湖南卫视跨年节目单",
-      "hot": 649633,
-      "label": ""
+      "word": "苏醒文案",
+      "hot": 503950,
+      "label": "新"
     },
     {
       "rank": 23,
-      "word": "苏醒晒和厉娜许飞合照",
-      "hot": 645599,
+      "word": "B站跨年晚会",
+      "hot": 503566,
       "label": "新"
     },
     {
       "rank": 24,
-      "word": "41岁男子回应要当外公了",
-      "hot": 620005,
+      "word": "Claude帮退33397元机票",
+      "hot": 503393,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "浙江卫视跨年",
-      "hot": 610242,
+      "word": "豆包出卖王星越",
+      "hot": 502939,
       "label": "新"
     },
     {
       "rank": 26,
-      "word": "豆包出卖王星越",
-      "hot": 556602,
+      "word": "浙江卫视跨年",
+      "hot": 502787,
       "label": "新"
     },
     {
       "rank": 27,
-      "word": "赵丽颖 浪琴",
-      "hot": 553794,
-      "label": ""
+      "word": "肖战跨年封面站位稳居C位",
+      "hot": 489599,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "医院规培生电梯内遭患者家属殴打",
-      "hot": 503446,
+      "word": "明天开始就是10后的天下了",
+      "hot": 488719,
       "label": "新"
     },
     {
       "rank": 29,
-      "word": "明天开始就是10后的天下了",
-      "hot": 493100,
+      "word": "医院规培生电梯内遭患者家属殴打",
+      "hot": 486771,
       "label": "新"
     },
     {
       "rank": 30,
-      "word": "央视跨年晚会",
-      "hot": 483161,
-      "label": "新"
+      "word": "A股2026年收官日超4700股上涨",
+      "hot": 485209,
+      "label": ""
     },
     {
       "rank": 31,
       "word": "白小纯只要去AG直接王朝了",
-      "hot": 481673,
+      "hot": 484890,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "AI沪上阿姨在京东JoyAI发奶茶",
-      "hot": 480542,
-      "label": "新"
-    },
-    {
-      "rank": 33,
-      "word": "醒醒 奥数",
-      "hot": 479929,
+      "word": "赵丽颖 浪琴",
+      "hot": 483416,
       "label": ""
     },
     {
-      "rank": 34,
-      "word": "让中华文化在守正创新中光彩熠熠",
-      "hot": 477062,
+      "rank": 33,
+      "word": "央视跨年晚会",
+      "hot": 470392,
       "label": "新"
     },
     {
+      "rank": 34,
+      "word": "以色列新总理被迫住酒店",
+      "hot": 469849,
+      "label": ""
+    },
+    {
       "rank": 35,
-      "word": "霍启山手提四个袋子也要和娜然牵手",
-      "hot": 476829,
+      "word": "醒醒 奥数",
+      "hot": 469715,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "跨年晚会",
-      "hot": 450087,
-      "label": "新"
+      "word": "霍启山手提四个袋子也要和娜然牵手",
+      "hot": 431874,
+      "label": ""
     },
     {
       "rank": 37,
-      "word": "央视跨年节目单",
-      "hot": 423753,
+      "word": "湖南卫视跨年节目单",
+      "hot": 429742,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "江苏卫视跨年王俊凯开场",
-      "hot": 308575,
+      "word": "王俊凯现场换衣服",
+      "hot": 322173,
       "label": "新"
     },
     {
       "rank": 39,
-      "word": "越来越多外国友人喜欢中式美学",
-      "hot": 297894,
+      "word": "希望更多台湾同胞参与祖国统一大业",
+      "hot": 321484,
       "label": "新"
     },
     {
       "rank": 40,
       "word": "B站跨年又给春晚保送生了",
-      "hot": 290854,
+      "hot": 309806,
       "label": "新"
     },
     {
       "rank": 41,
-      "word": "美顺与长生护妻咬耳赔50万",
-      "hot": 289525,
+      "word": "马嘉祺问新剧观后感",
+      "hot": 301388,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "东方卫视跨年晚会节目单",
-      "hot": 288748,
+      "word": "县委书记的爱好不能变成全县KPI",
+      "hot": 297881,
       "label": ""
     },
     {
       "rank": 43,
-      "word": "肖战跨年封面大C位",
-      "hot": 270673,
-      "label": ""
+      "word": "杨紫东方跨年晚会工作室出图",
+      "hot": 293305,
+      "label": "新"
     },
     {
       "rank": 44,
-      "word": "白小纯青稚陪看",
-      "hot": 262551,
+      "word": "央视跨年节目单",
+      "hot": 292617,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "县委书记的爱好不能变成全县KPI",
-      "hot": 240268,
-      "label": ""
+      "word": "为什么跨年大家都发朋友圈",
+      "hot": 292105,
+      "label": "新"
     },
     {
       "rank": 46,
-      "word": "峰哥晒69万年账单称自己只花5万",
-      "hot": 239757,
+      "word": "41岁男子回应要当外公了",
+      "hot": 290354,
       "label": ""
     },
     {
       "rank": 47,
-      "word": "以色列新总理被迫住酒店",
-      "hot": 234303,
-      "label": ""
+      "word": "DRGTCG状态",
+      "hot": 289486,
+      "label": "新"
     },
     {
       "rank": 48,
-      "word": "前额叶很多人35岁开始衰退了",
-      "hot": 231743,
+      "word": "峰哥晒69万年账单称自己只花5万",
+      "hot": 288781,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "为什么跨年大家都发朋友圈",
-      "hot": 226488,
-      "label": "新"
+      "word": "前额叶很多人35岁开始衰退了",
+      "hot": 287468,
+      "label": ""
     },
     {
       "rank": 50,
-      "word": "A股再现27亿天价离婚",
-      "hot": 221331,
-      "label": ""
+      "word": "白小纯还带领域拿过冠军",
+      "hot": 286596,
+      "label": "新"
     }
   ]
 }
