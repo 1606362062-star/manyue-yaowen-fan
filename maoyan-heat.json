@@ -1,11 +1,11 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T23:56:38.742Z",
+    "checked_at": "2027-01-01T00:01:20.684Z",
     "source": "猫眼专业版",
     "source_url": "https://piaofang.maoyan.com/dashboard/web-heat",
     "board": "综艺网播热度",
     "date": "2027-01-01",
-    "update_time": "07:56",
+    "update_time": "08:01",
     "status": "ok",
     "total": 10
   },
@@ -14,84 +14,80 @@
       "rank": 1,
       "name": "向野的我们",
       "platform": "优酷独播",
-      "release": "上线6天",
-      "heat": 9835.85
+      "release": "上线7天",
+      "heat": 2613.28
     },
     {
       "rank": 2,
       "name": "一年一度笑声大会",
       "platform": "爱奇艺独播",
-      "release": "上线7天",
-      "heat": 9060.98
+      "release": "上线8天",
+      "heat": 2408.59
     },
     {
       "rank": 3,
       "name": "后会友期",
       "platform": "芒果TV独播",
-      "release": "上线71天",
-      "heat": 8335.15
+      "release": "上线72天",
+      "heat": 2220.18
     },
     {
       "rank": 4,
       "name": "现在就出发 第4季",
       "platform": "腾讯视频独播",
-      "release": "上线83天",
-      "heat": 7688.85
+      "release": "上线84天",
+      "heat": 2048.14
     },
     {
       "rank": 5,
       "name": "宇宙闪烁请注意 第2季",
       "platform": "爱奇艺独播",
-      "release": "上线20天",
-      "heat": 7066.56
+      "release": "上线21天",
+      "heat": 1878.96
     },
     {
       "rank": 6,
-      "name": "爱的修学旅行 第二季",
-      "platform": "芒果TV独播",
-      "release": "上线72天",
-      "heat": 6509.89
+      "name": "喜人奇妙夜 第3季",
+      "platform": "腾讯视频独播",
+      "release": "上线22天",
+      "heat": 1725.59
     },
     {
       "rank": 7,
-      "name": "喜人奇妙夜 第3季",
-      "platform": "腾讯视频独播",
-      "release": "上线21天",
-      "heat": 5989.9
+      "name": "音乐缘计划3",
+      "platform": "爱奇艺独播",
+      "release": "上线57天",
+      "heat": 1551.7
     },
     {
       "rank": 8,
-      "name": "音乐缘计划3",
-      "platform": "爱奇艺独播",
-      "release": "上线56天",
-      "heat": 5331.08
+      "name": "今天好好吃",
+      "platform": "腾讯视频独播",
+      "release": "上线3天",
+      "heat": 1413.21
     },
     {
       "rank": 9,
-      "name": "今天好好吃",
-      "platform": "腾讯视频独播",
-      "release": "上线2天",
-      "heat": 4793.16
+      "name": "哈哈哈哈哈特别篇",
+      "platform": "多平台播放",
+      "release": "上线27天",
+      "heat": 1294.78
     },
     {
       "rank": 10,
-      "name": "哈哈哈哈哈特别篇",
-      "platform": "多平台播放",
-      "release": "上线26天",
-      "heat": 4381.25
+      "name": "请原地结婚",
+      "platform": "腾讯视频独播",
+      "release": "上线6天",
+      "heat": 1181.14
     }
   ],
   "programs": {
     "ys2": {
       "name": "宇宙闪烁请注意 第2季",
       "rank": 5,
-      "heat": null,
-      "listed": false,
+      "heat": 2587.59,
+      "listed": true,
       "history": [
-        {
-          "date": "2026-12-27",
-          "heat": 9507.6
-        },
         {
           "date": "2026-12-28",
           "heat": 9394.18
@@ -107,19 +103,19 @@
         {
           "date": "2026-12-31",
           "heat": 9749.94
+        },
+        {
+          "date": "2027-01-01",
+          "heat": 2587.59
         }
       ]
     },
     "ssbx": {
       "name": "声生不息·天涯共此时",
       "rank": null,
-      "heat": null,
-      "listed": false,
+      "heat": 2144.65,
+      "listed": true,
       "history": [
-        {
-          "date": "2026-12-27",
-          "heat": 8675.41
-        },
         {
           "date": "2026-12-28",
           "heat": 8423.03
@@ -135,6 +131,10 @@
         {
           "date": "2026-12-31",
           "heat": 8394.58
+        },
+        {
+          "date": "2027-01-01",
+          "heat": 2144.65
         }
       ]
     }
