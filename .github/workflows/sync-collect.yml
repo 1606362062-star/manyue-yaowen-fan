@@ -12,6 +12,11 @@ on:
         type: boolean
         default: false
 
+      checkin_dry:
+        description: 打卡博回填只打日志、不写库（首轮上线验证用）
+        type: boolean
+        default: true
+
 permissions:
   contents: write
   actions: write
@@ -277,6 +282,18 @@ jobs:
           node scripts/publish-supabase.mjs | tee /tmp/sb-shadow.log
           tail -1 /tmp/sb-shadow.log | sed 's/^\[supabase-shadow\] /- 影子写：/' >> "$GITHUB_STEP_SUMMARY"
           grep -c '^\[supabase-shadow\] ERR ' /tmp/sb-shadow.log | sed 's/^/- 影子写错误条数：/' >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Backfill check-in links
+        # 日程表拆出来的任务原本链向「日程原博」；到了时间节点，各文后组会另发一条打卡博。
+        # 这一步每轮采集顺带把当天任务的链接换成打卡博，用户不用每天手动补数据。
+        # 规则保守（命中不足、并列、人工改过链接的都不动），没建 service_role secret 就整步跳过，
+        # 失败也不拖垮数据提交。首轮用 checkin_dry 只打日志验匹配表。
+        if: env.SUPABASE_SERVICE_ROLE != ''
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+          CHECKIN_DRY_RUN: ${{ inputs.checkin_dry == 'true' && '1' || '' }}
+        run: node scripts/weibo-checkin-link.mjs
 
       - name: Handle admin data trigger
         if: always()
