@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T23:40:19.344Z",
+    "checked_at": "2027-01-01T23:50:21.797Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2027-01-01T23:30:20.414Z",
+    "previous_checked_at": "2027-01-01T23:40:19.344Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "美国对伊朗发动大规模空袭",
-      "hot": 1069191,
+      "hot": 1272678,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798845076,
@@ -24,19 +24,19 @@
     },
     {
       "rank": 2,
-      "word": "美顺与长生被指丑化泰国人",
-      "hot": 741151,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798846036,
-      "rank_delta": 6,
+      "word": "睡觉并非越早越好",
+      "hot": 808468,
+      "label": "",
+      "category": "健康医疗",
+      "onboard_time": 1798829715,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E8%A2%AB%E6%8C%87%E4%B8%91%E5%8C%96%E6%B3%B0%E5%9B%BD%E4%BA%BA%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD%23"
     },
     {
       "rank": 3,
       "word": "足迹2026",
-      "hot": 555140,
+      "hot": 636804,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798805181,
@@ -46,30 +46,41 @@
     },
     {
       "rank": 4,
-      "word": "贾玲隔两三天才回刘德华微信",
-      "hot": 329252,
-      "label": "热",
-      "category": "综艺",
-      "onboard_time": 1798818801,
-      "rank_delta": 0,
+      "word": "美顺与长生被指丑化泰国人",
+      "hot": 603956,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798846036,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E8%A2%AB%E6%8C%87%E4%B8%91%E5%8C%96%E6%B3%B0%E5%9B%BD%E4%BA%BA%23"
     },
     {
       "rank": 5,
-      "word": "睡觉并非越早越好",
-      "hot": 265054,
-      "label": "",
-      "category": "健康医疗",
-      "onboard_time": 1798829715,
-      "rank_delta": -3,
+      "word": "青稚主页竟然出现白小纯了",
+      "hot": 172730,
+      "label": "新",
+      "category": "电竞,综艺",
+      "onboard_time": 1798845557,
+      "rank_delta": 9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%BB%E9%A1%B5%E7%AB%9F%E7%84%B6%E5%87%BA%E7%8E%B0%E7%99%BD%E5%B0%8F%E7%BA%AF%E4%BA%86%23"
     },
     {
       "rank": 6,
+      "word": "皮卡晨50万年薪入职新景区",
+      "hot": 169924,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798817781,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA%23"
+    },
+    {
+      "rank": 7,
       "word": "3.5亿台iPhone或面临威胁",
-      "hot": 163029,
+      "hot": 148280,
       "label": "",
       "category": "数码",
       "onboard_time": 1798804761,
@@ -78,31 +89,20 @@
       "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23"
     },
     {
-      "rank": 7,
-      "word": "皮卡晨50万年薪入职新景区",
-      "hot": 161465,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798817781,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA%23"
-    },
-    {
       "rank": 8,
       "word": "美军空袭伊朗前的一幕再现",
-      "hot": 126237,
+      "hot": 136711,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798820060,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%9C%97%E5%89%8D%E7%9A%84%E4%B8%80%E5%B9%95%E5%86%8D%E7%8E%B0%23"
     },
     {
       "rank": 9,
       "word": "129万抗癌针纳入医保后患者自付10万",
-      "hot": 125415,
+      "hot": 136600,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798808060,
@@ -113,7 +113,7 @@
     {
       "rank": 10,
       "word": "第18届澳门国际电影节金莲花奖提名",
-      "hot": 123423,
+      "hot": 136028,
       "label": "",
       "category": "电影",
       "onboard_time": 1798840634,
@@ -124,7 +124,7 @@
     {
       "rank": 11,
       "word": "爸爸去哪儿杨阳洋官宣恋情",
-      "hot": 122364,
+      "hot": 135923,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798844715,
@@ -135,106 +135,106 @@
     {
       "rank": 12,
       "word": "伊朗",
-      "hot": 120778,
+      "hot": 135359,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798846457,
-      "rank_delta": null,
-      "is_new": true,
+      "rank_delta": 0,
+      "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%23"
     },
     {
       "rank": 13,
-      "word": "女子怀孕36周做一大桌菜老公夸厉害",
-      "hot": 119027,
+      "word": "贾玲隔两三天才回刘德华微信",
+      "hot": 135249,
       "label": "热",
-      "category": "民生新闻",
-      "onboard_time": 1798817661,
-      "rank_delta": -1,
+      "category": "综艺",
+      "onboard_time": 1798818801,
+      "rank_delta": -9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%80%80%E5%AD%9536%E5%91%A8%E5%81%9A%E4%B8%80%E5%A4%A7%E6%A1%8C%E8%8F%9C%E8%80%81%E5%85%AC%E5%A4%B8%E5%8E%89%E5%AE%B3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23"
     },
     {
       "rank": 14,
-      "word": "青稚主页竟然出现白小纯了",
-      "hot": 118004,
-      "label": "新",
-      "category": "电竞,综艺",
-      "onboard_time": 1798845557,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%BB%E9%A1%B5%E7%AB%9F%E7%84%B6%E5%87%BA%E7%8E%B0%E7%99%BD%E5%B0%8F%E7%BA%AF%E4%BA%86%23"
-    },
-    {
-      "rank": 15,
-      "word": "邓超昨天发疯今天拄拐",
-      "hot": 116849,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798826056,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E6%98%A8%E5%A4%A9%E5%8F%91%E7%96%AF%E4%BB%8A%E5%A4%A9%E6%8B%84%E6%8B%90%23"
-    },
-    {
-      "rank": 16,
       "word": "猴淳良",
-      "hot": 115500,
+      "hot": 134644,
       "label": "新",
       "category": "民生新闻,动漫",
       "onboard_time": 1798845736,
-      "rank_delta": 9,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%8C%B4%E6%B7%B3%E8%89%AF%23"
     },
     {
+      "rank": 15,
+      "word": "女子怀孕36周做一大桌菜老公夸厉害",
+      "hot": 134292,
+      "label": "热",
+      "category": "民生新闻",
+      "onboard_time": 1798817661,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%80%80%E5%AD%9536%E5%91%A8%E5%81%9A%E4%B8%80%E5%A4%A7%E6%A1%8C%E8%8F%9C%E8%80%81%E5%85%AC%E5%A4%B8%E5%8E%89%E5%AE%B3%23"
+    },
+    {
+      "rank": 16,
+      "word": "邓超昨天发疯今天拄拐",
+      "hot": 134216,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798826056,
+      "rank_delta": -1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E6%98%A8%E5%A4%A9%E5%8F%91%E7%96%AF%E4%BB%8A%E5%A4%A9%E6%8B%84%E6%8B%90%23"
+    },
+    {
       "rank": 17,
       "word": "周深演唱会获得吉尼斯世界纪录",
-      "hot": 106161,
+      "hot": 112941,
       "label": "",
       "category": "演出",
       "onboard_time": 1798818921,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8E%B7%E5%BE%97%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23"
     },
     {
       "rank": 18,
       "word": "春联纸卖爆了",
-      "hot": 105715,
+      "hot": 111220,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798839315,
-      "rank_delta": -5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%98%A5%E8%81%94%E7%BA%B8%E5%8D%96%E7%88%86%E4%BA%86%23"
     },
     {
       "rank": 19,
       "word": "国际油价暴涨",
-      "hot": 105602,
+      "hot": 103217,
       "label": "新",
       "category": "财经",
       "onboard_time": 1798844715,
-      "rank_delta": 10,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E6%9A%B4%E6%B6%A8%23"
     },
     {
       "rank": 20,
-      "word": "天神之眼城市领航终身免费",
-      "hot": 105327,
+      "word": "导师称论文AI感太重取消预答辩",
+      "hot": 99360,
       "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798845316,
-      "rank_delta": 0,
+      "category": "情感",
+      "onboard_time": 1798846457,
+      "rank_delta": 16,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E7%A5%9E%E4%B9%8B%E7%9C%BC%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA%E7%BB%88%E8%BA%AB%E5%85%8D%E8%B4%B9%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9%23"
     },
     {
       "rank": 21,
       "word": "2027年是双平年",
-      "hot": 105119,
+      "hot": 99106,
       "label": "",
       "category": "科学科普",
       "onboard_time": 1798812021,
@@ -244,107 +244,107 @@
     },
     {
       "rank": 22,
-      "word": "孩子黑痣1天大3圈约好手术发现是画的",
-      "hot": 104924,
+      "word": "贾玲希望王一博岳云鹏人工呼吸是假的",
+      "hot": 98485,
       "label": "新",
-      "category": "母婴育儿",
-      "onboard_time": 1798845736,
-      "rank_delta": 6,
+      "category": "综艺,艺人",
+      "onboard_time": 1798846638,
+      "rank_delta": 5,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E9%BB%91%E7%97%A31%E5%A4%A9%E5%A4%A73%E5%9C%88%E7%BA%A6%E5%A5%BD%E6%89%8B%E6%9C%AF%E5%8F%91%E7%8E%B0%E6%98%AF%E7%94%BB%E7%9A%84%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E5%B8%8C%E6%9C%9B%E7%8E%8B%E4%B8%80%E5%8D%9A%E5%B2%B3%E4%BA%91%E9%B9%8F%E4%BA%BA%E5%B7%A5%E5%91%BC%E5%90%B8%E6%98%AF%E5%81%87%E7%9A%84%23"
     },
     {
       "rank": 23,
-      "word": "张一山方声明",
-      "hot": 104716,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798803741,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E%23"
-    },
-    {
-      "rank": 24,
       "word": "低精力朋友不是不想回应你",
-      "hot": 88027,
+      "hot": 96875,
       "label": "",
       "category": "情感",
       "onboard_time": 1798813521,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BD%8E%E7%B2%BE%E5%8A%9B%E6%9C%8B%E5%8F%8B%E4%B8%8D%E6%98%AF%E4%B8%8D%E6%83%B3%E5%9B%9E%E5%BA%94%E4%BD%A0%23"
     },
     {
+      "rank": 24,
+      "word": "宝马 奔驰",
+      "hot": 94805,
+      "label": "",
+      "category": "汽车",
+      "onboard_time": 1798816340,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E9%A9%AC%20%E5%A5%94%E9%A9%B0%23"
+    },
+    {
       "rank": 25,
       "word": "肖战听labubu唱歌笑了",
-      "hot": 86899,
+      "hot": 88272,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798808241,
-      "rank_delta": -7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%90%AClabubu%E5%94%B1%E6%AD%8C%E7%AC%91%E4%BA%86%23"
     },
     {
       "rank": 26,
-      "word": "宝马 奔驰",
-      "hot": 81801,
+      "word": "张一山方声明",
+      "hot": 86429,
       "label": "",
-      "category": "汽车",
-      "onboard_time": 1798816340,
-      "rank_delta": -7,
+      "category": "艺人",
+      "onboard_time": 1798803741,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E9%A9%AC%20%E5%A5%94%E9%A9%B0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E%23"
     },
     {
       "rank": 27,
-      "word": "贾玲希望王一博岳云鹏人工呼吸是假的",
-      "hot": 66132,
+      "word": "苗苗把空地种成了可食花园",
+      "hot": 79964,
       "label": "新",
-      "category": "综艺,艺人",
-      "onboard_time": 1798846638,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E5%B8%8C%E6%9C%9B%E7%8E%8B%E4%B8%80%E5%8D%9A%E5%B2%B3%E4%BA%91%E9%B9%8F%E4%BA%BA%E5%B7%A5%E5%91%BC%E5%90%B8%E6%98%AF%E5%81%87%E7%9A%84%23"
+      "category": "艺人",
+      "onboard_time": 1798846397,
+      "rank_delta": 16,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%97%E8%8B%97%E6%8A%8A%E7%A9%BA%E5%9C%B0%E7%A7%8D%E6%88%90%E4%BA%86%E5%8F%AF%E9%A3%9F%E8%8A%B1%E5%9B%AD%23"
     },
     {
       "rank": 28,
-      "word": "曝张元英晒荞麦面照在金泰亨家里",
-      "hot": 55586,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798817661,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%BC%A0%E5%85%83%E8%8B%B1%E6%99%92%E8%8D%9E%E9%BA%A6%E9%9D%A2%E7%85%A7%E5%9C%A8%E9%87%91%E6%B3%B0%E4%BA%A8%E5%AE%B6%E9%87%8C%23"
+      "word": "跨年化妆几小时男友蹭车全泡汤",
+      "hot": 65393,
+      "label": "新",
+      "category": "幽默",
+      "onboard_time": 1798847176,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E5%8C%96%E5%A6%86%E5%87%A0%E5%B0%8F%E6%97%B6%E7%94%B7%E5%8F%8B%E8%B9%AD%E8%BD%A6%E5%85%A8%E6%B3%A1%E6%B1%A4%23"
     },
     {
       "rank": 29,
       "word": "车厘子变难吃背后真相曝光",
-      "hot": 53164,
+      "hot": 65354,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798817840,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E5%8F%98%E9%9A%BE%E5%90%83%E8%83%8C%E5%90%8E%E7%9C%9F%E7%9B%B8%E6%9B%9D%E5%85%89%23"
     },
     {
       "rank": 30,
-      "word": "苹果手机尽快升级",
-      "hot": 52992,
+      "word": "邓超瘸了",
+      "hot": 65009,
       "label": "",
-      "category": "数码",
-      "onboard_time": 1798810702,
-      "rank_delta": -4,
+      "category": "艺人",
+      "onboard_time": 1798816941,
+      "rank_delta": 8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E7%98%B8%E4%BA%86%23"
     },
     {
       "rank": 31,
       "word": "女子一眼通过模特图看出鞋子的问题",
-      "hot": 52487,
+      "hot": 63001,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798816820,
@@ -355,29 +355,29 @@
     {
       "rank": 32,
       "word": "高迪大美发朋友圈",
-      "hot": 52107,
+      "hot": 62036,
       "label": "",
       "category": "网红",
       "onboard_time": 1798818742,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E5%A4%A7%E7%BE%8E%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%23"
     },
     {
       "rank": 33,
       "word": "霍启山娜然吉隆坡逛商场",
-      "hot": 51959,
+      "hot": 61799,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798817541,
-      "rank_delta": 5,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%90%89%E9%9A%86%E5%9D%A1%E9%80%9B%E5%95%86%E5%9C%BA%23"
     },
     {
       "rank": 34,
       "word": "尚界合作模式调整",
-      "hot": 51310,
+      "hot": 60830,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798807040,
@@ -387,30 +387,41 @@
     },
     {
       "rank": 35,
-      "word": "天蚕土豆回应卖掉斗破苍穹版权",
-      "hot": 51072,
-      "label": "",
-      "category": "动漫",
-      "onboard_time": 1798807400,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83%23"
+      "word": "浓眉新闻发布会",
+      "hot": 60690,
+      "label": "新",
+      "category": "体育",
+      "onboard_time": 1798846996,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%93%E7%9C%89%E6%96%B0%E9%97%BB%E5%8F%91%E5%B8%83%E4%BC%9A%23"
     },
     {
       "rank": 36,
-      "word": "导师称论文AI感太重取消预答辩",
-      "hot": 49908,
-      "label": "新",
-      "category": "情感",
-      "onboard_time": 1798846457,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9%23"
+      "word": "曝张元英晒荞麦面照在金泰亨家里",
+      "hot": 60010,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798817661,
+      "rank_delta": -8,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%BC%A0%E5%85%83%E8%8B%B1%E6%99%92%E8%8D%9E%E9%BA%A6%E9%9D%A2%E7%85%A7%E5%9C%A8%E9%87%91%E6%B3%B0%E4%BA%A8%E5%AE%B6%E9%87%8C%23"
     },
     {
       "rank": 37,
+      "word": "苹果手机尽快升级",
+      "hot": 54664,
+      "label": "",
+      "category": "数码",
+      "onboard_time": 1798810702,
+      "rank_delta": -7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23"
+    },
+    {
+      "rank": 38,
       "word": "赵丽颖去港迪又被偶遇了",
-      "hot": 49281,
+      "hot": 52935,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798822278,
@@ -419,448 +430,437 @@
       "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%8E%BB%E6%B8%AF%E8%BF%AA%E5%8F%88%E8%A2%AB%E5%81%B6%E9%81%87%E4%BA%86%23"
     },
     {
-      "rank": 38,
-      "word": "邓超瘸了",
-      "hot": 46720,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798816941,
-      "rank_delta": -11,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E7%98%B8%E4%BA%86%23"
-    },
-    {
       "rank": 39,
-      "word": "3c",
-      "hot": 44172,
-      "label": "",
-      "category": "数码",
-      "onboard_time": 1798812203,
-      "rank_delta": -2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%233c%23"
-    },
-    {
-      "rank": 40,
-      "word": "孙颖莎新年发文",
-      "hot": 43305,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798808182,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%96%B0%E5%B9%B4%E5%8F%91%E6%96%87%23"
-    },
-    {
-      "rank": 41,
-      "word": "小S晒与妈妈合照思念大S",
-      "hot": 42531,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798816762,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8FS%E6%99%92%E4%B8%8E%E5%A6%88%E5%A6%88%E5%90%88%E7%85%A7%E6%80%9D%E5%BF%B5%E5%A4%A7S%23"
-    },
-    {
-      "rank": 42,
       "word": "长生终于发现王惊蛰喜欢美顺",
-      "hot": 41607,
+      "hot": 50492,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798845676,
-      "rank_delta": 4,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%94%9F%E7%BB%88%E4%BA%8E%E5%8F%91%E7%8E%B0%E7%8E%8B%E6%83%8A%E8%9B%B0%E5%96%9C%E6%AC%A2%E7%BE%8E%E9%A1%BA%23"
     },
     {
-      "rank": 43,
-      "word": "苗苗把空地种成了可食花园",
-      "hot": 41368,
+      "rank": 40,
+      "word": "孩子黑痣1天大3圈约好手术发现是画的",
+      "hot": 48477,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798846397,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%97%E8%8B%97%E6%8A%8A%E7%A9%BA%E5%9C%B0%E7%A7%8D%E6%88%90%E4%BA%86%E5%8F%AF%E9%A3%9F%E8%8A%B1%E5%9B%AD%23"
+      "category": "母婴育儿",
+      "onboard_time": 1798845736,
+      "rank_delta": -18,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E9%BB%91%E7%97%A31%E5%A4%A9%E5%A4%A73%E5%9C%88%E7%BA%A6%E5%A5%BD%E6%89%8B%E6%9C%AF%E5%8F%91%E7%8E%B0%E6%98%AF%E7%94%BB%E7%9A%84%23"
     },
     {
-      "rank": 44,
+      "rank": 41,
+      "word": "天蚕土豆回应卖掉斗破苍穹版权",
+      "hot": 47403,
+      "label": "",
+      "category": "动漫",
+      "onboard_time": 1798807400,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83%23"
+    },
+    {
+      "rank": 42,
+      "word": "3c",
+      "hot": 46863,
+      "label": "",
+      "category": "数码",
+      "onboard_time": 1798812203,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%233c%23"
+    },
+    {
+      "rank": 43,
       "word": "关晓彤晒王牌家族合照",
-      "hot": 40688,
+      "hot": 43022,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798821559,
-      "rank_delta": -9,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E6%99%93%E5%BD%A4%E6%99%92%E7%8E%8B%E7%89%8C%E5%AE%B6%E6%97%8F%E5%90%88%E7%85%A7%23"
     },
     {
-      "rank": 45,
-      "word": "没想到痘痘贴真的有用",
-      "hot": 38419,
-      "label": "",
-      "category": "美妆",
-      "onboard_time": 1798823118,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%83%B3%E5%88%B0%E7%97%98%E7%97%98%E8%B4%B4%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8%23"
-    },
-    {
-      "rank": 46,
+      "rank": 44,
       "word": "Angelababy不舍得捏海绵宝宝",
-      "hot": 37393,
+      "hot": 38940,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798815681,
-      "rank_delta": -5,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23Angelababy%E4%B8%8D%E8%88%8D%E5%BE%97%E6%8D%8F%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%23"
     },
     {
-      "rank": 47,
+      "rank": 45,
+      "word": "小S晒与妈妈合照思念大S",
+      "hot": 38883,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798816762,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8FS%E6%99%92%E4%B8%8E%E5%A6%88%E5%A6%88%E5%90%88%E7%85%A7%E6%80%9D%E5%BF%B5%E5%A4%A7S%23"
+    },
+    {
+      "rank": 46,
       "word": "陈都灵曾在片场安抚发脾气的经纪人",
-      "hot": 33564,
+      "hot": 37522,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798844775,
-      "rank_delta": -3,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E9%83%BD%E7%81%B5%E6%9B%BE%E5%9C%A8%E7%89%87%E5%9C%BA%E5%AE%89%E6%8A%9A%E5%8F%91%E8%84%BE%E6%B0%94%E7%9A%84%E7%BB%8F%E7%BA%AA%E4%BA%BA%23"
     },
     {
+      "rank": 47,
+      "word": "欧盟今起全面禁止进口俄液化天然气",
+      "hot": 36135,
+      "label": "新",
+      "category": "国际时政",
+      "onboard_time": 1798846217,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AC%A7%E7%9B%9F%E4%BB%8A%E8%B5%B7%E5%85%A8%E9%9D%A2%E7%A6%81%E6%AD%A2%E8%BF%9B%E5%8F%A3%E4%BF%84%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%94%23"
+    },
+    {
       "rank": 48,
-      "word": "独居搬家先搜社区居委会",
-      "hot": 32132,
-      "label": "",
-      "category": "情感",
-      "onboard_time": 1798832954,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E5%B1%85%E6%90%AC%E5%AE%B6%E5%85%88%E6%90%9C%E7%A4%BE%E5%8C%BA%E5%B1%85%E5%A7%94%E4%BC%9A%23"
-    },
-    {
-      "rank": 49,
-      "word": "国际乒联主席两次点名孙颖莎",
-      "hot": 32101,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798838954,
-      "rank_delta": -7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E9%99%85%E4%B9%92%E8%81%94%E4%B8%BB%E5%B8%AD%E4%B8%A4%E6%AC%A1%E7%82%B9%E5%90%8D%E5%AD%99%E9%A2%96%E8%8E%8E%23"
-    },
-    {
-      "rank": 50,
       "word": "金饰结束连跌集体上涨",
-      "hot": 32035,
+      "hot": 36108,
       "label": "新",
       "category": "财经",
       "onboard_time": 1798844416,
-      "rank_delta": -5,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%A5%B0%E7%BB%93%E6%9D%9F%E8%BF%9E%E8%B7%8C%E9%9B%86%E4%BD%93%E4%B8%8A%E6%B6%A8%23"
+    },
+    {
+      "rank": 49,
+      "word": "孙颖莎新年发文",
+      "hot": 35361,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798808182,
+      "rank_delta": -9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%96%B0%E5%B9%B4%E5%8F%91%E6%96%87%23"
+    },
+    {
+      "rank": 50,
+      "word": "天神之眼城市领航终身免费",
+      "hot": 35087,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798845316,
+      "rank_delta": -30,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E7%A5%9E%E4%B9%8B%E7%9C%BC%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA%E7%BB%88%E8%BA%AB%E5%85%8D%E8%B4%B9%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "美国对伊朗发动大规模空袭",
-      "hot": 1069191,
+      "hot": 1272678,
       "label": "新"
     },
     {
       "rank": 2,
-      "word": "美顺与长生被指丑化泰国人",
-      "hot": 741151,
-      "label": "新"
+      "word": "睡觉并非越早越好",
+      "hot": 808468,
+      "label": ""
     },
     {
       "rank": 3,
       "word": "足迹2026",
-      "hot": 555140,
+      "hot": 636804,
       "label": ""
     },
     {
       "rank": 4,
-      "word": "贾玲隔两三天才回刘德华微信",
-      "hot": 329252,
-      "label": "热"
+      "word": "美顺与长生被指丑化泰国人",
+      "hot": 603956,
+      "label": "新"
     },
     {
       "rank": 5,
-      "word": "睡觉并非越早越好",
-      "hot": 265054,
-      "label": ""
+      "word": "青稚主页竟然出现白小纯了",
+      "hot": 172730,
+      "label": "新"
     },
     {
       "rank": 6,
-      "word": "3.5亿台iPhone或面临威胁",
-      "hot": 163029,
+      "word": "皮卡晨50万年薪入职新景区",
+      "hot": 169924,
       "label": ""
     },
     {
       "rank": 7,
-      "word": "皮卡晨50万年薪入职新景区",
-      "hot": 161465,
+      "word": "3.5亿台iPhone或面临威胁",
+      "hot": 148280,
       "label": ""
     },
     {
       "rank": 8,
       "word": "美军空袭伊朗前的一幕再现",
-      "hot": 126237,
+      "hot": 136711,
       "label": ""
     },
     {
       "rank": 9,
       "word": "129万抗癌针纳入医保后患者自付10万",
-      "hot": 125415,
+      "hot": 136600,
       "label": ""
     },
     {
       "rank": 10,
       "word": "第18届澳门国际电影节金莲花奖提名",
-      "hot": 123423,
+      "hot": 136028,
       "label": ""
     },
     {
       "rank": 11,
       "word": "爸爸去哪儿杨阳洋官宣恋情",
-      "hot": 122364,
+      "hot": 135923,
       "label": "新"
     },
     {
       "rank": 12,
       "word": "伊朗",
-      "hot": 120778,
+      "hot": 135359,
       "label": "新"
     },
     {
       "rank": 13,
-      "word": "女子怀孕36周做一大桌菜老公夸厉害",
-      "hot": 119027,
+      "word": "贾玲隔两三天才回刘德华微信",
+      "hot": 135249,
       "label": "热"
     },
     {
       "rank": 14,
-      "word": "青稚主页竟然出现白小纯了",
-      "hot": 118004,
+      "word": "猴淳良",
+      "hot": 134644,
       "label": "新"
     },
     {
       "rank": 15,
-      "word": "邓超昨天发疯今天拄拐",
-      "hot": 116849,
-      "label": ""
+      "word": "女子怀孕36周做一大桌菜老公夸厉害",
+      "hot": 134292,
+      "label": "热"
     },
     {
       "rank": 16,
-      "word": "猴淳良",
-      "hot": 115500,
-      "label": "新"
+      "word": "邓超昨天发疯今天拄拐",
+      "hot": 134216,
+      "label": ""
     },
     {
       "rank": 17,
       "word": "周深演唱会获得吉尼斯世界纪录",
-      "hot": 106161,
+      "hot": 112941,
       "label": ""
     },
     {
       "rank": 18,
       "word": "春联纸卖爆了",
-      "hot": 105715,
+      "hot": 111220,
       "label": "热"
     },
     {
       "rank": 19,
       "word": "国际油价暴涨",
-      "hot": 105602,
+      "hot": 103217,
       "label": "新"
     },
     {
       "rank": 20,
-      "word": "天神之眼城市领航终身免费",
-      "hot": 105327,
+      "word": "导师称论文AI感太重取消预答辩",
+      "hot": 99360,
       "label": "新"
     },
     {
       "rank": 21,
       "word": "2027年是双平年",
-      "hot": 105119,
+      "hot": 99106,
       "label": ""
     },
     {
       "rank": 22,
-      "word": "孩子黑痣1天大3圈约好手术发现是画的",
-      "hot": 104924,
+      "word": "贾玲希望王一博岳云鹏人工呼吸是假的",
+      "hot": 98485,
       "label": "新"
     },
     {
       "rank": 23,
-      "word": "张一山方声明",
-      "hot": 104716,
+      "word": "低精力朋友不是不想回应你",
+      "hot": 96875,
       "label": ""
     },
     {
       "rank": 24,
-      "word": "低精力朋友不是不想回应你",
-      "hot": 88027,
+      "word": "宝马 奔驰",
+      "hot": 94805,
       "label": ""
     },
     {
       "rank": 25,
       "word": "肖战听labubu唱歌笑了",
-      "hot": 86899,
+      "hot": 88272,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "宝马 奔驰",
-      "hot": 81801,
+      "word": "张一山方声明",
+      "hot": 86429,
       "label": ""
     },
     {
       "rank": 27,
-      "word": "贾玲希望王一博岳云鹏人工呼吸是假的",
-      "hot": 66132,
+      "word": "苗苗把空地种成了可食花园",
+      "hot": 79964,
       "label": "新"
     },
     {
       "rank": 28,
-      "word": "曝张元英晒荞麦面照在金泰亨家里",
-      "hot": 55586,
-      "label": ""
+      "word": "跨年化妆几小时男友蹭车全泡汤",
+      "hot": 65393,
+      "label": "新"
     },
     {
       "rank": 29,
       "word": "车厘子变难吃背后真相曝光",
-      "hot": 53164,
+      "hot": 65354,
       "label": ""
     },
     {
       "rank": 30,
-      "word": "苹果手机尽快升级",
-      "hot": 52992,
+      "word": "邓超瘸了",
+      "hot": 65009,
       "label": ""
     },
     {
       "rank": 31,
       "word": "女子一眼通过模特图看出鞋子的问题",
-      "hot": 52487,
+      "hot": 63001,
       "label": ""
     },
     {
       "rank": 32,
       "word": "高迪大美发朋友圈",
-      "hot": 52107,
+      "hot": 62036,
       "label": ""
     },
     {
       "rank": 33,
       "word": "霍启山娜然吉隆坡逛商场",
-      "hot": 51959,
+      "hot": 61799,
       "label": ""
     },
     {
       "rank": 34,
       "word": "尚界合作模式调整",
-      "hot": 51310,
+      "hot": 60830,
       "label": ""
     },
     {
       "rank": 35,
-      "word": "天蚕土豆回应卖掉斗破苍穹版权",
-      "hot": 51072,
-      "label": ""
-    },
-    {
-      "rank": 36,
-      "word": "导师称论文AI感太重取消预答辩",
-      "hot": 49908,
+      "word": "浓眉新闻发布会",
+      "hot": 60690,
       "label": "新"
     },
     {
+      "rank": 36,
+      "word": "曝张元英晒荞麦面照在金泰亨家里",
+      "hot": 60010,
+      "label": ""
+    },
+    {
       "rank": 37,
-      "word": "赵丽颖去港迪又被偶遇了",
-      "hot": 49281,
+      "word": "苹果手机尽快升级",
+      "hot": 54664,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "邓超瘸了",
-      "hot": 46720,
+      "word": "赵丽颖去港迪又被偶遇了",
+      "hot": 52935,
       "label": ""
     },
     {
       "rank": 39,
-      "word": "3c",
-      "hot": 44172,
-      "label": ""
+      "word": "长生终于发现王惊蛰喜欢美顺",
+      "hot": 50492,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "孙颖莎新年发文",
-      "hot": 43305,
-      "label": ""
+      "word": "孩子黑痣1天大3圈约好手术发现是画的",
+      "hot": 48477,
+      "label": "新"
     },
     {
       "rank": 41,
-      "word": "小S晒与妈妈合照思念大S",
-      "hot": 42531,
+      "word": "天蚕土豆回应卖掉斗破苍穹版权",
+      "hot": 47403,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "长生终于发现王惊蛰喜欢美顺",
-      "hot": 41607,
-      "label": "新"
+      "word": "3c",
+      "hot": 46863,
+      "label": ""
     },
     {
       "rank": 43,
-      "word": "苗苗把空地种成了可食花园",
-      "hot": 41368,
-      "label": "新"
+      "word": "关晓彤晒王牌家族合照",
+      "hot": 43022,
+      "label": ""
     },
     {
       "rank": 44,
-      "word": "关晓彤晒王牌家族合照",
-      "hot": 40688,
+      "word": "Angelababy不舍得捏海绵宝宝",
+      "hot": 38940,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "没想到痘痘贴真的有用",
-      "hot": 38419,
+      "word": "小S晒与妈妈合照思念大S",
+      "hot": 38883,
       "label": ""
     },
     {
       "rank": 46,
-      "word": "Angelababy不舍得捏海绵宝宝",
-      "hot": 37393,
-      "label": ""
+      "word": "陈都灵曾在片场安抚发脾气的经纪人",
+      "hot": 37522,
+      "label": "新"
     },
     {
       "rank": 47,
-      "word": "陈都灵曾在片场安抚发脾气的经纪人",
-      "hot": 33564,
+      "word": "欧盟今起全面禁止进口俄液化天然气",
+      "hot": 36135,
       "label": "新"
     },
     {
       "rank": 48,
-      "word": "独居搬家先搜社区居委会",
-      "hot": 32132,
-      "label": ""
+      "word": "金饰结束连跌集体上涨",
+      "hot": 36108,
+      "label": "新"
     },
     {
       "rank": 49,
-      "word": "国际乒联主席两次点名孙颖莎",
-      "hot": 32101,
+      "word": "孙颖莎新年发文",
+      "hot": 35361,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "金饰结束连跌集体上涨",
-      "hot": 32035,
+      "word": "天神之眼城市领航终身免费",
+      "hot": 35087,
       "label": "新"
     }
   ]
