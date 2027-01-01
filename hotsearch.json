@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T13:30:40.092Z",
+    "checked_at": "2027-01-01T13:40:37.245Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2027-01-01T13:20:19.956Z",
+    "previous_checked_at": "2027-01-01T13:30:40.092Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 1001049,
+      "hot": 1001072,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798709543,
@@ -24,19 +24,19 @@
     },
     {
       "rank": 2,
-      "word": "3.5亿台iPhone或面临威胁",
-      "hot": 705248,
-      "label": "",
-      "category": "数码",
-      "onboard_time": 1798804761,
-      "rank_delta": 0,
+      "word": "白小纯直播",
+      "hot": 734369,
+      "label": "新",
+      "category": "电竞",
+      "onboard_time": 1798809201,
+      "rank_delta": 4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9B%B4%E6%92%AD%23"
     },
     {
       "rank": 3,
       "word": "新年贺词首次提到短剧",
-      "hot": 576039,
+      "hot": 632737,
       "label": "新",
       "category": "国内时政",
       "onboard_time": 1798807162,
@@ -46,52 +46,52 @@
     },
     {
       "rank": 4,
-      "word": "贾玲王牌对王牌回忆杀",
-      "hot": 530698,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798807400,
-      "rank_delta": 2,
+      "word": "3.5亿台iPhone或面临威胁",
+      "hot": 573995,
+      "label": "",
+      "category": "数码",
+      "onboard_time": 1798804761,
+      "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E5%9B%9E%E5%BF%86%E6%9D%80%23"
+      "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23"
     },
     {
       "rank": 5,
-      "word": "复仇者联盟5泄露",
-      "hot": 351085,
-      "label": "新",
-      "category": "电影",
-      "onboard_time": 1798806920,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2%23"
-    },
-    {
-      "rank": 6,
-      "word": "白小纯直播",
-      "hot": 348537,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798809201,
-      "rank_delta": 28,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9B%B4%E6%92%AD%23"
-    },
-    {
-      "rank": 7,
       "word": "129万抗癌针纳入医保后患者自付10万",
-      "hot": 317732,
+      "hot": 346457,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798808060,
-      "rank_delta": 17,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23"
     },
     {
+      "rank": 6,
+      "word": "贾玲王牌对王牌回忆杀",
+      "hot": 340146,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798807400,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E5%9B%9E%E5%BF%86%E6%9D%80%23"
+    },
+    {
+      "rank": 7,
+      "word": "复仇者联盟5泄露",
+      "hot": 329579,
+      "label": "新",
+      "category": "电影",
+      "onboard_time": 1798806920,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2%23"
+    },
+    {
       "rank": 8,
       "word": "80元一根手指羊年羊蹄美甲走红",
-      "hot": 267770,
+      "hot": 275868,
       "label": "",
       "category": "美妆",
       "onboard_time": 1798798580,
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "word": "哈利波特剧版",
-      "hot": 266647,
+      "hot": 273834,
       "label": "新",
       "category": "剧集",
       "onboard_time": 1798805901,
@@ -113,7 +113,7 @@
     {
       "rank": 10,
       "word": "汉字的人是相互支撑的形状",
-      "hot": 266308,
+      "hot": 272307,
       "label": "",
       "category": "国内时政",
       "onboard_time": 1798804581,
@@ -123,107 +123,107 @@
     },
     {
       "rank": 11,
-      "word": "天蚕土豆回应卖掉斗破苍穹版权",
-      "hot": 264776,
-      "label": "新",
-      "category": "动漫",
-      "onboard_time": 1798807400,
-      "rank_delta": 4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83%23"
-    },
-    {
-      "rank": 12,
       "word": "张一山方声明",
-      "hot": 264138,
+      "hot": 269277,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798803741,
-      "rank_delta": -1,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E%23"
     },
     {
-      "rank": 13,
-      "word": "Gucci母公司一年扔15.7万个包和鞋",
-      "hot": 262261,
-      "label": "",
-      "category": "时尚",
-      "onboard_time": 1798802420,
-      "rank_delta": -6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8%E4%B8%80%E5%B9%B4%E6%89%9415.7%E4%B8%87%E4%B8%AA%E5%8C%85%E5%92%8C%E9%9E%8B%23"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "word": "港迪偶遇赵丽颖",
-      "hot": 261044,
+      "hot": 266458,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798802781,
-      "rank_delta": -2,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B8%AF%E8%BF%AA%E5%81%B6%E9%81%87%E8%B5%B5%E4%B8%BD%E9%A2%96%23"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "word": "张萌马天宇和好之后昭告天下",
-      "hot": 259800,
+      "hot": 264879,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798796180,
-      "rank_delta": -2,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%92%8C%E5%A5%BD%E4%B9%8B%E5%90%8E%E6%98%AD%E5%91%8A%E5%A4%A9%E4%B8%8B%23"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "word": "曝林更新与85花女演员曾同游",
-      "hot": 258541,
+      "hot": 262376,
       "label": "新",
       "category": "艺人",
       "onboard_time": 1798808540,
-      "rank_delta": -2,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%9E%97%E6%9B%B4%E6%96%B0%E4%B8%8E85%E8%8A%B1%E5%A5%B3%E6%BC%94%E5%91%98%E6%9B%BE%E5%90%8C%E6%B8%B8%23"
     },
     {
-      "rank": 17,
-      "word": "网红天蚕土豆挣钱后给妈妈买栋楼",
-      "hot": 257455,
-      "label": "",
-      "category": "网红",
-      "onboard_time": 1798802660,
-      "rank_delta": -1,
+      "rank": 15,
+      "word": "天蚕土豆回应卖掉斗破苍穹版权",
+      "hot": 259679,
+      "label": "新",
+      "category": "动漫",
+      "onboard_time": 1798807400,
+      "rank_delta": -4,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E7%BA%A2%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E6%8C%A3%E9%92%B1%E5%90%8E%E7%BB%99%E5%A6%88%E5%A6%88%E4%B9%B0%E6%A0%8B%E6%A5%BC%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E5%9B%9E%E5%BA%94%E5%8D%96%E6%8E%89%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E7%89%88%E6%9D%83%23"
+    },
+    {
+      "rank": 16,
+      "word": "宋亚轩给贾玲送相机",
+      "hot": 258777,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798809322,
+      "rank_delta": 7,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%8B%E4%BA%9A%E8%BD%A9%E7%BB%99%E8%B4%BE%E7%8E%B2%E9%80%81%E7%9B%B8%E6%9C%BA%23"
+    },
+    {
+      "rank": 17,
+      "word": "唐嫣说女儿上海话比自己还正宗",
+      "hot": 255705,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798801040,
+      "rank_delta": 9,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E8%AF%B4%E5%A5%B3%E5%84%BF%E4%B8%8A%E6%B5%B7%E8%AF%9D%E6%AF%94%E8%87%AA%E5%B7%B1%E8%BF%98%E6%AD%A3%E5%AE%97%23"
     },
     {
       "rank": 18,
-      "word": "在别人旅游照里发现自己当路人",
-      "hot": 255934,
-      "label": "新",
-      "category": "幽默",
-      "onboard_time": 1798807700,
-      "rank_delta": 5,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E5%88%AB%E4%BA%BA%E6%97%85%E6%B8%B8%E7%85%A7%E9%87%8C%E5%8F%91%E7%8E%B0%E8%87%AA%E5%B7%B1%E5%BD%93%E8%B7%AF%E4%BA%BA%23"
-    },
-    {
-      "rank": 19,
       "word": "2027全球股市推演",
-      "hot": 255229,
+      "hot": 253908,
       "label": "",
       "category": "财经",
       "onboard_time": 1798799479,
-      "rank_delta": -2,
+      "rank_delta": 1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%232027%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%82%E6%8E%A8%E6%BC%94%23"
     },
     {
+      "rank": 19,
+      "word": "军人家属证正式启用",
+      "hot": 249129,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798794739,
+      "rank_delta": 6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8%23"
+    },
+    {
       "rank": 20,
       "word": "蔡磊谈AI",
-      "hot": 254453,
+      "hot": 248079,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798799179,
@@ -234,128 +234,73 @@
     {
       "rank": 21,
       "word": "孙颖莎新年发文",
-      "hot": 252695,
+      "hot": 245359,
       "label": "新",
       "category": "体育",
       "onboard_time": 1798808182,
-      "rank_delta": 4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%96%B0%E5%B9%B4%E5%8F%91%E6%96%87%23"
     },
     {
       "rank": 22,
-      "word": "港珠澳首次元旦联合升国旗",
-      "hot": 251750,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798809081,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B8%AF%E7%8F%A0%E6%BE%B3%E9%A6%96%E6%AC%A1%E5%85%83%E6%97%A6%E8%81%94%E5%90%88%E5%8D%87%E5%9B%BD%E6%97%97%23"
-    },
-    {
-      "rank": 23,
-      "word": "宋亚轩给贾玲送相机",
-      "hot": 250573,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798809322,
-      "rank_delta": 7,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%8B%E4%BA%9A%E8%BD%A9%E7%BB%99%E8%B4%BE%E7%8E%B2%E9%80%81%E7%9B%B8%E6%9C%BA%23"
-    },
-    {
-      "rank": 24,
       "word": "张元英 金泰亨",
-      "hot": 249430,
+      "hot": 242119,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798792699,
-      "rank_delta": -3,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%85%83%E8%8B%B1%20%E9%87%91%E6%B3%B0%E4%BA%A8%23"
     },
     {
-      "rank": 25,
-      "word": "军人家属证正式启用",
-      "hot": 247460,
+      "rank": 23,
+      "word": "网红天蚕土豆挣钱后给妈妈买栋楼",
+      "hot": 241610,
       "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798794739,
-      "rank_delta": 16,
+      "category": "网红",
+      "onboard_time": 1798802660,
+      "rank_delta": -6,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E7%BA%A2%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E6%8C%A3%E9%92%B1%E5%90%8E%E7%BB%99%E5%A6%88%E5%A6%88%E4%B9%B0%E6%A0%8B%E6%A5%BC%23"
     },
     {
-      "rank": 26,
-      "word": "唐嫣说女儿上海话比自己还正宗",
-      "hot": 246028,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798801040,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E8%AF%B4%E5%A5%B3%E5%84%BF%E4%B8%8A%E6%B5%B7%E8%AF%9D%E6%AF%94%E8%87%AA%E5%B7%B1%E8%BF%98%E6%AD%A3%E5%AE%97%23"
-    },
-    {
-      "rank": 27,
+      "rank": 24,
       "word": "正午阳光2027片单",
-      "hot": 245354,
+      "hot": 239328,
       "label": "",
       "category": "作品衍生",
       "onboard_time": 1798801881,
-      "rank_delta": -1,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%AD%A3%E5%8D%88%E9%98%B3%E5%85%892027%E7%89%87%E5%8D%95%23"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "word": "Angelababy 大家不要黑我",
-      "hot": 243853,
+      "hot": 213418,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798798161,
-      "rank_delta": 4,
+      "rank_delta": 3,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23Angelababy%20%E5%A4%A7%E5%AE%B6%E4%B8%8D%E8%A6%81%E9%BB%91%E6%88%91%23"
     },
     {
-      "rank": 29,
-      "word": "王安宇说反正综艺都和胡先煦在一块",
-      "hot": 243355,
-      "label": "",
-      "category": "综艺",
-      "onboard_time": 1798801761,
-      "rank_delta": 13,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E8%AF%B4%E5%8F%8D%E6%AD%A3%E7%BB%BC%E8%89%BA%E9%83%BD%E5%92%8C%E8%83%A1%E5%85%88%E7%85%A6%E5%9C%A8%E4%B8%80%E5%9D%97%23"
-    },
-    {
-      "rank": 30,
-      "word": "长江存储IPO审核中止",
-      "hot": 241996,
+      "rank": 26,
+      "word": "在别人旅游照里发现自己当路人",
+      "hot": 196417,
       "label": "新",
-      "category": "财经",
-      "onboard_time": 1798805002,
-      "rank_delta": -1,
+      "category": "幽默",
+      "onboard_time": 1798807700,
+      "rank_delta": -8,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%B1%9F%E5%AD%98%E5%82%A8IPO%E5%AE%A1%E6%A0%B8%E4%B8%AD%E6%AD%A2%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E5%88%AB%E4%BA%BA%E6%97%85%E6%B8%B8%E7%85%A7%E9%87%8C%E5%8F%91%E7%8E%B0%E8%87%AA%E5%B7%B1%E5%BD%93%E8%B7%AF%E4%BA%BA%23"
     },
     {
-      "rank": 31,
-      "word": "林墨加入天娱传媒",
-      "hot": 240747,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798807580,
-      "rank_delta": -4,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E5%A2%A8%E5%8A%A0%E5%85%A5%E5%A4%A9%E5%A8%B1%E4%BC%A0%E5%AA%92%23"
-    },
-    {
-      "rank": 32,
+      "rank": 27,
       "word": "法院回应农民工转发讨薪帖获刑",
-      "hot": 239085,
+      "hot": 185526,
       "label": "新",
       "category": "民生新闻",
       "onboard_time": 1798805960,
@@ -364,503 +309,558 @@
       "url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E9%99%A2%E5%9B%9E%E5%BA%94%E5%86%9C%E6%B0%91%E5%B7%A5%E8%BD%AC%E5%8F%91%E8%AE%A8%E8%96%AA%E5%B8%96%E8%8E%B7%E5%88%91%23"
     },
     {
+      "rank": 28,
+      "word": "秉灯游虞书欣闫桉大概率敲定",
+      "hot": 179598,
+      "label": "新",
+      "category": "剧集",
+      "onboard_time": 1798809621,
+      "rank_delta": 10,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%89%E7%81%AF%E6%B8%B8%E8%99%9E%E4%B9%A6%E6%AC%A3%E9%97%AB%E6%A1%89%E5%A4%A7%E6%A6%82%E7%8E%87%E6%95%B2%E5%AE%9A%23"
+    },
+    {
+      "rank": 29,
+      "word": "长江存储IPO审核中止",
+      "hot": 179108,
+      "label": "",
+      "category": "财经",
+      "onboard_time": 1798805002,
+      "rank_delta": 1,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%95%BF%E6%B1%9F%E5%AD%98%E5%82%A8IPO%E5%AE%A1%E6%A0%B8%E4%B8%AD%E6%AD%A2%23"
+    },
+    {
+      "rank": 30,
+      "word": "女子用紫甘蓝水煮出青蓝色虾",
+      "hot": 178855,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798801638,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E7%94%A8%E7%B4%AB%E7%94%98%E8%93%9D%E6%B0%B4%E7%85%AE%E5%87%BA%E9%9D%92%E8%93%9D%E8%89%B2%E8%99%BE%23"
+    },
+    {
+      "rank": 31,
+      "word": "苹果手机尽快升级",
+      "hot": 177846,
+      "label": "新",
+      "category": "数码",
+      "onboard_time": 1798810702,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23"
+    },
+    {
+      "rank": 32,
+      "word": "淀粉肠真的没有辜负自己的名字",
+      "hot": 177191,
+      "label": "",
+      "category": "幽默",
+      "onboard_time": 1798805181,
+      "rank_delta": 2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B7%80%E7%B2%89%E8%82%A0%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E8%BE%9C%E8%B4%9F%E8%87%AA%E5%B7%B1%E7%9A%84%E5%90%8D%E5%AD%97%23"
+    },
+    {
       "rank": 33,
       "word": "吉利汽车集团2026年销量312万辆",
-      "hot": 238053,
+      "hot": 176784,
       "label": "",
       "category": "汽车",
       "onboard_time": 1798804101,
-      "rank_delta": 6,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%89%E5%88%A9%E6%B1%BD%E8%BD%A6%E9%9B%86%E5%9B%A22026%E5%B9%B4%E9%94%80%E9%87%8F312%E4%B8%87%E8%BE%86%23"
     },
     {
       "rank": 34,
-      "word": "淀粉肠真的没有辜负自己的名字",
-      "hot": 236936,
+      "word": "林墨加入天娱传媒",
+      "hot": 175638,
       "label": "新",
-      "category": "幽默",
-      "onboard_time": 1798805181,
-      "rank_delta": 1,
+      "category": "艺人",
+      "onboard_time": 1798807580,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B7%80%E7%B2%89%E8%82%A0%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E8%BE%9C%E8%B4%9F%E8%87%AA%E5%B7%B1%E7%9A%84%E5%90%8D%E5%AD%97%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E5%A2%A8%E5%8A%A0%E5%85%A5%E5%A4%A9%E5%A8%B1%E4%BC%A0%E5%AA%92%23"
     },
     {
       "rank": 35,
       "word": "原来我一直都在无效省钱",
-      "hot": 235182,
+      "hot": 168331,
       "label": "",
       "category": "幽默",
       "onboard_time": 1798797920,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%88%91%E4%B8%80%E7%9B%B4%E9%83%BD%E5%9C%A8%E6%97%A0%E6%95%88%E7%9C%81%E9%92%B1%23"
     },
     {
       "rank": 36,
-      "word": "DYG拿到2027年KPL第一个蛋",
-      "hot": 234461,
+      "word": "王安宇说反正综艺都和胡先煦在一块",
+      "hot": 168331,
       "label": "",
-      "category": "电竞",
-      "onboard_time": 1798802960,
-      "rank_delta": 2,
+      "category": "综艺",
+      "onboard_time": 1798801761,
+      "rank_delta": -7,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23DYG%E6%8B%BF%E5%88%B02027%E5%B9%B4KPL%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%9B%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E8%AF%B4%E5%8F%8D%E6%AD%A3%E7%BB%BC%E8%89%BA%E9%83%BD%E5%92%8C%E8%83%A1%E5%85%88%E7%85%A6%E5%9C%A8%E4%B8%80%E5%9D%97%23"
     },
     {
       "rank": 37,
       "word": "明日乐园",
-      "hot": 233540,
+      "hot": 168330,
       "label": "",
       "category": "剧集",
       "onboard_time": 1798800861,
-      "rank_delta": -9,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD%23"
     },
     {
       "rank": 38,
-      "word": "秉灯游虞书欣闫桉大概率敲定",
-      "hot": 231578,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798809621,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%89%E7%81%AF%E6%B8%B8%E8%99%9E%E4%B9%A6%E6%AC%A3%E9%97%AB%E6%A1%89%E5%A4%A7%E6%A6%82%E7%8E%87%E6%95%B2%E5%AE%9A%23"
+      "word": "DYG拿到2027年KPL第一个蛋",
+      "hot": 168329,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798802960,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23DYG%E6%8B%BF%E5%88%B02027%E5%B9%B4KPL%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%9B%8B%23"
     },
     {
       "rank": 39,
-      "word": "宝马召回近69万辆汽车",
-      "hot": 230563,
-      "label": "",
-      "category": "汽车",
-      "onboard_time": 1798798161,
-      "rank_delta": 6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E9%A9%AC%E5%8F%AC%E5%9B%9E%E8%BF%9169%E4%B8%87%E8%BE%86%E6%B1%BD%E8%BD%A6%23"
-    },
-    {
-      "rank": 40,
-      "word": "我不是药神原型感叹医改带来的变化",
-      "hot": 229894,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798810041,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E4%B8%8D%E6%98%AF%E8%8D%AF%E7%A5%9E%E5%8E%9F%E5%9E%8B%E6%84%9F%E5%8F%B9%E5%8C%BB%E6%94%B9%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%8F%98%E5%8C%96%23"
-    },
-    {
-      "rank": 41,
       "word": "肖战听labubu唱歌笑了",
-      "hot": 228321,
+      "hot": 168328,
       "label": "新",
       "category": "综艺",
       "onboard_time": 1798808241,
-      "rank_delta": 5,
+      "rank_delta": 2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%90%AClabubu%E5%94%B1%E6%AD%8C%E7%AC%91%E4%BA%86%23"
     },
     {
-      "rank": 42,
-      "word": "娜然婚后首度发自拍",
-      "hot": 227268,
+      "rank": 40,
+      "word": "孙颖莎新年训练vlog",
+      "hot": 168327,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798809141,
-      "rank_delta": -11,
+      "category": "体育",
+      "onboard_time": 1798810762,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%96%B0%E5%B9%B4%E8%AE%AD%E7%BB%83vlog%23"
+    },
+    {
+      "rank": 41,
+      "word": "我不是药神原型感叹医改带来的变化",
+      "hot": 168326,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798810041,
+      "rank_delta": -1,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E5%A9%9A%E5%90%8E%E9%A6%96%E5%BA%A6%E5%8F%91%E8%87%AA%E6%8B%8D%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E4%B8%8D%E6%98%AF%E8%8D%AF%E7%A5%9E%E5%8E%9F%E5%9E%8B%E6%84%9F%E5%8F%B9%E5%8C%BB%E6%94%B9%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%8F%98%E5%8C%96%23"
+    },
+    {
+      "rank": 42,
+      "word": "青稚回复了张萌八个emoji",
+      "hot": 168326,
+      "label": "",
+      "category": "综艺,电竞",
+      "onboard_time": 1798794980,
+      "rank_delta": 5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%9B%9E%E5%A4%8D%E4%BA%86%E5%BC%A0%E8%90%8C%E5%85%AB%E4%B8%AAemoji%23"
     },
     {
       "rank": 43,
+      "word": "宝马召回近69万辆汽车",
+      "hot": 168325,
+      "label": "",
+      "category": "汽车",
+      "onboard_time": 1798798161,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%9D%E9%A9%AC%E5%8F%AC%E5%9B%9E%E8%BF%9169%E4%B8%87%E8%BE%86%E6%B1%BD%E8%BD%A6%23"
+    },
+    {
+      "rank": 44,
       "word": "一诺到底送了多少个皮肤",
-      "hot": 226468,
+      "hot": 168323,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798791980,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E5%88%B0%E5%BA%95%E9%80%81%E4%BA%86%E5%A4%9A%E5%B0%91%E4%B8%AA%E7%9A%AE%E8%82%A4%23"
     },
     {
-      "rank": 44,
-      "word": "尚界合作模式调整",
-      "hot": 224670,
+      "rank": 45,
+      "word": "娜然婚后首度发自拍",
+      "hot": 168323,
       "label": "新",
-      "category": "汽车",
-      "onboard_time": 1798807040,
-      "rank_delta": 6,
+      "category": "艺人",
+      "onboard_time": 1798809141,
+      "rank_delta": -3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%9A%E7%95%8C%E5%90%88%E4%BD%9C%E6%A8%A1%E5%BC%8F%E8%B0%83%E6%95%B4%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E5%A9%9A%E5%90%8E%E9%A6%96%E5%BA%A6%E5%8F%91%E8%87%AA%E6%8B%8D%23"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "word": "虞书欣说吃生腌大鹅林更新的反应",
-      "hot": 223089,
+      "hot": 168322,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798804160,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%AF%B4%E5%90%83%E7%94%9F%E8%85%8C%E5%A4%A7%E9%B9%85%E6%9E%97%E6%9B%B4%E6%96%B0%E7%9A%84%E5%8F%8D%E5%BA%94%23"
     },
     {
-      "rank": 46,
-      "word": "白小纯骆驼直播",
-      "hot": 222058,
-      "label": "新",
-      "category": "电竞",
-      "onboard_time": 1798807520,
-      "rank_delta": -42,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%AA%86%E9%A9%BC%E7%9B%B4%E6%92%AD%23"
-    },
-    {
       "rank": 47,
-      "word": "青稚回复了张萌八个emoji",
-      "hot": 221406,
-      "label": "",
-      "category": "综艺,电竞",
-      "onboard_time": 1798794980,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%9B%9E%E5%A4%8D%E4%BA%86%E5%BC%A0%E8%90%8C%E5%85%AB%E4%B8%AAemoji%23"
+      "word": "尚界合作模式调整",
+      "hot": 168321,
+      "label": "新",
+      "category": "汽车",
+      "onboard_time": 1798807040,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%9A%E7%95%8C%E5%90%88%E4%BD%9C%E6%A8%A1%E5%BC%8F%E8%B0%83%E6%95%B4%23"
     },
     {
       "rank": 48,
-      "word": "迪丽热巴白鹿孙千2026封神造型",
-      "hot": 220176,
-      "label": "",
-      "category": "作品衍生",
-      "onboard_time": 1798799540,
+      "word": "小酒窝身高都在董璇肩膀了",
+      "hot": 168320,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798807282,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E7%99%BD%E9%B9%BF%E5%AD%99%E5%8D%832026%E5%B0%81%E7%A5%9E%E9%80%A0%E5%9E%8B%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E9%85%92%E7%AA%9D%E8%BA%AB%E9%AB%98%E9%83%BD%E5%9C%A8%E8%91%A3%E7%92%87%E8%82%A9%E8%86%80%E4%BA%86%23"
     },
     {
       "rank": 49,
       "word": "金正恩携家人出席朝鲜新年庆典",
-      "hot": 218683,
+      "hot": 168319,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798798399,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%AE%B6%E4%BA%BA%E5%87%BA%E5%B8%AD%E6%9C%9D%E9%B2%9C%E6%96%B0%E5%B9%B4%E5%BA%86%E5%85%B8%23"
     },
     {
       "rank": 50,
-      "word": "2027大湾区新年音乐会节目单",
-      "hot": 217637,
+      "word": "迪丽热巴白鹿孙千2026封神造型",
+      "hot": 168319,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798794080,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%232027%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95%23"
+      "category": "作品衍生",
+      "onboard_time": 1798799540,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E7%99%BD%E9%B9%BF%E5%AD%99%E5%8D%832026%E5%B0%81%E7%A5%9E%E9%80%A0%E5%9E%8B%23"
     }
   ],
   "top": [
     {
       "rank": 1,
       "word": "2027新年贺词",
-      "hot": 1001049,
+      "hot": 1001072,
       "label": ""
     },
     {
       "rank": 2,
-      "word": "3.5亿台iPhone或面临威胁",
-      "hot": 705248,
-      "label": ""
+      "word": "白小纯直播",
+      "hot": 734369,
+      "label": "新"
     },
     {
       "rank": 3,
       "word": "新年贺词首次提到短剧",
-      "hot": 576039,
+      "hot": 632737,
       "label": "新"
     },
     {
       "rank": 4,
-      "word": "贾玲王牌对王牌回忆杀",
-      "hot": 530698,
-      "label": "新"
+      "word": "3.5亿台iPhone或面临威胁",
+      "hot": 573995,
+      "label": ""
     },
     {
       "rank": 5,
-      "word": "复仇者联盟5泄露",
-      "hot": 351085,
+      "word": "129万抗癌针纳入医保后患者自付10万",
+      "hot": 346457,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "白小纯直播",
-      "hot": 348537,
+      "word": "贾玲王牌对王牌回忆杀",
+      "hot": 340146,
       "label": "新"
     },
     {
       "rank": 7,
-      "word": "129万抗癌针纳入医保后患者自付10万",
-      "hot": 317732,
+      "word": "复仇者联盟5泄露",
+      "hot": 329579,
       "label": "新"
     },
     {
       "rank": 8,
       "word": "80元一根手指羊年羊蹄美甲走红",
-      "hot": 267770,
+      "hot": 275868,
       "label": ""
     },
     {
       "rank": 9,
       "word": "哈利波特剧版",
-      "hot": 266647,
+      "hot": 273834,
       "label": "新"
     },
     {
       "rank": 10,
       "word": "汉字的人是相互支撑的形状",
-      "hot": 266308,
+      "hot": 272307,
       "label": ""
     },
     {
       "rank": 11,
-      "word": "天蚕土豆回应卖掉斗破苍穹版权",
-      "hot": 264776,
-      "label": "新"
+      "word": "张一山方声明",
+      "hot": 269277,
+      "label": "热"
     },
     {
       "rank": 12,
-      "word": "张一山方声明",
-      "hot": 264138,
+      "word": "港迪偶遇赵丽颖",
+      "hot": 266458,
       "label": "热"
     },
     {
       "rank": 13,
-      "word": "Gucci母公司一年扔15.7万个包和鞋",
-      "hot": 262261,
-      "label": ""
+      "word": "张萌马天宇和好之后昭告天下",
+      "hot": 264879,
+      "label": "热"
     },
     {
       "rank": 14,
-      "word": "港迪偶遇赵丽颖",
-      "hot": 261044,
-      "label": "热"
+      "word": "曝林更新与85花女演员曾同游",
+      "hot": 262376,
+      "label": "新"
     },
     {
       "rank": 15,
-      "word": "张萌马天宇和好之后昭告天下",
-      "hot": 259800,
-      "label": "热"
+      "word": "天蚕土豆回应卖掉斗破苍穹版权",
+      "hot": 259679,
+      "label": "新"
     },
     {
       "rank": 16,
-      "word": "曝林更新与85花女演员曾同游",
-      "hot": 258541,
+      "word": "宋亚轩给贾玲送相机",
+      "hot": 258777,
       "label": "新"
     },
     {
       "rank": 17,
-      "word": "网红天蚕土豆挣钱后给妈妈买栋楼",
-      "hot": 257455,
+      "word": "唐嫣说女儿上海话比自己还正宗",
+      "hot": 255705,
       "label": ""
     },
     {
       "rank": 18,
-      "word": "在别人旅游照里发现自己当路人",
-      "hot": 255934,
-      "label": "新"
+      "word": "2027全球股市推演",
+      "hot": 253908,
+      "label": ""
     },
     {
       "rank": 19,
-      "word": "2027全球股市推演",
-      "hot": 255229,
+      "word": "军人家属证正式启用",
+      "hot": 249129,
       "label": ""
     },
     {
       "rank": 20,
       "word": "蔡磊谈AI",
-      "hot": 254453,
+      "hot": 248079,
       "label": ""
     },
     {
       "rank": 21,
       "word": "孙颖莎新年发文",
-      "hot": 252695,
+      "hot": 245359,
       "label": "新"
     },
     {
       "rank": 22,
-      "word": "港珠澳首次元旦联合升国旗",
-      "hot": 251750,
-      "label": "新"
+      "word": "张元英 金泰亨",
+      "hot": 242119,
+      "label": ""
     },
     {
       "rank": 23,
-      "word": "宋亚轩给贾玲送相机",
-      "hot": 250573,
-      "label": "新"
+      "word": "网红天蚕土豆挣钱后给妈妈买栋楼",
+      "hot": 241610,
+      "label": ""
     },
     {
       "rank": 24,
-      "word": "张元英 金泰亨",
-      "hot": 249430,
+      "word": "正午阳光2027片单",
+      "hot": 239328,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "军人家属证正式启用",
-      "hot": 247460,
+      "word": "Angelababy 大家不要黑我",
+      "hot": 213418,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "唐嫣说女儿上海话比自己还正宗",
-      "hot": 246028,
-      "label": ""
+      "word": "在别人旅游照里发现自己当路人",
+      "hot": 196417,
+      "label": "新"
     },
     {
       "rank": 27,
-      "word": "正午阳光2027片单",
-      "hot": 245354,
-      "label": ""
+      "word": "法院回应农民工转发讨薪帖获刑",
+      "hot": 185526,
+      "label": "新"
     },
     {
       "rank": 28,
-      "word": "Angelababy 大家不要黑我",
-      "hot": 243853,
-      "label": ""
+      "word": "秉灯游虞书欣闫桉大概率敲定",
+      "hot": 179598,
+      "label": "新"
     },
     {
       "rank": 29,
-      "word": "王安宇说反正综艺都和胡先煦在一块",
-      "hot": 243355,
+      "word": "长江存储IPO审核中止",
+      "hot": 179108,
       "label": ""
     },
     {
       "rank": 30,
-      "word": "长江存储IPO审核中止",
-      "hot": 241996,
-      "label": "新"
+      "word": "女子用紫甘蓝水煮出青蓝色虾",
+      "hot": 178855,
+      "label": ""
     },
     {
       "rank": 31,
-      "word": "林墨加入天娱传媒",
-      "hot": 240747,
+      "word": "苹果手机尽快升级",
+      "hot": 177846,
       "label": "新"
     },
     {
       "rank": 32,
-      "word": "法院回应农民工转发讨薪帖获刑",
-      "hot": 239085,
-      "label": "新"
+      "word": "淀粉肠真的没有辜负自己的名字",
+      "hot": 177191,
+      "label": ""
     },
     {
       "rank": 33,
       "word": "吉利汽车集团2026年销量312万辆",
-      "hot": 238053,
+      "hot": 176784,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "淀粉肠真的没有辜负自己的名字",
-      "hot": 236936,
+      "word": "林墨加入天娱传媒",
+      "hot": 175638,
       "label": "新"
     },
     {
       "rank": 35,
       "word": "原来我一直都在无效省钱",
-      "hot": 235182,
+      "hot": 168331,
       "label": ""
     },
     {
       "rank": 36,
-      "word": "DYG拿到2027年KPL第一个蛋",
-      "hot": 234461,
+      "word": "王安宇说反正综艺都和胡先煦在一块",
+      "hot": 168331,
       "label": ""
     },
     {
       "rank": 37,
       "word": "明日乐园",
-      "hot": 233540,
+      "hot": 168330,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "秉灯游虞书欣闫桉大概率敲定",
-      "hot": 231578,
-      "label": "新"
-    },
-    {
-      "rank": 39,
-      "word": "宝马召回近69万辆汽车",
-      "hot": 230563,
+      "word": "DYG拿到2027年KPL第一个蛋",
+      "hot": 168329,
       "label": ""
     },
     {
+      "rank": 39,
+      "word": "肖战听labubu唱歌笑了",
+      "hot": 168328,
+      "label": "新"
+    },
+    {
       "rank": 40,
-      "word": "我不是药神原型感叹医改带来的变化",
-      "hot": 229894,
+      "word": "孙颖莎新年训练vlog",
+      "hot": 168327,
       "label": "新"
     },
     {
       "rank": 41,
-      "word": "肖战听labubu唱歌笑了",
-      "hot": 228321,
+      "word": "我不是药神原型感叹医改带来的变化",
+      "hot": 168326,
       "label": "新"
     },
     {
       "rank": 42,
-      "word": "娜然婚后首度发自拍",
-      "hot": 227268,
-      "label": "新"
+      "word": "青稚回复了张萌八个emoji",
+      "hot": 168326,
+      "label": ""
     },
     {
       "rank": 43,
-      "word": "一诺到底送了多少个皮肤",
-      "hot": 226468,
+      "word": "宝马召回近69万辆汽车",
+      "hot": 168325,
       "label": ""
     },
     {
       "rank": 44,
-      "word": "尚界合作模式调整",
-      "hot": 224670,
-      "label": "新"
+      "word": "一诺到底送了多少个皮肤",
+      "hot": 168323,
+      "label": ""
     },
     {
       "rank": 45,
-      "word": "虞书欣说吃生腌大鹅林更新的反应",
-      "hot": 223089,
-      "label": ""
-    },
-    {
-      "rank": 46,
-      "word": "白小纯骆驼直播",
-      "hot": 222058,
+      "word": "娜然婚后首度发自拍",
+      "hot": 168323,
       "label": "新"
     },
     {
-      "rank": 47,
-      "word": "青稚回复了张萌八个emoji",
-      "hot": 221406,
+      "rank": 46,
+      "word": "虞书欣说吃生腌大鹅林更新的反应",
+      "hot": 168322,
       "label": ""
     },
     {
+      "rank": 47,
+      "word": "尚界合作模式调整",
+      "hot": 168321,
+      "label": "新"
+    },
+    {
       "rank": 48,
-      "word": "迪丽热巴白鹿孙千2026封神造型",
-      "hot": 220176,
-      "label": ""
+      "word": "小酒窝身高都在董璇肩膀了",
+      "hot": 168320,
+      "label": "新"
     },
     {
       "rank": 49,
       "word": "金正恩携家人出席朝鲜新年庆典",
-      "hot": 218683,
+      "hot": 168319,
       "label": ""
     },
     {
       "rank": 50,
-      "word": "2027大湾区新年音乐会节目单",
-      "hot": 217637,
+      "word": "迪丽热巴白鹿孙千2026封神造型",
+      "hot": 168319,
       "label": ""
     }
   ]
