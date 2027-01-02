@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checked_at": "2027-01-02T10:20:18.682Z",
+    "checked_at": "2027-01-02T10:30:19.525Z",
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
     "api": "https://weibo.com/ajax/statuses/hot_band",
     "method": "desktop_public_ajax",
     "status": "ok",
     "total": 50,
-    "previous_checked_at": "2027-01-02T10:10:21.610Z",
+    "previous_checked_at": "2027-01-02T10:20:18.682Z",
     "note": "热度为官方热度值，非阅读量；榜单未提供阅读量与讨论量。"
   },
   "items": [
     {
       "rank": 1,
       "word": "伊朗将进行毁灭性回击",
-      "hot": 1301123,
+      "hot": 1189789,
       "label": "热",
       "category": "军事",
       "onboard_time": 1798876881,
@@ -24,19 +24,19 @@
     },
     {
       "rank": 2,
-      "word": "钟薛高回归雪糕降至6.9元",
-      "hot": 869300,
+      "word": "美顺与长生",
+      "hot": 879604,
       "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798879820,
-      "rank_delta": 4,
+      "category": "剧集",
+      "onboard_time": 1798881140,
+      "rank_delta": 3,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%92%9F%E8%96%9B%E9%AB%98%E5%9B%9E%E5%BD%92%E9%9B%AA%E7%B3%95%E9%99%8D%E8%87%B36.9%E5%85%83%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%23"
     },
     {
       "rank": 3,
       "word": "元旦消费市场热力全开",
-      "hot": 672519,
+      "hot": 674871,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798873881,
@@ -47,29 +47,18 @@
     {
       "rank": 4,
       "word": "伊朗最高领袖社媒账号更新动态",
-      "hot": 579334,
+      "hot": 632417,
       "label": "新",
       "category": "国际时政",
       "onboard_time": 1798880900,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81%23"
     },
     {
       "rank": 5,
-      "word": "美顺与长生",
-      "hot": 509815,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798881140,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%23"
-    },
-    {
-      "rank": 6,
       "word": "PEL这波是首发退让者原则了",
-      "hot": 408470,
+      "hot": 478655,
       "label": "新",
       "category": "电竞",
       "onboard_time": 1798881442,
@@ -78,53 +67,64 @@
       "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%99%E6%B3%A2%E6%98%AF%E9%A6%96%E5%8F%91%E9%80%80%E8%AE%A9%E8%80%85%E5%8E%9F%E5%88%99%E4%BA%86%23"
     },
     {
+      "rank": 6,
+      "word": "钟薛高回归雪糕降至6.9元",
+      "hot": 463079,
+      "label": "",
+      "category": "民生新闻",
+      "onboard_time": 1798879820,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%92%9F%E8%96%9B%E9%AB%98%E5%9B%9E%E5%BD%92%E9%9B%AA%E7%B3%95%E9%99%8D%E8%87%B36.9%E5%85%83%23"
+    },
+    {
       "rank": 7,
       "word": "李莎旻子拍的青稚白小纯",
-      "hot": 274578,
+      "hot": 268636,
       "label": "新",
       "category": "综艺,电竞",
       "onboard_time": 1798880421,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E8%8E%8E%E6%97%BB%E5%AD%90%E6%8B%8D%E7%9A%84%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%23"
     },
     {
       "rank": 8,
       "word": "女子未婚生女被村里停发集体分红",
-      "hot": 269069,
+      "hot": 265480,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798871181,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9C%AA%E5%A9%9A%E7%94%9F%E5%A5%B3%E8%A2%AB%E6%9D%91%E9%87%8C%E5%81%9C%E5%8F%91%E9%9B%86%E4%BD%93%E5%88%86%E7%BA%A2%23"
     },
     {
       "rank": 9,
-      "word": "美顺与长生冯永坐牢",
-      "hot": 192521,
+      "word": "冬天给电车充电是个体力活",
+      "hot": 265471,
       "label": "",
-      "category": "剧集",
-      "onboard_time": 1798873460,
-      "rank_delta": 1,
+      "category": "汽车",
+      "onboard_time": 1798874181,
+      "rank_delta": 14,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%86%AF%E6%B0%B8%E5%9D%90%E7%89%A2%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%A4%A9%E7%BB%99%E7%94%B5%E8%BD%A6%E5%85%85%E7%94%B5%E6%98%AF%E4%B8%AA%E4%BD%93%E5%8A%9B%E6%B4%BB%23"
     },
     {
       "rank": 10,
-      "word": "韩国人在海底捞0元吃番茄锅",
-      "hot": 169476,
-      "label": "",
-      "category": "美食",
-      "onboard_time": 1798862300,
-      "rank_delta": 13,
+      "word": "高海宝 尤物奖请投给李明磊",
+      "hot": 263952,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798884260,
+      "rank_delta": 35,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%B5%B7%E5%AE%9D%20%E5%B0%A4%E7%89%A9%E5%A5%96%E8%AF%B7%E6%8A%95%E7%BB%99%E6%9D%8E%E6%98%8E%E7%A3%8A%23"
     },
     {
       "rank": 11,
       "word": "南大碎尸案",
-      "hot": 169473,
+      "hot": 262622,
       "label": "热",
       "category": "民生新闻",
       "onboard_time": 1798878320,
@@ -135,7 +135,7 @@
     {
       "rank": 12,
       "word": "杨阳洋脖子上好多草莓印",
-      "hot": 169297,
+      "hot": 262209,
       "label": "热",
       "category": "艺人",
       "onboard_time": 1798866200,
@@ -145,41 +145,52 @@
     },
     {
       "rank": 13,
-      "word": "雨果说国乒现在只有一人特别厉害",
-      "hot": 169057,
-      "label": "",
-      "category": "体育",
-      "onboard_time": 1798874181,
-      "rank_delta": -9,
+      "word": "南大碎尸案死者母亲靠干活疲劳入睡",
+      "hot": 260152,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798884741,
+      "rank_delta": 2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9B%A8%E6%9E%9C%E8%AF%B4%E5%9B%BD%E4%B9%92%E7%8E%B0%E5%9C%A8%E5%8F%AA%E6%9C%89%E4%B8%80%E4%BA%BA%E7%89%B9%E5%88%AB%E5%8E%89%E5%AE%B3%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E6%AD%BB%E8%80%85%E6%AF%8D%E4%BA%B2%E9%9D%A0%E5%B9%B2%E6%B4%BB%E7%96%B2%E5%8A%B3%E5%85%A5%E7%9D%A1%23"
     },
     {
       "rank": 14,
       "word": "吴宜泽 孙怡",
-      "hot": 168949,
+      "hot": 259173,
       "label": "热",
       "category": "艺人,体育",
       "onboard_time": 1798866380,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E5%AD%99%E6%80%A1%23"
     },
     {
       "rank": 15,
-      "word": "南大碎尸案死者母亲靠干活疲劳入睡",
-      "hot": 168709,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798884741,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E6%AD%BB%E8%80%85%E6%AF%8D%E4%BA%B2%E9%9D%A0%E5%B9%B2%E6%B4%BB%E7%96%B2%E5%8A%B3%E5%85%A5%E7%9D%A1%23"
+      "word": "美顺与长生冯永坐牢",
+      "hot": 258028,
+      "label": "",
+      "category": "剧集",
+      "onboard_time": 1798873460,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%86%AF%E6%B0%B8%E5%9D%90%E7%89%A2%23"
     },
     {
       "rank": 16,
+      "word": "雨果说国乒现在只有一人特别厉害",
+      "hot": 257137,
+      "label": "",
+      "category": "体育",
+      "onboard_time": 1798874181,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9B%A8%E6%9E%9C%E8%AF%B4%E5%9B%BD%E4%B9%92%E7%8E%B0%E5%9C%A8%E5%8F%AA%E6%9C%89%E4%B8%80%E4%BA%BA%E7%89%B9%E5%88%AB%E5%8E%89%E5%AE%B3%23"
+    },
+    {
+      "rank": 17,
       "word": "哈梅内伊",
-      "hot": 168637,
+      "hot": 256707,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798858940,
@@ -188,262 +199,196 @@
       "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%23"
     },
     {
-      "rank": 17,
-      "word": "许飞看后会友期",
-      "hot": 168396,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798882400,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%9C%8B%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
-    },
-    {
       "rank": 18,
-      "word": "否认anti陈都灵当事人报案",
-      "hot": 168302,
+      "word": "中方敦促美以立即停止打击伊朗",
+      "hot": 254790,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798883601,
-      "rank_delta": 0,
+      "category": "国内时政",
+      "onboard_time": 1798883900,
+      "rank_delta": 12,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%A6%E8%AE%A4anti%E9%99%88%E9%83%BD%E7%81%B5%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8A%A5%E6%A1%88%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E7%BE%8E%E4%BB%A5%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%23"
     },
     {
       "rank": 19,
-      "word": "美军公布最新对伊朗作战视频",
-      "hot": 168160,
+      "word": "关谷神奇09年月入四万",
+      "hot": 253869,
       "label": "新",
-      "category": "军事",
+      "category": "剧集",
       "onboard_time": 1798884081,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E6%9C%80%E6%96%B0%E5%AF%B9%E4%BC%8A%E6%9C%97%E4%BD%9C%E6%88%98%E8%A7%86%E9%A2%91%23"
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E8%B0%B7%E7%A5%9E%E5%A5%8709%E5%B9%B4%E6%9C%88%E5%85%A5%E5%9B%9B%E4%B8%87%23"
     },
     {
       "rank": 20,
-      "word": "喜人奇妙夜3四大喜团集结",
-      "hot": 167958,
+      "word": "11行代码复刻宇树转笔",
+      "hot": 252757,
       "label": "",
-      "category": "综艺",
-      "onboard_time": 1798868962,
-      "rank_delta": 8,
+      "category": "互联网",
+      "onboard_time": 1798871961,
+      "rank_delta": 9,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E5%9B%9B%E5%A4%A7%E5%96%9C%E5%9B%A2%E9%9B%86%E7%BB%93%23"
+      "url": "https://s.weibo.com/weibo?q=%2311%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%A4%8D%E5%88%BB%E5%AE%87%E6%A0%91%E8%BD%AC%E7%AC%94%23"
     },
     {
       "rank": 21,
       "word": "没药花园称南大碎尸案有进展",
-      "hot": 167736,
+      "hot": 251482,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798878441,
-      "rank_delta": -7,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%A1%E8%8D%AF%E8%8A%B1%E5%9B%AD%E7%A7%B0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E6%9C%89%E8%BF%9B%E5%B1%95%23"
     },
     {
       "rank": 22,
+      "word": "开年第一首歌听张靓颖唱三国",
+      "hot": 250480,
+      "label": "新",
+      "category": "音乐",
+      "onboard_time": 1798885042,
+      "rank_delta": 13,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%80%E5%B9%B4%E7%AC%AC%E4%B8%80%E9%A6%96%E6%AD%8C%E5%90%AC%E5%BC%A0%E9%9D%93%E9%A2%96%E5%94%B1%E4%B8%89%E5%9B%BD%23"
+    },
+    {
+      "rank": 23,
+      "word": "许飞看后会友期",
+      "hot": 250214,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798882400,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%9C%8B%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23"
+    },
+    {
+      "rank": 24,
       "word": "沈梦辰晒了好多张凌赫",
-      "hot": 167589,
+      "hot": 245276,
       "label": "",
       "category": "综艺",
       "onboard_time": 1798878501,
-      "rank_delta": 0,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E6%A2%A6%E8%BE%B0%E6%99%92%E4%BA%86%E5%A5%BD%E5%A4%9A%E5%BC%A0%E5%87%8C%E8%B5%AB%23"
     },
     {
-      "rank": 23,
-      "word": "冬天给电车充电是个体力活",
-      "hot": 167486,
-      "label": "",
-      "category": "汽车",
-      "onboard_time": 1798874181,
-      "rank_delta": -3,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%A4%A9%E7%BB%99%E7%94%B5%E8%BD%A6%E5%85%85%E7%94%B5%E6%98%AF%E4%B8%AA%E4%BD%93%E5%8A%9B%E6%B4%BB%23"
-    },
-    {
-      "rank": 24,
-      "word": "南京公安刑侦局称有进展会发通报",
-      "hot": 167318,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798878201,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E4%BA%AC%E5%85%AC%E5%AE%89%E5%88%91%E4%BE%A6%E5%B1%80%E7%A7%B0%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BC%9A%E5%8F%91%E9%80%9A%E6%8A%A5%23"
-    },
-    {
       "rank": 25,
+      "word": "喜人奇妙夜3四大喜团集结",
+      "hot": 234997,
+      "label": "",
+      "category": "综艺",
+      "onboard_time": 1798868962,
+      "rank_delta": -5,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E5%9B%9B%E5%A4%A7%E5%96%9C%E5%9B%A2%E9%9B%86%E7%BB%93%23"
+    },
+    {
+      "rank": 26,
       "word": "明明自己穷却觉得陪对象吃苦",
-      "hot": 167043,
+      "hot": 225841,
       "label": "",
       "category": "情感",
       "onboard_time": 1798877301,
-      "rank_delta": 1,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%8E%E8%87%AA%E5%B7%B1%E7%A9%B7%E5%8D%B4%E8%A7%89%E5%BE%97%E9%99%AA%E5%AF%B9%E8%B1%A1%E5%90%83%E8%8B%A6%23"
     },
     {
-      "rank": 26,
-      "word": "许飞给张萌安排了摇钱树",
-      "hot": 166922,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798883961,
-      "rank_delta": 1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%BB%99%E5%BC%A0%E8%90%8C%E5%AE%89%E6%8E%92%E4%BA%86%E6%91%87%E9%92%B1%E6%A0%91%23"
-    },
-    {
       "rank": 27,
-      "word": "郭富城小女儿说不要再拍我了",
-      "hot": 166684,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798866681,
-      "rank_delta": -10,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%B0%8F%E5%A5%B3%E5%84%BF%E8%AF%B4%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8B%8D%E6%88%91%E4%BA%86%23"
-    },
-    {
-      "rank": 28,
-      "word": "美国驻伊拉克使馆遭袭击",
-      "hot": 166547,
-      "label": "",
-      "category": "军事",
-      "onboard_time": 1798878081,
-      "rank_delta": 2,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%8B%89%E5%85%8B%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD%E5%87%BB%23"
-    },
-    {
-      "rank": 29,
-      "word": "11行代码复刻宇树转笔",
-      "hot": 166475,
-      "label": "",
-      "category": "互联网",
-      "onboard_time": 1798871961,
-      "rank_delta": 6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%2311%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%A4%8D%E5%88%BB%E5%AE%87%E6%A0%91%E8%BD%AC%E7%AC%94%23"
-    },
-    {
-      "rank": 30,
-      "word": "中方敦促美以立即停止打击伊朗",
-      "hot": 166217,
-      "label": "新",
-      "category": "国内时政",
-      "onboard_time": 1798883900,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%96%B9%E6%95%A6%E4%BF%83%E7%BE%8E%E4%BB%A5%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%23"
-    },
-    {
-      "rank": 31,
-      "word": "青稚给白小纯撕鞋底的胶",
-      "hot": 166188,
-      "label": "",
-      "category": "电竞",
-      "onboard_time": 1798874841,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%92%95%E9%9E%8B%E5%BA%95%E7%9A%84%E8%83%B6%23"
-    },
-    {
-      "rank": 32,
-      "word": "范丞丞参加羊年春晚彩排",
-      "hot": 163749,
-      "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798880781,
-      "rank_delta": 6,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8C%83%E4%B8%9E%E4%B8%9E%E5%8F%82%E5%8A%A0%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%BD%A9%E6%8E%92%23"
-    },
-    {
-      "rank": 33,
-      "word": "D社曝朴宝英孔明恋爱",
-      "hot": 162349,
-      "label": "",
-      "category": "艺人",
-      "onboard_time": 1798853841,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23D%E7%A4%BE%E6%9B%9D%E6%9C%B4%E5%AE%9D%E8%8B%B1%E5%AD%94%E6%98%8E%E6%81%8B%E7%88%B1%23"
-    },
-    {
-      "rank": 34,
       "word": "5年前买的新能源车现在怎样了",
-      "hot": 160032,
+      "hot": 195045,
       "label": "新",
       "category": "汽车",
       "onboard_time": 1798883961,
-      "rank_delta": 13,
+      "rank_delta": 7,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%235%E5%B9%B4%E5%89%8D%E4%B9%B0%E7%9A%84%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E7%8E%B0%E5%9C%A8%E6%80%8E%E6%A0%B7%E4%BA%86%23"
     },
     {
-      "rank": 35,
-      "word": "开年第一首歌听张靓颖唱三国",
-      "hot": 155644,
+      "rank": 28,
+      "word": "许飞给张萌安排了摇钱树",
+      "hot": 193839,
       "label": "新",
-      "category": "音乐",
-      "onboard_time": 1798885042,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%80%E5%B9%B4%E7%AC%AC%E4%B8%80%E9%A6%96%E6%AD%8C%E5%90%AC%E5%BC%A0%E9%9D%93%E9%A2%96%E5%94%B1%E4%B8%89%E5%9B%BD%23"
-    },
-    {
-      "rank": 36,
-      "word": "以色列声称伊朗最高领袖已身亡",
-      "hot": 155283,
-      "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798860381,
+      "category": "综艺",
+      "onboard_time": 1798883961,
       "rank_delta": -2,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E5%A3%B0%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E7%BB%99%E5%BC%A0%E8%90%8C%E5%AE%89%E6%8E%92%E4%BA%86%E6%91%87%E9%92%B1%E6%A0%91%23"
     },
     {
-      "rank": 37,
+      "rank": 29,
+      "word": "否认anti陈都灵当事人报案",
+      "hot": 186020,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798883601,
+      "rank_delta": -11,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%A6%E8%AE%A4anti%E9%99%88%E9%83%BD%E7%81%B5%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%8A%A5%E6%A1%88%23"
+    },
+    {
+      "rank": 30,
+      "word": "美国驻伊拉克使馆遭袭击",
+      "hot": 175151,
+      "label": "",
+      "category": "军事",
+      "onboard_time": 1798878081,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%8B%89%E5%85%8B%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD%E5%87%BB%23"
+    },
+    {
+      "rank": 31,
       "word": "伊朗",
-      "hot": 151432,
+      "hot": 170542,
       "label": "",
       "category": "国际时政",
       "onboard_time": 1798846457,
-      "rank_delta": 2,
+      "rank_delta": 6,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%23"
     },
     {
-      "rank": 38,
-      "word": "停车场母女横穿车道被黑车压车下",
-      "hot": 151382,
-      "label": "新",
-      "category": "民生新闻",
-      "onboard_time": 1798880239,
-      "rank_delta": -17,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%81%9C%E8%BD%A6%E5%9C%BA%E6%AF%8D%E5%A5%B3%E6%A8%AA%E7%A9%BF%E8%BD%A6%E9%81%93%E8%A2%AB%E9%BB%91%E8%BD%A6%E5%8E%8B%E8%BD%A6%E4%B8%8B%23"
-    },
-    {
-      "rank": 39,
-      "word": "伊朗最高国家安全委员会秘书发声",
-      "hot": 150335,
+      "rank": 32,
+      "word": "韩国人在海底捞0元吃番茄锅",
+      "hot": 165159,
       "label": "",
-      "category": "国际时政",
-      "onboard_time": 1798874599,
-      "rank_delta": -7,
+      "category": "美食",
+      "onboard_time": 1798862300,
+      "rank_delta": -22,
       "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E5%A7%94%E5%91%98%E4%BC%9A%E7%A7%98%E4%B9%A6%E5%8F%91%E5%A3%B0%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23"
     },
     {
-      "rank": 40,
+      "rank": 33,
+      "word": "郭富城小女儿说不要再拍我了",
+      "hot": 162852,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798866681,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E5%AF%8C%E5%9F%8E%E5%B0%8F%E5%A5%B3%E5%84%BF%E8%AF%B4%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8B%8D%E6%88%91%E4%BA%86%23"
+    },
+    {
+      "rank": 34,
+      "word": "范丞丞参加羊年春晚彩排",
+      "hot": 161399,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798880781,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8C%83%E4%B8%9E%E4%B8%9E%E5%8F%82%E5%8A%A0%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%BD%A9%E6%8E%92%23"
+    },
+    {
+      "rank": 35,
       "word": "美军发射战斧导弹袭击伊朗视频",
-      "hot": 146642,
+      "hot": 156556,
       "label": "",
       "category": "军事",
       "onboard_time": 1798876460,
@@ -452,108 +397,163 @@
       "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E5%8F%91%E5%B0%84%E6%88%98%E6%96%A7%E5%AF%BC%E5%BC%B9%E8%A2%AD%E5%87%BB%E4%BC%8A%E6%9C%97%E8%A7%86%E9%A2%91%23"
     },
     {
+      "rank": 36,
+      "word": "D社曝朴宝英孔明恋爱",
+      "hot": 155771,
+      "label": "",
+      "category": "艺人",
+      "onboard_time": 1798853841,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23D%E7%A4%BE%E6%9B%9D%E6%9C%B4%E5%AE%9D%E8%8B%B1%E5%AD%94%E6%98%8E%E6%81%8B%E7%88%B1%23"
+    },
+    {
+      "rank": 37,
+      "word": "青稚给白小纯撕鞋底的胶",
+      "hot": 154215,
+      "label": "",
+      "category": "电竞",
+      "onboard_time": 1798874841,
+      "rank_delta": -6,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%92%95%E9%9E%8B%E5%BA%95%E7%9A%84%E8%83%B6%23"
+    },
+    {
+      "rank": 38,
+      "word": "以色列声称伊朗最高领袖已身亡",
+      "hot": 149786,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798860381,
+      "rank_delta": -2,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E5%A3%B0%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E8%BA%AB%E4%BA%A1%23"
+    },
+    {
+      "rank": 39,
+      "word": "男子洗澡1小时一氧化碳中毒",
+      "hot": 147829,
+      "label": "新",
+      "category": "民生新闻",
+      "onboard_time": 1798883660,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E6%B4%97%E6%BE%A11%E5%B0%8F%E6%97%B6%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92%23"
+    },
+    {
+      "rank": 40,
+      "word": "美军公布最新对伊朗作战视频",
+      "hot": 146901,
+      "label": "新",
+      "category": "军事",
+      "onboard_time": 1798884081,
+      "rank_delta": -21,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E6%9C%80%E6%96%B0%E5%AF%B9%E4%BC%8A%E6%9C%97%E4%BD%9C%E6%88%98%E8%A7%86%E9%A2%91%23"
+    },
+    {
       "rank": 41,
       "word": "38岁中戏演员转行送外卖",
-      "hot": 146455,
+      "hot": 146481,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798876940,
-      "rank_delta": -4,
+      "rank_delta": 0,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2338%E5%B2%81%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%BD%AC%E8%A1%8C%E9%80%81%E5%A4%96%E5%8D%96%23"
     },
     {
       "rank": 42,
+      "word": "时代少年团民宿风云vlog",
+      "hot": 145718,
+      "label": "新",
+      "category": "艺人",
+      "onboard_time": 1798885162,
+      "rank_delta": 4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E6%B0%91%E5%AE%BF%E9%A3%8E%E4%BA%91vlog%23"
+    },
+    {
+      "rank": 43,
+      "word": "伊朗最高国家安全委员会秘书发声",
+      "hot": 139469,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798874599,
+      "rank_delta": -4,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E5%A7%94%E5%91%98%E4%BC%9A%E7%A7%98%E4%B9%A6%E5%8F%91%E5%A3%B0%23"
+    },
+    {
+      "rank": 44,
       "word": "Cat执教首秀",
-      "hot": 142281,
+      "hot": 136466,
       "label": "",
       "category": "电竞",
       "onboard_time": 1798876460,
-      "rank_delta": 0,
+      "rank_delta": -2,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23Cat%E6%89%A7%E6%95%99%E9%A6%96%E7%A7%80%23"
     },
     {
-      "rank": 43,
-      "word": "原来栾念只比长生大一岁",
-      "hot": 140307,
-      "label": "新",
-      "category": "剧集",
-      "onboard_time": 1798881860,
-      "rank_delta": 0,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%A0%BE%E5%BF%B5%E5%8F%AA%E6%AF%94%E9%95%BF%E7%94%9F%E5%A4%A7%E4%B8%80%E5%B2%81%23"
-    },
-    {
-      "rank": 44,
+      "rank": 45,
       "word": "看把程潇冷成啥了",
-      "hot": 139706,
+      "hot": 132764,
       "label": "",
       "category": "艺人",
       "onboard_time": 1798873522,
-      "rank_delta": -8,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%23%E7%9C%8B%E6%8A%8A%E7%A8%8B%E6%BD%87%E5%86%B7%E6%88%90%E5%95%A5%E4%BA%86%23"
     },
     {
-      "rank": 45,
-      "word": "高海宝 尤物奖请投给李明磊",
-      "hot": 138307,
-      "label": "新",
-      "category": "综艺",
-      "onboard_time": 1798884260,
-      "rank_delta": -1,
-      "is_new": false,
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%B5%B7%E5%AE%9D%20%E5%B0%A4%E7%89%A9%E5%A5%96%E8%AF%B7%E6%8A%95%E7%BB%99%E6%9D%8E%E6%98%8E%E7%A3%8A%23"
-    },
-    {
       "rank": 46,
-      "word": "时代少年团民宿风云vlog",
-      "hot": 128407,
+      "word": "原来栾念只比长生大一岁",
+      "hot": 128334,
       "label": "新",
-      "category": "艺人",
-      "onboard_time": 1798885162,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E6%B0%91%E5%AE%BF%E9%A3%8E%E4%BA%91vlog%23"
+      "category": "剧集",
+      "onboard_time": 1798881860,
+      "rank_delta": -3,
+      "is_new": false,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%A0%BE%E5%BF%B5%E5%8F%AA%E6%AF%94%E9%95%BF%E7%94%9F%E5%A4%A7%E4%B8%80%E5%B2%81%23"
     },
     {
       "rank": 47,
-      "word": "老同学在吗的三种标准答案",
-      "hot": 117747,
-      "label": "",
-      "category": "幽默",
-      "onboard_time": 1798873220,
+      "word": "李宇春被辛芷蕾高叶倪妮叫进厕所",
+      "hot": 114443,
+      "label": "新",
+      "category": "综艺",
+      "onboard_time": 1798885701,
       "rank_delta": null,
       "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E5%90%8C%E5%AD%A6%E5%9C%A8%E5%90%97%E7%9A%84%E4%B8%89%E7%A7%8D%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88%23"
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%AE%87%E6%98%A5%E8%A2%AB%E8%BE%9B%E8%8A%B7%E8%95%BE%E9%AB%98%E5%8F%B6%E5%80%AA%E5%A6%AE%E5%8F%AB%E8%BF%9B%E5%8E%95%E6%89%80%23"
     },
     {
       "rank": 48,
+      "word": "穆杰塔巴",
+      "hot": 111673,
+      "label": "",
+      "category": "国际时政",
+      "onboard_time": 1798858820,
+      "rank_delta": null,
+      "is_new": true,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%23"
+    },
+    {
+      "rank": 49,
       "word": "30岁内地女子香港跨年遇车祸身亡",
-      "hot": 117704,
+      "hot": 109547,
       "label": "",
       "category": "民生新闻",
       "onboard_time": 1798866440,
-      "rank_delta": -8,
+      "rank_delta": -1,
       "is_new": false,
       "url": "https://s.weibo.com/weibo?q=%2330%E5%B2%81%E5%86%85%E5%9C%B0%E5%A5%B3%E5%AD%90%E9%A6%99%E6%B8%AF%E8%B7%A8%E5%B9%B4%E9%81%87%E8%BD%A6%E7%A5%B8%E8%BA%AB%E4%BA%A1%23"
     },
     {
-      "rank": 49,
-      "word": "车主出国后去世机场停车费用上万",
-      "hot": 117269,
-      "label": "",
-      "category": "民生新闻",
-      "onboard_time": 1798864881,
-      "rank_delta": null,
-      "is_new": true,
-      "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E4%B8%BB%E5%87%BA%E5%9B%BD%E5%90%8E%E5%8E%BB%E4%B8%96%E6%9C%BA%E5%9C%BA%E5%81%9C%E8%BD%A6%E8%B4%B9%E7%94%A8%E4%B8%8A%E4%B8%87%23"
-    },
-    {
       "rank": 50,
       "word": "AI游戏5万人玩净亏2200",
-      "hot": 116644,
+      "hot": 108907,
       "label": "",
       "category": "互联网",
       "onboard_time": 1798870521,
@@ -566,301 +566,301 @@
     {
       "rank": 1,
       "word": "伊朗将进行毁灭性回击",
-      "hot": 1301123,
+      "hot": 1189789,
       "label": "热"
     },
     {
       "rank": 2,
-      "word": "钟薛高回归雪糕降至6.9元",
-      "hot": 869300,
+      "word": "美顺与长生",
+      "hot": 879604,
       "label": "新"
     },
     {
       "rank": 3,
       "word": "元旦消费市场热力全开",
-      "hot": 672519,
+      "hot": 674871,
       "label": ""
     },
     {
       "rank": 4,
       "word": "伊朗最高领袖社媒账号更新动态",
-      "hot": 579334,
+      "hot": 632417,
       "label": "新"
     },
     {
       "rank": 5,
-      "word": "美顺与长生",
-      "hot": 509815,
+      "word": "PEL这波是首发退让者原则了",
+      "hot": 478655,
       "label": "新"
     },
     {
       "rank": 6,
-      "word": "PEL这波是首发退让者原则了",
-      "hot": 408470,
-      "label": "新"
+      "word": "钟薛高回归雪糕降至6.9元",
+      "hot": 463079,
+      "label": ""
     },
     {
       "rank": 7,
       "word": "李莎旻子拍的青稚白小纯",
-      "hot": 274578,
+      "hot": 268636,
       "label": "新"
     },
     {
       "rank": 8,
       "word": "女子未婚生女被村里停发集体分红",
-      "hot": 269069,
+      "hot": 265480,
       "label": ""
     },
     {
       "rank": 9,
-      "word": "美顺与长生冯永坐牢",
-      "hot": 192521,
+      "word": "冬天给电车充电是个体力活",
+      "hot": 265471,
       "label": ""
     },
     {
       "rank": 10,
-      "word": "韩国人在海底捞0元吃番茄锅",
-      "hot": 169476,
-      "label": ""
+      "word": "高海宝 尤物奖请投给李明磊",
+      "hot": 263952,
+      "label": "新"
     },
     {
       "rank": 11,
       "word": "南大碎尸案",
-      "hot": 169473,
+      "hot": 262622,
       "label": "热"
     },
     {
       "rank": 12,
       "word": "杨阳洋脖子上好多草莓印",
-      "hot": 169297,
+      "hot": 262209,
       "label": "热"
     },
     {
       "rank": 13,
-      "word": "雨果说国乒现在只有一人特别厉害",
-      "hot": 169057,
-      "label": ""
+      "word": "南大碎尸案死者母亲靠干活疲劳入睡",
+      "hot": 260152,
+      "label": "新"
     },
     {
       "rank": 14,
       "word": "吴宜泽 孙怡",
-      "hot": 168949,
+      "hot": 259173,
       "label": "热"
     },
     {
       "rank": 15,
-      "word": "南大碎尸案死者母亲靠干活疲劳入睡",
-      "hot": 168709,
-      "label": "新"
+      "word": "美顺与长生冯永坐牢",
+      "hot": 258028,
+      "label": ""
     },
     {
       "rank": 16,
-      "word": "哈梅内伊",
-      "hot": 168637,
+      "word": "雨果说国乒现在只有一人特别厉害",
+      "hot": 257137,
       "label": ""
     },
     {
       "rank": 17,
-      "word": "许飞看后会友期",
-      "hot": 168396,
-      "label": "新"
+      "word": "哈梅内伊",
+      "hot": 256707,
+      "label": ""
     },
     {
       "rank": 18,
-      "word": "否认anti陈都灵当事人报案",
-      "hot": 168302,
+      "word": "中方敦促美以立即停止打击伊朗",
+      "hot": 254790,
       "label": "新"
     },
     {
       "rank": 19,
-      "word": "美军公布最新对伊朗作战视频",
-      "hot": 168160,
+      "word": "关谷神奇09年月入四万",
+      "hot": 253869,
       "label": "新"
     },
     {
       "rank": 20,
-      "word": "喜人奇妙夜3四大喜团集结",
-      "hot": 167958,
+      "word": "11行代码复刻宇树转笔",
+      "hot": 252757,
       "label": ""
     },
     {
       "rank": 21,
       "word": "没药花园称南大碎尸案有进展",
-      "hot": 167736,
+      "hot": 251482,
       "label": ""
     },
     {
       "rank": 22,
-      "word": "沈梦辰晒了好多张凌赫",
-      "hot": 167589,
-      "label": ""
+      "word": "开年第一首歌听张靓颖唱三国",
+      "hot": 250480,
+      "label": "新"
     },
     {
       "rank": 23,
-      "word": "冬天给电车充电是个体力活",
-      "hot": 167486,
-      "label": ""
+      "word": "许飞看后会友期",
+      "hot": 250214,
+      "label": "新"
     },
     {
       "rank": 24,
-      "word": "南京公安刑侦局称有进展会发通报",
-      "hot": 167318,
+      "word": "沈梦辰晒了好多张凌赫",
+      "hot": 245276,
       "label": ""
     },
     {
       "rank": 25,
-      "word": "明明自己穷却觉得陪对象吃苦",
-      "hot": 167043,
+      "word": "喜人奇妙夜3四大喜团集结",
+      "hot": 234997,
       "label": ""
     },
     {
       "rank": 26,
-      "word": "许飞给张萌安排了摇钱树",
-      "hot": 166922,
-      "label": "新"
+      "word": "明明自己穷却觉得陪对象吃苦",
+      "hot": 225841,
+      "label": ""
     },
     {
       "rank": 27,
-      "word": "郭富城小女儿说不要再拍我了",
-      "hot": 166684,
-      "label": ""
-    },
-    {
-      "rank": 28,
-      "word": "美国驻伊拉克使馆遭袭击",
-      "hot": 166547,
-      "label": ""
-    },
-    {
-      "rank": 29,
-      "word": "11行代码复刻宇树转笔",
-      "hot": 166475,
-      "label": ""
-    },
-    {
-      "rank": 30,
-      "word": "中方敦促美以立即停止打击伊朗",
-      "hot": 166217,
+      "word": "5年前买的新能源车现在怎样了",
+      "hot": 195045,
       "label": "新"
     },
     {
+      "rank": 28,
+      "word": "许飞给张萌安排了摇钱树",
+      "hot": 193839,
+      "label": "新"
+    },
+    {
+      "rank": 29,
+      "word": "否认anti陈都灵当事人报案",
+      "hot": 186020,
+      "label": "新"
+    },
+    {
+      "rank": 30,
+      "word": "美国驻伊拉克使馆遭袭击",
+      "hot": 175151,
+      "label": ""
+    },
+    {
       "rank": 31,
-      "word": "青稚给白小纯撕鞋底的胶",
-      "hot": 166188,
+      "word": "伊朗",
+      "hot": 170542,
       "label": ""
     },
     {
       "rank": 32,
-      "word": "范丞丞参加羊年春晚彩排",
-      "hot": 163749,
-      "label": "新"
+      "word": "韩国人在海底捞0元吃番茄锅",
+      "hot": 165159,
+      "label": ""
     },
     {
       "rank": 33,
-      "word": "D社曝朴宝英孔明恋爱",
-      "hot": 162349,
+      "word": "郭富城小女儿说不要再拍我了",
+      "hot": 162852,
       "label": ""
     },
     {
       "rank": 34,
-      "word": "5年前买的新能源车现在怎样了",
-      "hot": 160032,
+      "word": "范丞丞参加羊年春晚彩排",
+      "hot": 161399,
       "label": "新"
     },
     {
       "rank": 35,
-      "word": "开年第一首歌听张靓颖唱三国",
-      "hot": 155644,
-      "label": "新"
+      "word": "美军发射战斧导弹袭击伊朗视频",
+      "hot": 156556,
+      "label": ""
     },
     {
       "rank": 36,
-      "word": "以色列声称伊朗最高领袖已身亡",
-      "hot": 155283,
+      "word": "D社曝朴宝英孔明恋爱",
+      "hot": 155771,
       "label": ""
     },
     {
       "rank": 37,
-      "word": "伊朗",
-      "hot": 151432,
+      "word": "青稚给白小纯撕鞋底的胶",
+      "hot": 154215,
       "label": ""
     },
     {
       "rank": 38,
-      "word": "停车场母女横穿车道被黑车压车下",
-      "hot": 151382,
-      "label": "新"
+      "word": "以色列声称伊朗最高领袖已身亡",
+      "hot": 149786,
+      "label": ""
     },
     {
       "rank": 39,
-      "word": "伊朗最高国家安全委员会秘书发声",
-      "hot": 150335,
-      "label": ""
+      "word": "男子洗澡1小时一氧化碳中毒",
+      "hot": 147829,
+      "label": "新"
     },
     {
       "rank": 40,
-      "word": "美军发射战斧导弹袭击伊朗视频",
-      "hot": 146642,
-      "label": ""
+      "word": "美军公布最新对伊朗作战视频",
+      "hot": 146901,
+      "label": "新"
     },
     {
       "rank": 41,
       "word": "38岁中戏演员转行送外卖",
-      "hot": 146455,
+      "hot": 146481,
       "label": ""
     },
     {
       "rank": 42,
-      "word": "Cat执教首秀",
-      "hot": 142281,
-      "label": ""
-    },
-    {
-      "rank": 43,
-      "word": "原来栾念只比长生大一岁",
-      "hot": 140307,
+      "word": "时代少年团民宿风云vlog",
+      "hot": 145718,
       "label": "新"
     },
     {
+      "rank": 43,
+      "word": "伊朗最高国家安全委员会秘书发声",
+      "hot": 139469,
+      "label": ""
+    },
+    {
       "rank": 44,
-      "word": "看把程潇冷成啥了",
-      "hot": 139706,
+      "word": "Cat执教首秀",
+      "hot": 136466,
       "label": ""
     },
     {
       "rank": 45,
-      "word": "高海宝 尤物奖请投给李明磊",
-      "hot": 138307,
-      "label": "新"
+      "word": "看把程潇冷成啥了",
+      "hot": 132764,
+      "label": ""
     },
     {
       "rank": 46,
-      "word": "时代少年团民宿风云vlog",
-      "hot": 128407,
+      "word": "原来栾念只比长生大一岁",
+      "hot": 128334,
       "label": "新"
     },
     {
       "rank": 47,
-      "word": "老同学在吗的三种标准答案",
-      "hot": 117747,
-      "label": ""
+      "word": "李宇春被辛芷蕾高叶倪妮叫进厕所",
+      "hot": 114443,
+      "label": "新"
     },
     {
       "rank": 48,
-      "word": "30岁内地女子香港跨年遇车祸身亡",
-      "hot": 117704,
+      "word": "穆杰塔巴",
+      "hot": 111673,
       "label": ""
     },
     {
       "rank": 49,
-      "word": "车主出国后去世机场停车费用上万",
-      "hot": 117269,
+      "word": "30岁内地女子香港跨年遇车祸身亡",
+      "hot": 109547,
       "label": ""
     },
     {
       "rank": 50,
       "word": "AI游戏5万人玩净亏2200",
-      "hot": 116644,
+      "hot": 108907,
       "label": ""
     }
   ]
